@@ -1,0 +1,40 @@
+{
+  "checkedOn": "2026-11-18",
+  "sources": [
+    {
+      "claim": "Permissive archive contains 217477 images under permissive attribution terms; this study uses 5000 entries.",
+      "url": "https://challenge.isic-archive.com/data/",
+      "type": "Official current dataset documentation",
+      "status": "verified; downloaded JPEG CRCs, licenses and per-image attribution retained"
+    },
+    {
+      "claim": "Border and spatial color asymmetry are calculated Lesion Visualizer features. Eccentricity is also a calculated field, used here as an elongation proxy.",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11324883/fullTextXML",
+      "doi": "10.1038/s41597-024-03743-w",
+      "published": "2024-08-14",
+      "type": "Dataset descriptor, Table 1, official Europe PMC full text",
+      "status": "full XML fetched successfully; Nature/PMC HTML access failed",
+      "qualification": "The descriptor calls eccentricity Eccentricity without defining the exact implementation. Visual elongation versus its dataset-relative bins remains a proxy comparison.",
+      "retrievedBodySha256": "6b7e30d19ada9d683f0c6c9e344d6c0ec6a562a827fc02b78a3084571c64c5f6",
+      "verifiedDictionaryFields": [
+        "tbp_lv_Eccentricity",
+        "tbp_lv_radial_color_std_max",
+        "tbp_lv_symm_2axis",
+        "tbp_lv_symm_2axis_angle"
+      ]
+    },
+    {
+      "claim": "Chrome extensions expose numeric temperature/topK and support multiple image input parts.",
+      "url": "https://developer.chrome.com/docs/ai/prompt-api",
+      "updated": "2026-10-21",
+      "type": "Official API documentation",
+      "status": "documented; six-image practical support separately verified in saved preflight"
+    },
+    {
+      "claim": "Frozen ResNet18 ImageNet weights and their inference transform define this retrieval encoder.",
+      "url": "https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.resnet18",
+      "type": "Official torchvision documentation",
+      "status": "same cached weight SHA256 as original pilot; actual package versions and transforms recorded"
+    }
+  ]
+}

@@ -1,0 +1,2356 @@
+{
+  "threshold": 0.13000247581657737,
+  "priorProtocolSha256": "6fdbc8a5707754404e5820a1b554635811f2487147908de8862134b6561252cf",
+  "extractorSha256": "7b2b78e1f05a23fe8cc6035507305f0af5353ee666b5805e1ba3e884cba2e576",
+  "opencv": "4.11.0",
+  "crossValidation": "Five folds based on SHA-256 of photo ID. Image-disjoint; patient IDs unavailable.",
+  "medianIoU": {
+    "forest": 0.853292108367124,
+    "original": 0.7949946869992643
+  },
+  "ph2": {
+    "photos": [
+      {
+        "id": "IMD009",
+        "answer": "no",
+        "fold": 0,
+        "expertMaskIoU": 0.7665753424657534,
+        "originalIoU": 0.6782334384858044,
+        "answerGiven": "no",
+        "loss": 0.04602739726027394,
+        "rejection": []
+      },
+      {
+        "id": "IMD010",
+        "answer": "no",
+        "fold": 0,
+        "expertMaskIoU": 0.7319587628865979,
+        "originalIoU": 0.8479841374752148,
+        "answerGiven": "no",
+        "loss": 0.0944112859468258,
+        "rejection": []
+      },
+      {
+        "id": "IMD017",
+        "answer": "no",
+        "fold": 0,
+        "expertMaskIoU": 0.9398199336597693,
+        "originalIoU": 0.8674172407998656,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD022",
+        "answer": "no",
+        "fold": 0,
+        "expertMaskIoU": 0.8775950390940954,
+        "originalIoU": 0.8163143792795475,
+        "answerGiven": "no",
+        "loss": 0.07933425797503468,
+        "rejection": []
+      },
+      {
+        "id": "IMD027",
+        "answer": "no",
+        "fold": 0,
+        "expertMaskIoU": 0.7330110126242277,
+        "originalIoU": 0.9302884615384616,
+        "answerGiven": "no",
+        "loss": 0.06983615363953799,
+        "rejection": []
+      },
+      {
+        "id": "IMD033",
+        "answer": "yes",
+        "fold": 0,
+        "expertMaskIoU": 0.8007619901389511,
+        "originalIoU": 0.8498139287612971,
+        "answerGiven": "no",
+        "loss": 0.09440796920987093,
+        "rejection": []
+      },
+      {
+        "id": "IMD043",
+        "answer": "yes",
+        "fold": 0,
+        "expertMaskIoU": 0.8525458248472505,
+        "originalIoU": 0.9071593533487298,
+        "answerGiven": "yes",
+        "loss": 0.20206611570247934,
+        "rejection": []
+      },
+      {
+        "id": "IMD045",
+        "answer": "no",
+        "fold": 0,
+        "expertMaskIoU": 0.6452941176470588,
+        "originalIoU": 0.8269402319357716,
+        "answerGiven": "no",
+        "loss": 0.08047337278106503,
+        "rejection": []
+      },
+      {
+        "id": "IMD047",
+        "answer": "no",
+        "fold": 0,
+        "expertMaskIoU": 0.8092105263157895,
+        "originalIoU": 0.8886164623467601,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD063",
+        "answer": "yes",
+        "fold": 0,
+        "expertMaskIoU": 0.9603863152725487,
+        "originalIoU": 0.8508193951681027,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD075",
+        "answer": "yes",
+        "fold": 0,
+        "expertMaskIoU": 0.8347181008902077,
+        "originalIoU": 0.7329861111111111,
+        "answerGiven": "yes",
+        "loss": 0.17650620647895854,
+        "rejection": []
+      },
+      {
+        "id": "IMD076",
+        "answer": "yes",
+        "fold": 0,
+        "expertMaskIoU": 0.8144927536231884,
+        "originalIoU": 0.5666979069040925,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD090",
+        "answer": "yes",
+        "fold": 0,
+        "expertMaskIoU": 0.64181940098346,
+        "originalIoU": 0.5075415611582076,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD105",
+        "answer": "no",
+        "fold": 0,
+        "expertMaskIoU": 0.7827788649706457,
+        "originalIoU": 0.7274233637116818,
+        "answerGiven": "no",
+        "loss": 0.07787958115183247,
+        "rejection": []
+      },
+      {
+        "id": "IMD133",
+        "answer": "no",
+        "fold": 0,
+        "expertMaskIoU": 0.8732876712328768,
+        "originalIoU": 0.686671862821512,
+        "answerGiven": "no",
+        "loss": 0.08471074380165289,
+        "rejection": []
+      },
+      {
+        "id": "IMD139",
+        "answer": "no",
+        "fold": 0,
+        "expertMaskIoU": 0.8070739549839229,
+        "originalIoU": 0.8750988142292491,
+        "answerGiven": "no",
+        "loss": 0.08608414239482198,
+        "rejection": []
+      },
+      {
+        "id": "IMD150",
+        "answer": "no",
+        "fold": 0,
+        "expertMaskIoU": 0.8671179194869968,
+        "originalIoU": 0.9501707856138236,
+        "answerGiven": "no",
+        "loss": 0.045244032775204834,
+        "rejection": []
+      },
+      {
+        "id": "IMD152",
+        "answer": "no",
+        "fold": 0,
+        "expertMaskIoU": 0.9196640103381435,
+        "originalIoU": 0.8397729753328967,
+        "answerGiven": "no",
+        "loss": 0.08881199538638984,
+        "rejection": []
+      },
+      {
+        "id": "IMD161",
+        "answer": "no",
+        "fold": 0,
+        "expertMaskIoU": 0.9641662685140946,
+        "originalIoU": 0.8165995165189364,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD196",
+        "answer": "no",
+        "fold": 0,
+        "expertMaskIoU": 0.7887139107611548,
+        "originalIoU": 0.704,
+        "answerGiven": "yes",
+        "loss": 0.16576454668470908,
+        "rejection": []
+      },
+      {
+        "id": "IMD199",
+        "answer": "no",
+        "fold": 0,
+        "expertMaskIoU": 0.8198198198198198,
+        "originalIoU": 0.9107312440645774,
+        "answerGiven": "no",
+        "loss": 0.07745901639344266,
+        "rejection": []
+      },
+      {
+        "id": "IMD204",
+        "answer": "no",
+        "fold": 0,
+        "expertMaskIoU": 0.4763205828779599,
+        "originalIoU": 0.9132075471698113,
+        "answerGiven": "yes",
+        "loss": 0.16120218579234968,
+        "rejection": []
+      },
+      {
+        "id": "IMD306",
+        "answer": "no",
+        "fold": 0,
+        "expertMaskIoU": 0.5159574468085106,
+        "originalIoU": 0.8941289701636189,
+        "answerGiven": "yes",
+        "loss": 0.22127659574468084,
+        "rejection": []
+      },
+      {
+        "id": "IMD312",
+        "answer": "yes",
+        "fold": 0,
+        "expertMaskIoU": 0.8995526636844245,
+        "originalIoU": 0.8947606142728094,
+        "answerGiven": "no",
+        "loss": 0.072039072039072,
+        "rejection": []
+      },
+      {
+        "id": "IMD328",
+        "answer": "no",
+        "fold": 0,
+        "expertMaskIoU": 0.7053388090349076,
+        "originalIoU": 0.8898550724637682,
+        "answerGiven": "yes",
+        "loss": 0.19712525667351133,
+        "rejection": []
+      },
+      {
+        "id": "IMD347",
+        "answer": "no",
+        "fold": 0,
+        "expertMaskIoU": 0.9368484665357305,
+        "originalIoU": 0.7958194486519237,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD371",
+        "answer": "no",
+        "fold": 0,
+        "expertMaskIoU": 0.9228654870297199,
+        "originalIoU": 0.7537339353942341,
+        "answerGiven": "no",
+        "loss": 0.1256438557763061,
+        "rejection": []
+      },
+      {
+        "id": "IMD376",
+        "answer": "no",
+        "fold": 0,
+        "expertMaskIoU": 0.9144869215291751,
+        "originalIoU": 0.8231106243154436,
+        "answerGiven": "no",
+        "loss": 0.0888888888888889,
+        "rejection": []
+      },
+      {
+        "id": "IMD384",
+        "answer": "no",
+        "fold": 0,
+        "expertMaskIoU": 0.7854144805876181,
+        "originalIoU": 0.9301397205588823,
+        "answerGiven": "yes",
+        "loss": 0.15320041972717735,
+        "rejection": []
+      },
+      {
+        "id": "IMD388",
+        "answer": "yes",
+        "fold": 0,
+        "expertMaskIoU": 0.9098234842670759,
+        "originalIoU": 0.6641313050440353,
+        "answerGiven": "no",
+        "loss": 0.0808793868495361,
+        "rejection": []
+      },
+      {
+        "id": "IMD408",
+        "answer": "yes",
+        "fold": 0,
+        "expertMaskIoU": 0.7017511349949042,
+        "originalIoU": 0.671175762068007,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD409",
+        "answer": "yes",
+        "fold": 0,
+        "expertMaskIoU": 0.8223755902651653,
+        "originalIoU": 0.2945726762320649,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD413",
+        "answer": "yes",
+        "fold": 0,
+        "expertMaskIoU": 0.6298271265158683,
+        "originalIoU": 0.4088758923196009,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD417",
+        "answer": "yes",
+        "fold": 0,
+        "expertMaskIoU": 0.6126523204563132,
+        "originalIoU": 0.158599827139153,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across probability cutoffs",
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD420",
+        "answer": "yes",
+        "fold": 0,
+        "expertMaskIoU": 0.5738800980610653,
+        "originalIoU": 0.4915292019616585,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD423",
+        "answer": "no",
+        "fold": 0,
+        "expertMaskIoU": 0.9509791846286488,
+        "originalIoU": 0.5957130467104448,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD432",
+        "answer": "yes",
+        "fold": 0,
+        "expertMaskIoU": 0.9288085577277757,
+        "originalIoU": 0.7161949685534591,
+        "answerGiven": "yes",
+        "loss": 0.13817504655493484,
+        "rejection": []
+      },
+      {
+        "id": "IMD008",
+        "answer": "no",
+        "fold": 1,
+        "expertMaskIoU": 0.8608748481166464,
+        "originalIoU": 0.6419153365718251,
+        "answerGiven": "no",
+        "loss": 0.09432799013563498,
+        "rejection": []
+      },
+      {
+        "id": "IMD016",
+        "answer": "no",
+        "fold": 1,
+        "expertMaskIoU": 0.7544757033248082,
+        "originalIoU": 0.9533271719038817,
+        "answerGiven": "no",
+        "loss": 0.054804530507855276,
+        "rejection": []
+      },
+      {
+        "id": "IMD021",
+        "answer": "no",
+        "fold": 1,
+        "expertMaskIoU": 0.7636700648748842,
+        "originalIoU": 0.8931670281995662,
+        "answerGiven": "no",
+        "loss": 0.0778498609823911,
+        "rejection": []
+      },
+      {
+        "id": "IMD023",
+        "answer": "no",
+        "fold": 1,
+        "expertMaskIoU": 0.2882126971289931,
+        "originalIoU": 0.44488228756188747,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across probability cutoffs",
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD024",
+        "answer": "no",
+        "fold": 1,
+        "expertMaskIoU": 0.6645285439384221,
+        "originalIoU": 0.874409820585458,
+        "answerGiven": "no",
+        "loss": 0.059012187299551044,
+        "rejection": []
+      },
+      {
+        "id": "IMD030",
+        "answer": "no",
+        "fold": 1,
+        "expertMaskIoU": 0.9315476190476191,
+        "originalIoU": 0.7907419150285352,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD050",
+        "answer": "no",
+        "fold": 1,
+        "expertMaskIoU": 0.9351309105119188,
+        "originalIoU": 0.8640332640332641,
+        "answerGiven": "no",
+        "loss": 0.07731554160125587,
+        "rejection": []
+      },
+      {
+        "id": "IMD061",
+        "answer": "yes",
+        "fold": 1,
+        "expertMaskIoU": 0.9107771777412538,
+        "originalIoU": 0.4597247157390784,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD078",
+        "answer": "yes",
+        "fold": 1,
+        "expertMaskIoU": 0.7247356051703878,
+        "originalIoU": 0.9185655584609638,
+        "answerGiven": "no",
+        "loss": 0.07610931531002052,
+        "rejection": []
+      },
+      {
+        "id": "IMD092",
+        "answer": "no",
+        "fold": 1,
+        "expertMaskIoU": 0.7954545454545454,
+        "originalIoU": 0.8717948717948718,
+        "answerGiven": "no",
+        "loss": 0.07039337474120078,
+        "rejection": []
+      },
+      {
+        "id": "IMD101",
+        "answer": "no",
+        "fold": 1,
+        "expertMaskIoU": 0.9113050823595664,
+        "originalIoU": 0.7081557260585394,
+        "answerGiven": "no",
+        "loss": 0.09343087943910988,
+        "rejection": []
+      },
+      {
+        "id": "IMD142",
+        "answer": "no",
+        "fold": 1,
+        "expertMaskIoU": 0.7634691195795007,
+        "originalIoU": 0.910958904109589,
+        "answerGiven": "no",
+        "loss": 0.05168637757336836,
+        "rejection": []
+      },
+      {
+        "id": "IMD147",
+        "answer": "no",
+        "fold": 1,
+        "expertMaskIoU": 0.8909915545824211,
+        "originalIoU": 0.7792607802874744,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD149",
+        "answer": "no",
+        "fold": 1,
+        "expertMaskIoU": 0.8757327080890973,
+        "originalIoU": 0.9673577415086017,
+        "answerGiven": "no",
+        "loss": 0.062133645955451344,
+        "rejection": []
+      },
+      {
+        "id": "IMD153",
+        "answer": "yes",
+        "fold": 1,
+        "expertMaskIoU": 0.9080188679245284,
+        "originalIoU": 0.6525223092332908,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD154",
+        "answer": "no",
+        "fold": 1,
+        "expertMaskIoU": 0.9613826627059141,
+        "originalIoU": 0.6001654487798153,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across probability cutoffs",
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD166",
+        "answer": "no",
+        "fold": 1,
+        "expertMaskIoU": 0.9196320868516284,
+        "originalIoU": 0.4493427380570696,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD170",
+        "answer": "yes",
+        "fold": 1,
+        "expertMaskIoU": 0.6821428571428572,
+        "originalIoU": 0.49618067087346396,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD175",
+        "answer": "no",
+        "fold": 1,
+        "expertMaskIoU": 0.8951895508123606,
+        "originalIoU": 0.794169925346605,
+        "answerGiven": "no",
+        "loss": 0.06728316326530615,
+        "rejection": []
+      },
+      {
+        "id": "IMD197",
+        "answer": "no",
+        "fold": 1,
+        "expertMaskIoU": 0.9252990954187336,
+        "originalIoU": 0.854873871068203,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD198",
+        "answer": "no",
+        "fold": 1,
+        "expertMaskIoU": 0.6244249268088666,
+        "originalIoU": 0.7842351369405478,
+        "answerGiven": "yes",
+        "loss": 0.24246231155778897,
+        "rejection": []
+      },
+      {
+        "id": "IMD200",
+        "answer": "no",
+        "fold": 1,
+        "expertMaskIoU": 0.9108069844266163,
+        "originalIoU": 0.8838582677165354,
+        "answerGiven": "no",
+        "loss": 0.06150888995675152,
+        "rejection": []
+      },
+      {
+        "id": "IMD226",
+        "answer": "yes",
+        "fold": 1,
+        "expertMaskIoU": 0.9006107717934481,
+        "originalIoU": 0.563971031985516,
+        "answerGiven": "no",
+        "loss": 0.09881087202718009,
+        "rejection": []
+      },
+      {
+        "id": "IMD240",
+        "answer": "yes",
+        "fold": 1,
+        "expertMaskIoU": 0.4044669342174141,
+        "originalIoU": 0.31285988483685223,
+        "answerGiven": "yes",
+        "loss": 0.30392579810181186,
+        "rejection": []
+      },
+      {
+        "id": "IMD251",
+        "answer": "yes",
+        "fold": 1,
+        "expertMaskIoU": 0.7245179063360881,
+        "originalIoU": 0.7146212566059894,
+        "answerGiven": "yes",
+        "loss": 0.18746372605919903,
+        "rejection": []
+      },
+      {
+        "id": "IMD285",
+        "answer": "no",
+        "fold": 1,
+        "expertMaskIoU": 0.9270568278201866,
+        "originalIoU": 0.8702054171968733,
+        "answerGiven": "no",
+        "loss": 0.045051194539249106,
+        "rejection": []
+      },
+      {
+        "id": "IMD305",
+        "answer": "yes",
+        "fold": 1,
+        "expertMaskIoU": 0.7530659595624792,
+        "originalIoU": 0.6622754491017964,
+        "answerGiven": "yes",
+        "loss": 0.1729245607991733,
+        "rejection": []
+      },
+      {
+        "id": "IMD339",
+        "answer": "yes",
+        "fold": 1,
+        "expertMaskIoU": 0.9171943497320993,
+        "originalIoU": 0.7309299895506792,
+        "answerGiven": "no",
+        "loss": 0.05192878338278928,
+        "rejection": []
+      },
+      {
+        "id": "IMD367",
+        "answer": "no",
+        "fold": 1,
+        "expertMaskIoU": 0.9111269107714184,
+        "originalIoU": 0.7389124566139607,
+        "answerGiven": "no",
+        "loss": 0.07545813869924545,
+        "rejection": []
+      },
+      {
+        "id": "IMD378",
+        "answer": "no",
+        "fold": 1,
+        "expertMaskIoU": 0.845893174116508,
+        "originalIoU": 0.6257887073289112,
+        "answerGiven": "no",
+        "loss": 0.05401293267402052,
+        "rejection": []
+      },
+      {
+        "id": "IMD381",
+        "answer": "no",
+        "fold": 1,
+        "expertMaskIoU": 0.9518238128011012,
+        "originalIoU": 0.7428235294117647,
+        "answerGiven": "no",
+        "loss": 0.0814936589948333,
+        "rejection": []
+      },
+      {
+        "id": "IMD383",
+        "answer": "no",
+        "fold": 1,
+        "expertMaskIoU": 0.8516949152542372,
+        "originalIoU": 0.717948717948718,
+        "answerGiven": "yes",
+        "loss": 0.1928675400291121,
+        "rejection": []
+      },
+      {
+        "id": "IMD385",
+        "answer": "no",
+        "fold": 1,
+        "expertMaskIoU": 0.9312350325008553,
+        "originalIoU": 0.8723939611790079,
+        "answerGiven": "no",
+        "loss": 0.04808024904877206,
+        "rejection": []
+      },
+      {
+        "id": "IMD390",
+        "answer": "no",
+        "fold": 1,
+        "expertMaskIoU": 0.9317697228144989,
+        "originalIoU": 0.6904340124003543,
+        "answerGiven": "no",
+        "loss": 0.125,
+        "rejection": []
+      },
+      {
+        "id": "IMD394",
+        "answer": "no",
+        "fold": 1,
+        "expertMaskIoU": 0.9366944655041698,
+        "originalIoU": 0.8445656408258668,
+        "answerGiven": "no",
+        "loss": 0.11605035405192765,
+        "rejection": []
+      },
+      {
+        "id": "IMD395",
+        "answer": "no",
+        "fold": 1,
+        "expertMaskIoU": 0.902046447459186,
+        "originalIoU": 0.881979695431472,
+        "answerGiven": "no",
+        "loss": 0.05622119815668203,
+        "rejection": []
+      },
+      {
+        "id": "IMD397",
+        "answer": "no",
+        "fold": 1,
+        "expertMaskIoU": 0.8805346700083542,
+        "originalIoU": 0.6816697761194029,
+        "answerGiven": "no",
+        "loss": 0.12001696352841396,
+        "rejection": []
+      },
+      {
+        "id": "IMD399",
+        "answer": "no",
+        "fold": 1,
+        "expertMaskIoU": 0.9427257525083612,
+        "originalIoU": 0.8052563550193882,
+        "answerGiven": "no",
+        "loss": 0.09415305245055894,
+        "rejection": []
+      },
+      {
+        "id": "IMD402",
+        "answer": "no",
+        "fold": 1,
+        "expertMaskIoU": 0.93324816352603,
+        "originalIoU": 0.829723425524825,
+        "answerGiven": "no",
+        "loss": 0.0812581913499345,
+        "rejection": []
+      },
+      {
+        "id": "IMD418",
+        "answer": "yes",
+        "fold": 1,
+        "expertMaskIoU": 0.7590395883950264,
+        "originalIoU": 0.518067106395182,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD424",
+        "answer": "yes",
+        "fold": 1,
+        "expertMaskIoU": 0.5564382654750083,
+        "originalIoU": 0.2821913273750414,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across probability cutoffs",
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD430",
+        "answer": "no",
+        "fold": 1,
+        "expertMaskIoU": 0.8540383918869975,
+        "originalIoU": 0.8610169491525423,
+        "answerGiven": "no",
+        "loss": 0.04385646973541135,
+        "rejection": []
+      },
+      {
+        "id": "IMD431",
+        "answer": "yes",
+        "fold": 1,
+        "expertMaskIoU": 0.9397150799166087,
+        "originalIoU": 0.7578500184706317,
+        "answerGiven": "no",
+        "loss": 0.0716397148322031,
+        "rejection": []
+      },
+      {
+        "id": "IMD434",
+        "answer": "yes",
+        "fold": 1,
+        "expertMaskIoU": 0.8917076864823931,
+        "originalIoU": 0.822680412371134,
+        "answerGiven": "no",
+        "loss": 0.1207897793263647,
+        "rejection": []
+      },
+      {
+        "id": "IMD435",
+        "answer": "yes",
+        "fold": 1,
+        "expertMaskIoU": 0.6257181656742923,
+        "originalIoU": 0.4766530868066437,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD436",
+        "answer": "yes",
+        "fold": 1,
+        "expertMaskIoU": 0.9558180227471567,
+        "originalIoU": 0.7508462104488595,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD006",
+        "answer": "yes",
+        "fold": 2,
+        "expertMaskIoU": 0.793275783734666,
+        "originalIoU": 0.6799116997792495,
+        "answerGiven": "yes",
+        "loss": 0.1601123595505618,
+        "rejection": []
+      },
+      {
+        "id": "IMD025",
+        "answer": "no",
+        "fold": 2,
+        "expertMaskIoU": 0.8505520504731862,
+        "originalIoU": 0.8919168591224018,
+        "answerGiven": "no",
+        "loss": 0.04583168708020546,
+        "rejection": []
+      },
+      {
+        "id": "IMD031",
+        "answer": "no",
+        "fold": 2,
+        "expertMaskIoU": 0.9676671688492293,
+        "originalIoU": 0.8278340796606175,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "implausible area",
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD035",
+        "answer": "yes",
+        "fold": 2,
+        "expertMaskIoU": 0.7077662129703763,
+        "originalIoU": 0.39463806970509385,
+        "answerGiven": "yes",
+        "loss": 0.13658536585365855,
+        "rejection": []
+      },
+      {
+        "id": "IMD036",
+        "answer": "no",
+        "fold": 2,
+        "expertMaskIoU": 0.9337382661512976,
+        "originalIoU": 0.9189398336235248,
+        "answerGiven": "no",
+        "loss": 0.05945945945945941,
+        "rejection": []
+      },
+      {
+        "id": "IMD037",
+        "answer": "yes",
+        "fold": 2,
+        "expertMaskIoU": 0.6402310924369747,
+        "originalIoU": 0.47927927927927927,
+        "answerGiven": "yes",
+        "loss": 0.32098765432098764,
+        "rejection": []
+      },
+      {
+        "id": "IMD042",
+        "answer": "no",
+        "fold": 2,
+        "expertMaskIoU": 0.7413793103448276,
+        "originalIoU": 0.9297017650639074,
+        "answerGiven": "no",
+        "loss": 0.06657088122605359,
+        "rejection": []
+      },
+      {
+        "id": "IMD048",
+        "answer": "yes",
+        "fold": 2,
+        "expertMaskIoU": 0.6332565284178188,
+        "originalIoU": 0.8487690504103166,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD057",
+        "answer": "no",
+        "fold": 2,
+        "expertMaskIoU": 0.918983174835406,
+        "originalIoU": 0.9416319237641453,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD058",
+        "answer": "no",
+        "fold": 2,
+        "expertMaskIoU": 0.624238578680203,
+        "originalIoU": 0.6389063878039561,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD085",
+        "answer": "yes",
+        "fold": 2,
+        "expertMaskIoU": 0.8007391438250693,
+        "originalIoU": 0.6088588588588588,
+        "answerGiven": "no",
+        "loss": 0.07095761381475663,
+        "rejection": []
+      },
+      {
+        "id": "IMD091",
+        "answer": "no",
+        "fold": 2,
+        "expertMaskIoU": 0.834777303233679,
+        "originalIoU": 0.8408785845027456,
+        "answerGiven": "no",
+        "loss": 0.04122204356088288,
+        "rejection": []
+      },
+      {
+        "id": "IMD108",
+        "answer": "yes",
+        "fold": 2,
+        "expertMaskIoU": 0.792830540037244,
+        "originalIoU": 0.6920821114369502,
+        "answerGiven": "no",
+        "loss": 0.10018639328984158,
+        "rejection": []
+      },
+      {
+        "id": "IMD112",
+        "answer": "no",
+        "fold": 2,
+        "expertMaskIoU": 0.8997336377473364,
+        "originalIoU": 0.40507364975450083,
+        "answerGiven": "no",
+        "loss": 0.06984500686678441,
+        "rejection": []
+      },
+      {
+        "id": "IMD120",
+        "answer": "no",
+        "fold": 2,
+        "expertMaskIoU": 0.8906810035842294,
+        "originalIoU": 0.6399352900392882,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD132",
+        "answer": "no",
+        "fold": 2,
+        "expertMaskIoU": 0.7302752293577982,
+        "originalIoU": 0.8883495145631068,
+        "answerGiven": "yes",
+        "loss": 0.13131313131313127,
+        "rejection": []
+      },
+      {
+        "id": "IMD134",
+        "answer": "no",
+        "fold": 2,
+        "expertMaskIoU": 0.8771256171146462,
+        "originalIoU": 0.820737039350406,
+        "answerGiven": "no",
+        "loss": 0.09115870400878634,
+        "rejection": []
+      },
+      {
+        "id": "IMD138",
+        "answer": "yes",
+        "fold": 2,
+        "expertMaskIoU": 0.9221838719799185,
+        "originalIoU": 0.6838580040187542,
+        "answerGiven": "no",
+        "loss": 0.0887404580152672,
+        "rejection": []
+      },
+      {
+        "id": "IMD140",
+        "answer": "no",
+        "fold": 2,
+        "expertMaskIoU": 0.8776932826362485,
+        "originalIoU": 0.8314203730272597,
+        "answerGiven": "no",
+        "loss": 0.07520713830465264,
+        "rejection": []
+      },
+      {
+        "id": "IMD144",
+        "answer": "no",
+        "fold": 2,
+        "expertMaskIoU": 0.9227799227799228,
+        "originalIoU": 0.7880055788005579,
+        "answerGiven": "no",
+        "loss": 0.05662805662805659,
+        "rejection": []
+      },
+      {
+        "id": "IMD159",
+        "answer": "no",
+        "fold": 2,
+        "expertMaskIoU": 0.9179190751445087,
+        "originalIoU": 0.7608531994981179,
+        "answerGiven": "no",
+        "loss": 0.06310904872389789,
+        "rejection": []
+      },
+      {
+        "id": "IMD160",
+        "answer": "no",
+        "fold": 2,
+        "expertMaskIoU": 0.9438134181432682,
+        "originalIoU": 0.7805728140627368,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD168",
+        "answer": "yes",
+        "fold": 2,
+        "expertMaskIoU": 0.6283376399655469,
+        "originalIoU": 0.8171074845244795,
+        "answerGiven": "no",
+        "loss": 0.08419465977605511,
+        "rejection": []
+      },
+      {
+        "id": "IMD171",
+        "answer": "no",
+        "fold": 2,
+        "expertMaskIoU": 0.7503273679615888,
+        "originalIoU": 0.9408695652173913,
+        "answerGiven": "no",
+        "loss": 0.049781659388646315,
+        "rejection": []
+      },
+      {
+        "id": "IMD182",
+        "answer": "no",
+        "fold": 2,
+        "expertMaskIoU": 0.9481119958900591,
+        "originalIoU": 0.8336463643681244,
+        "answerGiven": "no",
+        "loss": 0.07461139896373059,
+        "rejection": []
+      },
+      {
+        "id": "IMD210",
+        "answer": "yes",
+        "fold": 2,
+        "expertMaskIoU": 0.8820348487883036,
+        "originalIoU": 0.7301798800799467,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD219",
+        "answer": "yes",
+        "fold": 2,
+        "expertMaskIoU": 0.8737663529951801,
+        "originalIoU": 0.5430125807548453,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD278",
+        "answer": "yes",
+        "fold": 2,
+        "expertMaskIoU": 0.8881262868908717,
+        "originalIoU": 0.7455357142857143,
+        "answerGiven": "no",
+        "loss": 0.11442786069651745,
+        "rejection": []
+      },
+      {
+        "id": "IMD280",
+        "answer": "yes",
+        "fold": 2,
+        "expertMaskIoU": 0.8932584269662921,
+        "originalIoU": 0.8044478527607362,
+        "answerGiven": "no",
+        "loss": 0.08255563531945442,
+        "rejection": []
+      },
+      {
+        "id": "IMD304",
+        "answer": "yes",
+        "fold": 2,
+        "expertMaskIoU": 0.8083700440528634,
+        "originalIoU": 0.7144390767579173,
+        "answerGiven": "yes",
+        "loss": 0.20257663260772985,
+        "rejection": []
+      },
+      {
+        "id": "IMD349",
+        "answer": "yes",
+        "fold": 2,
+        "expertMaskIoU": 0.8959092750101255,
+        "originalIoU": 0.6618918918918919,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD356",
+        "answer": "no",
+        "fold": 2,
+        "expertMaskIoU": 0.8846704871060171,
+        "originalIoU": 0.8748987854251012,
+        "answerGiven": "no",
+        "loss": 0.06805157593123212,
+        "rejection": []
+      },
+      {
+        "id": "IMD364",
+        "answer": "no",
+        "fold": 2,
+        "expertMaskIoU": 0.8259986459038592,
+        "originalIoU": 0.5335593220338983,
+        "answerGiven": "no",
+        "loss": 0.10310965630114566,
+        "rejection": []
+      },
+      {
+        "id": "IMD372",
+        "answer": "no",
+        "fold": 2,
+        "expertMaskIoU": 0.7532365633581797,
+        "originalIoU": 0.7143584521384929,
+        "answerGiven": "yes",
+        "loss": 0.2612116443745083,
+        "rejection": []
+      },
+      {
+        "id": "IMD382",
+        "answer": "yes",
+        "fold": 2,
+        "expertMaskIoU": 0.9338647770888692,
+        "originalIoU": 0.8410804020100503,
+        "answerGiven": "no",
+        "loss": 0.04188948306595364,
+        "rejection": []
+      },
+      {
+        "id": "IMD398",
+        "answer": "yes",
+        "fold": 2,
+        "expertMaskIoU": 0.7119541720709036,
+        "originalIoU": 0.45157803718115,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD403",
+        "answer": "yes",
+        "fold": 2,
+        "expertMaskIoU": 0.7262170611880304,
+        "originalIoU": 0.6212775379165283,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD404",
+        "answer": "yes",
+        "fold": 2,
+        "expertMaskIoU": 0.7879951142906997,
+        "originalIoU": 0.6496580746975276,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD405",
+        "answer": "yes",
+        "fold": 2,
+        "expertMaskIoU": 0.8290070045323444,
+        "originalIoU": 0.8981481481481481,
+        "answerGiven": "no",
+        "loss": 0.06229372937293731,
+        "rejection": []
+      },
+      {
+        "id": "IMD406",
+        "answer": "yes",
+        "fold": 2,
+        "expertMaskIoU": 0.9059131002940216,
+        "originalIoU": 0.6092249657064472,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD407",
+        "answer": "yes",
+        "fold": 2,
+        "expertMaskIoU": 0.9178683385579938,
+        "originalIoU": 0.6353017521090201,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD411",
+        "answer": "yes",
+        "fold": 2,
+        "expertMaskIoU": 0.44146875526360113,
+        "originalIoU": 0.39253831901633823,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD419",
+        "answer": "yes",
+        "fold": 2,
+        "expertMaskIoU": 0.5746917323630483,
+        "originalIoU": 0.7069762766385203,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across probability cutoffs",
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD433",
+        "answer": "yes",
+        "fold": 2,
+        "expertMaskIoU": 0.8601895734597157,
+        "originalIoU": 0.837465564738292,
+        "answerGiven": "no",
+        "loss": 0.10308056872037918,
+        "rejection": []
+      },
+      {
+        "id": "IMD004",
+        "answer": "yes",
+        "fold": 3,
+        "expertMaskIoU": 0.6809116809116809,
+        "originalIoU": 0.8695810564663023,
+        "answerGiven": "no",
+        "loss": 0.07207977207977212,
+        "rejection": []
+      },
+      {
+        "id": "IMD013",
+        "answer": "yes",
+        "fold": 3,
+        "expertMaskIoU": 0.8481012658227848,
+        "originalIoU": 0.7391653290529695,
+        "answerGiven": "no",
+        "loss": 0.11792937949948579,
+        "rejection": []
+      },
+      {
+        "id": "IMD019",
+        "answer": "no",
+        "fold": 3,
+        "expertMaskIoU": 0.7471264367816092,
+        "originalIoU": 0.9235720032180209,
+        "answerGiven": "no",
+        "loss": 0.10025542784163477,
+        "rejection": []
+      },
+      {
+        "id": "IMD020",
+        "answer": "no",
+        "fold": 3,
+        "expertMaskIoU": 0.7529777317452098,
+        "originalIoU": 0.9387622149837134,
+        "answerGiven": "no",
+        "loss": 0.04264170566822678,
+        "rejection": []
+      },
+      {
+        "id": "IMD032",
+        "answer": "yes",
+        "fold": 3,
+        "expertMaskIoU": 0.8729367798193709,
+        "originalIoU": 0.6738134206219313,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD039",
+        "answer": "no",
+        "fold": 3,
+        "expertMaskIoU": 0.6204620462046204,
+        "originalIoU": 0.9252243270189432,
+        "answerGiven": "no",
+        "loss": 0.07062706270627062,
+        "rejection": []
+      },
+      {
+        "id": "IMD044",
+        "answer": "no",
+        "fold": 3,
+        "expertMaskIoU": 0.935693518043441,
+        "originalIoU": 0.8867012089810017,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD049",
+        "answer": "yes",
+        "fold": 3,
+        "expertMaskIoU": 0.4923031379514506,
+        "originalIoU": 0.787405303030303,
+        "answerGiven": "yes",
+        "loss": 0.2741267021906454,
+        "rejection": []
+      },
+      {
+        "id": "IMD064",
+        "answer": "yes",
+        "fold": 3,
+        "expertMaskIoU": 0.6787548798027533,
+        "originalIoU": 0.2636662556514591,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD065",
+        "answer": "yes",
+        "fold": 3,
+        "expertMaskIoU": 0.9170305676855895,
+        "originalIoU": 0.7242764323685765,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD080",
+        "answer": "yes",
+        "fold": 3,
+        "expertMaskIoU": 0.8448520710059172,
+        "originalIoU": 0.6779263429509735,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD107",
+        "answer": "no",
+        "fold": 3,
+        "expertMaskIoU": 0.7773087071240106,
+        "originalIoU": 0.8434547908232118,
+        "answerGiven": "no",
+        "loss": 0.10395778364116093,
+        "rejection": []
+      },
+      {
+        "id": "IMD118",
+        "answer": "no",
+        "fold": 3,
+        "expertMaskIoU": 0.9319945230488361,
+        "originalIoU": 0.7860262008733624,
+        "answerGiven": "no",
+        "loss": 0.09990791896869244,
+        "rejection": []
+      },
+      {
+        "id": "IMD137",
+        "answer": "yes",
+        "fold": 3,
+        "expertMaskIoU": 0.7380073800738007,
+        "originalIoU": 0.6708307307932542,
+        "answerGiven": "no",
+        "loss": 0.0853714813105676,
+        "rejection": []
+      },
+      {
+        "id": "IMD146",
+        "answer": "yes",
+        "fold": 3,
+        "expertMaskIoU": 0.7889987107864203,
+        "originalIoU": 0.5200650759219089,
+        "answerGiven": "no",
+        "loss": 0.07970702283498488,
+        "rejection": []
+      },
+      {
+        "id": "IMD156",
+        "answer": "no",
+        "fold": 3,
+        "expertMaskIoU": 0.8684531059683313,
+        "originalIoU": 0.8756906077348067,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across probability cutoffs"
+        ]
+      },
+      {
+        "id": "IMD164",
+        "answer": "no",
+        "fold": 3,
+        "expertMaskIoU": 0.9157113958192852,
+        "originalIoU": 0.9229942693409742,
+        "answerGiven": "no",
+        "loss": 0.0826446280991735,
+        "rejection": []
+      },
+      {
+        "id": "IMD169",
+        "answer": "no",
+        "fold": 3,
+        "expertMaskIoU": 0.8781038374717833,
+        "originalIoU": 0.9481320275661952,
+        "answerGiven": "no",
+        "loss": 0.059658174782328266,
+        "rejection": []
+      },
+      {
+        "id": "IMD173",
+        "answer": "no",
+        "fold": 3,
+        "expertMaskIoU": 0.9186176142697882,
+        "originalIoU": 0.8632919066383753,
+        "answerGiven": "no",
+        "loss": 0.036252091466815406,
+        "rejection": []
+      },
+      {
+        "id": "IMD176",
+        "answer": "no",
+        "fold": 3,
+        "expertMaskIoU": 0.9151072569602922,
+        "originalIoU": 0.8437810945273632,
+        "answerGiven": "no",
+        "loss": 0.05718206770356815,
+        "rejection": []
+      },
+      {
+        "id": "IMD203",
+        "answer": "no",
+        "fold": 3,
+        "expertMaskIoU": 0.7387387387387387,
+        "originalIoU": 0.834855403348554,
+        "answerGiven": "no",
+        "loss": 0.07319819819819817,
+        "rejection": []
+      },
+      {
+        "id": "IMD211",
+        "answer": "yes",
+        "fold": 3,
+        "expertMaskIoU": 0.7816612729234088,
+        "originalIoU": 0.8063851699279093,
+        "answerGiven": "no",
+        "loss": 0.12384034519956855,
+        "rejection": []
+      },
+      {
+        "id": "IMD243",
+        "answer": "no",
+        "fold": 3,
+        "expertMaskIoU": 0.9181217555450685,
+        "originalIoU": 0.8904249871991807,
+        "answerGiven": "no",
+        "loss": 0.056107954545454586,
+        "rejection": []
+      },
+      {
+        "id": "IMD284",
+        "answer": "yes",
+        "fold": 3,
+        "expertMaskIoU": 0.6259894459102903,
+        "originalIoU": 0.4637203166226913,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD348",
+        "answer": "yes",
+        "fold": 3,
+        "expertMaskIoU": 0.774986346258875,
+        "originalIoU": 0.570398689240852,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD360",
+        "answer": "no",
+        "fold": 3,
+        "expertMaskIoU": 0.9164904862579282,
+        "originalIoU": 0.8833902161547212,
+        "answerGiven": "no",
+        "loss": 0.06858054226475274,
+        "rejection": []
+      },
+      {
+        "id": "IMD368",
+        "answer": "yes",
+        "fold": 3,
+        "expertMaskIoU": 0.8734177215189873,
+        "originalIoU": 0.6474178403755868,
+        "answerGiven": "yes",
+        "loss": 0.13182238667900092,
+        "rejection": []
+      },
+      {
+        "id": "IMD380",
+        "answer": "no",
+        "fold": 3,
+        "expertMaskIoU": 0.8409799554565701,
+        "originalIoU": 0.8416313559322034,
+        "answerGiven": "no",
+        "loss": 0.06503340757238307,
+        "rejection": []
+      },
+      {
+        "id": "IMD389",
+        "answer": "no",
+        "fold": 3,
+        "expertMaskIoU": 0.9362980769230769,
+        "originalIoU": 0.8243446821331727,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD392",
+        "answer": "no",
+        "fold": 3,
+        "expertMaskIoU": 0.8669724770642202,
+        "originalIoU": 0.8526315789473684,
+        "answerGiven": "no",
+        "loss": 0.06496163682864453,
+        "rejection": []
+      },
+      {
+        "id": "IMD396",
+        "answer": "yes",
+        "fold": 3,
+        "expertMaskIoU": 0.9021565495207667,
+        "originalIoU": 0.7713931376601901,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD410",
+        "answer": "yes",
+        "fold": 3,
+        "expertMaskIoU": 0.7887911760321955,
+        "originalIoU": 0.41079147413921596,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD421",
+        "answer": "yes",
+        "fold": 3,
+        "expertMaskIoU": 0.5509925332362047,
+        "originalIoU": 0.49138087461440755,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD425",
+        "answer": "yes",
+        "fold": 3,
+        "expertMaskIoU": 0.40702360391479564,
+        "originalIoU": 0.28986758779504895,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD427",
+        "answer": "no",
+        "fold": 3,
+        "expertMaskIoU": 0.923217550274223,
+        "originalIoU": 0.8590852904820766,
+        "answerGiven": "no",
+        "loss": 0.0839240795792362,
+        "rejection": []
+      },
+      {
+        "id": "IMD429",
+        "answer": "no",
+        "fold": 3,
+        "expertMaskIoU": 0.7174757281553398,
+        "originalIoU": 0.9068825910931174,
+        "answerGiven": "no",
+        "loss": 0.11427646487536425,
+        "rejection": []
+      },
+      {
+        "id": "IMD437",
+        "answer": "yes",
+        "fold": 3,
+        "expertMaskIoU": 0.9398097614221114,
+        "originalIoU": 0.8899553202051961,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD002",
+        "answer": "yes",
+        "fold": 4,
+        "expertMaskIoU": 0.7711420104855254,
+        "originalIoU": 0.9284277091118137,
+        "answerGiven": "no",
+        "loss": 0.06773090079817556,
+        "rejection": []
+      },
+      {
+        "id": "IMD003",
+        "answer": "no",
+        "fold": 4,
+        "expertMaskIoU": 0.5204613095238095,
+        "originalIoU": 0.8996632996632996,
+        "answerGiven": "yes",
+        "loss": 0.5423665546845837,
+        "rejection": []
+      },
+      {
+        "id": "IMD014",
+        "answer": "yes",
+        "fold": 4,
+        "expertMaskIoU": 0.7127468581687613,
+        "originalIoU": 0.5428202288667405,
+        "answerGiven": "yes",
+        "loss": 0.24598439651216153,
+        "rejection": []
+      },
+      {
+        "id": "IMD015",
+        "answer": "no",
+        "fold": 4,
+        "expertMaskIoU": 0.6556169429097606,
+        "originalIoU": 0.8861232109520847,
+        "answerGiven": "no",
+        "loss": 0.05547882136279925,
+        "rejection": []
+      },
+      {
+        "id": "IMD018",
+        "answer": "no",
+        "fold": 4,
+        "expertMaskIoU": 0.7816901408450704,
+        "originalIoU": 0.949740034662045,
+        "answerGiven": "no",
+        "loss": 0.1077464788732394,
+        "rejection": []
+      },
+      {
+        "id": "IMD038",
+        "answer": "no",
+        "fold": 4,
+        "expertMaskIoU": 0.6769311064718163,
+        "originalIoU": 0.8818306010928961,
+        "answerGiven": "no",
+        "loss": 0.05949895615866385,
+        "rejection": []
+      },
+      {
+        "id": "IMD040",
+        "answer": "yes",
+        "fold": 4,
+        "expertMaskIoU": 0.47988505747126436,
+        "originalIoU": 0.8106796116504854,
+        "answerGiven": "no",
+        "loss": 0.09818007662835249,
+        "rejection": []
+      },
+      {
+        "id": "IMD041",
+        "answer": "no",
+        "fold": 4,
+        "expertMaskIoU": 0.813470066518847,
+        "originalIoU": 0.9521452145214522,
+        "answerGiven": "no",
+        "loss": 0.05820399113082042,
+        "rejection": []
+      },
+      {
+        "id": "IMD088",
+        "answer": "yes",
+        "fold": 4,
+        "expertMaskIoU": 0.7283388762471557,
+        "originalIoU": 0.601643444087174,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD103",
+        "answer": "no",
+        "fold": 4,
+        "expertMaskIoU": 0.8188353702372394,
+        "originalIoU": 0.8965819456617002,
+        "answerGiven": "no",
+        "loss": 0.07189072609633362,
+        "rejection": []
+      },
+      {
+        "id": "IMD125",
+        "answer": "no",
+        "fold": 4,
+        "expertMaskIoU": 0.9259425493716338,
+        "originalIoU": 0.6969985707479752,
+        "answerGiven": "no",
+        "loss": 0.07299270072992703,
+        "rejection": []
+      },
+      {
+        "id": "IMD126",
+        "answer": "yes",
+        "fold": 4,
+        "expertMaskIoU": 0.7427769985974755,
+        "originalIoU": 0.8147329650092081,
+        "answerGiven": "no",
+        "loss": 0.08398876404494382,
+        "rejection": []
+      },
+      {
+        "id": "IMD135",
+        "answer": "no",
+        "fold": 4,
+        "expertMaskIoU": 0.8878433753225072,
+        "originalIoU": 0.8800539083557951,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD143",
+        "answer": "no",
+        "fold": 4,
+        "expertMaskIoU": 0.7135826771653543,
+        "originalIoU": 0.731404958677686,
+        "answerGiven": "no",
+        "loss": 0.11231527093596061,
+        "rejection": []
+      },
+      {
+        "id": "IMD155",
+        "answer": "no",
+        "fold": 4,
+        "expertMaskIoU": 0.8850238008055658,
+        "originalIoU": 0.9031809145129225,
+        "answerGiven": "no",
+        "loss": 0.055729839453773744,
+        "rejection": []
+      },
+      {
+        "id": "IMD157",
+        "answer": "yes",
+        "fold": 4,
+        "expertMaskIoU": 0.8647171358294616,
+        "originalIoU": 0.8639370078740157,
+        "answerGiven": "no",
+        "loss": 0.11123287671232873,
+        "rejection": []
+      },
+      {
+        "id": "IMD162",
+        "answer": "no",
+        "fold": 4,
+        "expertMaskIoU": 0.8730232558139535,
+        "originalIoU": 0.6356508102456874,
+        "answerGiven": "yes",
+        "loss": 0.16887417218543044,
+        "rejection": []
+      },
+      {
+        "id": "IMD177",
+        "answer": "no",
+        "fold": 4,
+        "expertMaskIoU": 0.7637894736842106,
+        "originalIoU": 0.7290076335877863,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD206",
+        "answer": "no",
+        "fold": 4,
+        "expertMaskIoU": 0.7405750798722045,
+        "originalIoU": 0.8897370653095844,
+        "answerGiven": "no",
+        "loss": 0.09329073482428119,
+        "rejection": []
+      },
+      {
+        "id": "IMD207",
+        "answer": "no",
+        "fold": 4,
+        "expertMaskIoU": 0.9071218795888399,
+        "originalIoU": 0.6592797783933518,
+        "answerGiven": "no",
+        "loss": 0.070839580209895,
+        "rejection": []
+      },
+      {
+        "id": "IMD208",
+        "answer": "no",
+        "fold": 4,
+        "expertMaskIoU": 0.9358778625954198,
+        "originalIoU": 0.8421737715587374,
+        "answerGiven": "no",
+        "loss": 0.06976744186046513,
+        "rejection": []
+      },
+      {
+        "id": "IMD242",
+        "answer": "yes",
+        "fold": 4,
+        "expertMaskIoU": 0.901697699890471,
+        "originalIoU": 0.7906006674082313,
+        "answerGiven": "no",
+        "loss": 0.12779934308748875,
+        "rejection": []
+      },
+      {
+        "id": "IMD254",
+        "answer": "yes",
+        "fold": 4,
+        "expertMaskIoU": 0.9590033975084937,
+        "originalIoU": 0.8154096834264432,
+        "answerGiven": "yes",
+        "loss": 0.157483930211203,
+        "rejection": []
+      },
+      {
+        "id": "IMD256",
+        "answer": "yes",
+        "fold": 4,
+        "expertMaskIoU": 0.9418181818181818,
+        "originalIoU": 0.8085186581228797,
+        "answerGiven": "yes",
+        "loss": 0.1406773353181987,
+        "rejection": []
+      },
+      {
+        "id": "IMD279",
+        "answer": "yes",
+        "fold": 4,
+        "expertMaskIoU": 0.7208791208791209,
+        "originalIoU": 0.80817843866171,
+        "answerGiven": "no",
+        "loss": 0.12793296089385475,
+        "rejection": []
+      },
+      {
+        "id": "IMD331",
+        "answer": "no",
+        "fold": 4,
+        "expertMaskIoU": 0.813615333773959,
+        "originalIoU": 0.9362549800796812,
+        "answerGiven": "no",
+        "loss": 0.06910299003322262,
+        "rejection": []
+      },
+      {
+        "id": "IMD365",
+        "answer": "no",
+        "fold": 4,
+        "expertMaskIoU": 0.8824833702882483,
+        "originalIoU": 0.5738007380073801,
+        "answerGiven": "no",
+        "loss": 0.10112994350282489,
+        "rejection": []
+      },
+      {
+        "id": "IMD369",
+        "answer": "no",
+        "fold": 4,
+        "expertMaskIoU": 0.8920679886685552,
+        "originalIoU": 0.8335979676087647,
+        "answerGiven": "no",
+        "loss": 0.06288951841359769,
+        "rejection": []
+      },
+      {
+        "id": "IMD370",
+        "answer": "yes",
+        "fold": 4,
+        "expertMaskIoU": 0.9038849646821393,
+        "originalIoU": 0.7872874268190688,
+        "answerGiven": "no",
+        "loss": 0.09217171717171713,
+        "rejection": []
+      },
+      {
+        "id": "IMD374",
+        "answer": "no",
+        "fold": 4,
+        "expertMaskIoU": 0.8844884488448845,
+        "originalIoU": 0.6773308957952467,
+        "answerGiven": "yes",
+        "loss": 0.14453781512605046,
+        "rejection": []
+      },
+      {
+        "id": "IMD375",
+        "answer": "no",
+        "fold": 4,
+        "expertMaskIoU": 0.872277810476751,
+        "originalIoU": 0.802675585284281,
+        "answerGiven": "no",
+        "loss": 0.10597986974541151,
+        "rejection": []
+      },
+      {
+        "id": "IMD379",
+        "answer": "no",
+        "fold": 4,
+        "expertMaskIoU": 0.9392185238784371,
+        "originalIoU": 0.8271558245083207,
+        "answerGiven": "no",
+        "loss": 0.11561119293078059,
+        "rejection": []
+      },
+      {
+        "id": "IMD386",
+        "answer": "no",
+        "fold": 4,
+        "expertMaskIoU": 0.8432036097010717,
+        "originalIoU": 0.8849498327759198,
+        "answerGiven": "no",
+        "loss": 0.09531866892272989,
+        "rejection": []
+      },
+      {
+        "id": "IMD393",
+        "answer": "no",
+        "fold": 4,
+        "expertMaskIoU": 0.9215865751334859,
+        "originalIoU": 0.7678267594740913,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "IMD400",
+        "answer": "no",
+        "fold": 4,
+        "expertMaskIoU": 0.9523392325214649,
+        "originalIoU": 0.7867163914047238,
+        "answerGiven": "no",
+        "loss": 0.05498094719651603,
+        "rejection": []
+      },
+      {
+        "id": "IMD426",
+        "answer": "yes",
+        "fold": 4,
+        "expertMaskIoU": 0.6799830004249894,
+        "originalIoU": 0.3107264472190692,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      }
+    ],
+    "metrics": {
+      "scorable": 200,
+      "correct": 98,
+      "accuracy": 0.49,
+      "balancedAccuracy": 0.44506230048398726,
+      "coverage": 0.695,
+      "intervals95": {
+        "accuracy": [
+          0.43,
+          0.55
+        ],
+        "balancedAccuracy": [
+          0.38755020080321284,
+          0.5033467202141901
+        ],
+        "coverage": [
+          0.635,
+          0.755
+        ]
+      }
+    }
+  },
+  "isic": {
+    "photos": [
+      {
+        "id": "V001",
+        "answer": "no",
+        "answerGiven": "yes",
+        "loss": 0.1386010362694301,
+        "rejection": []
+      },
+      {
+        "id": "V002",
+        "answer": "no",
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across probability cutoffs"
+        ]
+      },
+      {
+        "id": "V004",
+        "answer": "no",
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across probability cutoffs"
+        ]
+      },
+      {
+        "id": "V005",
+        "answer": "no",
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "V006",
+        "answer": "no",
+        "answerGiven": "no",
+        "loss": 0.09404388714733547,
+        "rejection": []
+      },
+      {
+        "id": "V007",
+        "answer": "no",
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across probability cutoffs"
+        ]
+      },
+      {
+        "id": "V017",
+        "answer": "no",
+        "answerGiven": "yes",
+        "loss": 0.136144578313253,
+        "rejection": []
+      },
+      {
+        "id": "V022",
+        "answer": "no",
+        "answerGiven": "no",
+        "loss": 0.0680786686838124,
+        "rejection": []
+      },
+      {
+        "id": "V023",
+        "answer": "yes",
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "id": "V025",
+        "answer": "no",
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across probability cutoffs"
+        ]
+      },
+      {
+        "id": "V026",
+        "answer": "no",
+        "answerGiven": "no",
+        "loss": 0.06653992395437258,
+        "rejection": []
+      },
+      {
+        "id": "V031",
+        "answer": "yes",
+        "answerGiven": "yes",
+        "loss": 0.24757056918093479,
+        "rejection": []
+      },
+      {
+        "id": "V032",
+        "answer": "yes",
+        "answerGiven": "yes",
+        "loss": 0.22971285892634208,
+        "rejection": []
+      },
+      {
+        "id": "V034",
+        "answer": "yes",
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across probability cutoffs"
+        ]
+      },
+      {
+        "id": "V035",
+        "answer": "no",
+        "answerGiven": "no",
+        "loss": 0.058513189448441194,
+        "rejection": []
+      },
+      {
+        "id": "V037",
+        "answer": "no",
+        "answerGiven": "no",
+        "loss": 0.12829525483304038,
+        "rejection": []
+      },
+      {
+        "id": "V039",
+        "answer": "no",
+        "answerGiven": "no",
+        "loss": 0.10208193418401612,
+        "rejection": []
+      },
+      {
+        "id": "V040",
+        "answer": "yes",
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across probability cutoffs"
+        ]
+      },
+      {
+        "id": "V043",
+        "answer": "yes",
+        "answerGiven": "yes",
+        "loss": 0.16809523809523808,
+        "rejection": []
+      },
+      {
+        "id": "V044",
+        "answer": "no",
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across probability cutoffs"
+        ]
+      },
+      {
+        "id": "V045",
+        "answer": "yes",
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across probability cutoffs"
+        ]
+      }
+    ],
+    "metrics": {
+      "scorable": 21,
+      "correct": 9,
+      "accuracy": 0.42857142857142855,
+      "balancedAccuracy": 0.42857142857142855,
+      "coverage": 0.5238095238095238,
+      "intervals95": {
+        "accuracy": [
+          0.23809523809523808,
+          0.6190476190476191
+        ],
+        "balancedAccuracy": [
+          0.21428571428571427,
+          0.6428571428571428
+        ],
+        "coverage": [
+          0.3333333333333333,
+          0.7142857142857143
+        ]
+      }
+    }
+  }
+}

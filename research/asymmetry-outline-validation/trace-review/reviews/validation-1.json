@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "a0b25defe246ff7a91421035a9be0c0d9c6c8d1ff8548834c71515b8599601ae",
+  "raw": "V001\tcannot_assess\tfaint low-contrast spot obscured by hair and skin lines\nV002\tcannot_assess\tfaint dark patch with unclear edges amid skin texture\nV003\tsimilar\tsmall compact roundish spot with comparable sides\nV004\tsimilar\tcompact oval spot, both sides look alike along each axis\nV005\tsimilar\tsmall smooth oval spot with matching sides\nV006\tcannot_assess\tsmall dark spot with unclear outline and nearby specks\nV007\tsimilar\telongated tilted oval with matching sides\nV008\tcannot_assess\tsoft blurred edges, outline not reliably visible\nV009\tcannot_assess\tfaint spot covered by hair, low contrast\nV010\tcannot_assess\tdiffuse patchy area with indistinct outline\nV011\tcannot_assess\tscattered patchy pigment, no single clear spot\nV012\tdifferent\tirregular outline with notched, uneven sides",
+  "decisions": [
+    {
+      "handle": "V001",
+      "answer": "cannot_assess",
+      "reason": "faint low-contrast spot obscured by hair and skin lines"
+    },
+    {
+      "handle": "V002",
+      "answer": "cannot_assess",
+      "reason": "faint dark patch with unclear edges amid skin texture"
+    },
+    {
+      "handle": "V003",
+      "answer": "similar",
+      "reason": "small compact roundish spot with comparable sides"
+    },
+    {
+      "handle": "V004",
+      "answer": "similar",
+      "reason": "compact oval spot, both sides look alike along each axis"
+    },
+    {
+      "handle": "V005",
+      "answer": "similar",
+      "reason": "small smooth oval spot with matching sides"
+    },
+    {
+      "handle": "V006",
+      "answer": "cannot_assess",
+      "reason": "small dark spot with unclear outline and nearby specks"
+    },
+    {
+      "handle": "V007",
+      "answer": "similar",
+      "reason": "elongated tilted oval with matching sides"
+    },
+    {
+      "handle": "V008",
+      "answer": "cannot_assess",
+      "reason": "soft blurred edges, outline not reliably visible"
+    },
+    {
+      "handle": "V009",
+      "answer": "cannot_assess",
+      "reason": "faint spot covered by hair, low contrast"
+    },
+    {
+      "handle": "V010",
+      "answer": "cannot_assess",
+      "reason": "diffuse patchy area with indistinct outline"
+    },
+    {
+      "handle": "V011",
+      "answer": "cannot_assess",
+      "reason": "scattered patchy pigment, no single clear spot"
+    },
+    {
+      "handle": "V012",
+      "answer": "different",
+      "reason": "irregular outline with notched, uneven sides"
+    }
+  ]
+}

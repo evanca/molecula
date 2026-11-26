@@ -1,0 +1,34 @@
+{
+  "checkedAt": "2026-11-19T06:43:50.111543+00:00",
+  "frozenHashesChecked": 32,
+  "collectionInterfaceChange": "human-collection-interface.json",
+  "priorBaselineHashesUnchanged": true,
+  "sourcePhotosVerified": 24,
+  "masksRecomputed": 24,
+  "newCallsVerified": 16,
+  "textOnlyCallsWithNoImage": 8,
+  "photoCallsWithOriginalPixels": 8,
+  "nativeInputsExactlyMatchFrozenParts": true,
+  "sessionsFreshAndDestroyed": true,
+  "inferenceSource": "on_device",
+  "pageOffline": true,
+  "externalInferencePageRequests": 0,
+  "browserWideNetworkMeasured": false,
+  "nano4IdentityVerified": false,
+  "runtimeBaseModelSpec": {
+    "name": "v3Nano",
+    "version": "2025.06.30.1229",
+    "supported_performance_hints": [
+      2,
+      1
+    ]
+  },
+  "reservedGroupsUntouched": 40,
+  "reservedImagesAndCompanionsUntouched": 217,
+  "holdoutPixelReadsByStudy": 0,
+  "productionSourceHashesUnchanged": true,
+  "humanArmCompleted": true,
+  "humanArmVerification": "human-verification.json",
+  "totalNewCallsVerified": 36,
+  "inferenceRetries": 0
+}

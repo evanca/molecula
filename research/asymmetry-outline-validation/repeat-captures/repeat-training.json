@@ -1,0 +1,5584 @@
+{
+  "referenceSha256": "e2eb2fab3f4b9bb362016665f65467ca733ee7af58faa638cd585df74f840803",
+  "method": "Class-balanced ridge head with an added mean squared logit difference penalty of 0.25 on training pairs. No labels copied to second captures. Entire cohorts held out.",
+  "pooled": {
+    "baseline": {
+      "accuracyOnOriginal": {
+        "scorable": 87,
+        "correct": 68,
+        "accuracy": 0.7816091954022989,
+        "balancedAccuracy": 0.7612637362637362,
+        "coverage": 1.0,
+        "intervals95": {
+          "accuracy": [
+            0.6896551724137931,
+            0.8620689655172413
+          ],
+          "balancedAccuracy": [
+            0.6659340659340659,
+            0.8472527472527474
+          ],
+          "coverage": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "agreedPairs": 61,
+      "pairs": 87,
+      "originalClassCounts": {
+        "yes": 46,
+        "no": 41
+      },
+      "repeatClassCounts": {
+        "yes": 52,
+        "no": 35
+      }
+    },
+    "repeatTraining": {
+      "accuracyOnOriginal": {
+        "scorable": 87,
+        "correct": 66,
+        "accuracy": 0.7586206896551724,
+        "balancedAccuracy": 0.7513736263736264,
+        "coverage": 1.0,
+        "intervals95": {
+          "accuracy": [
+            0.6666666666666666,
+            0.8390804597701149
+          ],
+          "balancedAccuracy": [
+            0.6554945054945055,
+            0.8420329670329669
+          ],
+          "coverage": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "agreedPairs": 59,
+      "pairs": 87,
+      "originalClassCounts": {
+        "no": 47,
+        "yes": 40
+      },
+      "repeatClassCounts": {
+        "yes": 46,
+        "no": 41
+      }
+    }
+  },
+  "byCohort": {
+    "phone": {
+      "baseline": {
+        "accuracyOnOriginal": {
+          "scorable": 21,
+          "correct": 17,
+          "accuracy": 0.8095238095238095,
+          "balancedAccuracy": 0.8214285714285714,
+          "coverage": 1.0,
+          "intervals95": {
+            "accuracy": [
+              0.6190476190476191,
+              0.9523809523809523
+            ],
+            "balancedAccuracy": [
+              0.6428571428571428,
+              0.9642857142857143
+            ],
+            "coverage": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "agreedPairs": 16,
+        "pairs": 25,
+        "originalClassCounts": {
+          "yes": 13,
+          "no": 12
+        },
+        "repeatClassCounts": {
+          "yes": 12,
+          "no": 13
+        }
+      },
+      "repeatTraining": {
+        "accuracyOnOriginal": {
+          "scorable": 21,
+          "correct": 16,
+          "accuracy": 0.7619047619047619,
+          "balancedAccuracy": 0.8214285714285714,
+          "coverage": 1.0,
+          "intervals95": {
+            "accuracy": [
+              0.5714285714285714,
+              0.9047619047619048
+            ],
+            "balancedAccuracy": [
+              0.6785714285714286,
+              0.9285714285714286
+            ],
+            "coverage": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "agreedPairs": 20,
+        "pairs": 25,
+        "originalClassCounts": {
+          "no": 13,
+          "yes": 12
+        },
+        "repeatClassCounts": {
+          "yes": 13,
+          "no": 12
+        }
+      }
+    },
+    "direct-phone": {
+      "baseline": {
+        "accuracyOnOriginal": {
+          "scorable": 35,
+          "correct": 28,
+          "accuracy": 0.8,
+          "balancedAccuracy": 0.7622377622377623,
+          "coverage": 1.0,
+          "intervals95": {
+            "accuracy": [
+              0.6857142857142857,
+              0.9142857142857143
+            ],
+            "balancedAccuracy": [
+              0.6083916083916083,
+              0.9003496503496504
+            ],
+            "coverage": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "agreedPairs": 16,
+        "pairs": 25,
+        "originalClassCounts": {
+          "no": 13,
+          "yes": 12
+        },
+        "repeatClassCounts": {
+          "yes": 17,
+          "no": 8
+        }
+      },
+      "repeatTraining": {
+        "accuracyOnOriginal": {
+          "scorable": 35,
+          "correct": 28,
+          "accuracy": 0.8,
+          "balancedAccuracy": 0.7622377622377623,
+          "coverage": 1.0,
+          "intervals95": {
+            "accuracy": [
+              0.6857142857142857,
+              0.9142857142857143
+            ],
+            "balancedAccuracy": [
+              0.6171328671328671,
+              0.9003496503496504
+            ],
+            "coverage": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "agreedPairs": 15,
+        "pairs": 25,
+        "originalClassCounts": {
+          "no": 15,
+          "yes": 10
+        },
+        "repeatClassCounts": {
+          "yes": 12,
+          "no": 13
+        }
+      }
+    },
+    "phone-adaptation-validation": {
+      "baseline": {
+        "accuracyOnOriginal": {
+          "scorable": 31,
+          "correct": 23,
+          "accuracy": 0.7419354838709677,
+          "balancedAccuracy": 0.7375,
+          "coverage": 1.0,
+          "intervals95": {
+            "accuracy": [
+              0.5806451612903226,
+              0.8709677419354839
+            ],
+            "balancedAccuracy": [
+              0.5770833333333334,
+              0.8708333333333333
+            ],
+            "coverage": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "agreedPairs": 29,
+        "pairs": 37,
+        "originalClassCounts": {
+          "no": 16,
+          "yes": 21
+        },
+        "repeatClassCounts": {
+          "yes": 23,
+          "no": 14
+        }
+      },
+      "repeatTraining": {
+        "accuracyOnOriginal": {
+          "scorable": 31,
+          "correct": 22,
+          "accuracy": 0.7096774193548387,
+          "balancedAccuracy": 0.7083333333333333,
+          "coverage": 1.0,
+          "intervals95": {
+            "accuracy": [
+              0.5483870967741935,
+              0.8709677419354839
+            ],
+            "balancedAccuracy": [
+              0.5458333333333334,
+              0.86875
+            ],
+            "coverage": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "agreedPairs": 24,
+        "pairs": 37,
+        "originalClassCounts": {
+          "no": 19,
+          "yes": 18
+        },
+        "repeatClassCounts": {
+          "yes": 21,
+          "no": 16
+        }
+      }
+    }
+  },
+  "photos": [
+    {
+      "id": "PAT_419_833_148.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_378_769_36.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_91_354_332.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1468_3656_337.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1046_203_511.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1723_3218_111.png",
+      "cohort": "phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1536_1819_562.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "yes"
+        ],
+        "repeatTraining": [
+          "no",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_803_1522_907.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1575_2516_618.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "yes"
+        ],
+        "repeatTraining": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1769_3342_63.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1376_1297_686.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_313_669_935.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "yes"
+        ],
+        "repeatTraining": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_138_206_507.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1141_526_416.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1581_2570_738.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1906_3798_588.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_275_424_966.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1245_844_471.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_191_294_419.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "no",
+          "no"
+        ],
+        "repeatTraining": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1036_169_687.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_375_763_732.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "yes"
+        ],
+        "repeatTraining": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1441_1531_670.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1407_1402_734.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "no"
+        ],
+        "repeatTraining": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1754_3308_783.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "no",
+          "yes"
+        ],
+        "repeatTraining": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_406_1542_754.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "no",
+          "no"
+        ],
+        "repeatTraining": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_319_678_357.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_2114_4609_615.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_719_1361_234.png",
+      "cohort": "phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "yes"
+        ],
+        "repeatTraining": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_185_285_97.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "no",
+          "no"
+        ],
+        "repeatTraining": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_212_327_532.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1063_269_755.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1593_2651_122.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1410_1410_46.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_878_1663_7.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1707_3148_237.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "yes"
+        ],
+        "repeatTraining": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_562_1110_360.png",
+      "cohort": "phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_824_1561_796.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_268_413_643.png",
+      "cohort": "phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1027_128_854.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_615_1167_722.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_63_1075_498.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "no",
+          "no"
+        ],
+        "repeatTraining": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_202_307_424.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "no",
+          "no"
+        ],
+        "repeatTraining": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1624_2807_679.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_223_1067_569.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_691_1311_2.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "yes"
+        ],
+        "repeatTraining": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1402_1376_160.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "no",
+          "yes"
+        ],
+        "repeatTraining": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_413_819_550.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "no"
+        ],
+        "repeatTraining": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_65_101_847.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_423_839_717.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "no"
+        ],
+        "repeatTraining": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_267_1061_152.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "no",
+          "yes"
+        ],
+        "repeatTraining": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1931_3879_727.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_645_1300_463.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_581_1114_116.png",
+      "cohort": "phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1713_3179_888.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_271_418_14.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "no"
+        ],
+        "repeatTraining": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_49_75_326.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_53_1144_892.png",
+      "cohort": "phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_868_1657_698.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_167_258_711.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "no",
+          "yes"
+        ],
+        "repeatTraining": [
+          "no",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_649_1233_229.png",
+      "cohort": "phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1308_1095_117.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_211_319_777.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "no"
+        ],
+        "repeatTraining": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_814_1532_545.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "no",
+          "no"
+        ],
+        "repeatTraining": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_721_1365_819.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "no",
+          "no"
+        ],
+        "repeatTraining": [
+          "no",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_751_1497_215.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_454_884_28.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1350_1230_878.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "no",
+          "no"
+        ],
+        "repeatTraining": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_906_1723_560.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_641_3704_317.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_337_706_254.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "yes"
+        ],
+        "repeatTraining": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_2109_4598_112.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1893_3761_666.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_2116_4614_671.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1443_1536_166.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_2076_4459_450.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1021_112_40.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_264_405_118.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1029_135_983.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "no",
+          "yes"
+        ],
+        "repeatTraining": [
+          "no",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_99_153_636.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_996_6_367.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "yes"
+        ],
+        "repeatTraining": [
+          "no",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_106_158_249.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "yes"
+        ],
+        "repeatTraining": [
+          "no",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1243_837_806.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_742_1402_818.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_115_1138_870.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "yes"
+        ],
+        "repeatTraining": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_433_852_20.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1374_1284_208.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1626_2811_850.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_582_1363_358.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_882_1678_192.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_237_363_858.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "no"
+        ],
+        "repeatTraining": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1807_3481_801.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_746_1407_708.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_813_1619_543.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1551_1889_948.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1696_3115_917.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1719_3203_18.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1408_1406_950.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_242_368_261.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1850_3631_519.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1902_3790_168.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_61_299_74.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_889_1689_986.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1819_3569_217.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1506_1735_733.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1505_1733_128.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_677_1349_541.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "yes"
+        ],
+        "repeatTraining": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_747_1408_742.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "yes"
+        ],
+        "repeatTraining": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1521_1778_763.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1415_1439_295.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_2022_4184_111.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_380_773_362.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "yes"
+        ],
+        "repeatTraining": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_931_1762_69.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1913_3818_991.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_104_1754_276.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_657_1247_455.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_40_1026_312.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_558_1072_486.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_537_1014_961.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "yes"
+        ],
+        "repeatTraining": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_503_949_409.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_230_350_872.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_576_1089_435.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_887_1688_436.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1594_2656_679.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_87_133_159.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "no",
+          "yes"
+        ],
+        "repeatTraining": [
+          "no",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_238_364_387.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_354_1814_619.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "yes"
+        ],
+        "repeatTraining": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1971_3984_534.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_766_1670_458.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1274_954_677.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_844_1605_308.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1260_894_63.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1803_3463_639.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_535_1012_145.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_2092_4537_438.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_108_424_944.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_851_4520_743.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_682_1292_978.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "no",
+          "no"
+        ],
+        "repeatTraining": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_372_760_267.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "no",
+          "no"
+        ],
+        "repeatTraining": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1554_2392_767.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_935_1785_530.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1520_1777_935.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1780_3380_542.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1983_4032_502.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1704_3142_702.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_524_987_738.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_963_1817_593.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_704_1324_359.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_798_1529_282.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1404_1393_540.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "no",
+          "no"
+        ],
+        "repeatTraining": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_179_277_436.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_864_1645_626.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "no",
+          "no"
+        ],
+        "repeatTraining": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_778_1471_835.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "no",
+          "yes"
+        ],
+        "repeatTraining": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_717_1347_899.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1568_2454_468.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1119_472_513.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_2126_4654_644.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_343_717_927.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_867_1650_825.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "no"
+        ],
+        "repeatTraining": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1026_124_206.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "yes"
+        ],
+        "repeatTraining": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_527_1359_165.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_159_244_102.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_9_17_80.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_200_304_139.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1070_304_845.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1514_1760_35.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_155_240_211.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_943_1793_256.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "no",
+          "yes"
+        ],
+        "repeatTraining": [
+          "no",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_937_1768_126.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1516_1765_530.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_526_991_109.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_220_338_339.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_901_1716_497.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_430_847_315.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_388_1590_518.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "no",
+          "no"
+        ],
+        "repeatTraining": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_726_1371_397.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "no",
+          "no"
+        ],
+        "repeatTraining": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1051_220_356.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_2061_4395_587.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_987_1859_859.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "no",
+          "yes"
+        ],
+        "repeatTraining": [
+          "no",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_41_57_2.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1577_2543_510.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_2093_4542_192.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_416_824_540.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_567_1078_978.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_2161_4819_719.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_75_113_647.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "no",
+          "yes"
+        ],
+        "repeatTraining": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_464_900_548.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_412_818_61.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_903_1719_943.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_363_745_516.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_262_402_14.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "yes"
+        ],
+        "repeatTraining": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_58_91_143.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "no",
+          "yes"
+        ],
+        "repeatTraining": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_2062_4397_39.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_136_203_436.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_274_423_374.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_367_753_130.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_359_741_966.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "no",
+          "yes"
+        ],
+        "repeatTraining": [
+          "no",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_945_1796_583.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1513_1747_851.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_482_924_134.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1068_285_845.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_698_1150_881.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "no",
+          "no"
+        ],
+        "repeatTraining": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_955_1810_892.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_455_885_115.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_289_1399_481.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1326_1156_139.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "no",
+          "no"
+        ],
+        "repeatTraining": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_227_347_19.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_217_1290_283.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1453_1565_529.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1648_2902_292.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_316_674_318.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "yes"
+        ],
+        "repeatTraining": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_983_1854_274.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1393_1355_316.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "yes"
+        ],
+        "repeatTraining": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_457_890_255.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1014_85_22.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_2160_4814_243.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_514_967_300.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "no"
+        ],
+        "repeatTraining": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1922_3848_451.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1127_496_945.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_737_1394_308.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "no",
+          "no"
+        ],
+        "repeatTraining": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_392_792_712.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "yes"
+        ],
+        "repeatTraining": [
+          "no",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_620_1176_980.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1631_2837_667.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_823_1558_67.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "yes"
+        ],
+        "repeatTraining": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1583_2607_628.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_921_1750_313.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_431_850_472.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1439_1522_320.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "yes"
+        ],
+        "repeatTraining": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1799_3457_209.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1619_2774_616.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_131_197_974.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "yes"
+        ],
+        "repeatTraining": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_771_1490_334.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_2144_4738_120.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1019_110_194.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1712_3173_684.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1907_3801_88.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_307_659_85.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_561_1069_418.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1591_2648_723.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "yes"
+        ],
+        "repeatTraining": [
+          "no",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1955_3947_778.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1306_1086_124.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "no",
+          "no"
+        ],
+        "repeatTraining": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1033_153_301.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_757_4220_942.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1148_542_708.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_229_349_256.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "no",
+          "no"
+        ],
+        "repeatTraining": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_800_1514_512.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_749_1414_770.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_970_1833_270.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1094_381_446.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "yes"
+        ],
+        "repeatTraining": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1082_342_705.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_258_397_198.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_166_257_586.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_519_979_104.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_201_946_262.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_890_1693_904.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "yes"
+        ],
+        "repeatTraining": [
+          "no",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1926_3871_371.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1433_1499_29.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_330_695_296.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "no",
+          "no"
+        ],
+        "repeatTraining": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1814_3564_609.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_856_1626_630.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "no",
+          "yes"
+        ],
+        "repeatTraining": [
+          "no",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_838_1587_73.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1057_242_297.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_328_692_681.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_741_1400_780.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_349_724_133.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "no",
+          "no"
+        ],
+        "repeatTraining": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1429_1491_451.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1614_2747_533.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_219_336_376.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_493_1862_360.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_126_192_208.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1277_964_77.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "no"
+        ],
+        "repeatTraining": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_168_262_74.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "yes"
+        ],
+        "repeatTraining": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_255_388_77.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "yes"
+        ],
+        "repeatTraining": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_638_3680_891.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_858_1631_427.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_42_58_13.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_490_933_352.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "no",
+          "no"
+        ],
+        "repeatTraining": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1061_254_813.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_2042_4301_636.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1315_1110_317.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_930_1760_560.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_73_111_435.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "no",
+          "no"
+        ],
+        "repeatTraining": [
+          "no",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_492_937_958.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "yes"
+        ],
+        "repeatTraining": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1171_615_468.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1403_1392_848.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "no",
+          "no"
+        ],
+        "repeatTraining": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1221_766_430.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1653_2916_994.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "yes"
+        ],
+        "repeatTraining": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_495_941_26.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_570_1084_637.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "yes"
+        ],
+        "repeatTraining": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_473_911_610.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "no",
+          "yes"
+        ],
+        "repeatTraining": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1526_1792_482.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_609_1159_932.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "no",
+          "yes"
+        ],
+        "repeatTraining": [
+          "no",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1721_3219_130.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "yes"
+        ],
+        "repeatTraining": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_899_1702_32.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1400_1372_276.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_579_1099_837.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "yes"
+        ],
+        "repeatTraining": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1978_4004_82.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 3,
+      "predictions": {
+        "baseline": [
+          "no",
+          "no"
+        ],
+        "repeatTraining": [
+          "no",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_997_14_40.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1689_3077_411.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_384_782_292.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_86_131_107.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_794_1507_723.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_370_2558_573.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "yes"
+        ],
+        "repeatTraining": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_190_291_366.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_92_141_551.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_656_1246_489.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "no"
+        ],
+        "repeatTraining": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1569_2456_393.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_707_1327_245.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 1,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_655_926_447.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_1031_148_66.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "yes",
+          "yes"
+        ],
+        "repeatTraining": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_2011_4140_787.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "no",
+          "yes"
+        ],
+        "repeatTraining": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_780_1473_791.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "predictions": {
+        "baseline": [
+          "no",
+          null
+        ],
+        "repeatTraining": [
+          "no",
+          null
+        ]
+      }
+    },
+    {
+      "id": "PAT_160_248_254.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "predictions": {
+        "baseline": [
+          "yes",
+          null
+        ],
+        "repeatTraining": [
+          "yes",
+          null
+        ]
+      }
+    }
+  ]
+}

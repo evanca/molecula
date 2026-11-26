@@ -1,0 +1,42 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "d17e16920dd7410871264dca2f9f74f39d23075d97133e46b342cf104c3362e8",
+  "raw": "V157\tcannot_assess\tHair crosses the spot and the outline is blurred with low contrast, so the edge is not reliably visible\nV158\tdifferent\tThe round dark body has a small reddish protrusion on one side, so the two sides of the outline differ\nV159\tcannot_assess\tThe edges fade into the surrounding skin with low contrast, so the outline is not reliably visible\nV160\tdifferent\tThe dark center has a pink tail extending to the lower left, so the sides of the outline differ\nV161\tsimilar\tThe spot is a compact, roughly round shape with matching sides on both axes\nV162\tsimilar\tThe spot is an elongated, tilted oval with similar sides across its axes, and the edge is reasonably visible\nV163\tdifferent\tThe outline is irregular and elongated, with a lobed left end and a small bump at the bottom, so the sides differ",
+  "decisions": [
+    {
+      "handle": "V157",
+      "answer": "cannot_assess",
+      "reason": "Hair crosses the spot and the outline is blurred with low contrast, so the edge is not reliably visible"
+    },
+    {
+      "handle": "V158",
+      "answer": "different",
+      "reason": "The round dark body has a small reddish protrusion on one side, so the two sides of the outline differ"
+    },
+    {
+      "handle": "V159",
+      "answer": "cannot_assess",
+      "reason": "The edges fade into the surrounding skin with low contrast, so the outline is not reliably visible"
+    },
+    {
+      "handle": "V160",
+      "answer": "different",
+      "reason": "The dark center has a pink tail extending to the lower left, so the sides of the outline differ"
+    },
+    {
+      "handle": "V161",
+      "answer": "similar",
+      "reason": "The spot is a compact, roughly round shape with matching sides on both axes"
+    },
+    {
+      "handle": "V162",
+      "answer": "similar",
+      "reason": "The spot is an elongated, tilted oval with similar sides across its axes, and the edge is reasonably visible"
+    },
+    {
+      "handle": "V163",
+      "answer": "different",
+      "reason": "The outline is irregular and elongated, with a lobed left end and a small bump at the bottom, so the sides differ"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+/* The hero's nav over the video, from the Start and Start · phone boards. */
+
+.lp-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 22px 28px;
+}
+.lp-logo { display: flex; align-items: center; min-height: 44px; }
+.lp-logo img { display: block; width: auto; height: 26px; }
+.lp-links, .lp-navcta, .lp-menu-button {
+  border-radius: var(--radius-pill);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
+.lp-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  height: 44px;
+  padding: 0 24px;
+  border: 1px solid rgba(21, 23, 26, 0.08);
+  background: rgba(255, 255, 255, 0.66);
+  font-size: 14px;
+  font-weight: 500;
+}
+.lp-links a, .lp-links button, .lp-menu a, .lp-menu button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-body);
+  font: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+.lp-links button:hover, .lp-menu button:hover { color: var(--color-accent); }
+.lp-header-end { display: flex; align-items: center; gap: 10px; }
+.lp-navcta {
+  display: inline-flex;
+  align-items: center;
+  height: 44px;
+  padding: 0 20px;
+  border: 1px solid var(--color-control-border);
+  background: rgba(255, 255, 255, 0.55);
+  color: var(--color-ink);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.lp-navcta:hover { background: rgba(255, 255, 255, 0.85); }
+.lp-menu-button {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid var(--color-control-border-light);
+  background: var(--color-page-translucent);
+  color: var(--color-ink);
+  cursor: pointer;
+}
+.lp-menu {
+  position: absolute;
+  top: 74px;
+  right: 28px;
+  display: flex;
+  flex-direction: column;
+  min-width: 220px;
+  padding: 8px;
+  border: 1px solid rgba(21, 23, 26, 0.08);
+  border-radius: var(--radius-card);
+  background: var(--color-page);
+  font-size: 15px;
+  font-weight: 500;
+}
+.lp-menu a, .lp-menu button { padding: 0 14px; border-radius: var(--radius-nested); color: var(--color-ink); text-align: left; }
+.lp-menu a:hover, .lp-menu button:hover { background: var(--color-card); }
+.lp-menu[hidden] { display: none; }
+
+@media (max-width: 900px) {
+  .lp-links, .lp-navcta { display: none; }
+  .lp-menu-button { display: inline-flex; }
+}
+@media (min-width: 901px) {
+  .lp-menu { display: none; }
+  /* The links sit on the page's centre line, not between the logo and Start a check. */
+  .lp-header { display: grid; grid-template-columns: minmax(max-content, 1fr) auto minmax(max-content, 1fr); }
+  .lp-logo { grid-column: 1; justify-self: start; }
+  .lp-links { grid-column: 2; }
+  .lp-header-end { grid-column: 3; justify-self: end; }
+}
+/* Start · phone: the logo sits on a glass pill so it stays readable over her hair. */
+@media (max-width: 760px) {
+  .lp-header { padding: 14px 14px 0 18px; }
+  .lp-logo {
+    padding: 0 14px 0 8px;
+    border-radius: var(--radius-pill);
+    background: rgba(255, 255, 255, 0.66);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+  }
+  .lp-logo img { height: 22px; }
+  .lp-menu { top: 66px; right: 14px; left: 14px; }
+}

@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "a42a6ac4b0636e828d3ed2d22ef1b7d4249cc5a6c2c726945e1dd2a719a987d1",
+  "raw": "V073\tcannot_assess\tOnly a very faint pink mark is visible, with no clear outline.\nV074\tsimilar\tSmooth, raised oval with matching sides along both axes.\nV075\tcannot_assess\tThe pink patch is faint and its edges are vague.\nV076\tcannot_assess\tHair covers the spot and hides its outline.\nV077\tsimilar\tRounded oval nodule with broadly matching sides, despite surface crust.\nV078\tdifferent\tCrusted spot with an irregular edge and a protrusion at the top that has no counterpart on the other side.\nV079\tcannot_assess\tSmall spot with surrounding redness and no clear boundary.\nV080\tcannot_assess\tThe image shows a nose with no single distinct spot.\nV081\tdifferent\tLobed, scalloped outline with uneven sides.\nV082\tdifferent\tIrregular brown patch with a lobed outline and unequal sides.\nV083\tdifferent\tDark spot with an uneven outline, extra lobes on one side, and ink markings.\nV084\tcannot_assess\tFaint, low-contrast area with no reliable outline.",
+  "decisions": [
+    {
+      "handle": "V073",
+      "answer": "cannot_assess",
+      "reason": "Only a very faint pink mark is visible, with no clear outline."
+    },
+    {
+      "handle": "V074",
+      "answer": "similar",
+      "reason": "Smooth, raised oval with matching sides along both axes."
+    },
+    {
+      "handle": "V075",
+      "answer": "cannot_assess",
+      "reason": "The pink patch is faint and its edges are vague."
+    },
+    {
+      "handle": "V076",
+      "answer": "cannot_assess",
+      "reason": "Hair covers the spot and hides its outline."
+    },
+    {
+      "handle": "V077",
+      "answer": "similar",
+      "reason": "Rounded oval nodule with broadly matching sides, despite surface crust."
+    },
+    {
+      "handle": "V078",
+      "answer": "different",
+      "reason": "Crusted spot with an irregular edge and a protrusion at the top that has no counterpart on the other side."
+    },
+    {
+      "handle": "V079",
+      "answer": "cannot_assess",
+      "reason": "Small spot with surrounding redness and no clear boundary."
+    },
+    {
+      "handle": "V080",
+      "answer": "cannot_assess",
+      "reason": "The image shows a nose with no single distinct spot."
+    },
+    {
+      "handle": "V081",
+      "answer": "different",
+      "reason": "Lobed, scalloped outline with uneven sides."
+    },
+    {
+      "handle": "V082",
+      "answer": "different",
+      "reason": "Irregular brown patch with a lobed outline and unequal sides."
+    },
+    {
+      "handle": "V083",
+      "answer": "different",
+      "reason": "Dark spot with an uneven outline, extra lobes on one side, and ink markings."
+    },
+    {
+      "handle": "V084",
+      "answer": "cannot_assess",
+      "reason": "Faint, low-contrast area with no reliable outline."
+    }
+  ]
+}

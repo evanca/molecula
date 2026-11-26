@@ -1,0 +1,602 @@
+{
+  "PAT_901_1716_497.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_9_17_80.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_155_240_211.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_1260_894_63.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_1119_472_513.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_2161_4819_719.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "cannot assess"
+  },
+  "PAT_380_773_362.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_343_717_927.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_903_1719_943.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_237_363_858.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_104_1754_276.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_2022_4184_111.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_363_745_516.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_115_1138_870.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_677_1349_541.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_230_350_872.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_2061_4395_587.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_200_304_139.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_1594_2656_679.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_1554_2392_767.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_704_1324_359.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_935_1785_530.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_931_1762_69.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_2126_4654_644.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_354_1814_619.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_1374_1284_208.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_1070_304_845.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_887_1688_436.png": {
+    "direct": "no",
+    "combined": "no",
+    "selective": "cannot assess"
+  },
+  "PAT_851_4520_743.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_99_153_636.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_262_402_14.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_464_900_548.png": {
+    "direct": "no",
+    "combined": "no",
+    "selective": "no"
+  },
+  "PAT_746_1407_708.png": {
+    "direct": "no",
+    "combined": "no",
+    "selective": "cannot assess"
+  },
+  "PAT_1850_3631_519.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_657_1247_455.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_1408_1406_950.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_526_991_109.png": {
+    "direct": "no",
+    "combined": "yes",
+    "selective": "cannot assess"
+  },
+  "PAT_717_1347_899.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_1026_124_206.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_238_364_387.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_179_277_436.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "cannot assess"
+  },
+  "PAT_864_1645_626.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "cannot assess"
+  },
+  "PAT_567_1078_978.png": {
+    "direct": "no",
+    "combined": "no",
+    "selective": "cannot assess"
+  },
+  "PAT_1704_3142_702.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_264_405_118.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_1913_3818_991.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_2076_4459_450.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_1971_3984_534.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_2116_4614_671.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_1520_1777_935.png": {
+    "direct": "no",
+    "combined": "no",
+    "selective": "cannot assess"
+  },
+  "PAT_2092_4537_438.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "cannot assess"
+  },
+  "PAT_844_1605_308.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_524_987_738.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_1807_3481_801.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_87_133_159.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_726_1371_397.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_682_1292_978.png": {
+    "direct": "no",
+    "combined": "no",
+    "selective": "cannot assess"
+  },
+  "PAT_1551_1889_948.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_582_1363_358.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_242_368_261.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_867_1650_825.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_535_1012_145.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_412_818_61.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_1029_135_983.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_747_1408_742.png": {
+    "direct": "no",
+    "combined": "no",
+    "selective": "cannot assess"
+  },
+  "PAT_996_6_367.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_742_1402_818.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_537_1014_961.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_433_852_20.png": {
+    "direct": "no",
+    "combined": "no",
+    "selective": "no"
+  },
+  "PAT_1626_2811_850.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "cannot assess"
+  },
+  "PAT_1902_3790_168.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_1696_3115_917.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_798_1529_282.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "cannot assess"
+  },
+  "PAT_106_158_249.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_416_824_540.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "cannot assess"
+  },
+  "PAT_41_57_2.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_388_1590_518.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_220_338_339.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_527_1359_165.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_1505_1733_128.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_576_1089_435.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_813_1619_543.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "cannot assess"
+  },
+  "PAT_778_1471_835.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_1243_837_806.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_1983_4032_502.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_1051_220_356.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_159_244_102.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_58_91_143.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_61_299_74.png": {
+    "direct": "no",
+    "combined": "no",
+    "selective": "cannot assess"
+  },
+  "PAT_1568_2454_468.png": {
+    "direct": "no",
+    "combined": "no",
+    "selective": "cannot assess"
+  },
+  "PAT_1719_3203_18.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_1516_1765_530.png": {
+    "direct": "no",
+    "combined": "no",
+    "selective": "cannot assess"
+  },
+  "PAT_558_1072_486.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_75_113_647.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_943_1793_256.png": {
+    "direct": "no",
+    "combined": "no",
+    "selective": "cannot assess"
+  },
+  "PAT_882_1678_192.png": {
+    "direct": "no",
+    "combined": "yes",
+    "selective": "cannot assess"
+  },
+  "PAT_503_949_409.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_1514_1760_35.png": {
+    "direct": "no",
+    "combined": "no",
+    "selective": "cannot assess"
+  },
+  "PAT_1506_1735_733.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "cannot assess"
+  },
+  "PAT_1577_2543_510.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "cannot assess"
+  },
+  "PAT_108_424_944.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_372_760_267.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_987_1859_859.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_766_1670_458.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_2093_4542_192.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_40_1026_312.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "cannot assess"
+  },
+  "PAT_1819_3569_217.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_1404_1393_540.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_1521_1778_763.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "cannot assess"
+  },
+  "PAT_889_1689_986.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_1803_3463_639.png": {
+    "direct": "no",
+    "combined": "no",
+    "selective": "no"
+  },
+  "PAT_937_1768_126.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_1274_954_677.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_963_1817_593.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_430_847_315.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "cannot assess"
+  },
+  "PAT_1780_3380_542.png": {
+    "direct": "no",
+    "combined": "no",
+    "selective": "no"
+  },
+  "PAT_1443_1536_166.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_2062_4397_39.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_1021_112_40.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  },
+  "PAT_1415_1439_295.png": {
+    "direct": "yes",
+    "combined": "yes",
+    "selective": "yes"
+  }
+}

@@ -1,0 +1,3869 @@
+{
+  "stage": "exploratory-phone-quality",
+  "sourceProtocolSha256": "b146fa2698fd294d5761f55d7b6d0dfb235aedb6d1ee9aaca16664e6c9bf1675",
+  "options": {
+    "expectedInputs": [
+      {
+        "type": "text",
+        "languages": [
+          "en"
+        ]
+      },
+      {
+        "type": "image"
+      }
+    ],
+    "expectedOutputs": [
+      {
+        "type": "text",
+        "languages": [
+          "en"
+        ]
+      }
+    ]
+  },
+  "images": {
+    "PAT_160_248_254.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_160_248_254.png",
+      "sha256": "6b3657e519b35da75985d6d646b583814d2d2d2cf8fb2f1ab3b8cf0b8e6ac522"
+    },
+    "PAT_482_924_134.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_482_924_134.png",
+      "sha256": "b4a7017035b03fa28cf00be67f5f5cc92ea40caae392b26df35c091564c58d3d"
+    },
+    "PAT_1068_285_845.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1068_285_845.png",
+      "sha256": "ec5480724d44613a3c83bd8d2f19808cf82451de7cec05205ee64b1d2332727d"
+    },
+    "PAT_1148_542_708.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1148_542_708.png",
+      "sha256": "d0220ed3dbf9e69de335b73ac13aa25514b7f11a8af7d142e372f4bafadcb736"
+    },
+    "PAT_1526_1792_482.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1526_1792_482.png",
+      "sha256": "c315657a575386287fd926ee8689e5ac1ab9554ddc165235e6649946119172d2"
+    },
+    "PAT_970_1833_270.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_970_1833_270.png",
+      "sha256": "28388a79b9ed1be3f9109d059d5f36fa6e33207c2b8cb7deb9677ac61049e479"
+    },
+    "PAT_1429_1491_451.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1429_1491_451.png",
+      "sha256": "811e0acd543fe71e589034a28938e8e92723074c6a46d312e5163668dfa6fed9"
+    },
+    "PAT_514_967_300.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_514_967_300.png",
+      "sha256": "41a9637e8b9921db915c729c0fff1d54ce331bea4a0990ddec25aabe30eb3f30"
+    },
+    "PAT_1689_3077_411.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1689_3077_411.png",
+      "sha256": "4f5fb6a631969bbce4bdb9fc77af7a7599f324277614d0b2a48ad501f4efd967"
+    },
+    "PAT_1094_381_446.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1094_381_446.png",
+      "sha256": "8a4b653504b13bf884d550d8c804ffe6b2bc6227f94c2e4c543e0f9fc1c71a15"
+    },
+    "PAT_492_937_958.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_492_937_958.png",
+      "sha256": "c2dfb08d43ccb90b79bf3714995e6bfbe3c11d1eccb454e801a6695a4cb780b5"
+    },
+    "PAT_1033_153_301.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1033_153_301.png",
+      "sha256": "63348db5cd2c0636b2c5ea8383d36eb604ccf32525e8eccfcd69629487b1f50e"
+    },
+    "PAT_219_336_376.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_219_336_376.png",
+      "sha256": "1c999a3a504fb27f3c0ff5407a91d444cde890c9af31d956ab3400e467abb9e9"
+    },
+    "PAT_1978_4004_82.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1978_4004_82.png",
+      "sha256": "488af71665e63cb63a9af43d22a62bfc55eaa68387a423e927a04c804a4a0c62"
+    },
+    "PAT_307_659_85.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_307_659_85.png",
+      "sha256": "eaa31bdf17cb4e0a62713c62f39536553b2345bd1500dc978e5e3c1de3efcc66"
+    },
+    "PAT_1171_615_468.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1171_615_468.png",
+      "sha256": "c3e1c498f9f1f2d39cafc2952878fc8f9808edcde96b00489a56c6ce9f2f6e9f"
+    },
+    "PAT_131_197_974.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_131_197_974.png",
+      "sha256": "d9c8a77304cba30231d934d79a134fe884b41b2763801ffd80a9651c709f3562"
+    },
+    "PAT_780_1473_791.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_780_1473_791.png",
+      "sha256": "2f11bd28df6b1bd28561de5e5f1b8b47d39b0b1b1a4993afdd6366b8b9d47476"
+    },
+    "PAT_255_388_77.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_255_388_77.png",
+      "sha256": "1b876d599c8330f662d10fd7e362633c9451ceb76337a995967a92ef931e6e7f"
+    },
+    "PAT_201_946_262.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_201_946_262.png",
+      "sha256": "3b954bc45d9a8da1fb7fe056210d9ffae4fbcb1bd2118266968e8f0535565f4a"
+    },
+    "PAT_328_692_681.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_328_692_681.png",
+      "sha256": "307b21f29f9ccd723667076b86127dd040193ab2e2ce8ea41e33c194f98e7244"
+    },
+    "PAT_126_192_208.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_126_192_208.png",
+      "sha256": "21744899c2e46adde3b3534c3681937ad5f71d0aa5287450c6fd57e5bcd21303"
+    },
+    "PAT_856_1626_630.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_856_1626_630.png",
+      "sha256": "902a393681d045680b2e6d1e620871ca8670c244d445625f29f3288a5fc7b4f7"
+    },
+    "PAT_359_741_966.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_359_741_966.png",
+      "sha256": "59b881a6b74429b7adffa584040b4c3f57ad004921b98714e4dbcf2a171f726c"
+    },
+    "PAT_997_14_40.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_997_14_40.png",
+      "sha256": "6f634d5790c1bd752db06323f535e973cad0e727ab5f8042c287ec35e17b6747"
+    },
+    "PAT_655_926_447.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_655_926_447.png",
+      "sha256": "30e867560c5ec95dddf00441aa8ac0c8a21c2b3b0b87607e07f48c845536b0fb"
+    },
+    "PAT_955_1810_892.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_955_1810_892.png",
+      "sha256": "e5d1ae00fafe21cc2a9768b15cbfd775b071b055e816cd7eda4ac5559602c124"
+    },
+    "PAT_1277_964_77.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1277_964_77.png",
+      "sha256": "df35b354ca1593d4decfcfcca4956ffccf3221dc8a2f3ebafbdc3155043de60e"
+    },
+    "PAT_1614_2747_533.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1614_2747_533.png",
+      "sha256": "1d93a6243193e67cc2cc8971d5cc017bf2799eeb3fcd01b31714e6358c56163a"
+    },
+    "PAT_757_4220_942.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_757_4220_942.png",
+      "sha256": "f6c8b4a18fb71739cf5e795d5fb2fc202e6c47f4d9e68131f18ecf1f66ce8c98"
+    },
+    "PAT_136_203_436.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_136_203_436.png",
+      "sha256": "1ad8b50e5288b417f811fd9f2a8c68988f264ab8d6c4d234825d2e1d63c19442"
+    },
+    "PAT_457_890_255.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_457_890_255.png",
+      "sha256": "cd701a6a52b85358f49ee19d7a5345a12c18c157f9f03bba18e28e0ed7ab00c9"
+    },
+    "PAT_823_1558_67.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_823_1558_67.png",
+      "sha256": "88e5c897e5ca1eb183428f21e0053afc10de41b945c6e799aa1bb40bb4022587"
+    },
+    "PAT_92_141_551.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_92_141_551.png",
+      "sha256": "b0f9f5e03713f001a1e0ed717828cf8b1d9d63e83feebfbbd6a1fc73f3f070df"
+    },
+    "PAT_384_782_292.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_384_782_292.png",
+      "sha256": "846313119589c78d4b3452d2e3307529d9460ff3bd89363b7b1efa0c6959dd5b"
+    },
+    "PAT_1955_3947_778.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1955_3947_778.png",
+      "sha256": "971865277ab04d3d236499bad9195d2b43359698d338e394ee59c7c877c17615"
+    },
+    "PAT_737_1394_308.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_737_1394_308.png",
+      "sha256": "f5cea4a097585d70f0302e806ca22542852f36c1ee34a164c9dd679543ae9398"
+    },
+    "PAT_1591_2648_723.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1591_2648_723.png",
+      "sha256": "aedfe66dafdeb57915c680c6efa178eb4926cffa31d6306f2abc609a54f6143c"
+    },
+    "PAT_1315_1110_317.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1315_1110_317.png",
+      "sha256": "45d91a2cd86815896f3724e6e45c6479790edac1cfc2c6556855844b74b31106"
+    },
+    "PAT_1061_254_813.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1061_254_813.png",
+      "sha256": "9bd6b7c2a3ea68e3d2c834fd99ab59ecfeeeb5be1c49116cf784cb13a048a6ea"
+    },
+    "PAT_1583_2607_628.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1583_2607_628.png",
+      "sha256": "739c5e9ea842892657e51d4aeb0f7c92d1ba6720bf9269dc5e164e5083542e6e"
+    },
+    "PAT_899_1702_32.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_899_1702_32.png",
+      "sha256": "52c388c369c52fc597ef178216a200deb327d9232cf22dd0e9d66b33e60b4cda"
+    },
+    "PAT_1014_85_22.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1014_85_22.png",
+      "sha256": "c624fdc66b5dcd372ec0fd28880e6e2cbe8690beeed5920d07c404a9e8cce4d5"
+    },
+    "PAT_794_1507_723.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_794_1507_723.png",
+      "sha256": "e4f5fb0ac9b0697e242a07518ffefda93441e92f2be2caae2daca282e3a4e484"
+    },
+    "PAT_771_1490_334.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_771_1490_334.png",
+      "sha256": "c1768985d0a48ee080c7f190bd02eecf3a6c3fcee4b2f8b81eac1169ccec435e"
+    },
+    "PAT_370_2558_573.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_370_2558_573.png",
+      "sha256": "a98c1ca6aac8e8bfc10036aec41dd58164cc1b222082b593ab4b71bbb164ecd0"
+    },
+    "PAT_42_58_13.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_42_58_13.png",
+      "sha256": "828b70284e2ac30daf9cd81e915f5bdf766901c26ccad1b74c817e3216585b1d"
+    },
+    "PAT_1619_2774_616.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1619_2774_616.png",
+      "sha256": "a645b7a6544187116b560b65039875649e77561af8f049a680d1f9eefed75988"
+    },
+    "PAT_1799_3457_209.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1799_3457_209.png",
+      "sha256": "02358a355a2f6a9230630e059c97a83d931a17205cf15976c3e36f2282875ff7"
+    },
+    "PAT_1814_3564_609.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1814_3564_609.png",
+      "sha256": "aba4baaa6f0ec23b482a45bdfc6edfd8c70eaf091ab1d1f8e8748415e3d0e2ef"
+    },
+    "PAT_1082_342_705.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1082_342_705.png",
+      "sha256": "5749aec7a2dd9063a0e93102937a73cab11efa34ae0e898517954b90276c9fe6"
+    },
+    "PAT_431_850_472.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_431_850_472.png",
+      "sha256": "9b247c681b21155ede84c8d8d2dd70dac9a55ff4acac997cb5542cf1f694a08a"
+    },
+    "PAT_1922_3848_451.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1922_3848_451.png",
+      "sha256": "cc375031b4eead58aff6385403e4fc19577722df7d0834bd10e18c5ee3fa890e"
+    },
+    "PAT_1513_1747_851.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1513_1747_851.png",
+      "sha256": "b4cb7820cde45673197a1b0ef02282ddf120837f7266c100b5a667f396f72248"
+    },
+    "PAT_1326_1156_139.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1326_1156_139.png",
+      "sha256": "e5709bfbaa8da152a669798508a69dce2d8af2fe3819b055d346b9893b878b27"
+    },
+    "PAT_1721_3219_130.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1721_3219_130.png",
+      "sha256": "edf88bf7d0ed4727ff9ae7faa4b584977224e123348121eb6ef988fb4c1cba79"
+    },
+    "PAT_392_792_712.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_392_792_712.png",
+      "sha256": "65a34147a80be3fe8bb9caf7aad29dad95bf212e98f5633434089ef0b642c3c2"
+    },
+    "PAT_1393_1355_316.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1393_1355_316.png",
+      "sha256": "a2b5f90af8999a8a65dfe17570b50990cbfec0fa5ac3efbdfb66026c4c089cac"
+    },
+    "PAT_316_674_318.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_316_674_318.png",
+      "sha256": "d1c39562e9cc1f0d1cb7e8eac6c74d13e91afa0689f27f292ee37887d0783634"
+    },
+    "PAT_1631_2837_667.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1631_2837_667.png",
+      "sha256": "4c5c44d2c5bf3c028054d3901eb1c73717b31701a36d53020e346cbd9454f3c5"
+    },
+    "PAT_493_1862_360.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_493_1862_360.png",
+      "sha256": "87b402e18212a3ac300bc67bbd5aa8d679b79b5e02557a3234e0b31885c0adaa"
+    },
+    "PAT_1306_1086_124.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1306_1086_124.png",
+      "sha256": "a111ded8471a0183fb751c24e138d2b89cbcdac2b00fcf6fabeb7582d23235d2"
+    },
+    "PAT_190_291_366.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_190_291_366.png",
+      "sha256": "ba23a0473ad3750c5bf8e82128a96c81ab225317adbbbef13cf40251d7503830"
+    },
+    "PAT_698_1150_881.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_698_1150_881.png",
+      "sha256": "779b24cdcf79faf5a3b62d028866b043711e8741d7d662ec20b2b44aaf7b57a2"
+    },
+    "PAT_561_1069_418.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_561_1069_418.png",
+      "sha256": "89b08d0748a164a510225a4e978092f0563eef093186ecb3f73563ef533f04c4"
+    },
+    "PAT_1031_148_66.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1031_148_66.png",
+      "sha256": "f29282560bfb7c5559b9282e2a89536f2f2439090a1b9a65e0a6df318734d1d6"
+    },
+    "PAT_73_111_435.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_73_111_435.png",
+      "sha256": "ca2657c473e0c31ad775f9376617518bbdc4cd8811c43e1f5cab2a496342612d"
+    },
+    "PAT_217_1290_283.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_217_1290_283.png",
+      "sha256": "78b125ed781e900dc785b607e75880ad7692a94343a97da3fc58c98de48e8e51"
+    },
+    "PAT_289_1399_481.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_289_1399_481.png",
+      "sha256": "3480f9d6de30dde06abeb2ab110b066d563320edba3bcac562b0471141720900"
+    },
+    "PAT_490_933_352.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_490_933_352.png",
+      "sha256": "1a8b41d41956e57e25acae68bb9c402381489b610106bc600eaffd4fcb21d676"
+    },
+    "PAT_838_1587_73.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_838_1587_73.png",
+      "sha256": "fd82b7fca515b2649b250d26eea8343c01a5b64629ca8aea1fc9c314c917aa2f"
+    },
+    "PAT_1569_2456_393.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1569_2456_393.png",
+      "sha256": "736bd3edc27e1257d1f58fc1643d3c09653f4d9c5bf4087324996b48cfae447d"
+    },
+    "PAT_1648_2902_292.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1648_2902_292.png",
+      "sha256": "6767f132959a91242d7537bc838b7027bb4933aedd935db06c4d341403f6986e"
+    },
+    "PAT_1433_1499_29.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1433_1499_29.png",
+      "sha256": "f3a67b3c167bb68cc8a408910398a6bb3c80a280b16db107fb8e5dfaf48ad79f"
+    },
+    "PAT_473_911_610.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_473_911_610.png",
+      "sha256": "404535421b42c6430a239318cbd0151c49c1a6a36745dc255261971516968d85"
+    },
+    "PAT_570_1084_637.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_570_1084_637.png",
+      "sha256": "a724d8e564a5b15c67bce84bfbeddca60b3a8de6a4f3535214e25001991a0e26"
+    },
+    "PAT_2144_4738_120.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_2144_4738_120.png",
+      "sha256": "d3f5260bb68298c7c42380c4021b48ad746cd39b62e163d6b9762734301cab2d"
+    },
+    "PAT_800_1514_512.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_800_1514_512.png",
+      "sha256": "521b1c5268cb7047ed2b7beeb33cd1518c3eff93a30120e6ba426c41ef0ae6b3"
+    },
+    "PAT_1907_3801_88.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1907_3801_88.png",
+      "sha256": "70ec6da760174f5b0af32583dd1a8ae576207fe80e28e681cc8ee518c1d113f2"
+    },
+    "PAT_1400_1372_276.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1400_1372_276.png",
+      "sha256": "deceb1e12a04bfc5956b0fc0fcaa4b034c73ef252aa9b59c1433916708cf7aaf"
+    },
+    "PAT_741_1400_780.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_741_1400_780.png",
+      "sha256": "57745aa99d8b8bc02455f79a67135d9bd3774004d22654e9f8d36d66b300dc17"
+    },
+    "PAT_227_347_19.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_227_347_19.png",
+      "sha256": "ca754d8a10efd4664d98b95965d7de1a242c5c6a04460a192f3a180331a24742"
+    },
+    "PAT_620_1176_980.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_620_1176_980.png",
+      "sha256": "0cbbb7a9b20f3bc172f21d895e4c20d4b1d1a35aa9016f2346648fb3a0231057"
+    },
+    "PAT_890_1693_904.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_890_1693_904.png",
+      "sha256": "a9289c4a83465569d8f504cd60cf5013c732d08241c3a27513517978decae2f3"
+    },
+    "PAT_349_724_133.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_349_724_133.png",
+      "sha256": "1606cd2737dca45e218f4c0489c1fc7bfe022fdd36e51036eee007733e1c9573"
+    },
+    "PAT_749_1414_770.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_749_1414_770.png",
+      "sha256": "9ceb6940ea39f9a35aeb1d60f101b3f4f464fb67c0433816ccbf21b5bdd54cc8"
+    },
+    "PAT_1453_1565_529.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1453_1565_529.png",
+      "sha256": "a3276e1324b10b580b8f80981858cc66ac99bf97451e5f51238b294289d7f1f9"
+    },
+    "PAT_258_397_198.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_258_397_198.png",
+      "sha256": "3c9c399c7c6553c8675cb7d07fae6459a2d27e945b2baa635778a99eb6c2d076"
+    },
+    "PAT_1439_1522_320.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1439_1522_320.png",
+      "sha256": "161973f9ac24e3216dd1d25a6b2e1f16fa13f64f9334ac35fc170d8ce9726dbf"
+    },
+    "PAT_229_349_256.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_229_349_256.png",
+      "sha256": "5f70c720f30fa85e4a89669b88ed84a1bab252cf98ba98fa21f451319e7447f1"
+    },
+    "PAT_495_941_26.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_495_941_26.png",
+      "sha256": "9740bf10950c429d7fdae1e7cdb1a72a3abd4d211990349c3a073512a0400c56"
+    },
+    "PAT_2042_4301_636.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_2042_4301_636.png",
+      "sha256": "37fb5ced8bc9ee554a4f10939261e7849a7a7114838db2cfb1af0025069b62b2"
+    },
+    "PAT_455_885_115.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_455_885_115.png",
+      "sha256": "de5edb20f303750de314409983439456a963b8ff11c53abdbf9e8c9ba9389b33"
+    },
+    "PAT_1926_3871_371.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1926_3871_371.png",
+      "sha256": "f14602527fb68ff41707507e14ebb80c1f12f5b238a465692b99166f23a8a3aa"
+    },
+    "PAT_274_423_374.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_274_423_374.png",
+      "sha256": "08ab0cec3d66068ef7d22d3c80c3ba35f6b23bbfa83db97c7ab27ba097f3a515"
+    },
+    "PAT_166_257_586.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_166_257_586.png",
+      "sha256": "77fc7ca6295e5fa3e2d14485cc8117314b8f5609cba5479dc911493388723f14"
+    },
+    "PAT_168_262_74.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_168_262_74.png",
+      "sha256": "7ece4d1fd5a9549bb12b7082af8c05d46904cd887bfe98e7ba2e72b61e1a4339"
+    },
+    "PAT_707_1327_245.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_707_1327_245.png",
+      "sha256": "8bff3b8d4bc73772d3d09916ece61f6a76dad2c079832396d91c786581cb4fa0"
+    },
+    "PAT_609_1159_932.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_609_1159_932.png",
+      "sha256": "e792569f999eb9a61858b72281447f5ace39dd756ab246fe951f645ba0a4b366"
+    },
+    "PAT_86_131_107.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_86_131_107.png",
+      "sha256": "076c5232c65067888a3511d051d02078576efefa18b852fda5782ee3352579ef"
+    },
+    "PAT_983_1854_274.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_983_1854_274.png",
+      "sha256": "b7615307de29be7da76d825bbc26800da87deb976781e5b0d4d6827169f7b613"
+    },
+    "PAT_2011_4140_787.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_2011_4140_787.png",
+      "sha256": "853f94cc7df8f81e9b3fc7dcfae65bb225076e267426af2582f6a2bbd01068eb"
+    },
+    "PAT_330_695_296.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_330_695_296.png",
+      "sha256": "888897675915cc2dc95032a1d2eb5e96ee708ef024f5d348b62f2801b3e62381"
+    },
+    "PAT_1403_1392_848.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1403_1392_848.png",
+      "sha256": "950753999586efbb80b8d1479196c0703d6d15b43ef9c6a1bd0dba5044f0f8dc"
+    },
+    "PAT_519_979_104.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_519_979_104.png",
+      "sha256": "ec08faf9c48b5cf16069b2b3f36d376b6fa26043c2253707d0a1daea78b863b1"
+    },
+    "PAT_930_1760_560.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_930_1760_560.png",
+      "sha256": "e8d1560750ca3d50466d5147f08c79880f32250f0525819e0753ba18425098c2"
+    },
+    "PAT_1127_496_945.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1127_496_945.png",
+      "sha256": "1c9afe86c845341e7003e39dfcfb824375b93b0b073c8b8a567cbeafd0b3a602"
+    },
+    "PAT_656_1246_489.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_656_1246_489.png",
+      "sha256": "cf407ece4045c6b19920c1b5615a442302b34f9c1ffd8f0a4cd3385eb6c687e6"
+    },
+    "PAT_638_3680_891.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_638_3680_891.png",
+      "sha256": "a2fed1dd3630ebd1c040b059b96806dda94015573fdf19f12a96e0cc8ff639aa"
+    },
+    "PAT_1019_110_194.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1019_110_194.png",
+      "sha256": "c059c7fb226720cd5ac5142dc6df36ac0572f6e211a3e1cd4da62af97f1d9625"
+    },
+    "PAT_579_1099_837.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_579_1099_837.png",
+      "sha256": "d01b662276180f5fcf88134e69b07693f507b6f80127c7f9b3d5e55bb5494040"
+    },
+    "PAT_1057_242_297.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1057_242_297.png",
+      "sha256": "225ff183cda0dde8f6eee328fd615d47fbbc241bd02b29e37e933a5c915cf5f3"
+    },
+    "PAT_921_1750_313.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_921_1750_313.png",
+      "sha256": "7141cac7fc0f7909226f858fcdde0945b3e169819fa2c93c0792777a9c507287"
+    },
+    "PAT_367_753_130.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_367_753_130.png",
+      "sha256": "eccda27839804cf6cb67b2f893b2f351654e509f2a5a95a4a35db23e995574b9"
+    },
+    "PAT_2160_4814_243.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_2160_4814_243.png",
+      "sha256": "55b31d67d340ba80b9c9b5914e65b8c11a49a8790476a1eee130fafce92e7bfc"
+    },
+    "PAT_1712_3173_684.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1712_3173_684.png",
+      "sha256": "392b2bd1081ff5288c13bbc02cadc4fb4064089897db52aa35c78a7dd13baf2b"
+    },
+    "PAT_945_1796_583.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_945_1796_583.png",
+      "sha256": "dc34f66593a3e944a05d496e53170b0d12e090db32fcde92666ca230ed67661d"
+    },
+    "PAT_1653_2916_994.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1653_2916_994.png",
+      "sha256": "9a1c4129e38bc9c6ae03f50b02ff86b96618a081bf910e3476fadce23df9a58a"
+    },
+    "PAT_1221_766_430.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_1221_766_430.png",
+      "sha256": "e68da7cda86d578247d398a6a6e69882d022eeca0b0e15b0958882128a52c40c"
+    },
+    "PAT_858_1631_427.png": {
+      "file": "asymmetry-outline-validation/phone-adaptation-validation/images/PAT_858_1631_427.png",
+      "sha256": "ae77090b375d08b3532e02f7a3ba92b54eeba6cd7be8f3c4dc4a7039125b698d"
+    }
+  },
+  "calls": [
+    {
+      "arm": 1,
+      "imageId": "PAT_160_248_254.png",
+      "parts": [
+        {
+          "image": "PAT_160_248_254.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_482_924_134.png",
+      "parts": [
+        {
+          "image": "PAT_482_924_134.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1068_285_845.png",
+      "parts": [
+        {
+          "image": "PAT_1068_285_845.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1148_542_708.png",
+      "parts": [
+        {
+          "image": "PAT_1148_542_708.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1526_1792_482.png",
+      "parts": [
+        {
+          "image": "PAT_1526_1792_482.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_970_1833_270.png",
+      "parts": [
+        {
+          "image": "PAT_970_1833_270.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1429_1491_451.png",
+      "parts": [
+        {
+          "image": "PAT_1429_1491_451.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_514_967_300.png",
+      "parts": [
+        {
+          "image": "PAT_514_967_300.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1689_3077_411.png",
+      "parts": [
+        {
+          "image": "PAT_1689_3077_411.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1094_381_446.png",
+      "parts": [
+        {
+          "image": "PAT_1094_381_446.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_492_937_958.png",
+      "parts": [
+        {
+          "image": "PAT_492_937_958.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1033_153_301.png",
+      "parts": [
+        {
+          "image": "PAT_1033_153_301.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_219_336_376.png",
+      "parts": [
+        {
+          "image": "PAT_219_336_376.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1978_4004_82.png",
+      "parts": [
+        {
+          "image": "PAT_1978_4004_82.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_307_659_85.png",
+      "parts": [
+        {
+          "image": "PAT_307_659_85.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1171_615_468.png",
+      "parts": [
+        {
+          "image": "PAT_1171_615_468.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_131_197_974.png",
+      "parts": [
+        {
+          "image": "PAT_131_197_974.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_780_1473_791.png",
+      "parts": [
+        {
+          "image": "PAT_780_1473_791.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_255_388_77.png",
+      "parts": [
+        {
+          "image": "PAT_255_388_77.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_201_946_262.png",
+      "parts": [
+        {
+          "image": "PAT_201_946_262.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_328_692_681.png",
+      "parts": [
+        {
+          "image": "PAT_328_692_681.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_126_192_208.png",
+      "parts": [
+        {
+          "image": "PAT_126_192_208.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_856_1626_630.png",
+      "parts": [
+        {
+          "image": "PAT_856_1626_630.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_359_741_966.png",
+      "parts": [
+        {
+          "image": "PAT_359_741_966.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_997_14_40.png",
+      "parts": [
+        {
+          "image": "PAT_997_14_40.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_655_926_447.png",
+      "parts": [
+        {
+          "image": "PAT_655_926_447.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_955_1810_892.png",
+      "parts": [
+        {
+          "image": "PAT_955_1810_892.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1277_964_77.png",
+      "parts": [
+        {
+          "image": "PAT_1277_964_77.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1614_2747_533.png",
+      "parts": [
+        {
+          "image": "PAT_1614_2747_533.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_757_4220_942.png",
+      "parts": [
+        {
+          "image": "PAT_757_4220_942.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_136_203_436.png",
+      "parts": [
+        {
+          "image": "PAT_136_203_436.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_457_890_255.png",
+      "parts": [
+        {
+          "image": "PAT_457_890_255.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_823_1558_67.png",
+      "parts": [
+        {
+          "image": "PAT_823_1558_67.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_92_141_551.png",
+      "parts": [
+        {
+          "image": "PAT_92_141_551.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_384_782_292.png",
+      "parts": [
+        {
+          "image": "PAT_384_782_292.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1955_3947_778.png",
+      "parts": [
+        {
+          "image": "PAT_1955_3947_778.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_737_1394_308.png",
+      "parts": [
+        {
+          "image": "PAT_737_1394_308.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1591_2648_723.png",
+      "parts": [
+        {
+          "image": "PAT_1591_2648_723.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1315_1110_317.png",
+      "parts": [
+        {
+          "image": "PAT_1315_1110_317.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1061_254_813.png",
+      "parts": [
+        {
+          "image": "PAT_1061_254_813.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1583_2607_628.png",
+      "parts": [
+        {
+          "image": "PAT_1583_2607_628.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_899_1702_32.png",
+      "parts": [
+        {
+          "image": "PAT_899_1702_32.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1014_85_22.png",
+      "parts": [
+        {
+          "image": "PAT_1014_85_22.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_794_1507_723.png",
+      "parts": [
+        {
+          "image": "PAT_794_1507_723.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_771_1490_334.png",
+      "parts": [
+        {
+          "image": "PAT_771_1490_334.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_370_2558_573.png",
+      "parts": [
+        {
+          "image": "PAT_370_2558_573.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_42_58_13.png",
+      "parts": [
+        {
+          "image": "PAT_42_58_13.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1619_2774_616.png",
+      "parts": [
+        {
+          "image": "PAT_1619_2774_616.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1799_3457_209.png",
+      "parts": [
+        {
+          "image": "PAT_1799_3457_209.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1814_3564_609.png",
+      "parts": [
+        {
+          "image": "PAT_1814_3564_609.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1082_342_705.png",
+      "parts": [
+        {
+          "image": "PAT_1082_342_705.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_431_850_472.png",
+      "parts": [
+        {
+          "image": "PAT_431_850_472.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1922_3848_451.png",
+      "parts": [
+        {
+          "image": "PAT_1922_3848_451.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1513_1747_851.png",
+      "parts": [
+        {
+          "image": "PAT_1513_1747_851.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1326_1156_139.png",
+      "parts": [
+        {
+          "image": "PAT_1326_1156_139.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1721_3219_130.png",
+      "parts": [
+        {
+          "image": "PAT_1721_3219_130.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_392_792_712.png",
+      "parts": [
+        {
+          "image": "PAT_392_792_712.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1393_1355_316.png",
+      "parts": [
+        {
+          "image": "PAT_1393_1355_316.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_316_674_318.png",
+      "parts": [
+        {
+          "image": "PAT_316_674_318.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1631_2837_667.png",
+      "parts": [
+        {
+          "image": "PAT_1631_2837_667.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_493_1862_360.png",
+      "parts": [
+        {
+          "image": "PAT_493_1862_360.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1306_1086_124.png",
+      "parts": [
+        {
+          "image": "PAT_1306_1086_124.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_190_291_366.png",
+      "parts": [
+        {
+          "image": "PAT_190_291_366.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_698_1150_881.png",
+      "parts": [
+        {
+          "image": "PAT_698_1150_881.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_561_1069_418.png",
+      "parts": [
+        {
+          "image": "PAT_561_1069_418.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1031_148_66.png",
+      "parts": [
+        {
+          "image": "PAT_1031_148_66.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_73_111_435.png",
+      "parts": [
+        {
+          "image": "PAT_73_111_435.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_217_1290_283.png",
+      "parts": [
+        {
+          "image": "PAT_217_1290_283.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_289_1399_481.png",
+      "parts": [
+        {
+          "image": "PAT_289_1399_481.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_490_933_352.png",
+      "parts": [
+        {
+          "image": "PAT_490_933_352.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_838_1587_73.png",
+      "parts": [
+        {
+          "image": "PAT_838_1587_73.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1569_2456_393.png",
+      "parts": [
+        {
+          "image": "PAT_1569_2456_393.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1648_2902_292.png",
+      "parts": [
+        {
+          "image": "PAT_1648_2902_292.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1433_1499_29.png",
+      "parts": [
+        {
+          "image": "PAT_1433_1499_29.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_473_911_610.png",
+      "parts": [
+        {
+          "image": "PAT_473_911_610.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_570_1084_637.png",
+      "parts": [
+        {
+          "image": "PAT_570_1084_637.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_2144_4738_120.png",
+      "parts": [
+        {
+          "image": "PAT_2144_4738_120.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_800_1514_512.png",
+      "parts": [
+        {
+          "image": "PAT_800_1514_512.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1907_3801_88.png",
+      "parts": [
+        {
+          "image": "PAT_1907_3801_88.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1400_1372_276.png",
+      "parts": [
+        {
+          "image": "PAT_1400_1372_276.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_741_1400_780.png",
+      "parts": [
+        {
+          "image": "PAT_741_1400_780.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_227_347_19.png",
+      "parts": [
+        {
+          "image": "PAT_227_347_19.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_620_1176_980.png",
+      "parts": [
+        {
+          "image": "PAT_620_1176_980.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_890_1693_904.png",
+      "parts": [
+        {
+          "image": "PAT_890_1693_904.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_349_724_133.png",
+      "parts": [
+        {
+          "image": "PAT_349_724_133.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_749_1414_770.png",
+      "parts": [
+        {
+          "image": "PAT_749_1414_770.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1453_1565_529.png",
+      "parts": [
+        {
+          "image": "PAT_1453_1565_529.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_258_397_198.png",
+      "parts": [
+        {
+          "image": "PAT_258_397_198.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1439_1522_320.png",
+      "parts": [
+        {
+          "image": "PAT_1439_1522_320.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_229_349_256.png",
+      "parts": [
+        {
+          "image": "PAT_229_349_256.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_495_941_26.png",
+      "parts": [
+        {
+          "image": "PAT_495_941_26.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_2042_4301_636.png",
+      "parts": [
+        {
+          "image": "PAT_2042_4301_636.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_455_885_115.png",
+      "parts": [
+        {
+          "image": "PAT_455_885_115.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1926_3871_371.png",
+      "parts": [
+        {
+          "image": "PAT_1926_3871_371.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_274_423_374.png",
+      "parts": [
+        {
+          "image": "PAT_274_423_374.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_166_257_586.png",
+      "parts": [
+        {
+          "image": "PAT_166_257_586.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_168_262_74.png",
+      "parts": [
+        {
+          "image": "PAT_168_262_74.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_707_1327_245.png",
+      "parts": [
+        {
+          "image": "PAT_707_1327_245.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_609_1159_932.png",
+      "parts": [
+        {
+          "image": "PAT_609_1159_932.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_86_131_107.png",
+      "parts": [
+        {
+          "image": "PAT_86_131_107.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_983_1854_274.png",
+      "parts": [
+        {
+          "image": "PAT_983_1854_274.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_2011_4140_787.png",
+      "parts": [
+        {
+          "image": "PAT_2011_4140_787.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_330_695_296.png",
+      "parts": [
+        {
+          "image": "PAT_330_695_296.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1403_1392_848.png",
+      "parts": [
+        {
+          "image": "PAT_1403_1392_848.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_519_979_104.png",
+      "parts": [
+        {
+          "image": "PAT_519_979_104.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_930_1760_560.png",
+      "parts": [
+        {
+          "image": "PAT_930_1760_560.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1127_496_945.png",
+      "parts": [
+        {
+          "image": "PAT_1127_496_945.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_656_1246_489.png",
+      "parts": [
+        {
+          "image": "PAT_656_1246_489.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_638_3680_891.png",
+      "parts": [
+        {
+          "image": "PAT_638_3680_891.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1019_110_194.png",
+      "parts": [
+        {
+          "image": "PAT_1019_110_194.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_579_1099_837.png",
+      "parts": [
+        {
+          "image": "PAT_579_1099_837.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1057_242_297.png",
+      "parts": [
+        {
+          "image": "PAT_1057_242_297.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_921_1750_313.png",
+      "parts": [
+        {
+          "image": "PAT_921_1750_313.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_367_753_130.png",
+      "parts": [
+        {
+          "image": "PAT_367_753_130.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_2160_4814_243.png",
+      "parts": [
+        {
+          "image": "PAT_2160_4814_243.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1712_3173_684.png",
+      "parts": [
+        {
+          "image": "PAT_1712_3173_684.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_945_1796_583.png",
+      "parts": [
+        {
+          "image": "PAT_945_1796_583.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1653_2916_994.png",
+      "parts": [
+        {
+          "image": "PAT_1653_2916_994.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1221_766_430.png",
+      "parts": [
+        {
+          "image": "PAT_1221_766_430.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_858_1631_427.png",
+      "parts": [
+        {
+          "image": "PAT_858_1631_427.png"
+        },
+        {
+          "text": "Can you identify one target skin spot and see enough of its outer boundary to compare the shapes of its opposite sides? Ignore ink marks, hair, glare and shadows as parts of the spot. Answer assessable when a single target is clear and its boundary is visible enough to compare opposite sides. Answer cannot_assess when the target is uncertain, cropped, obscured or too indistinct. Judge visibility only."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "assessable",
+              "cannot_assess"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

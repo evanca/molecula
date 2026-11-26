@@ -1,0 +1,2286 @@
+{
+  "synthetic": [
+    {
+      "rotation": 0,
+      "ellipse": 0.0,
+      "teardrop": 0.14225183210879755
+    },
+    {
+      "rotation": 17,
+      "ellipse": 0.012934823281258168,
+      "teardrop": 0.1433987911951088
+    },
+    {
+      "rotation": 43,
+      "ellipse": 0.010834642708088094,
+      "teardrop": 0.14282190417960317
+    },
+    {
+      "rotation": 71,
+      "ellipse": 0.011937784636362081,
+      "teardrop": 0.14364704826478147
+    }
+  ],
+  "cutoffFittedOnlyOn57": 0.1252248959827978,
+  "developmentPlanSha256": "f46b665ae9ab6de9e2734200bc72340163d5db07392adbb3588a1c8b0f409e39",
+  "ph2": {
+    "originalAuc": 0.7045618370919575,
+    "searchedAuc": 0.6981773246833488,
+    "fixedAxesBilinearAuc": 0.7052826691380908,
+    "metrics": {
+      "searchedLoss": {
+        "scorable": 200,
+        "correct": 133,
+        "accuracy": 0.665,
+        "balancedAccuracy": 0.60863968695294,
+        "coverage": 1.0,
+        "intervals95": {
+          "accuracy": [
+            0.62,
+            0.715
+          ],
+          "balancedAccuracy": [
+            0.5571516836577077,
+            0.6618782823602101
+          ],
+          "coverage": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "automaticSearchedLoss": {
+        "scorable": 200,
+        "correct": 101,
+        "accuracy": 0.505,
+        "balancedAccuracy": 0.4648851817526516,
+        "coverage": 0.68,
+        "intervals95": {
+          "accuracy": [
+            0.445,
+            0.565
+          ],
+          "balancedAccuracy": [
+            0.4040778498609824,
+            0.5268767377201112
+          ],
+          "coverage": [
+            0.615,
+            0.745
+          ]
+        }
+      }
+    },
+    "photos": [
+      {
+        "id": "IMD002",
+        "grade": 1,
+        "originalLoss": 0.1199409158050222,
+        "fixedAxesBilinearLoss": 0.11966514329269062,
+        "searchedLoss": 0.11133135001622763,
+        "angleDegrees": 82,
+        "automaticSearchedLoss": 0.08464806824922066
+      },
+      {
+        "id": "IMD003",
+        "grade": 0,
+        "originalLoss": 0.078125,
+        "fixedAxesBilinearLoss": 0.0810813607261377,
+        "searchedLoss": 0.07601431341674914,
+        "angleDegrees": 78,
+        "automaticSearchedLoss": 0.06595173053327363
+      },
+      {
+        "id": "IMD004",
+        "grade": 1,
+        "originalLoss": 0.11422594142259412,
+        "fixedAxesBilinearLoss": 0.11512554741606584,
+        "searchedLoss": 0.09444121593773447,
+        "angleDegrees": 68,
+        "automaticSearchedLoss": 0.08214409940740885
+      },
+      {
+        "id": "IMD006",
+        "grade": 2,
+        "originalLoss": 0.27277747101049143,
+        "fixedAxesBilinearLoss": 0.2727077709220983,
+        "searchedLoss": 0.19619130420796627,
+        "angleDegrees": 10,
+        "automaticSearchedLoss": 0.17254918756184012
+      },
+      {
+        "id": "IMD008",
+        "grade": 0,
+        "originalLoss": 0.10895211658570436,
+        "fixedAxesBilinearLoss": 0.11053391694845405,
+        "searchedLoss": 0.10391148661152538,
+        "angleDegrees": 17,
+        "automaticSearchedLoss": 0.12005522613878972
+      },
+      {
+        "id": "IMD009",
+        "grade": 0,
+        "originalLoss": 0.03859899928520372,
+        "fixedAxesBilinearLoss": 0.03846263174191633,
+        "searchedLoss": 0.03726612971106291,
+        "angleDegrees": 66,
+        "automaticSearchedLoss": 0.11814295544248588
+      },
+      {
+        "id": "IMD010",
+        "grade": 0,
+        "originalLoss": 0.028169014084507005,
+        "fixedAxesBilinearLoss": 0.03144331592011407,
+        "searchedLoss": 0.02910809711682394,
+        "angleDegrees": 63,
+        "automaticSearchedLoss": 0.07106214023209834
+      },
+      {
+        "id": "IMD013",
+        "grade": 1,
+        "originalLoss": 0.10905432595573439,
+        "fixedAxesBilinearLoss": 0.1120035221207335,
+        "searchedLoss": 0.09147918908675567,
+        "angleDegrees": 9,
+        "automaticSearchedLoss": 0.07743146446223748
+      },
+      {
+        "id": "IMD014",
+        "grade": 1,
+        "originalLoss": 0.11424160555769969,
+        "fixedAxesBilinearLoss": 0.11499103514018516,
+        "searchedLoss": 0.1114450025939242,
+        "angleDegrees": 35,
+        "automaticSearchedLoss": 0.3886995970576129
+      },
+      {
+        "id": "IMD015",
+        "grade": 0,
+        "originalLoss": 0.0814606741573034,
+        "fixedAxesBilinearLoss": 0.08136949247384428,
+        "searchedLoss": 0.07835666216286385,
+        "angleDegrees": 71,
+        "automaticSearchedLoss": 0.05837277084074255
+      },
+      {
+        "id": "IMD016",
+        "grade": 0,
+        "originalLoss": 0.06828087167070218,
+        "fixedAxesBilinearLoss": 0.06767266382678194,
+        "searchedLoss": 0.06592215576411742,
+        "angleDegrees": 10,
+        "automaticSearchedLoss": 0.05616330781338541
+      },
+      {
+        "id": "IMD017",
+        "grade": 0,
+        "originalLoss": 0.041001512350865355,
+        "fixedAxesBilinearLoss": 0.042519590392550266,
+        "searchedLoss": 0.035679728722689985,
+        "angleDegrees": 65,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD018",
+        "grade": 0,
+        "originalLoss": 0.058558558558558516,
+        "fixedAxesBilinearLoss": 0.060652719320570925,
+        "searchedLoss": 0.057933559791820355,
+        "angleDegrees": 63,
+        "automaticSearchedLoss": 0.06106467342894595
+      },
+      {
+        "id": "IMD019",
+        "grade": 0,
+        "originalLoss": 0.06068376068376069,
+        "fixedAxesBilinearLoss": 0.06171315050965276,
+        "searchedLoss": 0.05668865314535998,
+        "angleDegrees": 43,
+        "automaticSearchedLoss": 0.055194853877465366
+      },
+      {
+        "id": "IMD020",
+        "grade": 0,
+        "originalLoss": 0.03146374829001364,
+        "fixedAxesBilinearLoss": 0.03446074844035696,
+        "searchedLoss": 0.033658523108870075,
+        "angleDegrees": 64,
+        "automaticSearchedLoss": 0.03632926135223913
+      },
+      {
+        "id": "IMD021",
+        "grade": 0,
+        "originalLoss": 0.04611650485436891,
+        "fixedAxesBilinearLoss": 0.04744066510051825,
+        "searchedLoss": 0.04738714377716391,
+        "angleDegrees": 50,
+        "automaticSearchedLoss": 0.04474115241798238
+      },
+      {
+        "id": "IMD022",
+        "grade": 0,
+        "originalLoss": 0.06877046740101223,
+        "fixedAxesBilinearLoss": 0.06984243424960879,
+        "searchedLoss": 0.06372862024410608,
+        "angleDegrees": 32,
+        "automaticSearchedLoss": 0.060201820461866506
+      },
+      {
+        "id": "IMD023",
+        "grade": 0,
+        "originalLoss": 0.046879756468797606,
+        "fixedAxesBilinearLoss": 0.04697289778533875,
+        "searchedLoss": 0.03705813628606247,
+        "angleDegrees": 2,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD024",
+        "grade": 0,
+        "originalLoss": 0.05212355212355213,
+        "fixedAxesBilinearLoss": 0.05357355090731242,
+        "searchedLoss": 0.05256611213786311,
+        "angleDegrees": 47,
+        "automaticSearchedLoss": 0.05215392302922983
+      },
+      {
+        "id": "IMD025",
+        "grade": 0,
+        "originalLoss": 0.06382978723404253,
+        "fixedAxesBilinearLoss": 0.06827591714728876,
+        "searchedLoss": 0.06831340574567524,
+        "angleDegrees": 68,
+        "automaticSearchedLoss": 0.0552934400429822
+      },
+      {
+        "id": "IMD027",
+        "grade": 0,
+        "originalLoss": 0.0864785635764016,
+        "fixedAxesBilinearLoss": 0.08871988738271108,
+        "searchedLoss": 0.08901769905770485,
+        "angleDegrees": 28,
+        "automaticSearchedLoss": 0.08371070221793897
+      },
+      {
+        "id": "IMD030",
+        "grade": 0,
+        "originalLoss": 0.07117945466074826,
+        "fixedAxesBilinearLoss": 0.07105138418685941,
+        "searchedLoss": 0.06635152631942765,
+        "angleDegrees": 15,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD031",
+        "grade": 0,
+        "originalLoss": 0.10169290872499115,
+        "fixedAxesBilinearLoss": 0.10191310314776991,
+        "searchedLoss": 0.08218279439307152,
+        "angleDegrees": 49,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD032",
+        "grade": 1,
+        "originalLoss": 0.07291666666666663,
+        "fixedAxesBilinearLoss": 0.07257170824091486,
+        "searchedLoss": 0.07199913465013985,
+        "angleDegrees": 60,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD033",
+        "grade": 2,
+        "originalLoss": 0.17357656163626312,
+        "fixedAxesBilinearLoss": 0.17357092174472744,
+        "searchedLoss": 0.16913605062970427,
+        "angleDegrees": 25,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD035",
+        "grade": 2,
+        "originalLoss": 0.2187153931339978,
+        "fixedAxesBilinearLoss": 0.22029092757921132,
+        "searchedLoss": 0.21493278894872514,
+        "angleDegrees": 7,
+        "automaticSearchedLoss": 0.23816634727950836
+      },
+      {
+        "id": "IMD036",
+        "grade": 0,
+        "originalLoss": 0.04104259871620308,
+        "fixedAxesBilinearLoss": 0.04122390649944485,
+        "searchedLoss": 0.03707812368337737,
+        "angleDegrees": 82,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD037",
+        "grade": 1,
+        "originalLoss": 0.07507507507507505,
+        "fixedAxesBilinearLoss": 0.07355360587722459,
+        "searchedLoss": 0.07016442135283218,
+        "angleDegrees": 18,
+        "automaticSearchedLoss": 0.22616068206377793
+      },
+      {
+        "id": "IMD038",
+        "grade": 0,
+        "originalLoss": 0.063993831919815,
+        "fixedAxesBilinearLoss": 0.06432645260725256,
+        "searchedLoss": 0.05845862896367593,
+        "angleDegrees": 42,
+        "automaticSearchedLoss": 0.04506351394537844
+      },
+      {
+        "id": "IMD039",
+        "grade": 0,
+        "originalLoss": 0.05957446808510636,
+        "fixedAxesBilinearLoss": 0.06134794679080702,
+        "searchedLoss": 0.05186163146230116,
+        "angleDegrees": 47,
+        "automaticSearchedLoss": 0.03734673543624223
+      },
+      {
+        "id": "IMD040",
+        "grade": 1,
+        "originalLoss": 0.03992015968063867,
+        "fixedAxesBilinearLoss": 0.044640982769282966,
+        "searchedLoss": 0.04302912329319275,
+        "angleDegrees": 59,
+        "automaticSearchedLoss": 0.034770361578788656
+      },
+      {
+        "id": "IMD041",
+        "grade": 0,
+        "originalLoss": 0.05553662691652472,
+        "fixedAxesBilinearLoss": 0.05719845647519273,
+        "searchedLoss": 0.051822679238924696,
+        "angleDegrees": 5,
+        "automaticSearchedLoss": 0.04194672029342272
+      },
+      {
+        "id": "IMD042",
+        "grade": 0,
+        "originalLoss": 0.07105943152454786,
+        "fixedAxesBilinearLoss": 0.0712404978852128,
+        "searchedLoss": 0.059430085294944535,
+        "angleDegrees": 40,
+        "automaticSearchedLoss": 0.03894374800040645
+      },
+      {
+        "id": "IMD043",
+        "grade": 1,
+        "originalLoss": 0.23120300751879697,
+        "fixedAxesBilinearLoss": 0.23227274877276316,
+        "searchedLoss": 0.18474659141501437,
+        "angleDegrees": 19,
+        "automaticSearchedLoss": 0.16568747596720534
+      },
+      {
+        "id": "IMD044",
+        "grade": 0,
+        "originalLoss": 0.08195020746887971,
+        "fixedAxesBilinearLoss": 0.08274718492761735,
+        "searchedLoss": 0.08274575907688275,
+        "angleDegrees": 30,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD045",
+        "grade": 0,
+        "originalLoss": 0.06413730803974704,
+        "fixedAxesBilinearLoss": 0.06664179092535771,
+        "searchedLoss": 0.06612174726513687,
+        "angleDegrees": 72,
+        "automaticSearchedLoss": 0.10653989242081063
+      },
+      {
+        "id": "IMD047",
+        "grade": 0,
+        "originalLoss": 0.09296571226581829,
+        "fixedAxesBilinearLoss": 0.09035952080164522,
+        "searchedLoss": 0.08689823817491338,
+        "angleDegrees": 1,
+        "automaticSearchedLoss": 0.0936221867376722
+      },
+      {
+        "id": "IMD048",
+        "grade": 1,
+        "originalLoss": 0.1522134627046695,
+        "fixedAxesBilinearLoss": 0.15291957924057586,
+        "searchedLoss": 0.1530407622687776,
+        "angleDegrees": 22,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD049",
+        "grade": 1,
+        "originalLoss": 0.055321707757065575,
+        "fixedAxesBilinearLoss": 0.05658510330715183,
+        "searchedLoss": 0.05614588491468142,
+        "angleDegrees": 60,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD050",
+        "grade": 0,
+        "originalLoss": 0.08985024958402665,
+        "fixedAxesBilinearLoss": 0.09105460537422272,
+        "searchedLoss": 0.08043479822372912,
+        "angleDegrees": 33,
+        "automaticSearchedLoss": 0.08232832278228797
+      },
+      {
+        "id": "IMD057",
+        "grade": 0,
+        "originalLoss": 0.047543266361647074,
+        "fixedAxesBilinearLoss": 0.04800029715879206,
+        "searchedLoss": 0.048197433363436626,
+        "angleDegrees": 84,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD058",
+        "grade": 0,
+        "originalLoss": 0.11294416243654826,
+        "fixedAxesBilinearLoss": 0.11283536006811234,
+        "searchedLoss": 0.06720175428985298,
+        "angleDegrees": 86,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD061",
+        "grade": 2,
+        "originalLoss": 0.14985038898862957,
+        "fixedAxesBilinearLoss": 0.15015287294702662,
+        "searchedLoss": 0.12473470944723364,
+        "angleDegrees": 32,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD063",
+        "grade": 2,
+        "originalLoss": 0.10238215914850479,
+        "fixedAxesBilinearLoss": 0.10262433478331368,
+        "searchedLoss": 0.08688960831940762,
+        "angleDegrees": 54,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD064",
+        "grade": 2,
+        "originalLoss": 0.1458076448828607,
+        "fixedAxesBilinearLoss": 0.1457963536076945,
+        "searchedLoss": 0.12970165161215774,
+        "angleDegrees": 0,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD065",
+        "grade": 2,
+        "originalLoss": 0.11947530134719919,
+        "fixedAxesBilinearLoss": 0.11995008676689067,
+        "searchedLoss": 0.0970988154237552,
+        "angleDegrees": 78,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD075",
+        "grade": 2,
+        "originalLoss": 0.17604166666666665,
+        "fixedAxesBilinearLoss": 0.1761626634529001,
+        "searchedLoss": 0.1636791585857691,
+        "angleDegrees": 86,
+        "automaticSearchedLoss": 0.18171220844764602
+      },
+      {
+        "id": "IMD076",
+        "grade": 2,
+        "originalLoss": 0.30106516290726815,
+        "fixedAxesBilinearLoss": 0.3012806926642919,
+        "searchedLoss": 0.301515050315297,
+        "angleDegrees": 82,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD078",
+        "grade": 2,
+        "originalLoss": 0.1405996758508914,
+        "fixedAxesBilinearLoss": 0.14258062121580029,
+        "searchedLoss": 0.11527632367014506,
+        "angleDegrees": 9,
+        "automaticSearchedLoss": 0.10195156935138738
+      },
+      {
+        "id": "IMD080",
+        "grade": 2,
+        "originalLoss": 0.1667258732978093,
+        "fixedAxesBilinearLoss": 0.16663586836287636,
+        "searchedLoss": 0.14191353474179724,
+        "angleDegrees": 9,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD085",
+        "grade": 2,
+        "originalLoss": 0.069496619083396,
+        "fixedAxesBilinearLoss": 0.0704352417614974,
+        "searchedLoss": 0.06916221324744054,
+        "angleDegrees": 9,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD088",
+        "grade": 2,
+        "originalLoss": 0.12200785994998209,
+        "fixedAxesBilinearLoss": 0.12199014389713303,
+        "searchedLoss": 0.11417886380117404,
+        "angleDegrees": 65,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD090",
+        "grade": 2,
+        "originalLoss": 0.14770057066129572,
+        "fixedAxesBilinearLoss": 0.14774078249786504,
+        "searchedLoss": 0.1456964974439673,
+        "angleDegrees": 3,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD091",
+        "grade": 0,
+        "originalLoss": 0.051494813910921255,
+        "fixedAxesBilinearLoss": 0.05163869825949996,
+        "searchedLoss": 0.04989957348841578,
+        "angleDegrees": 13,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD092",
+        "grade": 0,
+        "originalLoss": 0.0984455958549223,
+        "fixedAxesBilinearLoss": 0.09831061525581686,
+        "searchedLoss": 0.08500982184719585,
+        "angleDegrees": 56,
+        "automaticSearchedLoss": 0.05278823515260078
+      },
+      {
+        "id": "IMD101",
+        "grade": 0,
+        "originalLoss": 0.06357804704205272,
+        "fixedAxesBilinearLoss": 0.06380903864136545,
+        "searchedLoss": 0.058674805513748374,
+        "angleDegrees": 66,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD103",
+        "grade": 0,
+        "originalLoss": 0.0711150131694469,
+        "fixedAxesBilinearLoss": 0.07548671739522606,
+        "searchedLoss": 0.07032306639676167,
+        "angleDegrees": 44,
+        "automaticSearchedLoss": 0.06644492703239968
+      },
+      {
+        "id": "IMD105",
+        "grade": 0,
+        "originalLoss": 0.10290456431535266,
+        "fixedAxesBilinearLoss": 0.10571938013329629,
+        "searchedLoss": 0.08777678705549752,
+        "angleDegrees": 58,
+        "automaticSearchedLoss": 0.05683565148560166
+      },
+      {
+        "id": "IMD107",
+        "grade": 0,
+        "originalLoss": 0.12423625254582482,
+        "fixedAxesBilinearLoss": 0.12545103278226788,
+        "searchedLoss": 0.1171091992177179,
+        "angleDegrees": 15,
+        "automaticSearchedLoss": 0.08429122676362821
+      },
+      {
+        "id": "IMD108",
+        "grade": 1,
+        "originalLoss": 0.12140762463343113,
+        "fixedAxesBilinearLoss": 0.11966998849801636,
+        "searchedLoss": 0.10102861767697457,
+        "angleDegrees": 5,
+        "automaticSearchedLoss": 0.15577598205115606
+      },
+      {
+        "id": "IMD112",
+        "grade": 0,
+        "originalLoss": 0.06628477905073649,
+        "fixedAxesBilinearLoss": 0.06479108258802435,
+        "searchedLoss": 0.06362259236994317,
+        "angleDegrees": 47,
+        "automaticSearchedLoss": 0.06579814731708589
+      },
+      {
+        "id": "IMD118",
+        "grade": 0,
+        "originalLoss": 0.101407083939835,
+        "fixedAxesBilinearLoss": 0.10147021594799033,
+        "searchedLoss": 0.09981366780741263,
+        "angleDegrees": 40,
+        "automaticSearchedLoss": 0.0980324584494554
+      },
+      {
+        "id": "IMD120",
+        "grade": 0,
+        "originalLoss": 0.0939162618551932,
+        "fixedAxesBilinearLoss": 0.09310046899564262,
+        "searchedLoss": 0.09013790824710555,
+        "angleDegrees": 13,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD125",
+        "grade": 0,
+        "originalLoss": 0.05050023820867078,
+        "fixedAxesBilinearLoss": 0.052351656553436654,
+        "searchedLoss": 0.05078885181776949,
+        "angleDegrees": 77,
+        "automaticSearchedLoss": 0.06755801166166586
+      },
+      {
+        "id": "IMD126",
+        "grade": 1,
+        "originalLoss": 0.14097248398039952,
+        "fixedAxesBilinearLoss": 0.14247595387019274,
+        "searchedLoss": 0.1376483091822358,
+        "angleDegrees": 16,
+        "automaticSearchedLoss": 0.10005286621071396
+      },
+      {
+        "id": "IMD132",
+        "grade": 0,
+        "originalLoss": 0.13174404015056462,
+        "fixedAxesBilinearLoss": 0.12960990996164734,
+        "searchedLoss": 0.1274891523114594,
+        "angleDegrees": 84,
+        "automaticSearchedLoss": 0.123605189248578
+      },
+      {
+        "id": "IMD133",
+        "grade": 0,
+        "originalLoss": 0.1091192517537023,
+        "fixedAxesBilinearLoss": 0.11002202515022652,
+        "searchedLoss": 0.11275869505711356,
+        "angleDegrees": 38,
+        "automaticSearchedLoss": 0.09269355133759694
+      },
+      {
+        "id": "IMD134",
+        "grade": 0,
+        "originalLoss": 0.10306058713304189,
+        "fixedAxesBilinearLoss": 0.10288438525319099,
+        "searchedLoss": 0.09853556705958322,
+        "angleDegrees": 73,
+        "automaticSearchedLoss": 0.08619018442418258
+      },
+      {
+        "id": "IMD135",
+        "grade": 0,
+        "originalLoss": 0.07907604113977407,
+        "fixedAxesBilinearLoss": 0.07969908877738696,
+        "searchedLoss": 0.06334262119390999,
+        "angleDegrees": 64,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD137",
+        "grade": 1,
+        "originalLoss": 0.053716427232979425,
+        "fixedAxesBilinearLoss": 0.055142141753588,
+        "searchedLoss": 0.05438027992914107,
+        "angleDegrees": 15,
+        "automaticSearchedLoss": 0.06671619163060372
+      },
+      {
+        "id": "IMD138",
+        "grade": 1,
+        "originalLoss": 0.12743125419181756,
+        "fixedAxesBilinearLoss": 0.12788369422568746,
+        "searchedLoss": 0.121242253137688,
+        "angleDegrees": 49,
+        "automaticSearchedLoss": 0.08875327338952155
+      },
+      {
+        "id": "IMD139",
+        "grade": 0,
+        "originalLoss": 0.07430830039525693,
+        "fixedAxesBilinearLoss": 0.07563676523510898,
+        "searchedLoss": 0.07580092227753099,
+        "angleDegrees": 75,
+        "automaticSearchedLoss": 0.05747998287431566
+      },
+      {
+        "id": "IMD140",
+        "grade": 0,
+        "originalLoss": 0.09684361549497844,
+        "fixedAxesBilinearLoss": 0.0889690560371782,
+        "searchedLoss": 0.08586759913742448,
+        "angleDegrees": 46,
+        "automaticSearchedLoss": 0.06769972500720622
+      },
+      {
+        "id": "IMD142",
+        "grade": 0,
+        "originalLoss": 0.09523809523809523,
+        "fixedAxesBilinearLoss": 0.09493851922018792,
+        "searchedLoss": 0.09431727624533515,
+        "angleDegrees": 40,
+        "automaticSearchedLoss": 0.05953204131414436
+      },
+      {
+        "id": "IMD143",
+        "grade": 0,
+        "originalLoss": 0.0881542699724518,
+        "fixedAxesBilinearLoss": 0.08776654694863739,
+        "searchedLoss": 0.07792291746904167,
+        "angleDegrees": 80,
+        "automaticSearchedLoss": 0.04790024152276373
+      },
+      {
+        "id": "IMD144",
+        "grade": 0,
+        "originalLoss": 0.06694560669456062,
+        "fixedAxesBilinearLoss": 0.06710498353564809,
+        "searchedLoss": 0.06335677726160815,
+        "angleDegrees": 43,
+        "automaticSearchedLoss": 0.035942042541030506
+      },
+      {
+        "id": "IMD146",
+        "grade": 1,
+        "originalLoss": 0.07220412595005432,
+        "fixedAxesBilinearLoss": 0.07218925562549872,
+        "searchedLoss": 0.0715434978566255,
+        "angleDegrees": 78,
+        "automaticSearchedLoss": 0.048512161607586535
+      },
+      {
+        "id": "IMD147",
+        "grade": 0,
+        "originalLoss": 0.06228610540725532,
+        "fixedAxesBilinearLoss": 0.062294273025321756,
+        "searchedLoss": 0.060342291710900664,
+        "angleDegrees": 8,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD149",
+        "grade": 0,
+        "originalLoss": 0.06961178045515393,
+        "fixedAxesBilinearLoss": 0.0717176320682974,
+        "searchedLoss": 0.0667055309144926,
+        "angleDegrees": 42,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD150",
+        "grade": 0,
+        "originalLoss": 0.04293344289235823,
+        "fixedAxesBilinearLoss": 0.04293523214205108,
+        "searchedLoss": 0.04193091547763106,
+        "angleDegrees": 50,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD152",
+        "grade": 0,
+        "originalLoss": 0.07448667540410658,
+        "fixedAxesBilinearLoss": 0.0738836133415639,
+        "searchedLoss": 0.06998500156651333,
+        "angleDegrees": 29,
+        "automaticSearchedLoss": 0.06670719416842741
+      },
+      {
+        "id": "IMD153",
+        "grade": 1,
+        "originalLoss": 0.14408014571949002,
+        "fixedAxesBilinearLoss": 0.1437776999100775,
+        "searchedLoss": 0.11959945368060954,
+        "angleDegrees": 50,
+        "automaticSearchedLoss": 0.24559134025662765
+      },
+      {
+        "id": "IMD154",
+        "grade": 0,
+        "originalLoss": 0.06675862068965521,
+        "fixedAxesBilinearLoss": 0.06665992846917401,
+        "searchedLoss": 0.06481682275109224,
+        "angleDegrees": 13,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD155",
+        "grade": 0,
+        "originalLoss": 0.054541726471191265,
+        "fixedAxesBilinearLoss": 0.05428598416670216,
+        "searchedLoss": 0.05390959352479052,
+        "angleDegrees": 76,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD156",
+        "grade": 0,
+        "originalLoss": 0.15320334261838442,
+        "fixedAxesBilinearLoss": 0.1582917913781431,
+        "searchedLoss": 0.1249638835017729,
+        "angleDegrees": 24,
+        "automaticSearchedLoss": 0.11195664664063154
+      },
+      {
+        "id": "IMD157",
+        "grade": 2,
+        "originalLoss": 0.12007563819728961,
+        "fixedAxesBilinearLoss": 0.11836320492783547,
+        "searchedLoss": 0.1048424727176076,
+        "angleDegrees": 18,
+        "automaticSearchedLoss": 0.09663121766951832
+      },
+      {
+        "id": "IMD159",
+        "grade": 0,
+        "originalLoss": 0.044165621079046424,
+        "fixedAxesBilinearLoss": 0.04389041227347845,
+        "searchedLoss": 0.04120132559043377,
+        "angleDegrees": 78,
+        "automaticSearchedLoss": 0.0938970146262933
+      },
+      {
+        "id": "IMD160",
+        "grade": 0,
+        "originalLoss": 0.07304136990453103,
+        "fixedAxesBilinearLoss": 0.07333395972109058,
+        "searchedLoss": 0.06923463173625777,
+        "angleDegrees": 42,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD161",
+        "grade": 0,
+        "originalLoss": 0.06913779210314264,
+        "fixedAxesBilinearLoss": 0.06964771476207587,
+        "searchedLoss": 0.06961974424826789,
+        "angleDegrees": 30,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD162",
+        "grade": 0,
+        "originalLoss": 0.1688447464715107,
+        "fixedAxesBilinearLoss": 0.16732024431835513,
+        "searchedLoss": 0.14727497364732522,
+        "angleDegrees": 60,
+        "automaticSearchedLoss": 0.0748999103519935
+      },
+      {
+        "id": "IMD164",
+        "grade": 0,
+        "originalLoss": 0.08639308855291572,
+        "fixedAxesBilinearLoss": 0.08817960311881612,
+        "searchedLoss": 0.07876375590146523,
+        "angleDegrees": 85,
+        "automaticSearchedLoss": 0.07452051158458628
+      },
+      {
+        "id": "IMD166",
+        "grade": 0,
+        "originalLoss": 0.07983327989740296,
+        "fixedAxesBilinearLoss": 0.08011805347483802,
+        "searchedLoss": 0.07952167325530901,
+        "angleDegrees": 56,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD168",
+        "grade": 2,
+        "originalLoss": 0.08327621658670326,
+        "fixedAxesBilinearLoss": 0.08476125307500637,
+        "searchedLoss": 0.07925214606616648,
+        "angleDegrees": 71,
+        "automaticSearchedLoss": 0.08301889108000315
+      },
+      {
+        "id": "IMD169",
+        "grade": 0,
+        "originalLoss": 0.06573632023503484,
+        "fixedAxesBilinearLoss": 0.06649360711977215,
+        "searchedLoss": 0.06350425189067732,
+        "angleDegrees": 2,
+        "automaticSearchedLoss": 0.058099421191162626
+      },
+      {
+        "id": "IMD170",
+        "grade": 1,
+        "originalLoss": 0.06049107142857146,
+        "fixedAxesBilinearLoss": 0.0597352521312875,
+        "searchedLoss": 0.05912348190106309,
+        "angleDegrees": 29,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD171",
+        "grade": 0,
+        "originalLoss": 0.06918604651162785,
+        "fixedAxesBilinearLoss": 0.06898298168434636,
+        "searchedLoss": 0.06460410835048824,
+        "angleDegrees": 68,
+        "automaticSearchedLoss": 0.056633853357916264
+      },
+      {
+        "id": "IMD173",
+        "grade": 0,
+        "originalLoss": 0.04335961188599147,
+        "fixedAxesBilinearLoss": 0.044489673672128194,
+        "searchedLoss": 0.04450658354664905,
+        "angleDegrees": 73,
+        "automaticSearchedLoss": 0.030323364751012605
+      },
+      {
+        "id": "IMD175",
+        "grade": 0,
+        "originalLoss": 0.05723426946320653,
+        "fixedAxesBilinearLoss": 0.057434017169698204,
+        "searchedLoss": 0.055757006229299355,
+        "angleDegrees": 38,
+        "automaticSearchedLoss": 0.046958179148881785
+      },
+      {
+        "id": "IMD176",
+        "grade": 0,
+        "originalLoss": 0.07761194029850749,
+        "fixedAxesBilinearLoss": 0.07737529661862452,
+        "searchedLoss": 0.07065925371511594,
+        "angleDegrees": 8,
+        "automaticSearchedLoss": 0.06884117666195633
+      },
+      {
+        "id": "IMD177",
+        "grade": 0,
+        "originalLoss": 0.11723009814612873,
+        "fixedAxesBilinearLoss": 0.11949333660879136,
+        "searchedLoss": 0.09795291124200656,
+        "angleDegrees": 24,
+        "automaticSearchedLoss": 0.058962948196018106
+      },
+      {
+        "id": "IMD182",
+        "grade": 0,
+        "originalLoss": 0.08002148227712136,
+        "fixedAxesBilinearLoss": 0.07972385584465791,
+        "searchedLoss": 0.0774581015738528,
+        "angleDegrees": 10,
+        "automaticSearchedLoss": 0.08761093103634654
+      },
+      {
+        "id": "IMD196",
+        "grade": 0,
+        "originalLoss": 0.17307692307692313,
+        "fixedAxesBilinearLoss": 0.17624852584876072,
+        "searchedLoss": 0.14540018267838783,
+        "angleDegrees": 51,
+        "automaticSearchedLoss": 0.18468793354434188
+      },
+      {
+        "id": "IMD197",
+        "grade": 0,
+        "originalLoss": 0.10833593506088046,
+        "fixedAxesBilinearLoss": 0.1106651326654764,
+        "searchedLoss": 0.11066239960581314,
+        "angleDegrees": 36,
+        "automaticSearchedLoss": 0.1263846588255264
+      },
+      {
+        "id": "IMD198",
+        "grade": 0,
+        "originalLoss": 0.08622994652406413,
+        "fixedAxesBilinearLoss": 0.08447741201700687,
+        "searchedLoss": 0.07673629562084994,
+        "angleDegrees": 41,
+        "automaticSearchedLoss": 0.0746775070055814
+      },
+      {
+        "id": "IMD199",
+        "grade": 0,
+        "originalLoss": 0.055888223552894245,
+        "fixedAxesBilinearLoss": 0.05754102711728326,
+        "searchedLoss": 0.04186761609842926,
+        "angleDegrees": 25,
+        "automaticSearchedLoss": 0.06034446193886678
+      },
+      {
+        "id": "IMD200",
+        "grade": 0,
+        "originalLoss": 0.04166666666666663,
+        "fixedAxesBilinearLoss": 0.04286039597414315,
+        "searchedLoss": 0.0426812095828194,
+        "angleDegrees": 65,
+        "automaticSearchedLoss": 0.08039252653224127
+      },
+      {
+        "id": "IMD203",
+        "grade": 0,
+        "originalLoss": 0.054878048780487854,
+        "fixedAxesBilinearLoss": 0.055158038043553126,
+        "searchedLoss": 0.05509170596063895,
+        "angleDegrees": 9,
+        "automaticSearchedLoss": 0.07464872893546959
+      },
+      {
+        "id": "IMD204",
+        "grade": 0,
+        "originalLoss": 0.042065009560229405,
+        "fixedAxesBilinearLoss": 0.045404664260458194,
+        "searchedLoss": 0.039713158132980375,
+        "angleDegrees": 50,
+        "automaticSearchedLoss": 0.02879334966906677
+      },
+      {
+        "id": "IMD206",
+        "grade": 0,
+        "originalLoss": 0.029335634167385716,
+        "fixedAxesBilinearLoss": 0.02973331482874153,
+        "searchedLoss": 0.029203355124762798,
+        "angleDegrees": 64,
+        "automaticSearchedLoss": 0.03911873248557274
+      },
+      {
+        "id": "IMD207",
+        "grade": 0,
+        "originalLoss": 0.07162643450732098,
+        "fixedAxesBilinearLoss": 0.07221355691575848,
+        "searchedLoss": 0.06958090080841883,
+        "angleDegrees": 75,
+        "automaticSearchedLoss": 0.05440252638599974
+      },
+      {
+        "id": "IMD208",
+        "grade": 0,
+        "originalLoss": 0.0849609375,
+        "fixedAxesBilinearLoss": 0.08451760067657454,
+        "searchedLoss": 0.07547470473632911,
+        "angleDegrees": 42,
+        "automaticSearchedLoss": 0.08205582253314092
+      },
+      {
+        "id": "IMD210",
+        "grade": 2,
+        "originalLoss": 0.08361129641983545,
+        "fixedAxesBilinearLoss": 0.08378256336707735,
+        "searchedLoss": 0.07905756870939773,
+        "angleDegrees": 6,
+        "automaticSearchedLoss": 0.12263075133239787
+      },
+      {
+        "id": "IMD211",
+        "grade": 1,
+        "originalLoss": 0.15263593706872758,
+        "fixedAxesBilinearLoss": 0.15116659452651116,
+        "searchedLoss": 0.14367233645229083,
+        "angleDegrees": 77,
+        "automaticSearchedLoss": 0.04070476614007246
+      },
+      {
+        "id": "IMD219",
+        "grade": 2,
+        "originalLoss": 0.1839279528922757,
+        "fixedAxesBilinearLoss": 0.18380331091833013,
+        "searchedLoss": 0.11900918150773165,
+        "angleDegrees": 80,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD226",
+        "grade": 1,
+        "originalLoss": 0.07785153892576946,
+        "fixedAxesBilinearLoss": 0.0789726423327356,
+        "searchedLoss": 0.07701614853795169,
+        "angleDegrees": 79,
+        "automaticSearchedLoss": 0.13348525271531175
+      },
+      {
+        "id": "IMD240",
+        "grade": 2,
+        "originalLoss": 0.028703542139242755,
+        "fixedAxesBilinearLoss": 0.0292629016565773,
+        "searchedLoss": 0.024711639236945415,
+        "angleDegrees": 0,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD242",
+        "grade": 2,
+        "originalLoss": 0.1254171301446051,
+        "fixedAxesBilinearLoss": 0.12650918617760398,
+        "searchedLoss": 0.10485908558945956,
+        "angleDegrees": 17,
+        "automaticSearchedLoss": 0.12514324402867905
+      },
+      {
+        "id": "IMD243",
+        "grade": 0,
+        "originalLoss": 0.06837387964148522,
+        "fixedAxesBilinearLoss": 0.06906399910894534,
+        "searchedLoss": 0.06702241829865452,
+        "angleDegrees": 83,
+        "automaticSearchedLoss": 0.05862910382723818
+      },
+      {
+        "id": "IMD251",
+        "grade": 1,
+        "originalLoss": 0.1385927505330491,
+        "fixedAxesBilinearLoss": 0.13872693370761446,
+        "searchedLoss": 0.13859254303862367,
+        "angleDegrees": 9,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD254",
+        "grade": 2,
+        "originalLoss": 0.16864663405543912,
+        "fixedAxesBilinearLoss": 0.1691222215141176,
+        "searchedLoss": 0.14120562330034803,
+        "angleDegrees": 50,
+        "automaticSearchedLoss": 0.1790900292434986
+      },
+      {
+        "id": "IMD256",
+        "grade": 1,
+        "originalLoss": 0.1895966830003769,
+        "fixedAxesBilinearLoss": 0.18798120731449175,
+        "searchedLoss": 0.14644872421067834,
+        "angleDegrees": 70,
+        "automaticSearchedLoss": 0.145410854390555
+      },
+      {
+        "id": "IMD278",
+        "grade": 1,
+        "originalLoss": 0.12351190476190477,
+        "fixedAxesBilinearLoss": 0.12541785318134135,
+        "searchedLoss": 0.10566498986094752,
+        "angleDegrees": 69,
+        "automaticSearchedLoss": 0.07308932875875351
+      },
+      {
+        "id": "IMD279",
+        "grade": 1,
+        "originalLoss": 0.1214605067064084,
+        "fixedAxesBilinearLoss": 0.12048373343160135,
+        "searchedLoss": 0.08201864545174875,
+        "angleDegrees": 83,
+        "automaticSearchedLoss": 0.07643063605564626
+      },
+      {
+        "id": "IMD280",
+        "grade": 1,
+        "originalLoss": 0.09593246354566387,
+        "fixedAxesBilinearLoss": 0.10256891575339155,
+        "searchedLoss": 0.08466167017820325,
+        "angleDegrees": 4,
+        "automaticSearchedLoss": 0.09395961621120219
+      },
+      {
+        "id": "IMD284",
+        "grade": 2,
+        "originalLoss": 0.09206558612891069,
+        "fixedAxesBilinearLoss": 0.09204427279438776,
+        "searchedLoss": 0.08612423919187562,
+        "angleDegrees": 22,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD285",
+        "grade": 0,
+        "originalLoss": 0.04800000000000004,
+        "fixedAxesBilinearLoss": 0.048107083676913076,
+        "searchedLoss": 0.04715367730533415,
+        "angleDegrees": 9,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD304",
+        "grade": 2,
+        "originalLoss": 0.08953613807982741,
+        "fixedAxesBilinearLoss": 0.09065834275466444,
+        "searchedLoss": 0.09043162870917254,
+        "angleDegrees": 58,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD305",
+        "grade": 2,
+        "originalLoss": 0.1592623637887678,
+        "fixedAxesBilinearLoss": 0.15850639190604232,
+        "searchedLoss": 0.15698298043326642,
+        "angleDegrees": 20,
+        "automaticSearchedLoss": 0.17174927464676737
+      },
+      {
+        "id": "IMD306",
+        "grade": 0,
+        "originalLoss": 0.10412371134020615,
+        "fixedAxesBilinearLoss": 0.10703220487943155,
+        "searchedLoss": 0.10415558355831034,
+        "angleDegrees": 60,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD312",
+        "grade": 2,
+        "originalLoss": 0.09620596205962062,
+        "fixedAxesBilinearLoss": 0.09571492825198158,
+        "searchedLoss": 0.09251589640915625,
+        "angleDegrees": 56,
+        "automaticSearchedLoss": 0.10564357997880991
+      },
+      {
+        "id": "IMD328",
+        "grade": 0,
+        "originalLoss": 0.12227074235807855,
+        "fixedAxesBilinearLoss": 0.12136111212066603,
+        "searchedLoss": 0.10844402533577258,
+        "angleDegrees": 15,
+        "automaticSearchedLoss": 0.10769369729022893
+      },
+      {
+        "id": "IMD331",
+        "grade": 0,
+        "originalLoss": 0.0871670702179177,
+        "fixedAxesBilinearLoss": 0.08622712793175125,
+        "searchedLoss": 0.06949756896374881,
+        "angleDegrees": 9,
+        "automaticSearchedLoss": 0.05774724170625911
+      },
+      {
+        "id": "IMD339",
+        "grade": 2,
+        "originalLoss": 0.048589341692789945,
+        "fixedAxesBilinearLoss": 0.05145871255151613,
+        "searchedLoss": 0.050240230880381764,
+        "angleDegrees": 8,
+        "automaticSearchedLoss": 0.11523355341753072
+      },
+      {
+        "id": "IMD347",
+        "grade": 0,
+        "originalLoss": 0.10392364793213149,
+        "fixedAxesBilinearLoss": 0.104516695022139,
+        "searchedLoss": 0.09622743655024579,
+        "angleDegrees": 50,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD348",
+        "grade": 2,
+        "originalLoss": 0.14039112859171854,
+        "fixedAxesBilinearLoss": 0.1415220156457332,
+        "searchedLoss": 0.12036515803742032,
+        "angleDegrees": 6,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD349",
+        "grade": 2,
+        "originalLoss": 0.10256756756756757,
+        "fixedAxesBilinearLoss": 0.10275436027612328,
+        "searchedLoss": 0.10077528846165007,
+        "angleDegrees": 7,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD356",
+        "grade": 0,
+        "originalLoss": 0.08097165991902833,
+        "fixedAxesBilinearLoss": 0.08270096624830514,
+        "searchedLoss": 0.07870648798180513,
+        "angleDegrees": 26,
+        "automaticSearchedLoss": 0.07010095259614069
+      },
+      {
+        "id": "IMD360",
+        "grade": 0,
+        "originalLoss": 0.0750716332378224,
+        "fixedAxesBilinearLoss": 0.07289772812048412,
+        "searchedLoss": 0.07017889698166502,
+        "angleDegrees": 49,
+        "automaticSearchedLoss": 0.05581422855372331
+      },
+      {
+        "id": "IMD364",
+        "grade": 0,
+        "originalLoss": 0.09830508474576272,
+        "fixedAxesBilinearLoss": 0.10116907883533388,
+        "searchedLoss": 0.08527346901741661,
+        "angleDegrees": 73,
+        "automaticSearchedLoss": 0.09513694583238297
+      },
+      {
+        "id": "IMD365",
+        "grade": 0,
+        "originalLoss": 0.08610086100861014,
+        "fixedAxesBilinearLoss": 0.0871324012550505,
+        "searchedLoss": 0.08668505458963482,
+        "angleDegrees": 59,
+        "automaticSearchedLoss": 0.12383268747198273
+      },
+      {
+        "id": "IMD367",
+        "grade": 0,
+        "originalLoss": 0.07867335133050524,
+        "fixedAxesBilinearLoss": 0.08018225209120389,
+        "searchedLoss": 0.07890692758573836,
+        "angleDegrees": 74,
+        "automaticSearchedLoss": 0.1368930255015266
+      },
+      {
+        "id": "IMD368",
+        "grade": 2,
+        "originalLoss": 0.12910798122065725,
+        "fixedAxesBilinearLoss": 0.13099304162751324,
+        "searchedLoss": 0.10833286594872304,
+        "angleDegrees": 46,
+        "automaticSearchedLoss": 0.18937063236560747
+      },
+      {
+        "id": "IMD369",
+        "grade": 0,
+        "originalLoss": 0.06605271514766597,
+        "fixedAxesBilinearLoss": 0.06606545285855636,
+        "searchedLoss": 0.06246569623312126,
+        "angleDegrees": 84,
+        "automaticSearchedLoss": 0.07989597806811621
+      },
+      {
+        "id": "IMD370",
+        "grade": 2,
+        "originalLoss": 0.11374407582938384,
+        "fixedAxesBilinearLoss": 0.11515602273186065,
+        "searchedLoss": 0.09458567617128044,
+        "angleDegrees": 44,
+        "automaticSearchedLoss": 0.11579220359859566
+      },
+      {
+        "id": "IMD371",
+        "grade": 0,
+        "originalLoss": 0.13652944241792597,
+        "fixedAxesBilinearLoss": 0.13630624639067435,
+        "searchedLoss": 0.10773591473142863,
+        "angleDegrees": 61,
+        "automaticSearchedLoss": 0.13611833220233271
+      },
+      {
+        "id": "IMD372",
+        "grade": 0,
+        "originalLoss": 0.1593149974052932,
+        "fixedAxesBilinearLoss": 0.16014903875552433,
+        "searchedLoss": 0.12096400443826427,
+        "angleDegrees": 41,
+        "automaticSearchedLoss": 0.14585149112199436
+      },
+      {
+        "id": "IMD374",
+        "grade": 0,
+        "originalLoss": 0.13071297989031083,
+        "fixedAxesBilinearLoss": 0.13379868786991223,
+        "searchedLoss": 0.1311307334641988,
+        "angleDegrees": 11,
+        "automaticSearchedLoss": 0.12771991896026558
+      },
+      {
+        "id": "IMD375",
+        "grade": 0,
+        "originalLoss": 0.08512064343163539,
+        "fixedAxesBilinearLoss": 0.08742704450842653,
+        "searchedLoss": 0.0721109919988927,
+        "angleDegrees": 13,
+        "automaticSearchedLoss": 0.06825038782465354
+      },
+      {
+        "id": "IMD376",
+        "grade": 0,
+        "originalLoss": 0.08762322015334068,
+        "fixedAxesBilinearLoss": 0.08925787396527951,
+        "searchedLoss": 0.08687787452595108,
+        "angleDegrees": 87,
+        "automaticSearchedLoss": 0.0855439794023457
+      },
+      {
+        "id": "IMD378",
+        "grade": 0,
+        "originalLoss": 0.043682252062772986,
+        "fixedAxesBilinearLoss": 0.044402870109810144,
+        "searchedLoss": 0.041731323525257547,
+        "angleDegrees": 28,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD379",
+        "grade": 0,
+        "originalLoss": 0.1270801815431165,
+        "fixedAxesBilinearLoss": 0.12829383014235174,
+        "searchedLoss": 0.1079186662028101,
+        "angleDegrees": 26,
+        "automaticSearchedLoss": 0.07959816990142166
+      },
+      {
+        "id": "IMD380",
+        "grade": 0,
+        "originalLoss": 0.0805084745762712,
+        "fixedAxesBilinearLoss": 0.08129384280602103,
+        "searchedLoss": 0.07316431054155181,
+        "angleDegrees": 53,
+        "automaticSearchedLoss": 0.05925112347349992
+      },
+      {
+        "id": "IMD381",
+        "grade": 0,
+        "originalLoss": 0.09199999999999997,
+        "fixedAxesBilinearLoss": 0.0915057379148827,
+        "searchedLoss": 0.0851013246878698,
+        "angleDegrees": 82,
+        "automaticSearchedLoss": 0.09419555998335472
+      },
+      {
+        "id": "IMD382",
+        "grade": 1,
+        "originalLoss": 0.043341708542713575,
+        "fixedAxesBilinearLoss": 0.04455721218586717,
+        "searchedLoss": 0.044253628044882976,
+        "angleDegrees": 82,
+        "automaticSearchedLoss": 0.06006889375217406
+      },
+      {
+        "id": "IMD383",
+        "grade": 0,
+        "originalLoss": 0.0641025641025641,
+        "fixedAxesBilinearLoss": 0.06259165662405197,
+        "searchedLoss": 0.056358260049012454,
+        "angleDegrees": 42,
+        "automaticSearchedLoss": 0.04627218633422003
+      },
+      {
+        "id": "IMD384",
+        "grade": 0,
+        "originalLoss": 0.18770875083500338,
+        "fixedAxesBilinearLoss": 0.18762612480182084,
+        "searchedLoss": 0.1701102484137782,
+        "angleDegrees": 46,
+        "automaticSearchedLoss": 0.16801242211083578
+      },
+      {
+        "id": "IMD385",
+        "grade": 0,
+        "originalLoss": 0.05446623093681913,
+        "fixedAxesBilinearLoss": 0.05521776961085101,
+        "searchedLoss": 0.05474945465849945,
+        "angleDegrees": 59,
+        "automaticSearchedLoss": 0.03438171240256249
+      },
+      {
+        "id": "IMD386",
+        "grade": 0,
+        "originalLoss": 0.09364548494983282,
+        "fixedAxesBilinearLoss": 0.0925122082359141,
+        "searchedLoss": 0.07555307093881014,
+        "angleDegrees": 44,
+        "automaticSearchedLoss": 0.06888933451939583
+      },
+      {
+        "id": "IMD388",
+        "grade": 2,
+        "originalLoss": 0.07285828662930349,
+        "fixedAxesBilinearLoss": 0.07369077943672764,
+        "searchedLoss": 0.07110706280578627,
+        "angleDegrees": 68,
+        "automaticSearchedLoss": 0.11338996395568235
+      },
+      {
+        "id": "IMD389",
+        "grade": 0,
+        "originalLoss": 0.045194335643266026,
+        "fixedAxesBilinearLoss": 0.045799009983908956,
+        "searchedLoss": 0.045378541511715165,
+        "angleDegrees": 45,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD390",
+        "grade": 0,
+        "originalLoss": 0.11160318866253327,
+        "fixedAxesBilinearLoss": 0.11123766496937892,
+        "searchedLoss": 0.09238834310858524,
+        "angleDegrees": 80,
+        "automaticSearchedLoss": 0.10381762370232595
+      },
+      {
+        "id": "IMD392",
+        "grade": 0,
+        "originalLoss": 0.06440281030444961,
+        "fixedAxesBilinearLoss": 0.0653668976005295,
+        "searchedLoss": 0.06280849468511329,
+        "angleDegrees": 56,
+        "automaticSearchedLoss": 0.06800224623219486
+      },
+      {
+        "id": "IMD393",
+        "grade": 0,
+        "originalLoss": 0.07455529775715386,
+        "fixedAxesBilinearLoss": 0.07425125719836756,
+        "searchedLoss": 0.06961575003239628,
+        "angleDegrees": 54,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD394",
+        "grade": 0,
+        "originalLoss": 0.13206077132839888,
+        "fixedAxesBilinearLoss": 0.1320845712594132,
+        "searchedLoss": 0.12095752306409802,
+        "angleDegrees": 13,
+        "automaticSearchedLoss": 0.11187682927179932
+      },
+      {
+        "id": "IMD395",
+        "grade": 0,
+        "originalLoss": 0.049338758901322444,
+        "fixedAxesBilinearLoss": 0.049758469440068676,
+        "searchedLoss": 0.049001290732121006,
+        "angleDegrees": 16,
+        "automaticSearchedLoss": 0.046839322206788325
+      },
+      {
+        "id": "IMD396",
+        "grade": 1,
+        "originalLoss": 0.2306738321620504,
+        "fixedAxesBilinearLoss": 0.23181064802756857,
+        "searchedLoss": 0.20062806659034815,
+        "angleDegrees": 76,
+        "automaticSearchedLoss": 0.15191945374186278
+      },
+      {
+        "id": "IMD397",
+        "grade": 0,
+        "originalLoss": 0.18166977611940294,
+        "fixedAxesBilinearLoss": 0.1812181430332913,
+        "searchedLoss": 0.13769016208957374,
+        "angleDegrees": 43,
+        "automaticSearchedLoss": 0.1213240000578879
+      },
+      {
+        "id": "IMD398",
+        "grade": 1,
+        "originalLoss": 0.057392996108949434,
+        "fixedAxesBilinearLoss": 0.057689470799984544,
+        "searchedLoss": 0.056050940038181674,
+        "angleDegrees": 74,
+        "automaticSearchedLoss": 0.1805408870112979
+      },
+      {
+        "id": "IMD399",
+        "grade": 0,
+        "originalLoss": 0.1094355881085739,
+        "fixedAxesBilinearLoss": 0.10937195485229889,
+        "searchedLoss": 0.10708933427749101,
+        "angleDegrees": 71,
+        "automaticSearchedLoss": 0.0950756911489784
+      },
+      {
+        "id": "IMD400",
+        "grade": 0,
+        "originalLoss": 0.07352157698454986,
+        "fixedAxesBilinearLoss": 0.07376570104410052,
+        "searchedLoss": 0.06654837805516345,
+        "angleDegrees": 63,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD402",
+        "grade": 0,
+        "originalLoss": 0.0926357880706431,
+        "fixedAxesBilinearLoss": 0.09285503321683486,
+        "searchedLoss": 0.08898018398894736,
+        "angleDegrees": 69,
+        "automaticSearchedLoss": 0.08627881657537229
+      },
+      {
+        "id": "IMD403",
+        "grade": 2,
+        "originalLoss": 0.16411403018446058,
+        "fixedAxesBilinearLoss": 0.16426035121553806,
+        "searchedLoss": 0.13354623203437876,
+        "angleDegrees": 18,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD404",
+        "grade": 2,
+        "originalLoss": 0.2263720848676135,
+        "fixedAxesBilinearLoss": 0.2261884187125881,
+        "searchedLoss": 0.18119395182637232,
+        "angleDegrees": 71,
+        "automaticSearchedLoss": 0.3194202196085292
+      },
+      {
+        "id": "IMD405",
+        "grade": 2,
+        "originalLoss": 0.1042183622828784,
+        "fixedAxesBilinearLoss": 0.10484529135360232,
+        "searchedLoss": 0.10232866684909248,
+        "angleDegrees": 61,
+        "automaticSearchedLoss": 0.07313148220745502
+      },
+      {
+        "id": "IMD406",
+        "grade": 2,
+        "originalLoss": 0.05299262562167728,
+        "fixedAxesBilinearLoss": 0.053931656146764095,
+        "searchedLoss": 0.05364904714036345,
+        "angleDegrees": 38,
+        "automaticSearchedLoss": 0.10790753841917267
+      },
+      {
+        "id": "IMD407",
+        "grade": 2,
+        "originalLoss": 0.19595476294040892,
+        "fixedAxesBilinearLoss": 0.19584913665329307,
+        "searchedLoss": 0.17140038689380765,
+        "angleDegrees": 7,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD408",
+        "grade": 2,
+        "originalLoss": 0.07940331696469938,
+        "fixedAxesBilinearLoss": 0.07976348875928496,
+        "searchedLoss": 0.04560289714940868,
+        "angleDegrees": 0,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD409",
+        "grade": 2,
+        "originalLoss": 0.04766063630692452,
+        "fixedAxesBilinearLoss": 0.047285377953602326,
+        "searchedLoss": 0.03941616020180494,
+        "angleDegrees": 0,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD410",
+        "grade": 1,
+        "originalLoss": 0.11253540020867492,
+        "fixedAxesBilinearLoss": 0.11248710684345176,
+        "searchedLoss": 0.08934146738305526,
+        "angleDegrees": 79,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD411",
+        "grade": 2,
+        "originalLoss": 0.01810678794003706,
+        "fixedAxesBilinearLoss": 0.018520220648781227,
+        "searchedLoss": 0.013340016838984448,
+        "angleDegrees": 0,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD413",
+        "grade": 2,
+        "originalLoss": 0.021759697256386046,
+        "fixedAxesBilinearLoss": 0.021865804483563567,
+        "searchedLoss": 0.015823614391574203,
+        "angleDegrees": 0,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD417",
+        "grade": 2,
+        "originalLoss": 0.01823681936041488,
+        "fixedAxesBilinearLoss": 0.018402078199036498,
+        "searchedLoss": 0.011523976785550283,
+        "angleDegrees": 0,
+        "automaticSearchedLoss": 0.13635162484970353
+      },
+      {
+        "id": "IMD418",
+        "grade": 2,
+        "originalLoss": 0.19050351456032133,
+        "fixedAxesBilinearLoss": 0.1898687399754706,
+        "searchedLoss": 0.17239785149826248,
+        "angleDegrees": 62,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD419",
+        "grade": 2,
+        "originalLoss": 0.12438012346928451,
+        "fixedAxesBilinearLoss": 0.12464109758790154,
+        "searchedLoss": 0.10473742957072729,
+        "angleDegrees": 27,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD420",
+        "grade": 2,
+        "originalLoss": 0.15737851092287114,
+        "fixedAxesBilinearLoss": 0.15768084731390042,
+        "searchedLoss": 0.15259174921720964,
+        "angleDegrees": 30,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD421",
+        "grade": 2,
+        "originalLoss": 0.06310325987980336,
+        "fixedAxesBilinearLoss": 0.06297446909645976,
+        "searchedLoss": 0.06154532994178352,
+        "angleDegrees": 86,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD423",
+        "grade": 0,
+        "originalLoss": 0.16073862932209693,
+        "fixedAxesBilinearLoss": 0.1607188455594678,
+        "searchedLoss": 0.1349864586348336,
+        "angleDegrees": 15,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD424",
+        "grade": 2,
+        "originalLoss": 0.012661370407149986,
+        "fixedAxesBilinearLoss": 0.01357426483216595,
+        "searchedLoss": 0.00911023256491772,
+        "angleDegrees": 0,
+        "automaticSearchedLoss": 0.13083278762059636
+      },
+      {
+        "id": "IMD425",
+        "grade": 2,
+        "originalLoss": 0.13644214162348878,
+        "fixedAxesBilinearLoss": 0.13648776685561392,
+        "searchedLoss": 0.05650642852436982,
+        "angleDegrees": 0,
+        "automaticSearchedLoss": 0.12059700504760262
+      },
+      {
+        "id": "IMD426",
+        "grade": 2,
+        "originalLoss": 0.10754824063564128,
+        "fixedAxesBilinearLoss": 0.10768592832879054,
+        "searchedLoss": 0.105913874936858,
+        "angleDegrees": 39,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD427",
+        "grade": 0,
+        "originalLoss": 0.10066782092505566,
+        "fixedAxesBilinearLoss": 0.10022421395370396,
+        "searchedLoss": 0.0760046033322912,
+        "angleDegrees": 50,
+        "automaticSearchedLoss": 0.07891748835875312
+      },
+      {
+        "id": "IMD429",
+        "grade": 0,
+        "originalLoss": 0.06762849413886385,
+        "fixedAxesBilinearLoss": 0.06822588611329283,
+        "searchedLoss": 0.06823984420165363,
+        "angleDegrees": 87,
+        "automaticSearchedLoss": 0.0614421598635112
+      },
+      {
+        "id": "IMD430",
+        "grade": 0,
+        "originalLoss": 0.05635593220338986,
+        "fixedAxesBilinearLoss": 0.05663871960871192,
+        "searchedLoss": 0.05283058911983596,
+        "angleDegrees": 22,
+        "automaticSearchedLoss": 0.05724533581952773
+      },
+      {
+        "id": "IMD431",
+        "grade": 1,
+        "originalLoss": 0.08053195419283343,
+        "fixedAxesBilinearLoss": 0.0807878528588224,
+        "searchedLoss": 0.07899400672696899,
+        "angleDegrees": 73,
+        "automaticSearchedLoss": 0.091153555106945
+      },
+      {
+        "id": "IMD432",
+        "grade": 2,
+        "originalLoss": 0.14819182389937102,
+        "fixedAxesBilinearLoss": 0.1478819737059901,
+        "searchedLoss": 0.13545752223209373,
+        "angleDegrees": 76,
+        "automaticSearchedLoss": 0.13475020524403558
+      },
+      {
+        "id": "IMD433",
+        "grade": 1,
+        "originalLoss": 0.11501377410468316,
+        "fixedAxesBilinearLoss": 0.11589771496894385,
+        "searchedLoss": 0.11574366339414421,
+        "angleDegrees": 15,
+        "automaticSearchedLoss": 0.10611485123349806
+      },
+      {
+        "id": "IMD434",
+        "grade": 2,
+        "originalLoss": 0.13427268959801075,
+        "fixedAxesBilinearLoss": 0.13460212597740417,
+        "searchedLoss": 0.12316382161978268,
+        "angleDegrees": 77,
+        "automaticSearchedLoss": 0.09598246192056292
+      },
+      {
+        "id": "IMD435",
+        "grade": 2,
+        "originalLoss": 0.09192520630941192,
+        "fixedAxesBilinearLoss": 0.09144128120965611,
+        "searchedLoss": 0.08188882373313922,
+        "angleDegrees": 34,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD436",
+        "grade": 1,
+        "originalLoss": 0.1055187637969095,
+        "fixedAxesBilinearLoss": 0.10526487245689264,
+        "searchedLoss": 0.10039148774555484,
+        "angleDegrees": 35,
+        "automaticSearchedLoss": null
+      },
+      {
+        "id": "IMD437",
+        "grade": 2,
+        "originalLoss": 0.04567267913288098,
+        "fixedAxesBilinearLoss": 0.04539507049897196,
+        "searchedLoss": 0.04486486092466824,
+        "angleDegrees": 13,
+        "automaticSearchedLoss": null
+      }
+    ]
+  },
+  "isicExploratory": {
+    "metrics": {
+      "scorable": 21,
+      "correct": 17,
+      "accuracy": 0.8095238095238095,
+      "balancedAccuracy": 0.75,
+      "coverage": 0.8571428571428571,
+      "intervals95": {
+        "accuracy": [
+          0.6666666666666666,
+          0.9523809523809523
+        ],
+        "balancedAccuracy": [
+          0.5714285714285714,
+          0.9285714285714286
+        ],
+        "coverage": [
+          0.7142857142857143,
+          1.0
+        ]
+      }
+    },
+    "photos": [
+      {
+        "imageId": "ISIC_4462397",
+        "archiveScore": 0.1258278,
+        "archiveAnswer": "no",
+        "handle": "V001",
+        "sha256": "95440f79f481131c2f9e494ea7e190d1163323f0337ab824ac861b401e90b9ba",
+        "blindReview": {
+          "handle": "V001",
+          "answer": "similar",
+          "reason": "Small compact oval with matching sides on both axes"
+        },
+        "confirmed": true,
+        "prediction": "no",
+        "mirrorLoss": 0.03717472118959109,
+        "outlineRejectReasons": [],
+        "searchedLoss": 0.04032202642880256,
+        "searchedPrediction": "no"
+      },
+      {
+        "imageId": "ISIC_7650005",
+        "archiveScore": 0.1564246,
+        "archiveAnswer": "no",
+        "handle": "V002",
+        "sha256": "04f9935de7e7299f216c236af18d195d3f3ef8f24843714b94305e6e637ac556",
+        "blindReview": {
+          "handle": "V002",
+          "answer": "similar",
+          "reason": "Small roundish dark spot with an even outline, despite the mottled background"
+        },
+        "confirmed": true,
+        "prediction": "cannot assess",
+        "mirrorLoss": null,
+        "outlineRejectReasons": [
+          "unstable axis ratio"
+        ],
+        "searchedLoss": null,
+        "searchedPrediction": "cannot assess"
+      },
+      {
+        "imageId": "ISIC_7521282",
+        "archiveScore": 0.1563636,
+        "archiveAnswer": "no",
+        "handle": "V004",
+        "sha256": "99dedfb8a62f68080afe620a02161cb0feb598bdccff2b0fc06000a444ae68e2",
+        "blindReview": {
+          "handle": "V004",
+          "answer": "similar",
+          "reason": "Compact, slightly angular, tilted shape with roughly matching sides"
+        },
+        "confirmed": true,
+        "prediction": "no",
+        "mirrorLoss": 0.051724137931034475,
+        "outlineRejectReasons": [],
+        "searchedLoss": 0.05303364769200902,
+        "searchedPrediction": "no"
+      },
+      {
+        "imageId": "ISIC_2733122",
+        "archiveScore": 0.1022727,
+        "archiveAnswer": "no",
+        "handle": "V005",
+        "sha256": "2ac44c7357881c1dc8b8c5d10214670a7e9e4e1658baac16eb4fcd292ac69ec6",
+        "blindReview": {
+          "handle": "V005",
+          "answer": "similar",
+          "reason": "Round dark spot with an even outline"
+        },
+        "confirmed": true,
+        "prediction": "no",
+        "mirrorLoss": 0.03409090909090906,
+        "outlineRejectReasons": [],
+        "searchedLoss": 0.03973012815977772,
+        "searchedPrediction": "no"
+      },
+      {
+        "imageId": "ISIC_9386489",
+        "archiveScore": 0.116363636363636,
+        "archiveAnswer": "no",
+        "handle": "V006",
+        "sha256": "dfa608f33208541ee3795ac0241922892ab3914bc7561dd40343532c8e336b9a",
+        "blindReview": {
+          "handle": "V006",
+          "answer": "similar",
+          "reason": "Roughly oval with matching sides; the small separate dot above is not part of the main outline"
+        },
+        "confirmed": true,
+        "prediction": "no",
+        "mirrorLoss": 0.06633291614518144,
+        "outlineRejectReasons": [],
+        "searchedLoss": 0.05874881283484623,
+        "searchedPrediction": "no"
+      },
+      {
+        "imageId": "ISIC_8732301",
+        "archiveScore": 0.176,
+        "archiveAnswer": "no",
+        "handle": "V007",
+        "sha256": "4df352423a7d6e4feed9dfcdb6947e1752d3fbb393f1387a26ff48799585c21d",
+        "blindReview": {
+          "handle": "V007",
+          "answer": "similar",
+          "reason": "Small narrow tilted oval with matching sides along its length"
+        },
+        "confirmed": true,
+        "prediction": "yes",
+        "mirrorLoss": 0.13300492610837433,
+        "outlineRejectReasons": [],
+        "searchedLoss": 0.11647172614968682,
+        "searchedPrediction": "no"
+      },
+      {
+        "imageId": "ISIC_6488595",
+        "archiveScore": 0.165413533834586,
+        "archiveAnswer": "no",
+        "handle": "V017",
+        "sha256": "b934c4c76d5d49e027bc6d94ea00d89b59a7a8970f88260fa2ef40813ba7b4a8",
+        "blindReview": {
+          "handle": "V017",
+          "answer": "similar",
+          "reason": "Compact rounded oval with a fairly even outline on both axes."
+        },
+        "confirmed": true,
+        "prediction": "no",
+        "mirrorLoss": 0.09591194968553463,
+        "outlineRejectReasons": [],
+        "searchedLoss": 0.09096839781934951,
+        "searchedPrediction": "no"
+      },
+      {
+        "imageId": "ISIC_3873970",
+        "archiveScore": 0.1433121,
+        "archiveAnswer": "no",
+        "handle": "V022",
+        "sha256": "002480aae3be52c8aeeac8f148937a9d7d250e52132d24f6b26ad2bded2bc1cc",
+        "blindReview": {
+          "handle": "V022",
+          "answer": "similar",
+          "reason": "Compact oval with a reasonably even outline on both axes."
+        },
+        "confirmed": true,
+        "prediction": "no",
+        "mirrorLoss": 0.06170886075949367,
+        "outlineRejectReasons": [],
+        "searchedLoss": 0.0580566652947182,
+        "searchedPrediction": "no"
+      },
+      {
+        "imageId": "ISIC_2377354",
+        "archiveScore": 0.3681747,
+        "archiveAnswer": "yes",
+        "handle": "V023",
+        "sha256": "4dadd2d4f6fea9a3918f2fde3191a2a65193a1ce557869b672672fd443adad7f",
+        "blindReview": {
+          "handle": "V023",
+          "answer": "different",
+          "reason": "Pale tapered shape, rounded on one end and narrowing to the other, so the sides differ."
+        },
+        "confirmed": true,
+        "prediction": "cannot assess",
+        "mirrorLoss": null,
+        "outlineRejectReasons": [
+          "boundary touches frame"
+        ],
+        "searchedLoss": null,
+        "searchedPrediction": "cannot assess"
+      },
+      {
+        "imageId": "ISIC_9030678",
+        "archiveScore": 0.1342282,
+        "archiveAnswer": "no",
+        "handle": "V025",
+        "sha256": "a1a82cfed2c6054d11affc227b790d298e2680f377be5226ffec27a97f658b77",
+        "blindReview": {
+          "handle": "V025",
+          "answer": "similar",
+          "reason": "Small compact roundish spot with sides that look alike on both axes."
+        },
+        "confirmed": true,
+        "prediction": "no",
+        "mirrorLoss": 0.05932203389830504,
+        "outlineRejectReasons": [],
+        "searchedLoss": 0.056453233984444906,
+        "searchedPrediction": "no"
+      },
+      {
+        "imageId": "ISIC_5239349",
+        "archiveScore": 0.1104034,
+        "archiveAnswer": "no",
+        "handle": "V026",
+        "sha256": "148ce601c76515e0c26493c4b72ab2873920e82f72c958f511afecd4bc4ae529",
+        "blindReview": {
+          "handle": "V026",
+          "answer": "similar",
+          "reason": "Smooth oval outline with matching sides along both axes."
+        },
+        "confirmed": true,
+        "prediction": "no",
+        "mirrorLoss": 0.0591054313099042,
+        "outlineRejectReasons": [],
+        "searchedLoss": 0.05639324232592835,
+        "searchedPrediction": "no"
+      },
+      {
+        "imageId": "ISIC_6921747",
+        "archiveScore": 0.4256293,
+        "archiveAnswer": "yes",
+        "handle": "V031",
+        "sha256": "3a8f27a4622163f10d92c4d78d881a0abaecdc8da62b1fe6d73160ebc1483591",
+        "blindReview": {
+          "handle": "V031",
+          "answer": "different",
+          "reason": "Elongated, scattered patchy outline with clearly uneven sides."
+        },
+        "confirmed": true,
+        "prediction": "yes",
+        "mirrorLoss": 0.23263888888888884,
+        "outlineRejectReasons": [],
+        "searchedLoss": 0.22031661281267756,
+        "searchedPrediction": "yes"
+      },
+      {
+        "imageId": "ISIC_2676742",
+        "archiveScore": 0.368965517241379,
+        "archiveAnswer": "yes",
+        "handle": "V032",
+        "sha256": "1ca1d7d25dbbcb4d6b5d7dcfd1269b371411908c3955bafce2f478661253b2f7",
+        "blindReview": {
+          "handle": "V032",
+          "answer": "different",
+          "reason": "Dense left lobe extends into a tail on the right, so the sides differ."
+        },
+        "confirmed": true,
+        "prediction": "cannot assess",
+        "mirrorLoss": null,
+        "outlineRejectReasons": [
+          "unstable axis ratio"
+        ],
+        "searchedLoss": null,
+        "searchedPrediction": "cannot assess"
+      },
+      {
+        "imageId": "ISIC_0883434",
+        "archiveScore": 0.35,
+        "archiveAnswer": "yes",
+        "handle": "V034",
+        "sha256": "2122b51a2d5e9374a3b9917588df4d559ad29c88066b3a8c529008593525b752",
+        "blindReview": {
+          "handle": "V034",
+          "answer": "different",
+          "reason": "Small ragged outline with an irregular, notched shape."
+        },
+        "confirmed": true,
+        "prediction": "no",
+        "mirrorLoss": 0.1061007957559682,
+        "outlineRejectReasons": [],
+        "searchedLoss": 0.11043393822145042,
+        "searchedPrediction": "no"
+      },
+      {
+        "imageId": "ISIC_8944269",
+        "archiveScore": 0.106382978723404,
+        "archiveAnswer": "no",
+        "handle": "V035",
+        "sha256": "3b9b0ee88d8a04e3be11aaac76df942ea16ec2d83b2f7c7d2c347da4c2e8fcab",
+        "blindReview": {
+          "handle": "V035",
+          "answer": "similar",
+          "reason": "Round, evenly bordered shape with matching sides."
+        },
+        "confirmed": true,
+        "prediction": "no",
+        "mirrorLoss": 0.039171544349392184,
+        "outlineRejectReasons": [],
+        "searchedLoss": 0.03822047637464321,
+        "searchedPrediction": "no"
+      },
+      {
+        "imageId": "ISIC_1988334",
+        "archiveScore": 0.1578947,
+        "archiveAnswer": "no",
+        "handle": "V037",
+        "sha256": "635f055824a641d2505030378885ab6976d4a053f21f16a69b62f7b5a7cf1043",
+        "blindReview": {
+          "handle": "V037",
+          "answer": "similar",
+          "reason": "Small compact roundish brown spot with an even outline on both sides of its axes."
+        },
+        "confirmed": true,
+        "prediction": "no",
+        "mirrorLoss": 0.101010101010101,
+        "outlineRejectReasons": [],
+        "searchedLoss": 0.06979260409840071,
+        "searchedPrediction": "no"
+      },
+      {
+        "imageId": "ISIC_8614292",
+        "archiveScore": 0.116379310344828,
+        "archiveAnswer": "no",
+        "handle": "V039",
+        "sha256": "a883fcbce1cc4877617a719cd38fd41967fddd0a2a1800a99098f7f37a0f5dfd",
+        "blindReview": {
+          "handle": "V039",
+          "answer": "similar",
+          "reason": "Round-to-oval dark spot with a fairly smooth outline and matching sides across both axes."
+        },
+        "confirmed": true,
+        "prediction": "no",
+        "mirrorLoss": 0.06594488188976377,
+        "outlineRejectReasons": [],
+        "searchedLoss": 0.06496062992125984,
+        "searchedPrediction": "no"
+      },
+      {
+        "imageId": "ISIC_4884580",
+        "archiveScore": 0.3653846,
+        "archiveAnswer": "yes",
+        "handle": "V040",
+        "sha256": "32dfe5a5ee266d072aec2a208168e2060058ec16c583238aabb984a4a2c93ac0",
+        "blindReview": {
+          "handle": "V040",
+          "answer": "different",
+          "reason": "The outline is irregular, with a lumpy upper right side and a flatter, differently shaped lower left side."
+        },
+        "confirmed": true,
+        "prediction": "yes",
+        "mirrorLoss": 0.1357220412595005,
+        "outlineRejectReasons": [],
+        "searchedLoss": 0.13129295937406926,
+        "searchedPrediction": "yes"
+      },
+      {
+        "imageId": "ISIC_1347304",
+        "archiveScore": 0.3623693,
+        "archiveAnswer": "yes",
+        "handle": "V043",
+        "sha256": "39ce6783c4a73fac4a6207c6a2f3cc8bb5aaced78db79794346f4963fc65a064",
+        "blindReview": {
+          "handle": "V043",
+          "answer": "different",
+          "reason": "Rounded pink body on the right with a narrow tail extending to the left, so the two sides along the long axis differ clearly."
+        },
+        "confirmed": true,
+        "prediction": "yes",
+        "mirrorLoss": 0.16115453998797358,
+        "outlineRejectReasons": [],
+        "searchedLoss": 0.14736336891856539,
+        "searchedPrediction": "yes"
+      },
+      {
+        "imageId": "ISIC_0650649",
+        "archiveScore": 0.1602564,
+        "archiveAnswer": "no",
+        "handle": "V044",
+        "sha256": "14e0629247419552431d481011f86388fa571115f028cc20e4c52a18b98bcbe8",
+        "blindReview": {
+          "handle": "V044",
+          "answer": "similar",
+          "reason": "Narrow, elongated dark spot whose two sides match along both axes."
+        },
+        "confirmed": true,
+        "prediction": "no",
+        "mirrorLoss": 0.058394160583941646,
+        "outlineRejectReasons": [],
+        "searchedLoss": 0.07129183367396907,
+        "searchedPrediction": "no"
+      },
+      {
+        "imageId": "ISIC_9053764",
+        "archiveScore": 0.3669355,
+        "archiveAnswer": "yes",
+        "handle": "V045",
+        "sha256": "e7a6252040d14011b8eabb89146b6bae9b1056270f39bccac7edff979a6ec1dc",
+        "blindReview": {
+          "handle": "V045",
+          "answer": "different",
+          "reason": "A darker, thicker mass on the right and a fainter, tapering extension on the left give clearly different sides."
+        },
+        "confirmed": true,
+        "prediction": "yes",
+        "mirrorLoss": 0.18155619596541783,
+        "outlineRejectReasons": [],
+        "searchedLoss": 0.17855018201315864,
+        "searchedPrediction": "yes"
+      }
+    ]
+  }
+}

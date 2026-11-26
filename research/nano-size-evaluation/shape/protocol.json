@@ -1,0 +1,14 @@
+{
+  "id": "open-shape-full",
+  "promptFile": "prompt.txt",
+  "repetitionsPerPhoto": 3,
+  "images": "Seven original full-image bitmaps, identical to the description and readability controls",
+  "modelComponent": "2025.8.8.1141",
+  "chrome": "158.0.8127.37",
+  "temperature": 0,
+  "topK": 3,
+  "order": "Three passes through G1–G7; fresh session for every answer",
+  "promptDesign": "Open-ended shape wording with the owner's illustrative examples; examples are not a closed label set. No shape labels, owner size estimates, earlier answers or generation targets are supplied.",
+  "scope": "Prompt-only follow-up to the full-image description tests. Numerical measurement, diagnosis and closed-label asymmetry classification are not requested. No reference shape labels are available; only exact answer repeatability and qualitative visual grounding can be assessed.",
+  "limitations": "Illustrative examples may influence wording. This batch does not isolate their effect, compare crops, or establish clinical accuracy. Repeated sessions are observations on seven scenes, not independent photographs."
+}

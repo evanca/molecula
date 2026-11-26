@@ -1,0 +1,15 @@
+{
+  "name": "molecula",
+  "private": true,
+  "workspaces": ["website"],
+  "scripts": {
+    "dev": "npm --prefix website run dev -- --host 0.0.0.0 --port 3000",
+    "start": "npm run dev --",
+    "build": "npm --prefix website run build",
+    "lint": "npm --prefix website run lint",
+    "test": "npm --prefix website test"
+  },
+  "overrides": {
+    "@grpc/grpc-js": "1.14.7"
+  }
+}

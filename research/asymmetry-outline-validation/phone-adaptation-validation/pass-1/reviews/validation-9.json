@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "76927f944b79b79dfefda1e19116f52bb75546430795e0df9dce918517751428",
+  "raw": "V097\tcannot_assess\tFaint raised area with low-contrast, indistinct edges\nV098\tcannot_assess\tNo single distinct spot; hair and mottled skin\nV099\tcannot_assess\tDiffuse red area with unclear outline\nV100\tcannot_assess\tSeveral separate crusted areas, no single spot\nV101\tdifferent\tDark patch with an uneven, scalloped outline; the left and right sides differ in shape\nV102\tcannot_assess\tDiffuse patchy discoloration with no single defined spot\nV103\tsimilar\tSmall, roughly round spot with matching sides\nV104\tcannot_assess\tBlurred, low-contrast image with no clear spot\nV105\tcannot_assess\tHair covers the area and the marks are faint\nV106\tcannot_assess\tSmall faint pink area near the arrow with an unclear outline\nV107\tsimilar\tRoughly round spot with a ring-like edge and matching sides\nV108\tcannot_assess\tHair crosses the reddish patch and its edge is unclear",
+  "decisions": [
+    {
+      "handle": "V097",
+      "answer": "cannot_assess",
+      "reason": "Faint raised area with low-contrast, indistinct edges"
+    },
+    {
+      "handle": "V098",
+      "answer": "cannot_assess",
+      "reason": "No single distinct spot; hair and mottled skin"
+    },
+    {
+      "handle": "V099",
+      "answer": "cannot_assess",
+      "reason": "Diffuse red area with unclear outline"
+    },
+    {
+      "handle": "V100",
+      "answer": "cannot_assess",
+      "reason": "Several separate crusted areas, no single spot"
+    },
+    {
+      "handle": "V101",
+      "answer": "different",
+      "reason": "Dark patch with an uneven, scalloped outline; the left and right sides differ in shape"
+    },
+    {
+      "handle": "V102",
+      "answer": "cannot_assess",
+      "reason": "Diffuse patchy discoloration with no single defined spot"
+    },
+    {
+      "handle": "V103",
+      "answer": "similar",
+      "reason": "Small, roughly round spot with matching sides"
+    },
+    {
+      "handle": "V104",
+      "answer": "cannot_assess",
+      "reason": "Blurred, low-contrast image with no clear spot"
+    },
+    {
+      "handle": "V105",
+      "answer": "cannot_assess",
+      "reason": "Hair covers the area and the marks are faint"
+    },
+    {
+      "handle": "V106",
+      "answer": "cannot_assess",
+      "reason": "Small faint pink area near the arrow with an unclear outline"
+    },
+    {
+      "handle": "V107",
+      "answer": "similar",
+      "reason": "Roughly round spot with a ring-like edge and matching sides"
+    },
+    {
+      "handle": "V108",
+      "answer": "cannot_assess",
+      "reason": "Hair crosses the reddish patch and its edge is unclear"
+    }
+  ]
+}

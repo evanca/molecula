@@ -1,0 +1,257 @@
+{
+  "summary": {
+    "humanMirrorLoss": {
+      "similar": {
+        "total": 7,
+        "correct": 3
+      },
+      "different": {
+        "total": 3,
+        "correct": 2
+      }
+    },
+    "automaticMirrorLoss": {
+      "similar": {
+        "total": 7,
+        "correct": 5
+      },
+      "different": {
+        "total": 3,
+        "correct": 0
+      }
+    },
+    "automaticWithQC": {
+      "similar": {
+        "total": 7,
+        "correct": 4
+      },
+      "different": {
+        "total": 3,
+        "correct": 0
+      }
+    }
+  },
+  "scorable": 10,
+  "rows": [
+    {
+      "imageId": "ISIC_0109936",
+      "handle": "V001",
+      "answer": "cannot_assess",
+      "reason": "faint low-contrast spot obscured by hair and skin lines",
+      "predictions": {
+        "humanMirrorLoss": "different",
+        "automaticMirrorLoss": "different",
+        "automaticWithQC": "cannot_assess"
+      }
+    },
+    {
+      "imageId": "ISIC_0110707",
+      "handle": "V002",
+      "answer": "cannot_assess",
+      "reason": "faint dark patch with unclear edges amid skin texture",
+      "predictions": {
+        "humanMirrorLoss": "similar",
+        "automaticMirrorLoss": "different",
+        "automaticWithQC": "cannot_assess"
+      }
+    },
+    {
+      "imageId": "ISIC_0301199",
+      "handle": "V003",
+      "answer": "similar",
+      "reason": "small compact roundish spot with comparable sides",
+      "predictions": {
+        "humanMirrorLoss": "similar",
+        "automaticMirrorLoss": "similar",
+        "automaticWithQC": "similar"
+      }
+    },
+    {
+      "imageId": "ISIC_0174246",
+      "handle": "V004",
+      "answer": "similar",
+      "reason": "compact oval spot, both sides look alike along each axis",
+      "predictions": {
+        "humanMirrorLoss": "different",
+        "automaticMirrorLoss": "similar",
+        "automaticWithQC": "cannot_assess"
+      }
+    },
+    {
+      "imageId": "ISIC_0206951",
+      "handle": "V005",
+      "answer": "similar",
+      "reason": "small smooth oval spot with matching sides",
+      "predictions": {
+        "humanMirrorLoss": "different",
+        "automaticMirrorLoss": "similar",
+        "automaticWithQC": "similar"
+      }
+    },
+    {
+      "imageId": "ISIC_0136183",
+      "handle": "V006",
+      "answer": "cannot_assess",
+      "reason": "small dark spot with unclear outline and nearby specks",
+      "predictions": {
+        "humanMirrorLoss": "different",
+        "automaticMirrorLoss": "similar",
+        "automaticWithQC": "similar"
+      }
+    },
+    {
+      "imageId": "ISIC_0151457",
+      "handle": "V007",
+      "answer": "similar",
+      "reason": "elongated tilted oval with matching sides",
+      "predictions": {
+        "humanMirrorLoss": "different",
+        "automaticMirrorLoss": "similar",
+        "automaticWithQC": "similar"
+      }
+    },
+    {
+      "imageId": "ISIC_0151213",
+      "handle": "V008",
+      "answer": "cannot_assess",
+      "reason": "soft blurred edges, outline not reliably visible",
+      "predictions": {
+        "humanMirrorLoss": "similar",
+        "automaticMirrorLoss": "different",
+        "automaticWithQC": "different"
+      }
+    },
+    {
+      "imageId": "ISIC_0290539",
+      "handle": "V009",
+      "answer": "cannot_assess",
+      "reason": "faint spot covered by hair, low contrast",
+      "predictions": {
+        "humanMirrorLoss": "different",
+        "automaticMirrorLoss": "different",
+        "automaticWithQC": "cannot_assess"
+      }
+    },
+    {
+      "imageId": "ISIC_0128157",
+      "handle": "V010",
+      "answer": "cannot_assess",
+      "reason": "diffuse patchy area with indistinct outline",
+      "predictions": {
+        "humanMirrorLoss": "different",
+        "automaticMirrorLoss": "different",
+        "automaticWithQC": "cannot_assess"
+      }
+    },
+    {
+      "imageId": "ISIC_0111929",
+      "handle": "V011",
+      "answer": "cannot_assess",
+      "reason": "scattered patchy pigment, no single clear spot",
+      "predictions": {
+        "humanMirrorLoss": "different",
+        "automaticMirrorLoss": "different",
+        "automaticWithQC": "cannot_assess"
+      }
+    },
+    {
+      "imageId": "ISIC_0293021",
+      "handle": "V012",
+      "answer": "different",
+      "reason": "irregular outline with notched, uneven sides",
+      "predictions": {
+        "humanMirrorLoss": "similar",
+        "automaticMirrorLoss": "similar",
+        "automaticWithQC": "similar"
+      }
+    },
+    {
+      "imageId": "ISIC_0124837",
+      "handle": "V013",
+      "answer": "different",
+      "reason": "small irregular, ragged spot with jagged, uneven outline and notched edges",
+      "predictions": {
+        "humanMirrorLoss": "different",
+        "automaticMirrorLoss": "similar",
+        "automaticWithQC": "similar"
+      }
+    },
+    {
+      "imageId": "ISIC_0215795",
+      "handle": "V014",
+      "answer": "cannot_assess",
+      "reason": "no reliably visible single spot; low contrast with skin folds and faint patches",
+      "predictions": {
+        "humanMirrorLoss": "similar",
+        "automaticMirrorLoss": "different",
+        "automaticWithQC": "cannot_assess"
+      }
+    },
+    {
+      "imageId": "ISIC_0266256",
+      "handle": "V015",
+      "answer": "similar",
+      "reason": "compact oval-ish patch with fairly even outline on both sides",
+      "predictions": {
+        "humanMirrorLoss": "similar",
+        "automaticMirrorLoss": "similar",
+        "automaticWithQC": "similar"
+      }
+    },
+    {
+      "imageId": "ISIC_0110461",
+      "handle": "V016",
+      "answer": "cannot_assess",
+      "reason": "hair overlies the area and two faint patches make a single spot unclear",
+      "predictions": {
+        "humanMirrorLoss": "different",
+        "automaticMirrorLoss": "different",
+        "automaticWithQC": "cannot_assess"
+      }
+    },
+    {
+      "imageId": "ISIC_0269099",
+      "handle": "V017",
+      "answer": "similar",
+      "reason": "large tilted oval with smooth, balanced outline on both sides",
+      "predictions": {
+        "humanMirrorLoss": "similar",
+        "automaticMirrorLoss": "different",
+        "automaticWithQC": "cannot_assess"
+      }
+    },
+    {
+      "imageId": "ISIC_0206688",
+      "handle": "V018",
+      "answer": "different",
+      "reason": "blocky patch with a pointed lower edge and uneven sides across axes",
+      "predictions": {
+        "humanMirrorLoss": "different",
+        "automaticMirrorLoss": "similar",
+        "automaticWithQC": "cannot_assess"
+      }
+    },
+    {
+      "imageId": "ISIC_0223542",
+      "handle": "V019",
+      "answer": "similar",
+      "reason": "small tilted oval with smooth, balanced outline despite thin hairs nearby",
+      "predictions": {
+        "humanMirrorLoss": "different",
+        "automaticMirrorLoss": "different",
+        "automaticWithQC": "cannot_assess"
+      }
+    },
+    {
+      "imageId": "ISIC_0076308",
+      "handle": "V020",
+      "answer": "cannot_assess",
+      "reason": "low contrast and surrounding speckles obscure a clear single outline",
+      "predictions": {
+        "humanMirrorLoss": "similar",
+        "automaticMirrorLoss": "different",
+        "automaticWithQC": "cannot_assess"
+      }
+    }
+  ]
+}

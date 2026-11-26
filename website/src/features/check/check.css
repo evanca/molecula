@@ -1,0 +1,15 @@
+/* Layout of the check steps. Components and tokens come from src/ui and src/app/styles.css. */
+
+.step-frame:focus { outline: none; }
+.check-app h1 { margin-bottom: 24px; }
+.check-app h2 { margin: 8px 0 14px; }
+.check-app h3 { margin: 24px 0 8px; }
+
+.check-card { min-width: 0; }
+.check-card > .info-note { margin-bottom: 20px; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 24px 0 12px; }
+
+.check-app .question { min-width: 0; margin: 16px 0; padding: 16px 0 0; border: 0; border-top: 1px solid var(--color-rule); }
+.check-app legend { float: left; width: 100%; margin: 0 0 10px; padding: 0; font-weight: 600; }
+.check-app legend + * { clear: both; }
+

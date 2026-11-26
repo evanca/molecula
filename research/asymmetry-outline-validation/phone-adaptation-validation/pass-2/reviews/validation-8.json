@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "b22005d5a563be4f74c44f76febd5a3e71c97a74c27b41a45cf762d1965d95aa",
+  "raw": "V085\tcannot_assess\tear canal with debris and irregular surroundings; no single clear spot outline\nV086\tsimilar\tround, evenly shaped brown oval with smooth edge on both axes\nV087\tcannot_assess\tfaint pale area covered by hair with low contrast; outline not discernible\nV088\tcannot_assess\thair and diffuse redness; no distinct single spot outline\nV089\tcannot_assess\tsmall central lesion with blue-tinted border and low contrast; outline unclear\nV090\tcannot_assess\tfaint, low-contrast patch with hair and skin texture; edge unclear\nV091\tsimilar\troughly round dome on nose with matching left and right sides\nV092\tdifferent\tpen-marked outline is teardrop-shaped with one pointed corner and a rounded opposite side\nV093\tcannot_assess\tcrusted lesion with surrounding scaling and irregular margins; edge not reliably distinct\nV094\tcannot_assess\tdiffuse, low-contrast purplish patch with indistinct borders\nV095\tdifferent\tdark spot with uneven, lobed outline; left and right sides clearly differ\nV096\tdifferent\tirregular crusted shape with uneven bulges; the sides clearly differ",
+  "decisions": [
+    {
+      "handle": "V085",
+      "answer": "cannot_assess",
+      "reason": "ear canal with debris and irregular surroundings; no single clear spot outline"
+    },
+    {
+      "handle": "V086",
+      "answer": "similar",
+      "reason": "round, evenly shaped brown oval with smooth edge on both axes"
+    },
+    {
+      "handle": "V087",
+      "answer": "cannot_assess",
+      "reason": "faint pale area covered by hair with low contrast; outline not discernible"
+    },
+    {
+      "handle": "V088",
+      "answer": "cannot_assess",
+      "reason": "hair and diffuse redness; no distinct single spot outline"
+    },
+    {
+      "handle": "V089",
+      "answer": "cannot_assess",
+      "reason": "small central lesion with blue-tinted border and low contrast; outline unclear"
+    },
+    {
+      "handle": "V090",
+      "answer": "cannot_assess",
+      "reason": "faint, low-contrast patch with hair and skin texture; edge unclear"
+    },
+    {
+      "handle": "V091",
+      "answer": "similar",
+      "reason": "roughly round dome on nose with matching left and right sides"
+    },
+    {
+      "handle": "V092",
+      "answer": "different",
+      "reason": "pen-marked outline is teardrop-shaped with one pointed corner and a rounded opposite side"
+    },
+    {
+      "handle": "V093",
+      "answer": "cannot_assess",
+      "reason": "crusted lesion with surrounding scaling and irregular margins; edge not reliably distinct"
+    },
+    {
+      "handle": "V094",
+      "answer": "cannot_assess",
+      "reason": "diffuse, low-contrast purplish patch with indistinct borders"
+    },
+    {
+      "handle": "V095",
+      "answer": "different",
+      "reason": "dark spot with uneven, lobed outline; left and right sides clearly differ"
+    },
+    {
+      "handle": "V096",
+      "answer": "different",
+      "reason": "irregular crusted shape with uneven bulges; the sides clearly differ"
+    }
+  ]
+}

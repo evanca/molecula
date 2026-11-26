@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "fbb56e9ebf2c525dfe0d1181e1acc2c00568fbab0280f832bcc08343b0138368",
+  "raw": "V097\tsimilar\tCompact rounded oval with an even outline on both sides.\nV098\tdifferent\tDark lobulated outline with uneven bulges and indentations, so the sides do not match.\nV099\tcannot_assess\tPale brown patch with low contrast against the surrounding skin, so the edge is unclear.\nV100\tcannot_assess\tTwo adjacent spots (a dark one and a small pink one), not a single clear spot.\nV101\tcannot_assess\tPale lesion on similarly pale skin with a faint edge, so the outline is unreliable.\nV102\tcannot_assess\tDiffuse, blurred reddish area with hair over it and no crisp outline.\nV103\tcannot_assess\tSoft, blurry edges with skin creases and a faint extension, so the outline is unclear.\nV104\tcannot_assess\tDiffuse pink area with low contrast and no definable edge.\nV105\tcannot_assess\tNo distinct single spot, only textured skin.\nV106\tcannot_assess\tScattered, diffuse red patches with no single spot.\nV107\tcannot_assess\tVery small whitish spot partly covered by ink marks and hair, so the outline is obscured.\nV108\tcannot_assess\tScattered crusted fragments with hair and ink marks, so there is no reliably single outline.",
+  "decisions": [
+    {
+      "handle": "V097",
+      "answer": "similar",
+      "reason": "Compact rounded oval with an even outline on both sides."
+    },
+    {
+      "handle": "V098",
+      "answer": "different",
+      "reason": "Dark lobulated outline with uneven bulges and indentations, so the sides do not match."
+    },
+    {
+      "handle": "V099",
+      "answer": "cannot_assess",
+      "reason": "Pale brown patch with low contrast against the surrounding skin, so the edge is unclear."
+    },
+    {
+      "handle": "V100",
+      "answer": "cannot_assess",
+      "reason": "Two adjacent spots (a dark one and a small pink one), not a single clear spot."
+    },
+    {
+      "handle": "V101",
+      "answer": "cannot_assess",
+      "reason": "Pale lesion on similarly pale skin with a faint edge, so the outline is unreliable."
+    },
+    {
+      "handle": "V102",
+      "answer": "cannot_assess",
+      "reason": "Diffuse, blurred reddish area with hair over it and no crisp outline."
+    },
+    {
+      "handle": "V103",
+      "answer": "cannot_assess",
+      "reason": "Soft, blurry edges with skin creases and a faint extension, so the outline is unclear."
+    },
+    {
+      "handle": "V104",
+      "answer": "cannot_assess",
+      "reason": "Diffuse pink area with low contrast and no definable edge."
+    },
+    {
+      "handle": "V105",
+      "answer": "cannot_assess",
+      "reason": "No distinct single spot, only textured skin."
+    },
+    {
+      "handle": "V106",
+      "answer": "cannot_assess",
+      "reason": "Scattered, diffuse red patches with no single spot."
+    },
+    {
+      "handle": "V107",
+      "answer": "cannot_assess",
+      "reason": "Very small whitish spot partly covered by ink marks and hair, so the outline is obscured."
+    },
+    {
+      "handle": "V108",
+      "answer": "cannot_assess",
+      "reason": "Scattered crusted fragments with hair and ink marks, so there is no reliably single outline."
+    }
+  ]
+}

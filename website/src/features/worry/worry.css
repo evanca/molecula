@@ -1,0 +1,47 @@
+/* The worry-guided flow (#70): choices, consent, conversation, plan and closing. */
+
+/* A reading column, centred under the step header like the other steps. */
+.worry-view { max-width: 760px; margin-inline: auto; }
+.worry-sample-note { max-width: 760px; margin: 0 auto 16px; }
+.worry-view h2 { margin-top: 4px; }
+.worry-view .meta, .worry-view p.meta { color: var(--color-meta); font-size: 14px; }
+.worry-view .card { margin: 16px 0; }
+.worry-view .card h3 { margin-top: 0; }
+
+.option-stack { flex-direction: column; align-items: stretch; }
+.question-label { display: block; margin: 0 0 4px; font-weight: 600; color: var(--color-ink); }
+
+.worry-range { width: 100%; margin: 8px 0 4px; accent-color: var(--color-ink); }
+.worry-range:focus-visible { outline: var(--focus-ring); outline-offset: var(--focus-offset); }
+.worry-range-labels { display: flex; justify-content: space-between; color: var(--color-meta); font-size: 13px; }
+
+.worry-toggle { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; margin: 24px 0; padding: 20px; border-radius: var(--radius-card); background: var(--color-card); }
+.worry-toggle > div { flex: 1 1 320px; }
+.worry-toggle h3 { margin: 0 0 6px; }
+.worry-toggle p { margin: 0; }
+
+.worry-message { margin: 0; padding: 16px; border-radius: var(--radius-nested); background: var(--color-page); color: var(--color-body); font: inherit; font-size: 15px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.worry-card details { margin-top: 14px; }
+.worry-card summary { cursor: pointer; font-weight: 600; }
+.worry-card summary:focus-visible { outline: var(--focus-ring); outline-offset: var(--focus-offset); }
+.worry-card details .worry-message { margin-top: 10px; max-height: 320px; overflow: auto; }
+
+.worry-thread { margin: 20px 0; padding: 0; list-style: none; }
+.worry-turn + .worry-turn { margin-top: 20px; }
+.worry-turn:focus, .worry-view [tabindex="-1"]:focus { outline: none; }
+.worry-chose { margin: 0 0 8px; color: var(--color-ink); font-weight: 600; }
+.worry-chose .meta { display: block; font-weight: 500; }
+.worry-reply p { margin: 0 0 10px; }
+.worry-reply p:last-child { margin-bottom: 0; }
+.worry-sources a { color: var(--color-ink); }
+
+.worry-state { margin: 16px 0; }
+.worry-state h3 { display: flex; align-items: center; gap: 10px; }
+
+.worry-plan-bar { position: sticky; bottom: 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin: 24px 0 16px; padding: 14px 0; border-top: 1px solid var(--color-rule); background: var(--color-page); }
+.worry-plan-bar p { margin: 0; }
+
+.worry-view .worry-plan-part h3 { margin: 10px 0 8px; }
+.worry-plan-part ul { margin: 0; padding-left: 20px; }
+.worry-plan-part li + li { margin-top: 6px; }
+.worry-turn .worry-plan-part .meta { margin: 10px 0 0; }

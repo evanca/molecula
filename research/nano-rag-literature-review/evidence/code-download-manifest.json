@@ -1,0 +1,14 @@
+[
+  {
+    "source_url": "https://raw.githubusercontent.com/nicolas-raoul/offline-rag-android/main/app/src/main/java/io/github/nicolasraoul/android_offline_rag/KotlinRag.kt",
+    "local_file": "offline-rag-KotlinRag.kt",
+    "sha256": "9f8e7f69e947a5517192b77d09e25ff40fb76c65680fcf65d264336c840b552a",
+    "retrieved_date": "2026-11-18"
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/nicolas-raoul/offline-rag-android/main/app/src/main/java/io/github/nicolasraoul/android_offline_rag/LLM.kt",
+    "local_file": "offline-rag-LLM.kt",
+    "sha256": "d592e0fc3c2f734c5ec8b138ba3d3757bc1af98a44a8440e9b2f77393916abdf",
+    "retrieved_date": "2026-11-18"
+  }
+]

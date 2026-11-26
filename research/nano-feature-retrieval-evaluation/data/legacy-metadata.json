@@ -1,0 +1,27 @@
+{
+  "features": {
+    "BORDER_ASYMMETRY": {
+      "column": "tbp_lv_symm_2axis",
+      "referenceTertiles": [
+        0.2401575,
+        0.3507463
+      ]
+    },
+    "COLOR_ASYMMETRY": {
+      "column": "tbp_lv_radial_color_std_max",
+      "referenceTertiles": [
+        0.681997419821383,
+        1.147545
+      ]
+    },
+    "ELONGATION": {
+      "column": "tbp_lv_eccentricity",
+      "referenceTertiles": [
+        0.695533867251876,
+        0.821979257580714
+      ]
+    }
+  },
+  "referenceCount": 4621,
+  "rule": "Legacy policy thirds recomputed on eligible references only; holdout companion values excluded."
+}

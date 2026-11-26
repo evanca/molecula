@@ -1,0 +1,1641 @@
+{
+  "source": "PH\u00b2 annotations and JPEG mirror, vikaschouhan/PH2-dataset",
+  "revision": "d9545a76a309e7f0007437f5368e2889bcbfab26",
+  "annotationSha256": "2cc2fdc28eb230d86b56d72a5aa710593d0861cf6564fa64f43a97a89070ccf4",
+  "originalProtocolSha256": "6fdbc8a5707754404e5820a1b554635811f2487147908de8862134b6561252cf",
+  "preprocessing": "RGB thumbnail, Lanczos, longest side 128, preserve aspect ratio",
+  "mapping": "0=similar, 1 or 2=different",
+  "threshold": 0.13000247581657737,
+  "metrics": {
+    "scorable": 200,
+    "correct": 98,
+    "accuracy": 0.49,
+    "balancedAccuracy": 0.4538152610441767,
+    "coverage": 0.67,
+    "intervals95": {
+      "accuracy": [
+        0.425,
+        0.555
+      ],
+      "balancedAccuracy": [
+        0.3912573370404696,
+        0.5171455050973124
+      ],
+      "coverage": [
+        0.605,
+        0.735
+      ]
+    }
+  },
+  "majority": {
+    "scorable": 200,
+    "correct": 117,
+    "accuracy": 0.585,
+    "balancedAccuracy": 0.5,
+    "coverage": 1.0,
+    "intervals95": {
+      "accuracy": [
+        0.585,
+        0.585
+      ],
+      "balancedAccuracy": [
+        0.5,
+        0.5
+      ],
+      "coverage": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "byGrade": {
+    "0": {
+      "no": 78,
+      "yes": 10,
+      "cannot assess": 29
+    },
+    "1": {
+      "no": 15,
+      "yes": 9,
+      "cannot assess": 7
+    },
+    "2": {
+      "no": 11,
+      "yes": 11,
+      "cannot assess": 30
+    }
+  },
+  "photos": {
+    "IMD002": {
+      "sha256": "25497c95b587112db30778236a9e8dc6a1c8707d9e098f7c12dca4910e6b62c9",
+      "prediction": "no",
+      "mirrorLoss": 0.09563909774436086,
+      "rejection": [],
+      "expertGrade": 1
+    },
+    "IMD003": {
+      "sha256": "6d7708594899e3b888ee4b4cf99c5db4bcd5966bd8bd13db7a5ace2546ffed09",
+      "prediction": "no",
+      "mirrorLoss": 0.0749116607773852,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD004": {
+      "sha256": "f856ab43e726258f37aded0b935a1db191e7ca70e502ace9952a832dd994c86b",
+      "prediction": "no",
+      "mirrorLoss": 0.10171345242435292,
+      "rejection": [],
+      "expertGrade": 1
+    },
+    "IMD006": {
+      "sha256": "c3e98f681ca1b159cf9f94ea43dc2389fc7d8769b2e0340b56300dddebe11c08",
+      "prediction": "yes",
+      "mirrorLoss": 0.19999999999999996,
+      "rejection": [],
+      "expertGrade": 2
+    },
+    "IMD008": {
+      "sha256": "9a7966c2c4609f70b1e595efb1b2f3e493e34c25bb50f00fc47fcaefa3d77340",
+      "prediction": "yes",
+      "mirrorLoss": 0.14918918918918922,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD009": {
+      "sha256": "27c9359af443ca6160459a3544c229810ab00807af0f759dc5fbf120c3ffb9f8",
+      "prediction": "no",
+      "mirrorLoss": 0.120253164556962,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD010": {
+      "sha256": "565f855ea5868ebf1a44d6bb8f9bddeb08e029b2dcebcf105e1178e998390a45",
+      "prediction": "no",
+      "mirrorLoss": 0.07947477539737391,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD013": {
+      "sha256": "686a2848dbb8c2fe678295abda7976722f6bcf49fe3315080aabff032e742df1",
+      "prediction": "no",
+      "mirrorLoss": 0.07783783783783782,
+      "rejection": [],
+      "expertGrade": 1
+    },
+    "IMD014": {
+      "sha256": "dfa0e46bb2dc7e0932358125d2b01bace708a377b0f8154dba068e0794454cde",
+      "prediction": "yes",
+      "mirrorLoss": 0.38845309068089107,
+      "rejection": [],
+      "expertGrade": 1
+    },
+    "IMD015": {
+      "sha256": "7f341e267cd130b9894dd190f18fd4558f856197f08cc0b84f2b1fabc5c52597",
+      "prediction": "no",
+      "mirrorLoss": 0.06065318818040433,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD016": {
+      "sha256": "15b3b32fd6605f40d3b1b8e736a7fdab209bfddc8ebf0f3da18594329a0c946d",
+      "prediction": "no",
+      "mirrorLoss": 0.05966697502312679,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD017": {
+      "sha256": "cc7b2eb443a2d711fc70881ce09be73b8079a4b0a9fc7378524fe9c46c694d8d",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame",
+        "implausible area"
+      ],
+      "expertGrade": 0
+    },
+    "IMD018": {
+      "sha256": "3c36c88ad3381fbda92445e5c98e4ed100f74abeb147fcd9080e86506fd54d6c",
+      "prediction": "no",
+      "mirrorLoss": 0.0588752196836555,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD019": {
+      "sha256": "7871fa3606d844e5f4a639c65b2c11b2ee79057942d2f851363f494fac275cbe",
+      "prediction": "no",
+      "mirrorLoss": 0.057424118129614454,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD020": {
+      "sha256": "65d2f0947890cbedb1bffed1298a2f86b62411d480e71ba782c9e6189e706772",
+      "prediction": "no",
+      "mirrorLoss": 0.03566710700132103,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD021": {
+      "sha256": "8a3fdff1816305a06b9c34d931fd239024814f64bcbab20fa9db11b334eeda5f",
+      "prediction": "no",
+      "mirrorLoss": 0.0438786565547129,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD022": {
+      "sha256": "4e019cabbfd528042e48d133bc9bb60cf450f405a0c31fbc41baaba7413476c3",
+      "prediction": "no",
+      "mirrorLoss": 0.06165632980663993,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD023": {
+      "sha256": "76bf1e549dfaf1f292892083100af020914c83797763a0f044414c11318734d5",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "unstable axis ratio",
+        "boundary touches frame"
+      ],
+      "expertGrade": 0
+    },
+    "IMD024": {
+      "sha256": "30096401e4f62ca2b2ab3a7857d9a7fa0a3185fd3a67924cda3d144915941d83",
+      "prediction": "no",
+      "mirrorLoss": 0.05279831045406547,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD025": {
+      "sha256": "0e1edecf29b1e8655021bc880ad0436d33a63f7e343393b3bdb85dcba2d157db",
+      "prediction": "no",
+      "mirrorLoss": 0.054319710294878476,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD027": {
+      "sha256": "5a86d7d41c2f0a1804388fac4eab2a4c618000e1364e89905bad73552097a604",
+      "prediction": "no",
+      "mirrorLoss": 0.0896193771626298,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD030": {
+      "sha256": "ff2d3e1ea86a468712c90dfc7f50c85039531c85c132796505c4a53eff60bbe7",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "implausible area"
+      ],
+      "expertGrade": 0
+    },
+    "IMD031": {
+      "sha256": "58cdc8b8e88db0680eff00bf80a241b29cd774c4782d0adba7acf9c966fa31ea",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame",
+        "implausible area"
+      ],
+      "expertGrade": 0
+    },
+    "IMD032": {
+      "sha256": "b78080febc1421ef60dbb2b6aa7cfd27d3f4c0a6fb578739ec35e7dabbe7a3b0",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame",
+        "implausible area"
+      ],
+      "expertGrade": 1
+    },
+    "IMD033": {
+      "sha256": "3937ba8665553bc9ac242969a232bb8e4e317b3757f3b4e595e60c214feae51c",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame"
+      ],
+      "expertGrade": 2
+    },
+    "IMD035": {
+      "sha256": "19b3800b7bec5204da4f690473b32322aa0d1e1a7791e2194286a8ad412807a2",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "unstable axis ratio"
+      ],
+      "expertGrade": 2
+    },
+    "IMD036": {
+      "sha256": "54c8cc4485de52d182bdc98e50bb0063cc63496865dab594e6f9fd6882b6f2db",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "implausible area"
+      ],
+      "expertGrade": 0
+    },
+    "IMD037": {
+      "sha256": "0d64bd301fecf5209e99b42c79793d18f585c1313c7a2009a1a99278c6456fac",
+      "prediction": "yes",
+      "mirrorLoss": 0.22613065326633164,
+      "rejection": [],
+      "expertGrade": 1
+    },
+    "IMD038": {
+      "sha256": "bf5c8e6276274b441b13a3ff949c43276caadfd63814fc48f6d3109c61c03d66",
+      "prediction": "no",
+      "mirrorLoss": 0.05006858710562412,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD039": {
+      "sha256": "1ee092276658cd825ed83928ea20c61d4e73e7425f3752fa9af504fedd2c7b19",
+      "prediction": "no",
+      "mirrorLoss": 0.03329969727547932,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD040": {
+      "sha256": "ff80cc4517e3db0b2216ec003e6168c83f3e429dd2c7d25a339e98b07da23729",
+      "prediction": "no",
+      "mirrorLoss": 0.037933817594834496,
+      "rejection": [],
+      "expertGrade": 1
+    },
+    "IMD041": {
+      "sha256": "cdf09d2e82988face0fcbd7c7c0a9b0bad2cfd8ceaaa813c592001364e8dcdf4",
+      "prediction": "no",
+      "mirrorLoss": 0.050000000000000044,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD042": {
+      "sha256": "af73fab66316af2c5fb74d11f240b5138aee408d101c8c7963d2832b0336658c",
+      "prediction": "no",
+      "mirrorLoss": 0.04191063174114018,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD043": {
+      "sha256": "099c9a91aff09308bea3068b0c7d56cfa5c9768362210f52d0e864abb0b1eed7",
+      "prediction": "yes",
+      "mirrorLoss": 0.22677322677322675,
+      "rejection": [],
+      "expertGrade": 1
+    },
+    "IMD044": {
+      "sha256": "73838fa58d5a1e28024afbda5a240c77c53b7498d05c55eff550639237370436",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame",
+        "implausible area"
+      ],
+      "expertGrade": 0
+    },
+    "IMD045": {
+      "sha256": "00ceaf981acd68daaab3f79e13e39c4fc40669dee95af8ba7f9cd57678d0991d",
+      "prediction": "no",
+      "mirrorLoss": 0.11028632025450691,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD047": {
+      "sha256": "ae5648e6be7f1e77872a0a357fb8aba8b1f8e9801d853446478ed3606df3fa00",
+      "prediction": "no",
+      "mirrorLoss": 0.0966861598440546,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD048": {
+      "sha256": "215b2ddbf12b8d72372c5f39924e19b71e9c5337cee5125b041114a9a675396f",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "unstable axis ratio",
+        "boundary touches frame"
+      ],
+      "expertGrade": 1
+    },
+    "IMD049": {
+      "sha256": "1306ba7f6b27f0a712fedb296d54464fde6535981fe7681ca7de5ac12aa84979",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame"
+      ],
+      "expertGrade": 1
+    },
+    "IMD050": {
+      "sha256": "9252c958144f737a1edbbc7ee97357cadc0283f16dc0bcce4573abd9cc61310a",
+      "prediction": "no",
+      "mirrorLoss": 0.08714492055849787,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD057": {
+      "sha256": "acb12a25324948ddf6fd1460f9b609e515f3f044efcf1d2b7b0f8e017c063f6c",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame",
+        "implausible area"
+      ],
+      "expertGrade": 0
+    },
+    "IMD058": {
+      "sha256": "7c678435cfab64dcbd5acf582cf2132f020ec437f27eab67697a93c5caa2d4e4",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame",
+        "implausible area"
+      ],
+      "expertGrade": 0
+    },
+    "IMD061": {
+      "sha256": "8b030ac411accb087169830ba5baeaf91f2f1330cde54e8961f4d3daf41a3948",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame"
+      ],
+      "expertGrade": 2
+    },
+    "IMD063": {
+      "sha256": "92ede51a6c1cb1a81e5d148252a72fea2eeea137c99bab4759f39c72c10110fe",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame",
+        "implausible area"
+      ],
+      "expertGrade": 2
+    },
+    "IMD064": {
+      "sha256": "2eadc7ea94970be82ff0bc4b3dd09b72ef99ef5e43b7b5bcc75b9d4a2923a204",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "unstable axis ratio"
+      ],
+      "expertGrade": 2
+    },
+    "IMD065": {
+      "sha256": "33aff50a7d839e9987c6459958c83383622b97475bc043bbb8bade2ad534a161",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame",
+        "implausible area"
+      ],
+      "expertGrade": 2
+    },
+    "IMD075": {
+      "sha256": "ed84f6dd573192e81843a671b3a8d8a7aa234692089c880d2f718b0e02fed012",
+      "prediction": "yes",
+      "mirrorLoss": 0.20028409090909094,
+      "rejection": [],
+      "expertGrade": 2
+    },
+    "IMD076": {
+      "sha256": "ce5d488863d3ee784fee9d72263e236db0e164c87c87daa471a76c6838a1753a",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame"
+      ],
+      "expertGrade": 2
+    },
+    "IMD078": {
+      "sha256": "bdcaff01a1c578f5308ac6a4d507b4bf9d196478699c9e263a9fcca49089b28d",
+      "prediction": "no",
+      "mirrorLoss": 0.1143178410794603,
+      "rejection": [],
+      "expertGrade": 2
+    },
+    "IMD080": {
+      "sha256": "c003d000b25310f43eeb7e1dc1abf3291ff7bdc02a11dbcbdd3e0f3e5676aa19",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame",
+        "implausible area"
+      ],
+      "expertGrade": 2
+    },
+    "IMD085": {
+      "sha256": "c2a4b7f081ec64afeec3bcf70e73b24e34e1183cfc9af765af32384eb6a8dac2",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area"
+      ],
+      "expertGrade": 2
+    },
+    "IMD088": {
+      "sha256": "cd548f2aa311166bd42313b90f930a0c23e9a8e77bf60ccda019b558cfa1bc6b",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame"
+      ],
+      "expertGrade": 2
+    },
+    "IMD090": {
+      "sha256": "4248d94687b0545ba41060a553b3dd7dd33ff01c8c257d32baf88b61a4964905",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame",
+        "implausible area"
+      ],
+      "expertGrade": 2
+    },
+    "IMD091": {
+      "sha256": "5d1aefe63c92a4f73c4a8d8582f5a349e5ef224adc93261df9cd5c8670867a1f",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame",
+        "implausible area"
+      ],
+      "expertGrade": 0
+    },
+    "IMD092": {
+      "sha256": "59a6d76c15f06f4e32e1b90bbaf99a3092019fffa7d6914c2353ee5c831540e6",
+      "prediction": "no",
+      "mirrorLoss": 0.043604651162790664,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD101": {
+      "sha256": "90ee8f04ff6140651dc7d6e9750213d1eed3a6c8b25287d6bf4c807eea430230",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "implausible area"
+      ],
+      "expertGrade": 0
+    },
+    "IMD103": {
+      "sha256": "841eb8c77c0d6800a47d03ab6ff173935a88b1c507247e9b5ef5f73f31210a9e",
+      "prediction": "no",
+      "mirrorLoss": 0.0673828125,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD105": {
+      "sha256": "e59a317c26da8a1fba297f5aac677124bd12ceb2b92713e120e088cc6892f5ab",
+      "prediction": "no",
+      "mirrorLoss": 0.0613636363636364,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD107": {
+      "sha256": "03e74cf9a23eda1b034f28aa22fc85a9f4eec86776147100bfa540adea61d169",
+      "prediction": "no",
+      "mirrorLoss": 0.09451945988880062,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD108": {
+      "sha256": "e0147790766990e2f7235223b2d6d2caf68a5463fa532b82cc1e142a399a0fc7",
+      "prediction": "yes",
+      "mirrorLoss": 0.15749364944961897,
+      "rejection": [],
+      "expertGrade": 1
+    },
+    "IMD112": {
+      "sha256": "fb319fc1a1cc3f012d5620310923a9ea23cbde965bd963ac9b0ee60f2f8a3d31",
+      "prediction": "no",
+      "mirrorLoss": 0.07529055078322389,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD118": {
+      "sha256": "b7c0d24d879f90e3d678e11df6a5548ba332371c3a35301f602460210b81db76",
+      "prediction": "no",
+      "mirrorLoss": 0.1115218730745533,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD120": {
+      "sha256": "ecb0c19f53948b788ccbc6cd72467538b79f4fdb80e64d416c972c23440a89e9",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame"
+      ],
+      "expertGrade": 0
+    },
+    "IMD125": {
+      "sha256": "144119de341275882176e17026a3c602dd18d69db186bb5b633ed7783405a4bf",
+      "prediction": "no",
+      "mirrorLoss": 0.06703146374829005,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD126": {
+      "sha256": "9af361ccf913f49a418b8f516c5aaf07184d3849a259edfec155cbe6ec0bf4af",
+      "prediction": "no",
+      "mirrorLoss": 0.09850483729111692,
+      "rejection": [],
+      "expertGrade": 1
+    },
+    "IMD132": {
+      "sha256": "e630923f05d34aa75c2de0aa1ee2804a03c035f986ac3d7c784c74a5d947a116",
+      "prediction": "no",
+      "mirrorLoss": 0.12105263157894741,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD133": {
+      "sha256": "b602125211ae60e12165059aa3a57b02e4c846e64e3cb5b1be01f7d1cae9239d",
+      "prediction": "no",
+      "mirrorLoss": 0.08946772366930922,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD134": {
+      "sha256": "86a22364d5798c4e6f72de182b3c2ef9f0d9a2ea1482bc160a5c34bf6e9b8004",
+      "prediction": "no",
+      "mirrorLoss": 0.09291698400609294,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD135": {
+      "sha256": "ddb9d749c83a81d7b5867c1531ede480dca444424ecc5bfaab08bb8619b97783",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame",
+        "implausible area"
+      ],
+      "expertGrade": 0
+    },
+    "IMD137": {
+      "sha256": "b1fe924d63f4e29c7f975ea969ca9eb03336382f0ec36795391d4790496dffa6",
+      "prediction": "no",
+      "mirrorLoss": 0.07813953488372094,
+      "rejection": [],
+      "expertGrade": 1
+    },
+    "IMD138": {
+      "sha256": "2716e432ca84adf78138ccfa01dadfde5826382aa57371237e1810136d2f3895",
+      "prediction": "no",
+      "mirrorLoss": 0.09237536656891498,
+      "rejection": [],
+      "expertGrade": 1
+    },
+    "IMD139": {
+      "sha256": "70453fabacc7902a018bcf33e9b9761e53cc80433c1840dcb0ad0cd3da45d9c2",
+      "prediction": "no",
+      "mirrorLoss": 0.061482820976491825,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD140": {
+      "sha256": "925ad420e593c77f6dc0d35a046f110e451f797cde577ea73486107b642869b3",
+      "prediction": "no",
+      "mirrorLoss": 0.06476683937823835,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD142": {
+      "sha256": "89123154af099dc0fed9224fb4a8ac0f20b7128799c65df50a6fea15200b29b8",
+      "prediction": "no",
+      "mirrorLoss": 0.05988771054273234,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD143": {
+      "sha256": "c7a5af17e824cf9641445596e5872308c3028989135bdc03c7c27a065cd1770a",
+      "prediction": "no",
+      "mirrorLoss": 0.052730696798493404,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD144": {
+      "sha256": "c54b10a607c0bbf9cab1ff56160bece43d1484555004503e9e9b26934f815195",
+      "prediction": "no",
+      "mirrorLoss": 0.03703703703703709,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD146": {
+      "sha256": "741da73e86c2d8f8587da54e852e5564cdb5129b8ef1cf1c6bc0c68038a6cf8b",
+      "prediction": "no",
+      "mirrorLoss": 0.048958333333333326,
+      "rejection": [],
+      "expertGrade": 1
+    },
+    "IMD147": {
+      "sha256": "85c03d6fc00e0cb2a2b12961461218e586b88551c421ec97c251a3fc3ff53c00",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "implausible area"
+      ],
+      "expertGrade": 0
+    },
+    "IMD149": {
+      "sha256": "44eae9cda36883d0e1338bb29d02add47a84056b43de6f2ef0176541b1e797e3",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "implausible area"
+      ],
+      "expertGrade": 0
+    },
+    "IMD150": {
+      "sha256": "8fbb8a443860a0ea8128cde7eb5fed52ae06a49c28a2a0df8101130118c27d89",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "implausible area"
+      ],
+      "expertGrade": 0
+    },
+    "IMD152": {
+      "sha256": "ed2d57748fc278e25104439f2111370fdb588fa1f219b0d8dcff2f9e452ba55d",
+      "prediction": "no",
+      "mirrorLoss": 0.0730059755780722,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD153": {
+      "sha256": "212e20af8101428fa78d6e759d473d9151acca281f4bc1a2a44d4af4ea1c789f",
+      "prediction": "yes",
+      "mirrorLoss": 0.25341892269048283,
+      "rejection": [],
+      "expertGrade": 1
+    },
+    "IMD154": {
+      "sha256": "98e69c0748001487960753da800d8386a7f83d16b7ff1fd8718b1a572fbe813d",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame",
+        "implausible area"
+      ],
+      "expertGrade": 0
+    },
+    "IMD155": {
+      "sha256": "5442d668ecfac72154bf143506648c8540c14c98b3f11ac1237b9898501bce29",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "implausible area"
+      ],
+      "expertGrade": 0
+    },
+    "IMD156": {
+      "sha256": "267849da917c2cfafe17a82ffd263d83f56f5c9b486e852a7e6aff0c4b38eff9",
+      "prediction": "yes",
+      "mirrorLoss": 0.14641744548286606,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD157": {
+      "sha256": "e694a1c9146099362717a1e86c621fce6e69abe408668d0291e7e66c57221844",
+      "prediction": "no",
+      "mirrorLoss": 0.0973032069970845,
+      "rejection": [],
+      "expertGrade": 2
+    },
+    "IMD159": {
+      "sha256": "1e0f20e6ee02cbea7055159e2411b9578a6efb42be5a1bff29288c85632f4aee",
+      "prediction": "no",
+      "mirrorLoss": 0.09674234945705829,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD160": {
+      "sha256": "324d4704c4ef9f7695dd50e2aa24aa720a7c82f3062873911747fd9aa0f0175f",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame",
+        "implausible area"
+      ],
+      "expertGrade": 0
+    },
+    "IMD161": {
+      "sha256": "943d0af3fba691f3c459b73caa0fa02e75bc6acd5ae3a36770d3ec4072b53340",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame",
+        "implausible area"
+      ],
+      "expertGrade": 0
+    },
+    "IMD162": {
+      "sha256": "8172792cbc13d062417ef3ea69c2d8fff87bb70c8eea2d57967b4b8c2c4e1e28",
+      "prediction": "no",
+      "mirrorLoss": 0.07976973684210531,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD164": {
+      "sha256": "745df39503aa9d0b7661881d5ffa1fc7d2bdb99ed9e19be23bfc27d430594126",
+      "prediction": "no",
+      "mirrorLoss": 0.08715773235634405,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD166": {
+      "sha256": "5fa9d248bd107b3c48ddd820b93350c379eada1e1cb4e2995a3f2317d705c59e",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area"
+      ],
+      "expertGrade": 0
+    },
+    "IMD168": {
+      "sha256": "252dff9025627f78eeca8a614a287fc7cac9ea7c842169d652c0de207ae821a6",
+      "prediction": "no",
+      "mirrorLoss": 0.08224985867721879,
+      "rejection": [],
+      "expertGrade": 2
+    },
+    "IMD169": {
+      "sha256": "510d3305a440f93d69fef039809b4c9ce60469ac60a2c89031bce9cd745c69a6",
+      "prediction": "no",
+      "mirrorLoss": 0.05886792452830192,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD170": {
+      "sha256": "eb373f26cd7735faa56a4465d98e8f0a4d64095b64657f8a3fbb6a33a1b41464",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame",
+        "implausible area"
+      ],
+      "expertGrade": 1
+    },
+    "IMD171": {
+      "sha256": "746dc1cc279fd985925febcd60e747bda2985d48fd56719d067e93a8f451f5c0",
+      "prediction": "no",
+      "mirrorLoss": 0.058425584255842544,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD173": {
+      "sha256": "3ad75895c2e706a9880a8b7a16e4e7661a9923747cc1ef04df701abf9292724e",
+      "prediction": "no",
+      "mirrorLoss": 0.0294943820224719,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD175": {
+      "sha256": "5fc5b44d95bcfd169762357c211edd39411841a10f667affdc4772991caeca55",
+      "prediction": "no",
+      "mirrorLoss": 0.0465532676812892,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD176": {
+      "sha256": "9571b0da677de545be81771f36437fd68807870b3aec2d66ca5b8332bf4c1225",
+      "prediction": "no",
+      "mirrorLoss": 0.07075471698113212,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD177": {
+      "sha256": "c298b9b4f08a14feed739093b5f03bb063fc3d4b1492875b4b385b62d61c2611",
+      "prediction": "no",
+      "mirrorLoss": 0.06586826347305386,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD182": {
+      "sha256": "b4279834ba37f96d5de5c0fde7849e9b240bde9f9d73473cfcd810de433e8555",
+      "prediction": "no",
+      "mirrorLoss": 0.08912483912483915,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD196": {
+      "sha256": "0d3bdd61ced6a5c78f0fdcfb16022d5c77f0895ad52dbec096cd61d25a9a3585",
+      "prediction": "yes",
+      "mirrorLoss": 0.22763306908267267,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD197": {
+      "sha256": "023616f246564b1c4e5f53e7649f8b9764635715077fd6305ebf5920ff28eedf",
+      "prediction": "no",
+      "mirrorLoss": 0.12772133526850504,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD198": {
+      "sha256": "875e137804accffeb14c23d16c6b108d24dfb38fec5f627ff695c1730cad9f15",
+      "prediction": "no",
+      "mirrorLoss": 0.09137055837563457,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD199": {
+      "sha256": "95931abb2221e863ebfd167cc049bce674a0de560c8ccea481024ea829915592",
+      "prediction": "no",
+      "mirrorLoss": 0.06930693069306926,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD200": {
+      "sha256": "69974dc0a4c9403e8ed3dcfa3173c02f75d98cf44b1e17936174c170a8770868",
+      "prediction": "no",
+      "mirrorLoss": 0.09994626544868346,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD203": {
+      "sha256": "025f8833d36f9e4a940180b719eb328fd0eb6bade330e32322b82b6e8e309db1",
+      "prediction": "no",
+      "mirrorLoss": 0.07552320291173797,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD204": {
+      "sha256": "dcaa21b6056f3c470c0d4cdf446096ec1577bb4cfc0eb10dc36ef82b2606ba23",
+      "prediction": "no",
+      "mirrorLoss": 0.03476482617586907,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD206": {
+      "sha256": "644ee48b491103a602ce289c23cd5a090d6d4d41479d98b1d248f67f4e0a0e13",
+      "prediction": "no",
+      "mirrorLoss": 0.03838951310861427,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD207": {
+      "sha256": "b37a6781cb25068878f988853ea4522d767f6beffeba20a85f5c5f628a8c2608",
+      "prediction": "no",
+      "mirrorLoss": 0.05465465465465469,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD208": {
+      "sha256": "185a3a34210400e18d2617a51902dc7d9f39a85080e58be4b0d902aa947ec2de",
+      "prediction": "no",
+      "mirrorLoss": 0.0838161452298185,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD210": {
+      "sha256": "3e88d4cd8f98836bf72c880716d576d8c3d21267e95d7bb0b9ee08be1bc8afc6",
+      "prediction": "yes",
+      "mirrorLoss": 0.16013369796414467,
+      "rejection": [],
+      "expertGrade": 2
+    },
+    "IMD211": {
+      "sha256": "eb21f981e321438977d0a12643d626c53415a809268682a2523f950fd60ff5a3",
+      "prediction": "no",
+      "mirrorLoss": 0.04012983180879315,
+      "rejection": [],
+      "expertGrade": 1
+    },
+    "IMD219": {
+      "sha256": "49ff5b0301dc476a52ae4da7c69313f15dec0e27f0de81503728772a98fee377",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "unstable axis ratio",
+        "boundary touches frame",
+        "implausible area"
+      ],
+      "expertGrade": 2
+    },
+    "IMD226": {
+      "sha256": "ed0d7385bff9f1af5564da67aedd9d72fe74af034fd5450f0ee47b49dfcad129",
+      "prediction": "yes",
+      "mirrorLoss": 0.14499732477260563,
+      "rejection": [],
+      "expertGrade": 1
+    },
+    "IMD240": {
+      "sha256": "88fadd0586eb73c51b4ee16996b9f171d0e1157cab7d6613d08f75be1ee30631",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame"
+      ],
+      "expertGrade": 2
+    },
+    "IMD242": {
+      "sha256": "256eb617e53646a5ff77bcf874e01f65c924d1bec58e10c6f5df4e174f33e338",
+      "prediction": "yes",
+      "mirrorLoss": 0.133029133029133,
+      "rejection": [],
+      "expertGrade": 2
+    },
+    "IMD243": {
+      "sha256": "dd558a191d7c06f5d37e20d0137145651a128dbf0413c1c763aae960f5f00b5d",
+      "prediction": "no",
+      "mirrorLoss": 0.06206896551724139,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD251": {
+      "sha256": "61481833e9c84ba1eb66ffb05d5569217af6f04b64aac5c0ce398df2eaf13eeb",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame"
+      ],
+      "expertGrade": 1
+    },
+    "IMD254": {
+      "sha256": "1f4ae95a31229edb2c53b5ec0b2fdbed764b49861194a7cd50fa8333444855fe",
+      "prediction": "yes",
+      "mirrorLoss": 0.1840220385674931,
+      "rejection": [],
+      "expertGrade": 2
+    },
+    "IMD256": {
+      "sha256": "d8499b55e7a8f1357eddae77b990b2012a1e0b58bb988c11b16faa4393fd70bc",
+      "prediction": "yes",
+      "mirrorLoss": 0.16728797763280523,
+      "rejection": [],
+      "expertGrade": 1
+    },
+    "IMD278": {
+      "sha256": "308b356eb3218e5c297025a5959fa4cc1f95c9fbdc0a0fe4570e026582b0e6a5",
+      "prediction": "no",
+      "mirrorLoss": 0.08408408408408408,
+      "rejection": [],
+      "expertGrade": 1
+    },
+    "IMD279": {
+      "sha256": "949ca6f7283af025330af2e0f90438e7f41809d9a698a22af6eb7bbe87403aef",
+      "prediction": "no",
+      "mirrorLoss": 0.078125,
+      "rejection": [],
+      "expertGrade": 1
+    },
+    "IMD280": {
+      "sha256": "9103141c4375ad5af6e0c73dd3bf2acb46eef0a6d6570f0aadaef3c8734aa5ba",
+      "prediction": "no",
+      "mirrorLoss": 0.1029551954242135,
+      "rejection": [],
+      "expertGrade": 1
+    },
+    "IMD284": {
+      "sha256": "abaf1b53bbba667f49d6f2ed84f759b564e7466b9cb50bb65ca4fd293dbab9cc",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame",
+        "implausible area"
+      ],
+      "expertGrade": 2
+    },
+    "IMD285": {
+      "sha256": "20ae0e4a671e9ee5e727437527af1f6ad615f755135327d2f47978b1307237cf",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "implausible area"
+      ],
+      "expertGrade": 0
+    },
+    "IMD304": {
+      "sha256": "ace081f83a78ad71eb496b9cbfb4c0d56283235310f756f887601df0522d68e2",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "unstable axis ratio"
+      ],
+      "expertGrade": 2
+    },
+    "IMD305": {
+      "sha256": "3981d1b62498b39a69556a9e8b5f66811f0a87993d71f402bac8bfc11309ffa2",
+      "prediction": "yes",
+      "mirrorLoss": 0.21460176991150437,
+      "rejection": [],
+      "expertGrade": 2
+    },
+    "IMD306": {
+      "sha256": "89fc0d6701408e8db59fd989a2f19342f38ac13410d4a9ed98a0103e9058530a",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "unstable axis ratio"
+      ],
+      "expertGrade": 0
+    },
+    "IMD312": {
+      "sha256": "b5488bbfaf1a7341e0af338f6aca0218c97152a210650051b0e2e40096938988",
+      "prediction": "no",
+      "mirrorLoss": 0.110550227158001,
+      "rejection": [],
+      "expertGrade": 2
+    },
+    "IMD328": {
+      "sha256": "760f6fd780a2d578d4b3266b94cdef654be0e0953e60cd865bfca890f3e84113",
+      "prediction": "no",
+      "mirrorLoss": 0.11993517017828204,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD331": {
+      "sha256": "9dc373f4f849451a0500d4cdf55911613d36cb18ac3f199de3cbab6d6434fbc9",
+      "prediction": "no",
+      "mirrorLoss": 0.06879194630872487,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD339": {
+      "sha256": "b516abfc073518037f1f04907248d8b1576e1131cf57a2c59cb4317e6afbdd83",
+      "prediction": "no",
+      "mirrorLoss": 0.11945636623748213,
+      "rejection": [],
+      "expertGrade": 2
+    },
+    "IMD347": {
+      "sha256": "915ba95bdca8ce69a61be3b9621dfe14475e4c30e29ba83b5769d194583cd127",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame",
+        "implausible area"
+      ],
+      "expertGrade": 0
+    },
+    "IMD348": {
+      "sha256": "ab0be0e4389417bf5ef7739bfb5ff61480d7b466be7826388365c02c66237165",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame",
+        "implausible area"
+      ],
+      "expertGrade": 2
+    },
+    "IMD349": {
+      "sha256": "6a30f40a53835abdf87b5da746a2f5d1d7bf9e6a70bc6e073723c28d83d5f4bd",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame",
+        "implausible area"
+      ],
+      "expertGrade": 2
+    },
+    "IMD356": {
+      "sha256": "7d8635d68da03c04e912e5811b9b079da250e6d704e7ff3b690295fd72c0d167",
+      "prediction": "no",
+      "mirrorLoss": 0.07916666666666672,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD360": {
+      "sha256": "988670cd7c87524cbeee8c200321739cb88e1cfae37787b0f644c565e7ad8481",
+      "prediction": "no",
+      "mirrorLoss": 0.054952076677316275,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD364": {
+      "sha256": "0d4d4ef05fc5b7176905eb9b706fb78d53668a9ce30008d85b9d69bee0b87c50",
+      "prediction": "no",
+      "mirrorLoss": 0.10546378653113087,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD365": {
+      "sha256": "78e86b8607ab89ca3d5b652a36da36a14b89e1f45798a859d5a139ec5690563a",
+      "prediction": "yes",
+      "mirrorLoss": 0.13426423200859294,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD367": {
+      "sha256": "1c30c54b849bfac15e3ae8906e2c7f8e128d3841928543318cb54749f3b301b1",
+      "prediction": "yes",
+      "mirrorLoss": 0.19134515119916584,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD368": {
+      "sha256": "a926d4cf56bec5f36235c26b7051b052a6f918666fe7794da5b0c7e0e558fac9",
+      "prediction": "yes",
+      "mirrorLoss": 0.19637681159420295,
+      "rejection": [],
+      "expertGrade": 2
+    },
+    "IMD369": {
+      "sha256": "74ceaf706c464ad4e0853fb3735c881c9aa978de34bf9201341a391041f795d2",
+      "prediction": "no",
+      "mirrorLoss": 0.08269817073170727,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD370": {
+      "sha256": "2589d2b7cf6eee15b46bb448a97fa995bf84a7361e362fab4f2ba379cd3839e8",
+      "prediction": "no",
+      "mirrorLoss": 0.11650141643059486,
+      "rejection": [],
+      "expertGrade": 2
+    },
+    "IMD371": {
+      "sha256": "53b92e1d3d0c3e11fa937cb33818d713ffae43be585a779c3f2e956ad2e63fa4",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "implausible area"
+      ],
+      "expertGrade": 0
+    },
+    "IMD372": {
+      "sha256": "18b7ca406519689c8b8a8651a72ee249489790d481013a426fe68d8588f25bdd",
+      "prediction": "yes",
+      "mirrorLoss": 0.1725571725571725,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD374": {
+      "sha256": "e8ca25ed93fe8e5b8c17f8641867d9bec7cc9f1b2e6e79fb3a960cac2580757b",
+      "prediction": "yes",
+      "mirrorLoss": 0.14054054054054055,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD375": {
+      "sha256": "8a0e9d9c4a946db863e5e7d098aa19522a7f899adfc3317fbb5c4a0fdd016a81",
+      "prediction": "no",
+      "mirrorLoss": 0.0772425249169435,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD376": {
+      "sha256": "ae13e63ccd366c86958d800688d751f924bf8ab39f7553bc09295f2823372404",
+      "prediction": "no",
+      "mirrorLoss": 0.08915502328675984,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD378": {
+      "sha256": "87aa23f59b605c89c09216febee14e5358f55465706de2b0743c35d02146eec1",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame"
+      ],
+      "expertGrade": 0
+    },
+    "IMD379": {
+      "sha256": "5a18afd584e525832b047451034f2131fdfc6ba4a342998baccb4e920106de4b",
+      "prediction": "no",
+      "mirrorLoss": 0.09057639524245198,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD380": {
+      "sha256": "4610e75126860ed0e1538c1f02593ee7e322792f58912806725f17db49f67e0d",
+      "prediction": "no",
+      "mirrorLoss": 0.06796727501573319,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD381": {
+      "sha256": "bd504ac7efc16795a13539c0132613e993b9258d97b1c8933b7ee532d38bcf2c",
+      "prediction": "no",
+      "mirrorLoss": 0.09347275031685676,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD382": {
+      "sha256": "5ee83a768ee4c1c01d8e1e05e972aa94ede94f3b98d2cb53a2a3926ed7a06f1f",
+      "prediction": "no",
+      "mirrorLoss": 0.05972377752892866,
+      "rejection": [],
+      "expertGrade": 1
+    },
+    "IMD383": {
+      "sha256": "8dd8001f88109a35e16b97a5007bde7ef4590f073fbb033b537e6086fde341e5",
+      "prediction": "no",
+      "mirrorLoss": 0.0457589285714286,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD384": {
+      "sha256": "b81dfe1e253d2bb8d2c54ddf0d45ed5916f8582c2e730826d367d4126cd57b73",
+      "prediction": "yes",
+      "mirrorLoss": 0.1846044191019245,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD385": {
+      "sha256": "cf5bd19a2c300e67fd936e6a50a9c1d254563c09eda43208660c80f0b4aa1a1f",
+      "prediction": "no",
+      "mirrorLoss": 0.033836119037912726,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD386": {
+      "sha256": "6d1cdc205b4fc7e1bd5f21d84641092ae3a5292417181680f39ca01e1913cc12",
+      "prediction": "no",
+      "mirrorLoss": 0.08314436885865462,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD388": {
+      "sha256": "7dc217c24dd978e39ffa005478cabd1459aec7d280dede5691a293428ad61581",
+      "prediction": "no",
+      "mirrorLoss": 0.11904761904761907,
+      "rejection": [],
+      "expertGrade": 2
+    },
+    "IMD389": {
+      "sha256": "0f0d8dafadad3e82413c914db543eb5612c6b77774bc101e936c4be2daa9e123",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame",
+        "implausible area"
+      ],
+      "expertGrade": 0
+    },
+    "IMD390": {
+      "sha256": "841187627aedf69d65f9f6ca7c95ecb0982e3b77094634c1887d21ecfb37c6d3",
+      "prediction": "no",
+      "mirrorLoss": 0.1033376123234917,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD392": {
+      "sha256": "5e8620a1a41b9bc2a169222e3d0df37d6d7740df43ed697564f5e0aaefb99e39",
+      "prediction": "no",
+      "mirrorLoss": 0.0725034199726402,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD393": {
+      "sha256": "102dabbb1be9566b66491c50b09878b201bc737aba14ce034a945b829e444337",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame",
+        "implausible area"
+      ],
+      "expertGrade": 0
+    },
+    "IMD394": {
+      "sha256": "c230900b531330d3ddb59657118652244f0d44a319d9527e7315fbc9d34c2f60",
+      "prediction": "yes",
+      "mirrorLoss": 0.143450184501845,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD395": {
+      "sha256": "652c9b4a76a25371080ee88e995682cea3c0c59712e0d74d626dd5a2e6fcb00a",
+      "prediction": "no",
+      "mirrorLoss": 0.04761904761904767,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD396": {
+      "sha256": "c19076017da9401097031d8fbe0c2beb0a77a73adba759d62e75e04bad1a3b5a",
+      "prediction": "yes",
+      "mirrorLoss": 0.16720257234726688,
+      "rejection": [],
+      "expertGrade": 1
+    },
+    "IMD397": {
+      "sha256": "b084184c427c5ce31bb6a4632130c3d33455ae6e1882891269fcf68d77857b46",
+      "prediction": "yes",
+      "mirrorLoss": 0.17538461538461536,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD398": {
+      "sha256": "14c2c3da456318d12e21bc95462aae43a04ffa94ece4ec3a37170bf95f00ce40",
+      "prediction": "yes",
+      "mirrorLoss": 0.21421732886548583,
+      "rejection": [],
+      "expertGrade": 1
+    },
+    "IMD399": {
+      "sha256": "b62d979fd31e2660ebdfa1f48bcea4f8d5a21da690bd503d06dfcbb5591cc9c2",
+      "prediction": "no",
+      "mirrorLoss": 0.101123595505618,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD400": {
+      "sha256": "b00f738bdbdc7d2f09d67031ecfb43b0091228b9682df765bc4ffdcf505759e9",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "implausible area"
+      ],
+      "expertGrade": 0
+    },
+    "IMD402": {
+      "sha256": "1f472b7bab3aa2499e3c504aad769c0883def432cb279f4c6be47f6e2721c6ac",
+      "prediction": "no",
+      "mirrorLoss": 0.09514251304696908,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD403": {
+      "sha256": "7c931ec3ce78238183478b96b3ba0de1e3a109b23dd4e2f79cec1d2327a01762",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame",
+        "implausible area"
+      ],
+      "expertGrade": 2
+    },
+    "IMD404": {
+      "sha256": "8550993bd2c0b185abf3a270e202eaf08e280de1f5f6c3880920e0b851d99733",
+      "prediction": "yes",
+      "mirrorLoss": 0.4327027027027027,
+      "rejection": [],
+      "expertGrade": 2
+    },
+    "IMD405": {
+      "sha256": "22e8b10102183e8a116108f22184170989b806147faaa1356439423e46a33a92",
+      "prediction": "no",
+      "mirrorLoss": 0.07450771687067592,
+      "rejection": [],
+      "expertGrade": 2
+    },
+    "IMD406": {
+      "sha256": "88ae1d0582d31545e2ee0aea4e6f93eebc193a51118ae60ce60d14fded5fcb3a",
+      "prediction": "no",
+      "mirrorLoss": 0.12070906021384353,
+      "rejection": [],
+      "expertGrade": 2
+    },
+    "IMD407": {
+      "sha256": "ec2caf1896a1a86a5b25982f2f67e146150209ad53693c2874a91cf7a297161d",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame"
+      ],
+      "expertGrade": 2
+    },
+    "IMD408": {
+      "sha256": "46214dc07a26be06c19e6fdcb98744c64a6fd262f1f5535930edc081a581cab5",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame",
+        "implausible area"
+      ],
+      "expertGrade": 2
+    },
+    "IMD409": {
+      "sha256": "c046804870d15cf82fc12a0f4c06b6510376b7c5f5164b27e15651accf0f354b",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame"
+      ],
+      "expertGrade": 2
+    },
+    "IMD410": {
+      "sha256": "c2e3f56cf5bd345e15672f911262f8f5436f4bb143824d61811a4eddc1a951d1",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame"
+      ],
+      "expertGrade": 1
+    },
+    "IMD411": {
+      "sha256": "494d62f90c4f512da6ed3a591f4d70f763d8a3d64fa7e847fb8810f3419e3790",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame",
+        "implausible area"
+      ],
+      "expertGrade": 2
+    },
+    "IMD413": {
+      "sha256": "bbbf2332fe4870b7795331252b276563132b8b2b6f1b8094a4c4e4888ecb1986",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame",
+        "implausible area"
+      ],
+      "expertGrade": 2
+    },
+    "IMD417": {
+      "sha256": "38baf12f732301b2b48a13a1e7c23f199f5029bebe0d935c0832b52e90e0a282",
+      "prediction": "yes",
+      "mirrorLoss": 0.1402073104200764,
+      "rejection": [],
+      "expertGrade": 2
+    },
+    "IMD418": {
+      "sha256": "7b7a567eaf5b089c5b8be926fda183f72f485f433b01865ae2078a3f913d0452",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame"
+      ],
+      "expertGrade": 2
+    },
+    "IMD419": {
+      "sha256": "628afb03371db2967c27ce9ee663bfe9598f8ac605d72623a155855d09e4f8ef",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame",
+        "implausible area"
+      ],
+      "expertGrade": 2
+    },
+    "IMD420": {
+      "sha256": "b8725f7ce5d4d3cd8758691404ab614eba7847f6addc6c75f593e7c91deade07",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame",
+        "implausible area"
+      ],
+      "expertGrade": 2
+    },
+    "IMD421": {
+      "sha256": "9885823994fcbff9f372a1840a6c410c41fdbb4aba42c4513f957ffa28e81ef3",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame",
+        "implausible area"
+      ],
+      "expertGrade": 2
+    },
+    "IMD423": {
+      "sha256": "e39f34591f1644fcb55a1374e77f94aaff1f6c32598de381c37bc0c4300a1ee6",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame",
+        "implausible area"
+      ],
+      "expertGrade": 0
+    },
+    "IMD424": {
+      "sha256": "d3fd4f63f8007b89bc3553fba7bbb2f52eb24537d89750e2a2c075a4acb9f550",
+      "prediction": "yes",
+      "mirrorLoss": 0.14687774846086188,
+      "rejection": [],
+      "expertGrade": 2
+    },
+    "IMD425": {
+      "sha256": "7aa253fdbf5ad11d0c8d522bae3ed06b96840152fcee84707991cd7038c95cc3",
+      "prediction": "no",
+      "mirrorLoss": 0.12971542025148908,
+      "rejection": [],
+      "expertGrade": 2
+    },
+    "IMD426": {
+      "sha256": "cb927668ae5b3c3eff2cc4eb9baa0c6ad5865a85f657d90e0a672ae16d514677",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "unstable axis ratio",
+        "boundary touches frame"
+      ],
+      "expertGrade": 2
+    },
+    "IMD427": {
+      "sha256": "5aa3aa6f4a2fdc737ca4bfbee7ca36e0afbb208f3d0894db26774a71520d92fa",
+      "prediction": "no",
+      "mirrorLoss": 0.08112773302646725,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD429": {
+      "sha256": "a8b7b3cb29509631e280850353925d9128f404a404cd6bb6fda5aebf11bc7fa7",
+      "prediction": "no",
+      "mirrorLoss": 0.06828302820385945,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD430": {
+      "sha256": "7f09e267547b2e1c92de9394c063bb936e8b9a03d9ef40c918009fc3f14fe8ee",
+      "prediction": "no",
+      "mirrorLoss": 0.059980334316617534,
+      "rejection": [],
+      "expertGrade": 0
+    },
+    "IMD431": {
+      "sha256": "77f4b8eeab06a3dbbd842db84d658f4abae341d491ce7d9d56fd951e425da7ef",
+      "prediction": "no",
+      "mirrorLoss": 0.09188398732634662,
+      "rejection": [],
+      "expertGrade": 1
+    },
+    "IMD432": {
+      "sha256": "c6018539d2a9b5379128fe72fd6b184c3c94195d9cd5babbb4c08e46d6cb7885",
+      "prediction": "yes",
+      "mirrorLoss": 0.1790225151015925,
+      "rejection": [],
+      "expertGrade": 2
+    },
+    "IMD433": {
+      "sha256": "6683947157f724476e18af9ec2b8d9cc8856a79048cd4a5c7334c96b6596b107",
+      "prediction": "no",
+      "mirrorLoss": 0.10444078947368418,
+      "rejection": [],
+      "expertGrade": 1
+    },
+    "IMD434": {
+      "sha256": "13e84dccb4a450bd98eba69ae32118a25de4ace869003b0c9da62c1009caad38",
+      "prediction": "no",
+      "mirrorLoss": 0.10214250124564028,
+      "rejection": [],
+      "expertGrade": 2
+    },
+    "IMD435": {
+      "sha256": "12cff2292f2fcfefb4bee81c3d6fa2b620c9637b603f5b6973b634eb6431d31e",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame",
+        "implausible area"
+      ],
+      "expertGrade": 2
+    },
+    "IMD436": {
+      "sha256": "358611a6ab41eba836359205bd77bb7abbbccd98aafbdf40ebe435be98df2f45",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "boundary touches frame",
+        "implausible area"
+      ],
+      "expertGrade": 1
+    },
+    "IMD437": {
+      "sha256": "96febbd30ec27bd7df1c992f95c254b14e355bd24ce3d5c3d66c1bbef28eb55d",
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "rejection": [
+        "implausible area"
+      ],
+      "expertGrade": 2
+    }
+  }
+}

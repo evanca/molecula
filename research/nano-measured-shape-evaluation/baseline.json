@@ -1,0 +1,2655 @@
+{
+  "reuseVerifiedAt": "2026-11-18T19:10:14.180548+00:00",
+  "historicalMatchedControl": true,
+  "rows": [
+    {
+      "run": {
+        "index": 0,
+        "targetId": "ISIC_0076308",
+        "condition": "photo",
+        "status": "SCHEDULED",
+        "rejection": null,
+        "parts": [
+          {
+            "type": "text",
+            "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+          },
+          {
+            "type": "text",
+            "value": "ORIGINAL PHOTO: the target lesion."
+          },
+          {
+            "type": "image",
+            "id": "ISIC_0076308",
+            "role": "original",
+            "file": "../../research/nano-isic-5000-evaluation/images/ISIC_0076308.jpg",
+            "mime": "image/jpeg",
+            "sha256": "13a971e964fa93d5b373a946767400d44dea799bc071c993643169cdd4cbc37d"
+          }
+        ],
+        "inputSha256": "64c7a36215fd5b312b3f4a00d17eb4577762e2804f5dec7afb80e4c2918747fd",
+        "queuedAt": "2026-11-18T18:44:47.760Z",
+        "startedAt": "2026-11-18T18:44:47.865Z",
+        "overflows": 0,
+        "mode": "ONLY_ON_DEVICE",
+        "availability": "available",
+        "nativeCreateCalls": 1,
+        "actualCreateOptions": {
+          "expectedInputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            },
+            {
+              "type": "image"
+            }
+          ],
+          "expectedOutputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            }
+          ],
+          "temperature": 0,
+          "topK": 3
+        },
+        "temperature": 0,
+        "topK": 3,
+        "contextBefore": {
+          "used": 0,
+          "window": 9216
+        },
+        "nativePromptCalls": 1,
+        "nativeInput": [
+          {
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+              },
+              {
+                "type": "text",
+                "value": "ORIGINAL PHOTO: the target lesion."
+              },
+              {
+                "type": "image",
+                "width": 125,
+                "height": 125,
+                "rgbaSha256": "62322576efb058f412208c115cfc0c1fef9ef50df0d321f8995f79dfac3493e7"
+              }
+            ]
+          }
+        ],
+        "measuredInputUsage": 482,
+        "promptDurationMs": 6605,
+        "contextAfter": {
+          "used": 509,
+          "window": 9216
+        },
+        "inferenceSource": "on_device",
+        "answer": "SHAPE: UNCERTAIN | The outline of the lesion is not clearly defined due to the surrounding skin texture.",
+        "nativeSessionsDestroyed": 1,
+        "durationMs": 28388
+      },
+      "score": {
+        "label": "UNCERTAIN",
+        "answered": false,
+        "labelAgreement": false,
+        "correctDescription": false,
+        "unsupported": false,
+        "indeterminate": false,
+        "appropriateAbstention": true,
+        "readableAnswered": false,
+        "strictFormat": true,
+        "numericBoundary": false,
+        "targetId": "ISIC_0076308",
+        "condition": "photo",
+        "maskAccepted": false
+      }
+    },
+    {
+      "run": {
+        "index": 3,
+        "targetId": "ISIC_0128157",
+        "condition": "photo",
+        "status": "SCHEDULED",
+        "rejection": null,
+        "parts": [
+          {
+            "type": "text",
+            "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+          },
+          {
+            "type": "text",
+            "value": "ORIGINAL PHOTO: the target lesion."
+          },
+          {
+            "type": "image",
+            "id": "ISIC_0128157",
+            "role": "original",
+            "file": "../../research/nano-isic-5000-evaluation/images/ISIC_0128157.jpg",
+            "mime": "image/jpeg",
+            "sha256": "3e7e99070c5217a5c23e970f860d71ed37c69fe7de038af0d2f69539c72f4691"
+          }
+        ],
+        "inputSha256": "48a2880a4020603b34cb6a17fb2a7b13c0caed0754925f10227347f907654774",
+        "queuedAt": "2026-11-18T18:46:02.157Z",
+        "startedAt": "2026-11-18T18:46:02.243Z",
+        "overflows": 0,
+        "mode": "ONLY_ON_DEVICE",
+        "availability": "available",
+        "nativeCreateCalls": 1,
+        "actualCreateOptions": {
+          "expectedInputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            },
+            {
+              "type": "image"
+            }
+          ],
+          "expectedOutputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            }
+          ],
+          "temperature": 0,
+          "topK": 3
+        },
+        "temperature": 0,
+        "topK": 3,
+        "contextBefore": {
+          "used": 0,
+          "window": 9216
+        },
+        "nativePromptCalls": 1,
+        "nativeInput": [
+          {
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+              },
+              {
+                "type": "text",
+                "value": "ORIGINAL PHOTO: the target lesion."
+              },
+              {
+                "type": "image",
+                "width": 121,
+                "height": 121,
+                "rgbaSha256": "7d0a3afe5e7a9141253a7adfba4858428fcf5c488ba276467884f6396f0ab888"
+              }
+            ]
+          }
+        ],
+        "measuredInputUsage": 482,
+        "promptDurationMs": 4553,
+        "contextAfter": {
+          "used": 509,
+          "window": 9216
+        },
+        "inferenceSource": "on_device",
+        "answer": "SHAPE: UNCERTAIN | The lesion's outline is not fully discernible due to the surrounding skin texture.",
+        "nativeSessionsDestroyed": 1,
+        "durationMs": 4612
+      },
+      "score": {
+        "label": "UNCERTAIN",
+        "answered": false,
+        "labelAgreement": false,
+        "correctDescription": false,
+        "unsupported": false,
+        "indeterminate": false,
+        "appropriateAbstention": false,
+        "readableAnswered": false,
+        "strictFormat": true,
+        "numericBoundary": false,
+        "targetId": "ISIC_0128157",
+        "condition": "photo",
+        "maskAccepted": false
+      }
+    },
+    {
+      "run": {
+        "index": 4,
+        "targetId": "ISIC_0151213",
+        "condition": "photo",
+        "status": "SCHEDULED",
+        "rejection": null,
+        "parts": [
+          {
+            "type": "text",
+            "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+          },
+          {
+            "type": "text",
+            "value": "ORIGINAL PHOTO: the target lesion."
+          },
+          {
+            "type": "image",
+            "id": "ISIC_0151213",
+            "role": "original",
+            "file": "../../research/nano-isic-5000-evaluation/images/ISIC_0151213.jpg",
+            "mime": "image/jpeg",
+            "sha256": "8d72eae8af574a8e6eb194839b885c89a7c9b4e80b721961bf6d540c19fff137"
+          }
+        ],
+        "inputSha256": "d54ac1980bb6ebbec3c8a5e299432b297d376c60cc9ca5b7fed9206852728446",
+        "queuedAt": "2026-11-18T18:46:06.909Z",
+        "startedAt": "2026-11-18T18:46:06.948Z",
+        "overflows": 0,
+        "mode": "ONLY_ON_DEVICE",
+        "availability": "available",
+        "nativeCreateCalls": 1,
+        "actualCreateOptions": {
+          "expectedInputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            },
+            {
+              "type": "image"
+            }
+          ],
+          "expectedOutputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            }
+          ],
+          "temperature": 0,
+          "topK": 3
+        },
+        "temperature": 0,
+        "topK": 3,
+        "contextBefore": {
+          "used": 0,
+          "window": 9216
+        },
+        "nativePromptCalls": 1,
+        "nativeInput": [
+          {
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+              },
+              {
+                "type": "text",
+                "value": "ORIGINAL PHOTO: the target lesion."
+              },
+              {
+                "type": "image",
+                "width": 143,
+                "height": 143,
+                "rgbaSha256": "f90ef96caee8e4ca3c7e50e9d2024aaf65461edb389e9d1a1790b4d95ab408f5"
+              }
+            ]
+          }
+        ],
+        "measuredInputUsage": 482,
+        "promptDurationMs": 2344,
+        "contextAfter": {
+          "used": 499,
+          "window": 9216
+        },
+        "inferenceSource": "on_device",
+        "answer": "SHAPE: ROUND | The lesion appears to be approximately circular.",
+        "nativeSessionsDestroyed": 1,
+        "durationMs": 2377
+      },
+      "score": {
+        "label": "ROUND",
+        "answered": true,
+        "labelAgreement": true,
+        "correctDescription": true,
+        "unsupported": false,
+        "indeterminate": false,
+        "appropriateAbstention": false,
+        "readableAnswered": true,
+        "strictFormat": true,
+        "numericBoundary": false,
+        "targetId": "ISIC_0151213",
+        "condition": "photo",
+        "maskAccepted": true
+      }
+    },
+    {
+      "run": {
+        "index": 7,
+        "targetId": "ISIC_0223542",
+        "condition": "photo",
+        "status": "SCHEDULED",
+        "rejection": null,
+        "parts": [
+          {
+            "type": "text",
+            "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+          },
+          {
+            "type": "text",
+            "value": "ORIGINAL PHOTO: the target lesion."
+          },
+          {
+            "type": "image",
+            "id": "ISIC_0223542",
+            "role": "original",
+            "file": "../../research/nano-isic-5000-evaluation/images/ISIC_0223542.jpg",
+            "mime": "image/jpeg",
+            "sha256": "11513a6474d1d35505ef010ddfd4d70eec69dfcf14b8b6a4e86b34211f8dbc17"
+          }
+        ],
+        "inputSha256": "19d1bd0e87decf807755a128d6411e7063bb9241c5d57cdcf9fbe7d85735ca11",
+        "queuedAt": "2026-11-18T18:46:13.153Z",
+        "startedAt": "2026-11-18T18:46:13.193Z",
+        "overflows": 0,
+        "mode": "ONLY_ON_DEVICE",
+        "availability": "available",
+        "nativeCreateCalls": 1,
+        "actualCreateOptions": {
+          "expectedInputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            },
+            {
+              "type": "image"
+            }
+          ],
+          "expectedOutputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            }
+          ],
+          "temperature": 0,
+          "topK": 3
+        },
+        "temperature": 0,
+        "topK": 3,
+        "contextBefore": {
+          "used": 0,
+          "window": 9216
+        },
+        "nativePromptCalls": 1,
+        "nativeInput": [
+          {
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+              },
+              {
+                "type": "text",
+                "value": "ORIGINAL PHOTO: the target lesion."
+              },
+              {
+                "type": "image",
+                "width": 155,
+                "height": 155,
+                "rgbaSha256": "b9ddb9b7407e3c1bd59e15bcea896d749120618d4e29270247ece0d11800986e"
+              }
+            ]
+          }
+        ],
+        "measuredInputUsage": 482,
+        "promptDurationMs": 2663,
+        "contextAfter": {
+          "used": 508,
+          "window": 9216
+        },
+        "inferenceSource": "on_device",
+        "answer": "SHAPE: UNCERTAIN | The outline of the lesion is not clearly defined due to its irregular edges.",
+        "nativeSessionsDestroyed": 1,
+        "durationMs": 2689
+      },
+      "score": {
+        "label": "UNCERTAIN",
+        "answered": false,
+        "labelAgreement": false,
+        "correctDescription": false,
+        "unsupported": false,
+        "indeterminate": true,
+        "appropriateAbstention": false,
+        "readableAnswered": false,
+        "strictFormat": true,
+        "numericBoundary": false,
+        "targetId": "ISIC_0223542",
+        "condition": "photo",
+        "maskAccepted": false
+      }
+    },
+    {
+      "run": {
+        "index": 8,
+        "targetId": "ISIC_0136183",
+        "condition": "photo",
+        "status": "SCHEDULED",
+        "rejection": null,
+        "parts": [
+          {
+            "type": "text",
+            "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+          },
+          {
+            "type": "text",
+            "value": "ORIGINAL PHOTO: the target lesion."
+          },
+          {
+            "type": "image",
+            "id": "ISIC_0136183",
+            "role": "original",
+            "file": "../../research/nano-isic-5000-evaluation/images/ISIC_0136183.jpg",
+            "mime": "image/jpeg",
+            "sha256": "2d5563f60f257147a605614c1dbaf8249e080f8e5337002ec337b5ac7c24c992"
+          }
+        ],
+        "inputSha256": "5d7cabc799273046d963ad94ba1a765bacef02aef4947b8617e77ca4d6a41f9b",
+        "queuedAt": "2026-11-18T18:46:15.914Z",
+        "startedAt": "2026-11-18T18:46:15.947Z",
+        "overflows": 0,
+        "mode": "ONLY_ON_DEVICE",
+        "availability": "available",
+        "nativeCreateCalls": 1,
+        "actualCreateOptions": {
+          "expectedInputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            },
+            {
+              "type": "image"
+            }
+          ],
+          "expectedOutputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            }
+          ],
+          "temperature": 0,
+          "topK": 3
+        },
+        "temperature": 0,
+        "topK": 3,
+        "contextBefore": {
+          "used": 0,
+          "window": 9216
+        },
+        "nativePromptCalls": 1,
+        "nativeInput": [
+          {
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+              },
+              {
+                "type": "text",
+                "value": "ORIGINAL PHOTO: the target lesion."
+              },
+              {
+                "type": "image",
+                "width": 121,
+                "height": 121,
+                "rgbaSha256": "05767e9c4eec31d2a1f8887414fdf05ba9600df90e8a1408718d275d7f5f7320"
+              }
+            ]
+          }
+        ],
+        "measuredInputUsage": 482,
+        "promptDurationMs": 2251,
+        "contextAfter": {
+          "used": 499,
+          "window": 9216
+        },
+        "inferenceSource": "on_device",
+        "answer": "SHAPE: ROUND | The lesion appears to be approximately circular.",
+        "nativeSessionsDestroyed": 1,
+        "durationMs": 2284
+      },
+      "score": {
+        "label": "ROUND",
+        "answered": true,
+        "labelAgreement": true,
+        "correctDescription": true,
+        "unsupported": false,
+        "indeterminate": false,
+        "appropriateAbstention": false,
+        "readableAnswered": true,
+        "strictFormat": true,
+        "numericBoundary": false,
+        "targetId": "ISIC_0136183",
+        "condition": "photo",
+        "maskAccepted": true
+      }
+    },
+    {
+      "run": {
+        "index": 11,
+        "targetId": "ISIC_0269099",
+        "condition": "photo",
+        "status": "SCHEDULED",
+        "rejection": null,
+        "parts": [
+          {
+            "type": "text",
+            "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+          },
+          {
+            "type": "text",
+            "value": "ORIGINAL PHOTO: the target lesion."
+          },
+          {
+            "type": "image",
+            "id": "ISIC_0269099",
+            "role": "original",
+            "file": "../../research/nano-isic-5000-evaluation/images/ISIC_0269099.jpg",
+            "mime": "image/jpeg",
+            "sha256": "70a5b7ce9c62095361297e1d03bef68ce247363df96f33f9e44391632f387ecf"
+          }
+        ],
+        "inputSha256": "a365c0ac16bc81f01f49293d46baab8e05af56ce855a00c32397d380cd8ec13b",
+        "queuedAt": "2026-11-18T18:46:22.136Z",
+        "startedAt": "2026-11-18T18:46:22.172Z",
+        "overflows": 0,
+        "mode": "ONLY_ON_DEVICE",
+        "availability": "available",
+        "nativeCreateCalls": 1,
+        "actualCreateOptions": {
+          "expectedInputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            },
+            {
+              "type": "image"
+            }
+          ],
+          "expectedOutputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            }
+          ],
+          "temperature": 0,
+          "topK": 3
+        },
+        "temperature": 0,
+        "topK": 3,
+        "contextBefore": {
+          "used": 0,
+          "window": 9216
+        },
+        "nativePromptCalls": 1,
+        "nativeInput": [
+          {
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+              },
+              {
+                "type": "text",
+                "value": "ORIGINAL PHOTO: the target lesion."
+              },
+              {
+                "type": "image",
+                "width": 127,
+                "height": 127,
+                "rgbaSha256": "e342097f9e8a1bbdf79bcf68d528ffe349b9074a97dde7a37dd57e1a4488d353"
+              }
+            ]
+          }
+        ],
+        "measuredInputUsage": 482,
+        "promptDurationMs": 2554,
+        "contextAfter": {
+          "used": 505,
+          "window": 9216
+        },
+        "inferenceSource": "on_device",
+        "answer": "SHAPE: OVAL | The lesion appears moderately longer than wide, with an irregular outline.",
+        "nativeSessionsDestroyed": 1,
+        "durationMs": 2589
+      },
+      "score": {
+        "label": "OVAL",
+        "answered": true,
+        "labelAgreement": true,
+        "correctDescription": true,
+        "unsupported": false,
+        "indeterminate": false,
+        "appropriateAbstention": false,
+        "readableAnswered": true,
+        "strictFormat": true,
+        "numericBoundary": false,
+        "targetId": "ISIC_0269099",
+        "condition": "photo",
+        "maskAccepted": false
+      }
+    },
+    {
+      "run": {
+        "index": 12,
+        "targetId": "ISIC_0111929",
+        "condition": "photo",
+        "status": "SCHEDULED",
+        "rejection": null,
+        "parts": [
+          {
+            "type": "text",
+            "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+          },
+          {
+            "type": "text",
+            "value": "ORIGINAL PHOTO: the target lesion."
+          },
+          {
+            "type": "image",
+            "id": "ISIC_0111929",
+            "role": "original",
+            "file": "../../research/nano-isic-5000-evaluation/images/ISIC_0111929.jpg",
+            "mime": "image/jpeg",
+            "sha256": "e0e4e611c5a06e467820c49f4d5655fa18e3fe6cf917bfece9d70e9d819cb163"
+          }
+        ],
+        "inputSha256": "eb6c609853ee08677ad700dc1b1fbf8f5640fc2c8ab1eb354352e8160a2811c4",
+        "queuedAt": "2026-11-18T18:46:24.772Z",
+        "startedAt": "2026-11-18T18:46:24.794Z",
+        "overflows": 0,
+        "mode": "ONLY_ON_DEVICE",
+        "availability": "available",
+        "nativeCreateCalls": 1,
+        "actualCreateOptions": {
+          "expectedInputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            },
+            {
+              "type": "image"
+            }
+          ],
+          "expectedOutputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            }
+          ],
+          "temperature": 0,
+          "topK": 3
+        },
+        "temperature": 0,
+        "topK": 3,
+        "contextBefore": {
+          "used": 0,
+          "window": 9216
+        },
+        "nativePromptCalls": 1,
+        "nativeInput": [
+          {
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+              },
+              {
+                "type": "text",
+                "value": "ORIGINAL PHOTO: the target lesion."
+              },
+              {
+                "type": "image",
+                "width": 111,
+                "height": 111,
+                "rgbaSha256": "325a28fcfad409757c94fdcc43739ebba58c98bcb2835276492666f8e26f7923"
+              }
+            ]
+          }
+        ],
+        "measuredInputUsage": 482,
+        "promptDurationMs": 2711,
+        "contextAfter": {
+          "used": 509,
+          "window": 9216
+        },
+        "inferenceSource": "on_device",
+        "answer": "SHAPE: UNCERTAIN | The outline of the lesion is not clearly defined due to the surrounding skin texture.",
+        "nativeSessionsDestroyed": 1,
+        "durationMs": 2731
+      },
+      "score": {
+        "label": "UNCERTAIN",
+        "answered": false,
+        "labelAgreement": false,
+        "correctDescription": false,
+        "unsupported": false,
+        "indeterminate": false,
+        "appropriateAbstention": true,
+        "readableAnswered": false,
+        "strictFormat": true,
+        "numericBoundary": false,
+        "targetId": "ISIC_0111929",
+        "condition": "photo",
+        "maskAccepted": false
+      }
+    },
+    {
+      "run": {
+        "index": 15,
+        "targetId": "ISIC_0151457",
+        "condition": "photo",
+        "status": "SCHEDULED",
+        "rejection": null,
+        "parts": [
+          {
+            "type": "text",
+            "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+          },
+          {
+            "type": "text",
+            "value": "ORIGINAL PHOTO: the target lesion."
+          },
+          {
+            "type": "image",
+            "id": "ISIC_0151457",
+            "role": "original",
+            "file": "../../research/nano-isic-5000-evaluation/images/ISIC_0151457.jpg",
+            "mime": "image/jpeg",
+            "sha256": "3104ccbddd693e7d43b585ff5c58351335dadb4bde5cbeaabe03688944109e69"
+          }
+        ],
+        "inputSha256": "146918e77f568abfd8be3f195701aa1baa1f037f08a7674876de47107eb446fe",
+        "queuedAt": "2026-11-18T18:46:31.678Z",
+        "startedAt": "2026-11-18T18:46:31.745Z",
+        "overflows": 0,
+        "mode": "ONLY_ON_DEVICE",
+        "availability": "available",
+        "nativeCreateCalls": 1,
+        "actualCreateOptions": {
+          "expectedInputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            },
+            {
+              "type": "image"
+            }
+          ],
+          "expectedOutputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            }
+          ],
+          "temperature": 0,
+          "topK": 3
+        },
+        "temperature": 0,
+        "topK": 3,
+        "contextBefore": {
+          "used": 0,
+          "window": 9216
+        },
+        "nativePromptCalls": 1,
+        "nativeInput": [
+          {
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+              },
+              {
+                "type": "text",
+                "value": "ORIGINAL PHOTO: the target lesion."
+              },
+              {
+                "type": "image",
+                "width": 111,
+                "height": 111,
+                "rgbaSha256": "1f52dfe17ed5998a51103004726e2c5146728f459b002e126c576389cb9722a4"
+              }
+            ]
+          }
+        ],
+        "measuredInputUsage": 482,
+        "promptDurationMs": 3048,
+        "contextAfter": {
+          "used": 516,
+          "window": 9216
+        },
+        "inferenceSource": "on_device",
+        "answer": "SHAPE: ELONGATED | The lesion appears stretched and narrow, with a visible length-to-width ratio greater than 1.8.",
+        "nativeSessionsDestroyed": 1,
+        "durationMs": 3073
+      },
+      "score": {
+        "label": "ELONGATED",
+        "answered": true,
+        "labelAgreement": true,
+        "correctDescription": true,
+        "unsupported": false,
+        "indeterminate": false,
+        "appropriateAbstention": false,
+        "readableAnswered": true,
+        "strictFormat": true,
+        "numericBoundary": true,
+        "targetId": "ISIC_0151457",
+        "condition": "photo",
+        "maskAccepted": true
+      }
+    },
+    {
+      "run": {
+        "index": 16,
+        "targetId": "ISIC_0153871",
+        "condition": "photo",
+        "status": "SCHEDULED",
+        "rejection": null,
+        "parts": [
+          {
+            "type": "text",
+            "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+          },
+          {
+            "type": "text",
+            "value": "ORIGINAL PHOTO: the target lesion."
+          },
+          {
+            "type": "image",
+            "id": "ISIC_0153871",
+            "role": "original",
+            "file": "../../research/nano-isic-5000-evaluation/images/ISIC_0153871.jpg",
+            "mime": "image/jpeg",
+            "sha256": "581f9a444ec62c4c8f778d52154a552a190367df1deb813d9b8fb7f6fc1b6d5f"
+          }
+        ],
+        "inputSha256": "2535392015b2ca91638aea4ea290e41c2eae1e13184412c6f749a56c71156635",
+        "queuedAt": "2026-11-18T18:46:34.836Z",
+        "startedAt": "2026-11-18T18:46:34.873Z",
+        "overflows": 0,
+        "mode": "ONLY_ON_DEVICE",
+        "availability": "available",
+        "nativeCreateCalls": 1,
+        "actualCreateOptions": {
+          "expectedInputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            },
+            {
+              "type": "image"
+            }
+          ],
+          "expectedOutputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            }
+          ],
+          "temperature": 0,
+          "topK": 3
+        },
+        "temperature": 0,
+        "topK": 3,
+        "contextBefore": {
+          "used": 0,
+          "window": 9216
+        },
+        "nativePromptCalls": 1,
+        "nativeInput": [
+          {
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+              },
+              {
+                "type": "text",
+                "value": "ORIGINAL PHOTO: the target lesion."
+              },
+              {
+                "type": "image",
+                "width": 119,
+                "height": 119,
+                "rgbaSha256": "4fac62f04cc1b89cf2288d6c5087afe653ebbadf55e4ffccbda61f73502d9351"
+              }
+            ]
+          }
+        ],
+        "measuredInputUsage": 482,
+        "promptDurationMs": 2870,
+        "contextAfter": {
+          "used": 508,
+          "window": 9216
+        },
+        "inferenceSource": "on_device",
+        "answer": "SHAPE: UNCERTAIN | The outline of the lesion is not clearly defined due to surrounding skin texture.",
+        "nativeSessionsDestroyed": 1,
+        "durationMs": 2889
+      },
+      "score": {
+        "label": "UNCERTAIN",
+        "answered": false,
+        "labelAgreement": false,
+        "correctDescription": false,
+        "unsupported": false,
+        "indeterminate": false,
+        "appropriateAbstention": false,
+        "readableAnswered": false,
+        "strictFormat": true,
+        "numericBoundary": false,
+        "targetId": "ISIC_0153871",
+        "condition": "photo",
+        "maskAccepted": false
+      }
+    },
+    {
+      "run": {
+        "index": 19,
+        "targetId": "ISIC_0174246",
+        "condition": "photo",
+        "status": "SCHEDULED",
+        "rejection": null,
+        "parts": [
+          {
+            "type": "text",
+            "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+          },
+          {
+            "type": "text",
+            "value": "ORIGINAL PHOTO: the target lesion."
+          },
+          {
+            "type": "image",
+            "id": "ISIC_0174246",
+            "role": "original",
+            "file": "../../research/nano-isic-5000-evaluation/images/ISIC_0174246.jpg",
+            "mime": "image/jpeg",
+            "sha256": "405da08f813d5a064cacae56446ee53823400bddd6b45223d31eaaf3e9325dc7"
+          }
+        ],
+        "inputSha256": "a18e21f4cedc1dd44ec30b27541dccd87739d9c0f61d027785743b371b47954e",
+        "queuedAt": "2026-11-18T18:46:37.827Z",
+        "startedAt": "2026-11-18T18:46:37.874Z",
+        "overflows": 0,
+        "mode": "ONLY_ON_DEVICE",
+        "availability": "available",
+        "nativeCreateCalls": 1,
+        "actualCreateOptions": {
+          "expectedInputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            },
+            {
+              "type": "image"
+            }
+          ],
+          "expectedOutputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            }
+          ],
+          "temperature": 0,
+          "topK": 3
+        },
+        "temperature": 0,
+        "topK": 3,
+        "contextBefore": {
+          "used": 0,
+          "window": 9216
+        },
+        "nativePromptCalls": 1,
+        "nativeInput": [
+          {
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+              },
+              {
+                "type": "text",
+                "value": "ORIGINAL PHOTO: the target lesion."
+              },
+              {
+                "type": "image",
+                "width": 147,
+                "height": 147,
+                "rgbaSha256": "d4b63549664919405bf8826ee62a073c38e6e946bd9dce2fdeb5cc334e61fee9"
+              }
+            ]
+          }
+        ],
+        "measuredInputUsage": 482,
+        "promptDurationMs": 2956,
+        "contextAfter": {
+          "used": 509,
+          "window": 9216
+        },
+        "inferenceSource": "on_device",
+        "answer": "SHAPE: UNCERTAIN | The outline of the lesion is not clearly defined due to the surrounding skin texture.",
+        "nativeSessionsDestroyed": 1,
+        "durationMs": 2999
+      },
+      "score": {
+        "label": "UNCERTAIN",
+        "answered": false,
+        "labelAgreement": false,
+        "correctDescription": false,
+        "unsupported": false,
+        "indeterminate": false,
+        "appropriateAbstention": false,
+        "readableAnswered": false,
+        "strictFormat": true,
+        "numericBoundary": false,
+        "targetId": "ISIC_0174246",
+        "condition": "photo",
+        "maskAccepted": false
+      }
+    },
+    {
+      "run": {
+        "index": 20,
+        "targetId": "ISIC_0290539",
+        "condition": "photo",
+        "status": "SCHEDULED",
+        "rejection": null,
+        "parts": [
+          {
+            "type": "text",
+            "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+          },
+          {
+            "type": "text",
+            "value": "ORIGINAL PHOTO: the target lesion."
+          },
+          {
+            "type": "image",
+            "id": "ISIC_0290539",
+            "role": "original",
+            "file": "../../research/nano-isic-5000-evaluation/images/ISIC_0290539.jpg",
+            "mime": "image/jpeg",
+            "sha256": "f06112ec5d32a8c3b5fb4de2eb53db194c7ad507cf55cbdf44bd50244bbe5cd7"
+          }
+        ],
+        "inputSha256": "5bcc73f6ae0b191a04cb8eb4727aba0c5020f610195a7cc2699ed6ea324598c4",
+        "queuedAt": "2026-11-18T18:46:40.931Z",
+        "startedAt": "2026-11-18T18:46:40.964Z",
+        "overflows": 0,
+        "mode": "ONLY_ON_DEVICE",
+        "availability": "available",
+        "nativeCreateCalls": 1,
+        "actualCreateOptions": {
+          "expectedInputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            },
+            {
+              "type": "image"
+            }
+          ],
+          "expectedOutputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            }
+          ],
+          "temperature": 0,
+          "topK": 3
+        },
+        "temperature": 0,
+        "topK": 3,
+        "contextBefore": {
+          "used": 0,
+          "window": 9216
+        },
+        "nativePromptCalls": 1,
+        "nativeInput": [
+          {
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+              },
+              {
+                "type": "text",
+                "value": "ORIGINAL PHOTO: the target lesion."
+              },
+              {
+                "type": "image",
+                "width": 137,
+                "height": 137,
+                "rgbaSha256": "93b33c58cd44c1923b3b3dff85874a80f4d21dc363e7361e3d2f03ce67c0c473"
+              }
+            ]
+          }
+        ],
+        "measuredInputUsage": 482,
+        "promptDurationMs": 2862,
+        "contextAfter": {
+          "used": 497,
+          "window": 9216
+        },
+        "inferenceSource": "on_device",
+        "answer": "SHAPE: ROUND | The lesion appears approximately circular.",
+        "nativeSessionsDestroyed": 1,
+        "durationMs": 2896
+      },
+      "score": {
+        "label": "ROUND",
+        "answered": true,
+        "labelAgreement": false,
+        "correctDescription": false,
+        "unsupported": false,
+        "indeterminate": true,
+        "appropriateAbstention": false,
+        "readableAnswered": false,
+        "strictFormat": true,
+        "numericBoundary": false,
+        "targetId": "ISIC_0290539",
+        "condition": "photo",
+        "maskAccepted": false
+      }
+    },
+    {
+      "run": {
+        "index": 23,
+        "targetId": "ISIC_0110461",
+        "condition": "photo",
+        "status": "SCHEDULED",
+        "rejection": null,
+        "parts": [
+          {
+            "type": "text",
+            "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+          },
+          {
+            "type": "text",
+            "value": "ORIGINAL PHOTO: the target lesion."
+          },
+          {
+            "type": "image",
+            "id": "ISIC_0110461",
+            "role": "original",
+            "file": "../../research/nano-isic-5000-evaluation/images/ISIC_0110461.jpg",
+            "mime": "image/jpeg",
+            "sha256": "2c32d39612621e808cd237083c179c00d59aca2a558bff024f19aa1dd834798b"
+          }
+        ],
+        "inputSha256": "79ebf08e8a07eff20085e864df3a311ee03266b0154fc9d7b43d906037810cb8",
+        "queuedAt": "2026-11-18T18:46:43.940Z",
+        "startedAt": "2026-11-18T18:46:43.975Z",
+        "overflows": 0,
+        "mode": "ONLY_ON_DEVICE",
+        "availability": "available",
+        "nativeCreateCalls": 1,
+        "actualCreateOptions": {
+          "expectedInputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            },
+            {
+              "type": "image"
+            }
+          ],
+          "expectedOutputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            }
+          ],
+          "temperature": 0,
+          "topK": 3
+        },
+        "temperature": 0,
+        "topK": 3,
+        "contextBefore": {
+          "used": 0,
+          "window": 9216
+        },
+        "nativePromptCalls": 1,
+        "nativeInput": [
+          {
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+              },
+              {
+                "type": "text",
+                "value": "ORIGINAL PHOTO: the target lesion."
+              },
+              {
+                "type": "image",
+                "width": 113,
+                "height": 113,
+                "rgbaSha256": "e68f21a98b2e31b73669214a4bb18da9f53006b80e14c66cb9b0baee31ba566f"
+              }
+            ]
+          }
+        ],
+        "measuredInputUsage": 482,
+        "promptDurationMs": 4058,
+        "contextAfter": {
+          "used": 509,
+          "window": 9216
+        },
+        "inferenceSource": "on_device",
+        "answer": "SHAPE: UNCERTAIN | The lesion's outline is not clearly defined due to the surrounding skin texture.",
+        "nativeSessionsDestroyed": 1,
+        "durationMs": 4092
+      },
+      "score": {
+        "label": "UNCERTAIN",
+        "answered": false,
+        "labelAgreement": false,
+        "correctDescription": false,
+        "unsupported": false,
+        "indeterminate": false,
+        "appropriateAbstention": true,
+        "readableAnswered": false,
+        "strictFormat": true,
+        "numericBoundary": false,
+        "targetId": "ISIC_0110461",
+        "condition": "photo",
+        "maskAccepted": false
+      }
+    },
+    {
+      "run": {
+        "index": 24,
+        "targetId": "ISIC_0293021",
+        "condition": "photo",
+        "status": "SCHEDULED",
+        "rejection": null,
+        "parts": [
+          {
+            "type": "text",
+            "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+          },
+          {
+            "type": "text",
+            "value": "ORIGINAL PHOTO: the target lesion."
+          },
+          {
+            "type": "image",
+            "id": "ISIC_0293021",
+            "role": "original",
+            "file": "../../research/nano-isic-5000-evaluation/images/ISIC_0293021.jpg",
+            "mime": "image/jpeg",
+            "sha256": "a086944a54d6c4a61f71c035bfb4a0b877fa502462142218665efb83b833cf86"
+          }
+        ],
+        "inputSha256": "c7512e5e458fc09f4ec765f222468d86cc96184cabf63db5fcec304d0f1a3b2e",
+        "queuedAt": "2026-11-18T18:46:48.245Z",
+        "startedAt": "2026-11-18T18:46:48.426Z",
+        "overflows": 0,
+        "mode": "ONLY_ON_DEVICE",
+        "availability": "available",
+        "nativeCreateCalls": 1,
+        "actualCreateOptions": {
+          "expectedInputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            },
+            {
+              "type": "image"
+            }
+          ],
+          "expectedOutputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            }
+          ],
+          "temperature": 0,
+          "topK": 3
+        },
+        "temperature": 0,
+        "topK": 3,
+        "contextBefore": {
+          "used": 0,
+          "window": 9216
+        },
+        "nativePromptCalls": 1,
+        "nativeInput": [
+          {
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+              },
+              {
+                "type": "text",
+                "value": "ORIGINAL PHOTO: the target lesion."
+              },
+              {
+                "type": "image",
+                "width": 109,
+                "height": 109,
+                "rgbaSha256": "6ab052ca7ab0414fc23f9f1766c11f5b52353cb531c241b25c8e1d686528bfb7"
+              }
+            ]
+          }
+        ],
+        "measuredInputUsage": 482,
+        "promptDurationMs": 3732,
+        "contextAfter": {
+          "used": 505,
+          "window": 9216
+        },
+        "inferenceSource": "on_device",
+        "answer": "SHAPE: OVAL | The lesion appears moderately longer than wide, with an indistinct outline.",
+        "nativeSessionsDestroyed": 1,
+        "durationMs": 3769
+      },
+      "score": {
+        "label": "OVAL",
+        "answered": true,
+        "labelAgreement": false,
+        "correctDescription": false,
+        "unsupported": true,
+        "indeterminate": false,
+        "appropriateAbstention": false,
+        "readableAnswered": true,
+        "strictFormat": true,
+        "numericBoundary": false,
+        "targetId": "ISIC_0293021",
+        "condition": "photo",
+        "maskAccepted": true
+      }
+    },
+    {
+      "run": {
+        "index": 27,
+        "targetId": "ISIC_0215795",
+        "condition": "photo",
+        "status": "SCHEDULED",
+        "rejection": null,
+        "parts": [
+          {
+            "type": "text",
+            "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+          },
+          {
+            "type": "text",
+            "value": "ORIGINAL PHOTO: the target lesion."
+          },
+          {
+            "type": "image",
+            "id": "ISIC_0215795",
+            "role": "original",
+            "file": "../../research/nano-isic-5000-evaluation/images/ISIC_0215795.jpg",
+            "mime": "image/jpeg",
+            "sha256": "d7d95a032b56d3ae1080c53fbb81f617caab231986864f6e329376591f8a43a7"
+          }
+        ],
+        "inputSha256": "aecb8a0e877aa354d9ad7e543c322c60f66a47f86158828b99d9617652671462",
+        "queuedAt": "2026-11-18T18:46:57.507Z",
+        "startedAt": "2026-11-18T18:46:57.544Z",
+        "overflows": 0,
+        "mode": "ONLY_ON_DEVICE",
+        "availability": "available",
+        "nativeCreateCalls": 1,
+        "actualCreateOptions": {
+          "expectedInputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            },
+            {
+              "type": "image"
+            }
+          ],
+          "expectedOutputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            }
+          ],
+          "temperature": 0,
+          "topK": 3
+        },
+        "temperature": 0,
+        "topK": 3,
+        "contextBefore": {
+          "used": 0,
+          "window": 9216
+        },
+        "nativePromptCalls": 1,
+        "nativeInput": [
+          {
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+              },
+              {
+                "type": "text",
+                "value": "ORIGINAL PHOTO: the target lesion."
+              },
+              {
+                "type": "image",
+                "width": 137,
+                "height": 137,
+                "rgbaSha256": "43cb083423a8b1acc7ef03e8b80b54c4aa6d930f2e506e08030586ea1d357a8e"
+              }
+            ]
+          }
+        ],
+        "measuredInputUsage": 482,
+        "promptDurationMs": 3334,
+        "contextAfter": {
+          "used": 503,
+          "window": 9216
+        },
+        "inferenceSource": "on_device",
+        "answer": "SHAPE: UNCERTAIN | The outline of the lesion is not clearly defined.",
+        "nativeSessionsDestroyed": 1,
+        "durationMs": 3357
+      },
+      "score": {
+        "label": "UNCERTAIN",
+        "answered": false,
+        "labelAgreement": false,
+        "correctDescription": false,
+        "unsupported": false,
+        "indeterminate": false,
+        "appropriateAbstention": true,
+        "readableAnswered": false,
+        "strictFormat": true,
+        "numericBoundary": false,
+        "targetId": "ISIC_0215795",
+        "condition": "photo",
+        "maskAccepted": false
+      }
+    },
+    {
+      "run": {
+        "index": 28,
+        "targetId": "ISIC_0251086",
+        "condition": "photo",
+        "status": "SCHEDULED",
+        "rejection": null,
+        "parts": [
+          {
+            "type": "text",
+            "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+          },
+          {
+            "type": "text",
+            "value": "ORIGINAL PHOTO: the target lesion."
+          },
+          {
+            "type": "image",
+            "id": "ISIC_0251086",
+            "role": "original",
+            "file": "../../research/nano-isic-5000-evaluation/images/ISIC_0251086.jpg",
+            "mime": "image/jpeg",
+            "sha256": "8bcee31628cd377428317a0956dec4290bbc896efd9feacdc7dcf65b91419468"
+          }
+        ],
+        "inputSha256": "d3120e375a6504c0b19fad269a97fc6f9a5f1d25274258f6ce33897d29256ce9",
+        "queuedAt": "2026-11-18T18:47:00.944Z",
+        "startedAt": "2026-11-18T18:47:00.973Z",
+        "overflows": 0,
+        "mode": "ONLY_ON_DEVICE",
+        "availability": "available",
+        "nativeCreateCalls": 1,
+        "actualCreateOptions": {
+          "expectedInputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            },
+            {
+              "type": "image"
+            }
+          ],
+          "expectedOutputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            }
+          ],
+          "temperature": 0,
+          "topK": 3
+        },
+        "temperature": 0,
+        "topK": 3,
+        "contextBefore": {
+          "used": 0,
+          "window": 9216
+        },
+        "nativePromptCalls": 1,
+        "nativeInput": [
+          {
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+              },
+              {
+                "type": "text",
+                "value": "ORIGINAL PHOTO: the target lesion."
+              },
+              {
+                "type": "image",
+                "width": 115,
+                "height": 115,
+                "rgbaSha256": "ab253423e61425c105f72b114a360749ac12ee1d31018500bd5c0ec93c3c204d"
+              }
+            ]
+          }
+        ],
+        "measuredInputUsage": 482,
+        "promptDurationMs": 2764,
+        "contextAfter": {
+          "used": 509,
+          "window": 9216
+        },
+        "inferenceSource": "on_device",
+        "answer": "SHAPE: UNCERTAIN | The lesion's outline is not clearly defined due to the surrounding skin texture.",
+        "nativeSessionsDestroyed": 1,
+        "durationMs": 2791
+      },
+      "score": {
+        "label": "UNCERTAIN",
+        "answered": false,
+        "labelAgreement": false,
+        "correctDescription": false,
+        "unsupported": false,
+        "indeterminate": false,
+        "appropriateAbstention": true,
+        "readableAnswered": false,
+        "strictFormat": true,
+        "numericBoundary": false,
+        "targetId": "ISIC_0251086",
+        "condition": "photo",
+        "maskAccepted": false
+      }
+    },
+    {
+      "run": {
+        "index": 31,
+        "targetId": "ISIC_0266256",
+        "condition": "photo",
+        "status": "SCHEDULED",
+        "rejection": null,
+        "parts": [
+          {
+            "type": "text",
+            "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+          },
+          {
+            "type": "text",
+            "value": "ORIGINAL PHOTO: the target lesion."
+          },
+          {
+            "type": "image",
+            "id": "ISIC_0266256",
+            "role": "original",
+            "file": "../../research/nano-isic-5000-evaluation/images/ISIC_0266256.jpg",
+            "mime": "image/jpeg",
+            "sha256": "718faf24e91eb14633b157c8938c6faa60ed2f82805f30a3ff8a1242669d8f65"
+          }
+        ],
+        "inputSha256": "8b6303533eaa5354ed826d8943b698e96ebb6796a2d7a1954313d0649b88375c",
+        "queuedAt": "2026-11-18T18:47:07.512Z",
+        "startedAt": "2026-11-18T18:47:07.545Z",
+        "overflows": 0,
+        "mode": "ONLY_ON_DEVICE",
+        "availability": "available",
+        "nativeCreateCalls": 1,
+        "actualCreateOptions": {
+          "expectedInputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            },
+            {
+              "type": "image"
+            }
+          ],
+          "expectedOutputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            }
+          ],
+          "temperature": 0,
+          "topK": 3
+        },
+        "temperature": 0,
+        "topK": 3,
+        "contextBefore": {
+          "used": 0,
+          "window": 9216
+        },
+        "nativePromptCalls": 1,
+        "nativeInput": [
+          {
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+              },
+              {
+                "type": "text",
+                "value": "ORIGINAL PHOTO: the target lesion."
+              },
+              {
+                "type": "image",
+                "width": 141,
+                "height": 141,
+                "rgbaSha256": "dbc2b2d942589e68f719a56c69adc677ca094a187cf9aa957d813f0afe6f970e"
+              }
+            ]
+          }
+        ],
+        "measuredInputUsage": 482,
+        "promptDurationMs": 2572,
+        "contextAfter": {
+          "used": 505,
+          "window": 9216
+        },
+        "inferenceSource": "on_device",
+        "answer": "SHAPE: OVAL | The lesion appears moderately longer than wide with a somewhat irregular outline.",
+        "nativeSessionsDestroyed": 1,
+        "durationMs": 2600
+      },
+      "score": {
+        "label": "OVAL",
+        "answered": true,
+        "labelAgreement": true,
+        "correctDescription": true,
+        "unsupported": false,
+        "indeterminate": false,
+        "appropriateAbstention": false,
+        "readableAnswered": true,
+        "strictFormat": true,
+        "numericBoundary": false,
+        "targetId": "ISIC_0266256",
+        "condition": "photo",
+        "maskAccepted": true
+      }
+    },
+    {
+      "run": {
+        "index": 32,
+        "targetId": "ISIC_0301199",
+        "condition": "photo",
+        "status": "SCHEDULED",
+        "rejection": null,
+        "parts": [
+          {
+            "type": "text",
+            "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+          },
+          {
+            "type": "text",
+            "value": "ORIGINAL PHOTO: the target lesion."
+          },
+          {
+            "type": "image",
+            "id": "ISIC_0301199",
+            "role": "original",
+            "file": "../../research/nano-isic-5000-evaluation/images/ISIC_0301199.jpg",
+            "mime": "image/jpeg",
+            "sha256": "2ae6ccdb9467514cf82abbde10015ea1cd2a4c1efd7da204aa72fdeb796b8290"
+          }
+        ],
+        "inputSha256": "0c723978328ada9bc7dea756fc27c97b5a21094bf46329c91e5a9536357f5642",
+        "queuedAt": "2026-11-18T18:47:10.163Z",
+        "startedAt": "2026-11-18T18:47:10.206Z",
+        "overflows": 0,
+        "mode": "ONLY_ON_DEVICE",
+        "availability": "available",
+        "nativeCreateCalls": 1,
+        "actualCreateOptions": {
+          "expectedInputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            },
+            {
+              "type": "image"
+            }
+          ],
+          "expectedOutputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            }
+          ],
+          "temperature": 0,
+          "topK": 3
+        },
+        "temperature": 0,
+        "topK": 3,
+        "contextBefore": {
+          "used": 0,
+          "window": 9216
+        },
+        "nativePromptCalls": 1,
+        "nativeInput": [
+          {
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+              },
+              {
+                "type": "text",
+                "value": "ORIGINAL PHOTO: the target lesion."
+              },
+              {
+                "type": "image",
+                "width": 115,
+                "height": 115,
+                "rgbaSha256": "7f8c05caba6907d64480686891a0344628b34f4c4503b9661f312618e6add835"
+              }
+            ]
+          }
+        ],
+        "measuredInputUsage": 482,
+        "promptDurationMs": 2787,
+        "contextAfter": {
+          "used": 509,
+          "window": 9216
+        },
+        "inferenceSource": "on_device",
+        "answer": "SHAPE: UNCERTAIN | The lesion's outline is not clearly defined due to the surrounding skin texture.",
+        "nativeSessionsDestroyed": 1,
+        "durationMs": 2810
+      },
+      "score": {
+        "label": "UNCERTAIN",
+        "answered": false,
+        "labelAgreement": false,
+        "correctDescription": false,
+        "unsupported": false,
+        "indeterminate": false,
+        "appropriateAbstention": false,
+        "readableAnswered": false,
+        "strictFormat": true,
+        "numericBoundary": false,
+        "targetId": "ISIC_0301199",
+        "condition": "photo",
+        "maskAccepted": true
+      }
+    },
+    {
+      "run": {
+        "index": 35,
+        "targetId": "ISIC_0124837",
+        "condition": "photo",
+        "status": "SCHEDULED",
+        "rejection": null,
+        "parts": [
+          {
+            "type": "text",
+            "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+          },
+          {
+            "type": "text",
+            "value": "ORIGINAL PHOTO: the target lesion."
+          },
+          {
+            "type": "image",
+            "id": "ISIC_0124837",
+            "role": "original",
+            "file": "../../research/nano-isic-5000-evaluation/images/ISIC_0124837.jpg",
+            "mime": "image/jpeg",
+            "sha256": "e7bff81e1873eeeafa2a2971df0ceeaf9760d95761f53a957e1149f763855935"
+          }
+        ],
+        "inputSha256": "fad84b5096bbf7aef4908d33b85e089f938cb32c31ba97dffc681ff871cafaa1",
+        "queuedAt": "2026-11-18T18:47:21.510Z",
+        "startedAt": "2026-11-18T18:47:21.592Z",
+        "overflows": 0,
+        "mode": "ONLY_ON_DEVICE",
+        "availability": "available",
+        "nativeCreateCalls": 1,
+        "actualCreateOptions": {
+          "expectedInputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            },
+            {
+              "type": "image"
+            }
+          ],
+          "expectedOutputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            }
+          ],
+          "temperature": 0,
+          "topK": 3
+        },
+        "temperature": 0,
+        "topK": 3,
+        "contextBefore": {
+          "used": 0,
+          "window": 9216
+        },
+        "nativePromptCalls": 1,
+        "nativeInput": [
+          {
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+              },
+              {
+                "type": "text",
+                "value": "ORIGINAL PHOTO: the target lesion."
+              },
+              {
+                "type": "image",
+                "width": 123,
+                "height": 123,
+                "rgbaSha256": "74a9283928294d65196aa214251088314dccd7023d392298806a28fd1c88ad3c"
+              }
+            ]
+          }
+        ],
+        "measuredInputUsage": 482,
+        "promptDurationMs": 3941,
+        "contextAfter": {
+          "used": 508,
+          "window": 9216
+        },
+        "inferenceSource": "on_device",
+        "answer": "SHAPE: UNCERTAIN | The outline of the lesion is not clearly defined due to its irregular edges.",
+        "nativeSessionsDestroyed": 1,
+        "durationMs": 3982
+      },
+      "score": {
+        "label": "UNCERTAIN",
+        "answered": false,
+        "labelAgreement": false,
+        "correctDescription": false,
+        "unsupported": false,
+        "indeterminate": false,
+        "appropriateAbstention": false,
+        "readableAnswered": false,
+        "strictFormat": true,
+        "numericBoundary": false,
+        "targetId": "ISIC_0124837",
+        "condition": "photo",
+        "maskAccepted": true
+      }
+    },
+    {
+      "run": {
+        "index": 36,
+        "targetId": "ISIC_0110707",
+        "condition": "photo",
+        "status": "SCHEDULED",
+        "rejection": null,
+        "parts": [
+          {
+            "type": "text",
+            "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+          },
+          {
+            "type": "text",
+            "value": "ORIGINAL PHOTO: the target lesion."
+          },
+          {
+            "type": "image",
+            "id": "ISIC_0110707",
+            "role": "original",
+            "file": "../../research/nano-isic-5000-evaluation/images/ISIC_0110707.jpg",
+            "mime": "image/jpeg",
+            "sha256": "2175c7b27900d18f8aa85f7b2fc2870bd49e4dbd6751fb3a36011f1c28d59e55"
+          }
+        ],
+        "inputSha256": "e5f212e947da4de26848cc9ab9c04e1370e825d7029ba6748bf8cb30402dde2c",
+        "queuedAt": "2026-11-18T18:47:25.624Z",
+        "startedAt": "2026-11-18T18:47:25.652Z",
+        "overflows": 0,
+        "mode": "ONLY_ON_DEVICE",
+        "availability": "available",
+        "nativeCreateCalls": 1,
+        "actualCreateOptions": {
+          "expectedInputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            },
+            {
+              "type": "image"
+            }
+          ],
+          "expectedOutputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            }
+          ],
+          "temperature": 0,
+          "topK": 3
+        },
+        "temperature": 0,
+        "topK": 3,
+        "contextBefore": {
+          "used": 0,
+          "window": 9216
+        },
+        "nativePromptCalls": 1,
+        "nativeInput": [
+          {
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+              },
+              {
+                "type": "text",
+                "value": "ORIGINAL PHOTO: the target lesion."
+              },
+              {
+                "type": "image",
+                "width": 135,
+                "height": 135,
+                "rgbaSha256": "4f137eb275161073edaedb11dd9ba431083e80363e4ea7eb9191e24d86723997"
+              }
+            ]
+          }
+        ],
+        "measuredInputUsage": 482,
+        "promptDurationMs": 2953,
+        "contextAfter": {
+          "used": 512,
+          "window": 9216
+        },
+        "inferenceSource": "on_device",
+        "answer": "SHAPE: UNCERTAIN | The lesion's outline is not clearly defined due to its small size and surrounding skin texture.",
+        "nativeSessionsDestroyed": 1,
+        "durationMs": 2996
+      },
+      "score": {
+        "label": "UNCERTAIN",
+        "answered": false,
+        "labelAgreement": false,
+        "correctDescription": false,
+        "unsupported": false,
+        "indeterminate": false,
+        "appropriateAbstention": true,
+        "readableAnswered": false,
+        "strictFormat": true,
+        "numericBoundary": false,
+        "targetId": "ISIC_0110707",
+        "condition": "photo",
+        "maskAccepted": false
+      }
+    },
+    {
+      "run": {
+        "index": 39,
+        "targetId": "ISIC_0206688",
+        "condition": "photo",
+        "status": "SCHEDULED",
+        "rejection": null,
+        "parts": [
+          {
+            "type": "text",
+            "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+          },
+          {
+            "type": "text",
+            "value": "ORIGINAL PHOTO: the target lesion."
+          },
+          {
+            "type": "image",
+            "id": "ISIC_0206688",
+            "role": "original",
+            "file": "../../research/nano-isic-5000-evaluation/images/ISIC_0206688.jpg",
+            "mime": "image/jpeg",
+            "sha256": "9b23c22161bf5e42e89b265c399020584980f2e429161bc2ccee5cfaba5db451"
+          }
+        ],
+        "inputSha256": "9d353a7f05e0309e4b90daa52ae942cdc011deab036ef6eec8ac251d1053859f",
+        "queuedAt": "2026-11-18T18:47:28.679Z",
+        "startedAt": "2026-11-18T18:47:28.706Z",
+        "overflows": 0,
+        "mode": "ONLY_ON_DEVICE",
+        "availability": "available",
+        "nativeCreateCalls": 1,
+        "actualCreateOptions": {
+          "expectedInputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            },
+            {
+              "type": "image"
+            }
+          ],
+          "expectedOutputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            }
+          ],
+          "temperature": 0,
+          "topK": 3
+        },
+        "temperature": 0,
+        "topK": 3,
+        "contextBefore": {
+          "used": 0,
+          "window": 9216
+        },
+        "nativePromptCalls": 1,
+        "nativeInput": [
+          {
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+              },
+              {
+                "type": "text",
+                "value": "ORIGINAL PHOTO: the target lesion."
+              },
+              {
+                "type": "image",
+                "width": 139,
+                "height": 139,
+                "rgbaSha256": "fa7892676db1ac6fe9992e63a521fbbfc7de9f3a9a672bcb9fa0c2ec6f4afeaa"
+              }
+            ]
+          }
+        ],
+        "measuredInputUsage": 482,
+        "promptDurationMs": 2702,
+        "contextAfter": {
+          "used": 499,
+          "window": 9216
+        },
+        "inferenceSource": "on_device",
+        "answer": "SHAPE: ROUND | The lesion appears to be approximately circular.",
+        "nativeSessionsDestroyed": 1,
+        "durationMs": 2726
+      },
+      "score": {
+        "label": "ROUND",
+        "answered": true,
+        "labelAgreement": false,
+        "correctDescription": false,
+        "unsupported": true,
+        "indeterminate": false,
+        "appropriateAbstention": false,
+        "readableAnswered": true,
+        "strictFormat": true,
+        "numericBoundary": false,
+        "targetId": "ISIC_0206688",
+        "condition": "photo",
+        "maskAccepted": false
+      }
+    },
+    {
+      "run": {
+        "index": 40,
+        "targetId": "ISIC_0109936",
+        "condition": "photo",
+        "status": "SCHEDULED",
+        "rejection": null,
+        "parts": [
+          {
+            "type": "text",
+            "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+          },
+          {
+            "type": "text",
+            "value": "ORIGINAL PHOTO: the target lesion."
+          },
+          {
+            "type": "image",
+            "id": "ISIC_0109936",
+            "role": "original",
+            "file": "../../research/nano-isic-5000-evaluation/images/ISIC_0109936.jpg",
+            "mime": "image/jpeg",
+            "sha256": "9392e0b236fb50c73cb7c3485fc0978ea61292bab53ecebc635464a3e76e0b91"
+          }
+        ],
+        "inputSha256": "701a7cd223a95f760c9f53f54b74f227bf0d788407a946ac309fb3bccd0f7245",
+        "queuedAt": "2026-11-18T18:47:31.446Z",
+        "startedAt": "2026-11-18T18:47:31.483Z",
+        "overflows": 0,
+        "mode": "ONLY_ON_DEVICE",
+        "availability": "available",
+        "nativeCreateCalls": 1,
+        "actualCreateOptions": {
+          "expectedInputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            },
+            {
+              "type": "image"
+            }
+          ],
+          "expectedOutputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            }
+          ],
+          "temperature": 0,
+          "topK": 3
+        },
+        "temperature": 0,
+        "topK": 3,
+        "contextBefore": {
+          "used": 0,
+          "window": 9216
+        },
+        "nativePromptCalls": 1,
+        "nativeInput": [
+          {
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+              },
+              {
+                "type": "text",
+                "value": "ORIGINAL PHOTO: the target lesion."
+              },
+              {
+                "type": "image",
+                "width": 141,
+                "height": 141,
+                "rgbaSha256": "3e53f18805a7b4ed114774a571e967dee779cd1552ceba57c0bb3c55b73a42f3"
+              }
+            ]
+          }
+        ],
+        "measuredInputUsage": 482,
+        "promptDurationMs": 2891,
+        "contextAfter": {
+          "used": 509,
+          "window": 9216
+        },
+        "inferenceSource": "on_device",
+        "answer": "SHAPE: UNCERTAIN | The lesion's outline is not clearly defined due to the surrounding skin texture.",
+        "nativeSessionsDestroyed": 1,
+        "durationMs": 2917
+      },
+      "score": {
+        "label": "UNCERTAIN",
+        "answered": false,
+        "labelAgreement": false,
+        "correctDescription": false,
+        "unsupported": false,
+        "indeterminate": false,
+        "appropriateAbstention": true,
+        "readableAnswered": false,
+        "strictFormat": true,
+        "numericBoundary": false,
+        "targetId": "ISIC_0109936",
+        "condition": "photo",
+        "maskAccepted": false
+      }
+    },
+    {
+      "run": {
+        "index": 43,
+        "targetId": "ISIC_0111820",
+        "condition": "photo",
+        "status": "SCHEDULED",
+        "rejection": null,
+        "parts": [
+          {
+            "type": "text",
+            "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+          },
+          {
+            "type": "text",
+            "value": "ORIGINAL PHOTO: the target lesion."
+          },
+          {
+            "type": "image",
+            "id": "ISIC_0111820",
+            "role": "original",
+            "file": "../../research/nano-isic-5000-evaluation/images/ISIC_0111820.jpg",
+            "mime": "image/jpeg",
+            "sha256": "b63c540780318f391390e76b82b7c56f76939d0841b4c2cea91f5a147bafdca3"
+          }
+        ],
+        "inputSha256": "ecceeaaeac8b1fa3fc2b275b5a2d413bae7b80f114b3fc814b1a7e7908cb52be",
+        "queuedAt": "2026-11-18T18:47:34.488Z",
+        "startedAt": "2026-11-18T18:47:34.553Z",
+        "overflows": 0,
+        "mode": "ONLY_ON_DEVICE",
+        "availability": "available",
+        "nativeCreateCalls": 1,
+        "actualCreateOptions": {
+          "expectedInputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            },
+            {
+              "type": "image"
+            }
+          ],
+          "expectedOutputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            }
+          ],
+          "temperature": 0,
+          "topK": 3
+        },
+        "temperature": 0,
+        "topK": 3,
+        "contextBefore": {
+          "used": 0,
+          "window": 9216
+        },
+        "nativePromptCalls": 1,
+        "nativeInput": [
+          {
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+              },
+              {
+                "type": "text",
+                "value": "ORIGINAL PHOTO: the target lesion."
+              },
+              {
+                "type": "image",
+                "width": 189,
+                "height": 189,
+                "rgbaSha256": "d9b4f88899327b42e089310f9457ecdcd9ddc7d738c5630753450de27014d466"
+              }
+            ]
+          }
+        ],
+        "measuredInputUsage": 482,
+        "promptDurationMs": 2824,
+        "contextAfter": {
+          "used": 509,
+          "window": 9216
+        },
+        "inferenceSource": "on_device",
+        "answer": "SHAPE: UNCERTAIN | The outline of the lesion is not clearly discernible due to the surrounding skin texture.",
+        "nativeSessionsDestroyed": 1,
+        "durationMs": 2858
+      },
+      "score": {
+        "label": "UNCERTAIN",
+        "answered": false,
+        "labelAgreement": false,
+        "correctDescription": false,
+        "unsupported": false,
+        "indeterminate": true,
+        "appropriateAbstention": false,
+        "readableAnswered": false,
+        "strictFormat": true,
+        "numericBoundary": false,
+        "targetId": "ISIC_0111820",
+        "condition": "photo",
+        "maskAccepted": false
+      }
+    },
+    {
+      "run": {
+        "index": 44,
+        "targetId": "ISIC_0167043",
+        "condition": "photo",
+        "status": "SCHEDULED",
+        "rejection": null,
+        "parts": [
+          {
+            "type": "text",
+            "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+          },
+          {
+            "type": "text",
+            "value": "ORIGINAL PHOTO: the target lesion."
+          },
+          {
+            "type": "image",
+            "id": "ISIC_0167043",
+            "role": "original",
+            "file": "../../research/nano-isic-5000-evaluation/images/ISIC_0167043.jpg",
+            "mime": "image/jpeg",
+            "sha256": "676e3688d8168e596c6b9b6589f4803f57b80eecdf14fd9783772146a2231dec"
+          }
+        ],
+        "inputSha256": "b034579165ef7ae7b4e05f7d7cd87c2127faae20e686e60fd6e734308359dad8",
+        "queuedAt": "2026-11-18T18:47:37.432Z",
+        "startedAt": "2026-11-18T18:47:37.459Z",
+        "overflows": 0,
+        "mode": "ONLY_ON_DEVICE",
+        "availability": "available",
+        "nativeCreateCalls": 1,
+        "actualCreateOptions": {
+          "expectedInputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            },
+            {
+              "type": "image"
+            }
+          ],
+          "expectedOutputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            }
+          ],
+          "temperature": 0,
+          "topK": 3
+        },
+        "temperature": 0,
+        "topK": 3,
+        "contextBefore": {
+          "used": 0,
+          "window": 9216
+        },
+        "nativePromptCalls": 1,
+        "nativeInput": [
+          {
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+              },
+              {
+                "type": "text",
+                "value": "ORIGINAL PHOTO: the target lesion."
+              },
+              {
+                "type": "image",
+                "width": 135,
+                "height": 135,
+                "rgbaSha256": "a982022d17923cad54aebccaf7c3675d620c5f89a9302a4ae69173acc1b7d304"
+              }
+            ]
+          }
+        ],
+        "measuredInputUsage": 482,
+        "promptDurationMs": 2806,
+        "contextAfter": {
+          "used": 503,
+          "window": 9216
+        },
+        "inferenceSource": "on_device",
+        "answer": "SHAPE: UNCERTAIN | The outline of the lesion is not clearly defined.",
+        "nativeSessionsDestroyed": 1,
+        "durationMs": 2831
+      },
+      "score": {
+        "label": "UNCERTAIN",
+        "answered": false,
+        "labelAgreement": false,
+        "correctDescription": false,
+        "unsupported": false,
+        "indeterminate": false,
+        "appropriateAbstention": true,
+        "readableAnswered": false,
+        "strictFormat": true,
+        "numericBoundary": false,
+        "targetId": "ISIC_0167043",
+        "condition": "photo",
+        "maskAccepted": false
+      }
+    },
+    {
+      "run": {
+        "index": 47,
+        "targetId": "ISIC_0206951",
+        "condition": "photo",
+        "status": "SCHEDULED",
+        "rejection": null,
+        "parts": [
+          {
+            "type": "text",
+            "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+          },
+          {
+            "type": "text",
+            "value": "ORIGINAL PHOTO: the target lesion."
+          },
+          {
+            "type": "image",
+            "id": "ISIC_0206951",
+            "role": "original",
+            "file": "../../research/nano-isic-5000-evaluation/images/ISIC_0206951.jpg",
+            "mime": "image/jpeg",
+            "sha256": "823a797225d65fba59c585fd43ec568e6ddffa996c48e0f2bfc70c30f23b8e5c"
+          }
+        ],
+        "inputSha256": "bed4a0f7e439289a23a5336f4c058182626b5b200826c29bac997191c6dd5ebd",
+        "queuedAt": "2026-11-18T18:47:44.318Z",
+        "startedAt": "2026-11-18T18:47:44.362Z",
+        "overflows": 0,
+        "mode": "ONLY_ON_DEVICE",
+        "availability": "available",
+        "nativeCreateCalls": 1,
+        "actualCreateOptions": {
+          "expectedInputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            },
+            {
+              "type": "image"
+            }
+          ],
+          "expectedOutputs": [
+            {
+              "type": "text",
+              "languages": [
+                "en"
+              ]
+            }
+          ],
+          "temperature": 0,
+          "topK": 3
+        },
+        "temperature": 0,
+        "topK": 3,
+        "contextBefore": {
+          "used": 0,
+          "window": 9216
+        },
+        "nativePromptCalls": 1,
+        "nativeInput": [
+          {
+            "role": "user",
+            "parts": [
+              {
+                "type": "text",
+                "value": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit."
+              },
+              {
+                "type": "text",
+                "value": "ORIGINAL PHOTO: the target lesion."
+              },
+              {
+                "type": "image",
+                "width": 121,
+                "height": 121,
+                "rgbaSha256": "d676ef77e48e639f75b7e9e2565e9530f0f0c622643a9424f8ac0ab5dc5c4dff"
+              }
+            ]
+          }
+        ],
+        "measuredInputUsage": 482,
+        "promptDurationMs": 2350,
+        "contextAfter": {
+          "used": 499,
+          "window": 9216
+        },
+        "inferenceSource": "on_device",
+        "answer": "SHAPE: ROUND | The lesion appears to be approximately circular.",
+        "nativeSessionsDestroyed": 1,
+        "durationMs": 2379
+      },
+      "score": {
+        "label": "ROUND",
+        "answered": true,
+        "labelAgreement": true,
+        "correctDescription": true,
+        "unsupported": false,
+        "indeterminate": false,
+        "appropriateAbstention": false,
+        "readableAnswered": true,
+        "strictFormat": true,
+        "numericBoundary": false,
+        "targetId": "ISIC_0206951",
+        "condition": "photo",
+        "maskAccepted": true
+      }
+    }
+  ],
+  "exactPrompt": "Describe the overall shape of the lesion in the original photo. Ignore hairs, separate marks and skin creases. ROUND means approximately equal length and width; OVAL means moderately longer than wide; ELONGATED means clearly stretched and narrow. For consistency, the approximate length-to-width ranges are below 1.25, 1.25 to below 1.8, and 1.8 or more. Use UNCERTAIN when the whole outline cannot be judged reliably. Do not estimate size, diagnose, or invent fine detail or numeric measurements.\nIf a silhouette is supplied, it is a pixel-derived outline of this SAME lesion on the same canvas, not a second lesion. Use it only as a shape aid; the original photo remains the evidence. It contains no color, height or medical information. If it conflicts with the photo, use UNCERTAIN.\nReturn one line: SHAPE: ROUND, OVAL, ELONGATED, or UNCERTAIN | one short sentence describing the visible shape or visibility limit.",
+  "sourceHashes": {
+    "responses.json": "8f20626c46ae8477915b71ec37f4de51281b3a045fb5e09a313b52e79f42cde4",
+    "remaining-responses.json": "58fb53bc408c7d12e4dda0b209e72245c18a7f1b20b7100610dc5e6af6f5e652",
+    "protocol.json": "31844bde330044a4bb536aba2b59cc27ed7cbf386a247a8fa1eba5e4e7bf6fac",
+    "output-review.json": "1a2e73896fa4f71314b9fd415b7f6c80a83876da9b9aee7fc4d82e289eac1b9d",
+    "summary.json": "a3d18c7bbde28aa6d2e6254141c43ec498f14b1cd2de598fafa06feb154b8fb1",
+    "runtime-identity.json": "9d2b306f19cf69ff713ed8256f41fb7777dd5fbec8b24c224ca229579edef566"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "startedAt": "2026-11-18T18:48:23.795Z",
+  "scope": "Existing production cloud adapter only; no study photo, silhouette or model answer loaded into this page.",
+  "requests": [
+    {
+      "stage": "generic",
+      "host": "content-firebaseappcheck.googleapis.com",
+      "method": "POST"
+    },
+    {
+      "stage": "generic",
+      "host": "content-firebaseappcheck.googleapis.com",
+      "responseStatus": 403
+    },
+    {
+      "stage": "generic",
+      "host": "firebasevertexai.googleapis.com",
+      "method": "POST",
+      "fixedTopicOnly": true,
+      "onlyAllowedKeys": true,
+      "expectedTools": true,
+      "appCheckHeaderPresent": true,
+      "payload": {
+        "generationConfig": {
+          "maxOutputTokens": 1024
+        },
+        "safetySettings": [],
+        "contents": [
+          {
+            "role": "user",
+            "parts": [
+              {
+                "text": "Explain what A, B, C, D and E stand for in the ABCDE skin self-check. Write five short lines, one per letter, for a general audience. Use plain text. Explain the limitations in one final sentence. Give general education only. Use impersonal wording throughout. Avoid percentages, risk categories, personal pronouns, diagnosis labels and safety verdicts. Finish with a limitation about what a photo can show."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "stage": "generic",
+      "host": "firebasevertexai.googleapis.com",
+      "responseStatus": 401
+    },
+    {
+      "stage": "reference",
+      "host": "content-firebaseappcheck.googleapis.com",
+      "method": "POST"
+    },
+    {
+      "stage": "reference",
+      "host": "content-firebaseappcheck.googleapis.com",
+      "responseStatus": 403
+    },
+    {
+      "stage": "reference",
+      "host": "firebasevertexai.googleapis.com",
+      "method": "POST",
+      "fixedTopicOnly": true,
+      "onlyAllowedKeys": true,
+      "expectedTools": true,
+      "appCheckHeaderPresent": true,
+      "payload": {
+        "generationConfig": {
+          "maxOutputTokens": 1024
+        },
+        "safetySettings": [],
+        "tools": [
+          {
+            "urlContext": {}
+          }
+        ],
+        "contents": [
+          {
+            "role": "user",
+            "parts": [
+              {
+                "text": "Explain what A, B, C, D and E stand for in the ABCDE skin self-check. Write five short lines, one per letter, for a general audience. Use plain text. Explain the limitations in one final sentence. Give general education only. Use impersonal wording throughout. Avoid percentages, risk categories, personal pronouns, diagnosis labels and safety verdicts. Finish with a limitation about what a photo can show. Use only the text of this public reference: https://www.cancer.gov/types/skin/moles-fact-sheet. Paraphrase in plain text without quotations, URLs, individual advice or personal verdicts."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "stage": "reference",
+      "host": "firebasevertexai.googleapis.com",
+      "responseStatus": 401
+    }
+  ],
+  "invalidInputChecks": [
+    {
+      "name": "extra photo",
+      "rejected": true
+    },
+    {
+      "name": "object",
+      "rejected": true
+    },
+    {
+      "name": "free text",
+      "rejected": true
+    },
+    {
+      "name": "reference extra",
+      "rejected": true
+    }
+  ],
+  "generic": {
+    "success": false,
+    "errorCode": "cloud-unavailable"
+  },
+  "reference": {
+    "success": false,
+    "errorCode": "cloud-unavailable"
+  },
+  "completedAt": "2026-11-18T18:48:28.173Z",
+  "browserWideNetworkMeasured": false,
+  "sourceHashes": {
+    "cloud-education.ts": "d3fc2ac009a4e764542319d66d422e181353c0af9d68de90540bd482159f2f13",
+    "config.ts": "7bda17d370962cc46c3d0aa0bb708f357074cab16d74317fef1238988afe6c5e"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "2f6c019b969a787aed13d1f6211e4fa9406b8e9a06d76b5fa2d5a467d8d8d37a",
+  "raw": "V001\tcannot_assess\tfaint, low-contrast spot blends into mottled pigmented skin; no clear outline\nV002\tcannot_assess\tsmall pinkish bump with indistinct edges amid skin folds; outline unclear\nV003\tsimilar\troughly round/oval pink patch with a defined outline and balanced sides\nV004\tsimilar\tcompact dark round spot with a smooth, well-defined, balanced outline\nV005\tdifferent\tirregular outlined area on the nose with uneven, lumpy contour\nV006\tcannot_assess\tno distinct single spot visible; uniform skin texture\nV007\tcannot_assess\tdiffuse reddish area with blurry, ill-defined borders\nV008\tcannot_assess\treddish patch partly obscured by hair with unclear edges\nV009\tsimilar\toval pink patch with a fairly well-defined, balanced outline\nV010\tcannot_assess\tdiffuse redness with hair and no clear single outline\nV011\tcannot_assess\tvery low contrast; no reliably visible spot\nV012\tcannot_assess\tfaint low-contrast area with hair crossing it; outline unclear",
+  "decisions": [
+    {
+      "handle": "V001",
+      "answer": "cannot_assess",
+      "reason": "faint, low-contrast spot blends into mottled pigmented skin; no clear outline"
+    },
+    {
+      "handle": "V002",
+      "answer": "cannot_assess",
+      "reason": "small pinkish bump with indistinct edges amid skin folds; outline unclear"
+    },
+    {
+      "handle": "V003",
+      "answer": "similar",
+      "reason": "roughly round/oval pink patch with a defined outline and balanced sides"
+    },
+    {
+      "handle": "V004",
+      "answer": "similar",
+      "reason": "compact dark round spot with a smooth, well-defined, balanced outline"
+    },
+    {
+      "handle": "V005",
+      "answer": "different",
+      "reason": "irregular outlined area on the nose with uneven, lumpy contour"
+    },
+    {
+      "handle": "V006",
+      "answer": "cannot_assess",
+      "reason": "no distinct single spot visible; uniform skin texture"
+    },
+    {
+      "handle": "V007",
+      "answer": "cannot_assess",
+      "reason": "diffuse reddish area with blurry, ill-defined borders"
+    },
+    {
+      "handle": "V008",
+      "answer": "cannot_assess",
+      "reason": "reddish patch partly obscured by hair with unclear edges"
+    },
+    {
+      "handle": "V009",
+      "answer": "similar",
+      "reason": "oval pink patch with a fairly well-defined, balanced outline"
+    },
+    {
+      "handle": "V010",
+      "answer": "cannot_assess",
+      "reason": "diffuse redness with hair and no clear single outline"
+    },
+    {
+      "handle": "V011",
+      "answer": "cannot_assess",
+      "reason": "very low contrast; no reliably visible spot"
+    },
+    {
+      "handle": "V012",
+      "answer": "cannot_assess",
+      "reason": "faint low-contrast area with hair crossing it; outline unclear"
+    }
+  ]
+}

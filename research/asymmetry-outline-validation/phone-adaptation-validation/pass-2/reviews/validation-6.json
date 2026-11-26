@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "e5ac8066251584baf348ff5c8d2bb0c3f113be59596709e4880aa1fa18e513bb",
+  "raw": "V061\tcannot_assess\tOnly an ink circle is clearly visible; no distinct spot outline inside it.\nV062\tcannot_assess\tRaised patch has a blurry border and merges with an adjacent bump and redness.\nV063\tdifferent\tDark spot has a rounded body with a protrusion toward the upper right, so the sides differ.\nV064\tcannot_assess\tSmall spot on a skin fold is low in contrast, and the border is unclear.\nV065\tsimilar\tCompact dome is roughly round, and both sides mirror each other.\nV066\tdifferent\tLobulated, bumpy outline with an uneven bulge at the lower right.\nV067\tcannot_assess\tOnly a pen mark is visible; no clear spot outline.\nV068\tcannot_assess\tFaint bump inside a pen outline, with low contrast and an unclear edge.\nV069\tdifferent\tLumpy, notched outline with uneven projections on different sides.\nV070\tcannot_assess\tNo distinct single spot is visible, and the contrast is low.\nV071\tdifferent\tAngular dark shape with a pointed lower end and notched edges, so the two sides do not match.\nV072\tsimilar\tRoughly round central spot with an even outline on both sides.",
+  "decisions": [
+    {
+      "handle": "V061",
+      "answer": "cannot_assess",
+      "reason": "Only an ink circle is clearly visible; no distinct spot outline inside it."
+    },
+    {
+      "handle": "V062",
+      "answer": "cannot_assess",
+      "reason": "Raised patch has a blurry border and merges with an adjacent bump and redness."
+    },
+    {
+      "handle": "V063",
+      "answer": "different",
+      "reason": "Dark spot has a rounded body with a protrusion toward the upper right, so the sides differ."
+    },
+    {
+      "handle": "V064",
+      "answer": "cannot_assess",
+      "reason": "Small spot on a skin fold is low in contrast, and the border is unclear."
+    },
+    {
+      "handle": "V065",
+      "answer": "similar",
+      "reason": "Compact dome is roughly round, and both sides mirror each other."
+    },
+    {
+      "handle": "V066",
+      "answer": "different",
+      "reason": "Lobulated, bumpy outline with an uneven bulge at the lower right."
+    },
+    {
+      "handle": "V067",
+      "answer": "cannot_assess",
+      "reason": "Only a pen mark is visible; no clear spot outline."
+    },
+    {
+      "handle": "V068",
+      "answer": "cannot_assess",
+      "reason": "Faint bump inside a pen outline, with low contrast and an unclear edge."
+    },
+    {
+      "handle": "V069",
+      "answer": "different",
+      "reason": "Lumpy, notched outline with uneven projections on different sides."
+    },
+    {
+      "handle": "V070",
+      "answer": "cannot_assess",
+      "reason": "No distinct single spot is visible, and the contrast is low."
+    },
+    {
+      "handle": "V071",
+      "answer": "different",
+      "reason": "Angular dark shape with a pointed lower end and notched edges, so the two sides do not match."
+    },
+    {
+      "handle": "V072",
+      "answer": "similar",
+      "reason": "Roughly round central spot with an even outline on both sides."
+    }
+  ]
+}

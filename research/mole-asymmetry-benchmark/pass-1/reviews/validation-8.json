@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "392ff686546962d158df263a9667e2c995bd0981448826fc777974c325321901",
+  "raw": "V085\tcannot_assess\tvery faint, low-contrast patch with no clear outline\nV086\tsimilar\trounded dome with an even outline on both sides, though surrounding hair is nearby\nV087\tdifferent\tlobulated, irregular outline with a fold on the upper right, so the two sides differ\nV088\tsimilar\tlarge oval with a fairly even outline on both sides, though hair partly covers it\nV089\tsimilar\tsmall oval with a fairly even outline on both sides\nV090\tsimilar\tround, even outline on both sides\nV091\tdifferent\tsmall spot with an uneven, star-like outline and projections that differ from side to side\nV092\tsimilar\troughly rounded outline with comparable sides; the pen marking around it is excluded\nV093\tsimilar\tsmall tilted oval with comparable sides\nV094\tcannot_assess\tfaint, low-contrast spot with hair across it and no reliably visible outline\nV095\tcannot_assess\thair crosses the spot and the edge is hard to make out\nV096\tsimilar\tsmall round-to-oval spot with an even outline on both sides",
+  "decisions": [
+    {
+      "handle": "V085",
+      "answer": "cannot_assess",
+      "reason": "very faint, low-contrast patch with no clear outline"
+    },
+    {
+      "handle": "V086",
+      "answer": "similar",
+      "reason": "rounded dome with an even outline on both sides, though surrounding hair is nearby"
+    },
+    {
+      "handle": "V087",
+      "answer": "different",
+      "reason": "lobulated, irregular outline with a fold on the upper right, so the two sides differ"
+    },
+    {
+      "handle": "V088",
+      "answer": "similar",
+      "reason": "large oval with a fairly even outline on both sides, though hair partly covers it"
+    },
+    {
+      "handle": "V089",
+      "answer": "similar",
+      "reason": "small oval with a fairly even outline on both sides"
+    },
+    {
+      "handle": "V090",
+      "answer": "similar",
+      "reason": "round, even outline on both sides"
+    },
+    {
+      "handle": "V091",
+      "answer": "different",
+      "reason": "small spot with an uneven, star-like outline and projections that differ from side to side"
+    },
+    {
+      "handle": "V092",
+      "answer": "similar",
+      "reason": "roughly rounded outline with comparable sides; the pen marking around it is excluded"
+    },
+    {
+      "handle": "V093",
+      "answer": "similar",
+      "reason": "small tilted oval with comparable sides"
+    },
+    {
+      "handle": "V094",
+      "answer": "cannot_assess",
+      "reason": "faint, low-contrast spot with hair across it and no reliably visible outline"
+    },
+    {
+      "handle": "V095",
+      "answer": "cannot_assess",
+      "reason": "hair crosses the spot and the edge is hard to make out"
+    },
+    {
+      "handle": "V096",
+      "answer": "similar",
+      "reason": "small round-to-oval spot with an even outline on both sides"
+    }
+  ]
+}

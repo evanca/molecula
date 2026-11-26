@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "d4522b93427d51427566f7618470cbd7c6f7647ac2a16eb9de6bdbe5208762ff",
+  "raw": "V049\tcannot_assess\tFaint pink area with low contrast; only a pen-mark ring is clearly visible, and the spot's own edge is unclear\nV050\tsimilar\tRaised oval mound with a well-defined lower edge; both sides look alike, though the upper edge is slightly soft\nV051\tcannot_assess\tVery faint, low-contrast purplish patch with no clear outline\nV052\tdifferent\tIrregular, lobed outline with an uneven border and a notch at the bottom\nV053\tdifferent\tPale raised area tapers out to the left while the right side ends abruptly; hair is nearby but the shape is still visible\nV054\tdifferent\tLumpy, uneven outline traced in ink, with unequal sides on both axes\nV055\tcannot_assess\tLesion sits on the lip edge with the border cut off and obscured by crust; no clear full outline\nV056\tcannot_assess\tDiffuse pink area with no defined border\nV057\tsimilar\tCompact, roughly round pale spot with matching sides\nV058\tcannot_assess\tFuzzy red area with radiating, blurred edges; the outline is not reliably visible\nV059\tsimilar\tDark, well-defined round spot at center with matching sides\nV060\tcannot_assess\tTiny, faint whitish mark with low contrast and no reliable outline",
+  "decisions": [
+    {
+      "handle": "V049",
+      "answer": "cannot_assess",
+      "reason": "Faint pink area with low contrast; only a pen-mark ring is clearly visible, and the spot's own edge is unclear"
+    },
+    {
+      "handle": "V050",
+      "answer": "similar",
+      "reason": "Raised oval mound with a well-defined lower edge; both sides look alike, though the upper edge is slightly soft"
+    },
+    {
+      "handle": "V051",
+      "answer": "cannot_assess",
+      "reason": "Very faint, low-contrast purplish patch with no clear outline"
+    },
+    {
+      "handle": "V052",
+      "answer": "different",
+      "reason": "Irregular, lobed outline with an uneven border and a notch at the bottom"
+    },
+    {
+      "handle": "V053",
+      "answer": "different",
+      "reason": "Pale raised area tapers out to the left while the right side ends abruptly; hair is nearby but the shape is still visible"
+    },
+    {
+      "handle": "V054",
+      "answer": "different",
+      "reason": "Lumpy, uneven outline traced in ink, with unequal sides on both axes"
+    },
+    {
+      "handle": "V055",
+      "answer": "cannot_assess",
+      "reason": "Lesion sits on the lip edge with the border cut off and obscured by crust; no clear full outline"
+    },
+    {
+      "handle": "V056",
+      "answer": "cannot_assess",
+      "reason": "Diffuse pink area with no defined border"
+    },
+    {
+      "handle": "V057",
+      "answer": "similar",
+      "reason": "Compact, roughly round pale spot with matching sides"
+    },
+    {
+      "handle": "V058",
+      "answer": "cannot_assess",
+      "reason": "Fuzzy red area with radiating, blurred edges; the outline is not reliably visible"
+    },
+    {
+      "handle": "V059",
+      "answer": "similar",
+      "reason": "Dark, well-defined round spot at center with matching sides"
+    },
+    {
+      "handle": "V060",
+      "answer": "cannot_assess",
+      "reason": "Tiny, faint whitish mark with low contrast and no reliable outline"
+    }
+  ]
+}

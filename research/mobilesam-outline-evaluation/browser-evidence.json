@@ -1,0 +1,82 @@
+{
+  "runtime": "ONNX Runtime Web WASM, 1 thread",
+  "packageVersion": "1.23.2",
+  "servedFromLocalFixtures": [
+    "ort.wasm.min.js",
+    "browser.js",
+    "mobilesam.onnx",
+    "ort-wasm-simd-threaded.mjs",
+    "ort-wasm-simd-threaded.wasm",
+    "case-1-image.bin",
+    "case-1-point.bin",
+    "case-1-image.bin",
+    "case-1-point.bin",
+    "case-8-image.bin",
+    "case-8-point.bin"
+  ],
+  "externalRequestAttempts": [],
+  "browserOffline": true,
+  "graph": {
+    "bytes": 44371923,
+    "sha256": "55c8fe0dbaa9fea1745fdfc465679628a616ce55fb15eb56877cf089ddd0d539"
+  },
+  "wasmBytes": 11905541,
+  "sessionMs": 2067.699999988079,
+  "records": [
+    {
+      "phase": "cold",
+      "case": 1,
+      "inferenceMs": 2010.800000011921,
+      "scores": [
+        0.5882135033607483,
+        0.9409983158111572,
+        1.025842547416687
+      ],
+      "selected": 2,
+      "offline": true,
+      "nativeParity": {
+        "selectedEqual": true,
+        "maxScoreDelta": 1.5497207641601562e-06,
+        "iou": 1.0,
+        "boundaryF1": 1.0
+      }
+    },
+    {
+      "phase": "warm",
+      "case": 1,
+      "inferenceMs": 1959.2999999523163,
+      "scores": [
+        0.5882135033607483,
+        0.9409983158111572,
+        1.025842547416687
+      ],
+      "selected": 2,
+      "offline": true,
+      "nativeParity": {
+        "selectedEqual": true,
+        "maxScoreDelta": 1.5497207641601562e-06,
+        "iou": 1.0,
+        "boundaryF1": 1.0
+      }
+    },
+    {
+      "phase": "warm",
+      "case": 8,
+      "inferenceMs": 1952.0999999642372,
+      "scores": [
+        0.9303786754608154,
+        0.934851884841919,
+        0.9319889545440674
+      ],
+      "selected": 1,
+      "offline": true,
+      "nativeParity": {
+        "selectedEqual": true,
+        "maxScoreDelta": 7.152557373046875e-07,
+        "iou": 1.0,
+        "boundaryF1": 1.0
+      }
+    }
+  ],
+  "chrome": "148.0.7778.96"
+}

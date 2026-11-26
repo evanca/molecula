@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "6eff11cf61c303a2c74a215cf2c642e1c1d59d50f8ef5868a0ab47bdc859da99",
+  "raw": "V073\tcannot_assess\tInk circle and diffuse reddened skin around a crusty center; no single clear outline\nV074\tcannot_assess\tHair covers the spot and the contrast is low\nV075\tcannot_assess\tPink patch with soft, low-contrast edges; the outline is unclear\nV076\tcannot_assess\tHairs and glossy, diffuse edges obscure the outline\nV077\tdifferent\tDark patch with a notched, uneven outline and a bump at upper right; the two sides differ\nV078\tdifferent\tDark rounded body with a lighter tail extending to the lower right; the sides are clearly unequal\nV079\tcannot_assess\tTiny pale bump with low contrast and nearby hair\nV080\tcannot_assess\tOnly faint marks and ink lines; no reliably visible single spot\nV081\tcannot_assess\tPale bump in a skin fold with low contrast; the outline is unclear\nV082\tcannot_assess\tBlood and hair cover the spot, so no outline is visible\nV083\tsimilar\tCentral dark spot is close to round, with evenly matching sides\nV084\tcannot_assess\tInk-like purple mark in mottled skin; no clear single outline",
+  "decisions": [
+    {
+      "handle": "V073",
+      "answer": "cannot_assess",
+      "reason": "Ink circle and diffuse reddened skin around a crusty center; no single clear outline"
+    },
+    {
+      "handle": "V074",
+      "answer": "cannot_assess",
+      "reason": "Hair covers the spot and the contrast is low"
+    },
+    {
+      "handle": "V075",
+      "answer": "cannot_assess",
+      "reason": "Pink patch with soft, low-contrast edges; the outline is unclear"
+    },
+    {
+      "handle": "V076",
+      "answer": "cannot_assess",
+      "reason": "Hairs and glossy, diffuse edges obscure the outline"
+    },
+    {
+      "handle": "V077",
+      "answer": "different",
+      "reason": "Dark patch with a notched, uneven outline and a bump at upper right; the two sides differ"
+    },
+    {
+      "handle": "V078",
+      "answer": "different",
+      "reason": "Dark rounded body with a lighter tail extending to the lower right; the sides are clearly unequal"
+    },
+    {
+      "handle": "V079",
+      "answer": "cannot_assess",
+      "reason": "Tiny pale bump with low contrast and nearby hair"
+    },
+    {
+      "handle": "V080",
+      "answer": "cannot_assess",
+      "reason": "Only faint marks and ink lines; no reliably visible single spot"
+    },
+    {
+      "handle": "V081",
+      "answer": "cannot_assess",
+      "reason": "Pale bump in a skin fold with low contrast; the outline is unclear"
+    },
+    {
+      "handle": "V082",
+      "answer": "cannot_assess",
+      "reason": "Blood and hair cover the spot, so no outline is visible"
+    },
+    {
+      "handle": "V083",
+      "answer": "similar",
+      "reason": "Central dark spot is close to round, with evenly matching sides"
+    },
+    {
+      "handle": "V084",
+      "answer": "cannot_assess",
+      "reason": "Ink-like purple mark in mottled skin; no clear single outline"
+    }
+  ]
+}

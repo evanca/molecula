@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "d262fe0a6d447d97ac9dcd054196944c57bf3f195495756f28bd035cdbdd857f",
+  "raw": "V133\tsimilar\tRoughly round, fuzzy purple spot with comparable sides on both axes\nV134\tdifferent\tIrregular dark patches with an uneven, broken outline; the two sides clearly differ\nV135\tsimilar\tCompact oval with even outline on both axes\nV136\tcannot_assess\tLow contrast and glare; the spot's edges blend into the yellowish background\nV137\tcannot_assess\tSmall pale bump with no clearly defined outline; low contrast\nV138\tcannot_assess\tHair covers the spot and obscures the outline\nV139\tcannot_assess\tHair and low contrast obscure the spot's outline\nV140\tdifferent\tElongated, uneven bluish-gray patch with irregular, lopsided edges\nV141\tcannot_assess\tFur and scabbing or blood obscure the area; no single clear spot\nV142\tdifferent\tPatchy brown spot with a lumpy, uneven outline and irregular sides\nV143\tcannot_assess\tSkin-colored bump with low contrast and unclear edges; no reliably visible single outline\nV144\tsimilar\tRounded oval with a fairly even outline on both axes",
+  "decisions": [
+    {
+      "handle": "V133",
+      "answer": "similar",
+      "reason": "Roughly round, fuzzy purple spot with comparable sides on both axes"
+    },
+    {
+      "handle": "V134",
+      "answer": "different",
+      "reason": "Irregular dark patches with an uneven, broken outline; the two sides clearly differ"
+    },
+    {
+      "handle": "V135",
+      "answer": "similar",
+      "reason": "Compact oval with even outline on both axes"
+    },
+    {
+      "handle": "V136",
+      "answer": "cannot_assess",
+      "reason": "Low contrast and glare; the spot's edges blend into the yellowish background"
+    },
+    {
+      "handle": "V137",
+      "answer": "cannot_assess",
+      "reason": "Small pale bump with no clearly defined outline; low contrast"
+    },
+    {
+      "handle": "V138",
+      "answer": "cannot_assess",
+      "reason": "Hair covers the spot and obscures the outline"
+    },
+    {
+      "handle": "V139",
+      "answer": "cannot_assess",
+      "reason": "Hair and low contrast obscure the spot's outline"
+    },
+    {
+      "handle": "V140",
+      "answer": "different",
+      "reason": "Elongated, uneven bluish-gray patch with irregular, lopsided edges"
+    },
+    {
+      "handle": "V141",
+      "answer": "cannot_assess",
+      "reason": "Fur and scabbing or blood obscure the area; no single clear spot"
+    },
+    {
+      "handle": "V142",
+      "answer": "different",
+      "reason": "Patchy brown spot with a lumpy, uneven outline and irregular sides"
+    },
+    {
+      "handle": "V143",
+      "answer": "cannot_assess",
+      "reason": "Skin-colored bump with low contrast and unclear edges; no reliably visible single outline"
+    },
+    {
+      "handle": "V144",
+      "answer": "similar",
+      "reason": "Rounded oval with a fairly even outline on both axes"
+    }
+  ]
+}

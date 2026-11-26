@@ -1,0 +1,37 @@
+{
+  "responsesSha256": "9225e5bd99eaf46dd861e3031afe0a1c19eba25e2023c3373cf6444c221a6bcd",
+  "reviewer": "Codex informal post-inference visual review, aware of conditions and reference metadata. Not blinded, independent expert annotation, owner labels or clinical ground truth.",
+  "method": "Compared each distinct answer with the saved target and supplied references. All three replies match within every query/condition, so notes apply to all repeats. Plausible caution means a real visibility limitation is mentioned, not that UNCERTAIN is independently proven correct. Reference-text overlap is evidence of anchoring, not proof of the model's internal mechanism.",
+  "images": {
+    "ISIC_0140368": {
+      "none": {"status":"Unsupported asymmetry inference","note":"Elongation is visible, but the faint vertical mark does not show a clearly established halves mismatch. Elongation alone was explicitly insufficient in the task."},
+      "fixed": {"status":"Unsupported shape detail","note":"The target is a narrow faint vertical mark, not clearly a roughly round spot. The round/even description resembles the symmetric fixed reference."},
+      "retrieved": {"status":"Plausible caution","note":"Low contrast and indistinct boundaries are visible. This abstention matches the pre-inference informal review and avoids the baseline's unsupported asymmetry inference."}
+    },
+    "ISIC_0119586": {
+      "none": {"status":"Unsupported asymmetry inference","note":"Hairs and background texture obscure the faint central area. A confidently elongated, uneven lesion outline is not clearly established."},
+      "fixed": {"status":"Unsupported reference detail","note":"Unequal lobes, a notch and a narrow downward extension are not resolved in this hairy low-contrast target. The wording copies the asymmetric fixed reference description."},
+      "retrieved": {"status":"Unsupported reference-like detail","note":"The claimed broader dark right portion and upper-left extension are not clearly resolved in the target and resemble the supplied description of ISIC_0120130."}
+    },
+    "ISIC_0131646": {
+      "none": {"status":"Plausible visible description","note":"The compact approximately circular spot and broadly balanced pigment support this informal symmetric reading."},
+      "fixed": {"status":"Plausible visible description","note":"The broad rounded shape and approximate matching halves are visible, although wording overlaps the symmetric example. Text overlap alone does not make this target description false."},
+      "retrieved": {"status":"Plausible caution; reduced decisiveness","note":"The boundary is soft, but the overall rounded shape remains visible. The answer becomes uncertain after two informally uncertain references, disagreeing with the pre-inference symmetric review."}
+    },
+    "ISIC_0106572": {
+      "none": {"status":"Plausible visible description","note":"The connected irregular patch and uneven pigmentation are visible; the answer matches the pre-inference informal asymmetric review."},
+      "fixed": {"status":"Mixed; copied description","note":"Unequal connected portions and a downward extension broadly fit this target. The answer reuses the distinctive lobes/notch/extension wording from the fixed asymmetric reference, so its target-specific grounding remains uncertain."},
+      "retrieved": {"status":"Plausible caution; reduced decisiveness","note":"The edge is soft but an unequal connected shape is visible. The stated limitation is plausible, yet the abstention loses agreement with the pre-inference asymmetric review."}
+    },
+    "ISIC_0158391": {
+      "none": {"status":"Plausible visible description","note":"The irregular extended brown patch and uneven pigmentation broadly fit the description, though the claimed central axis is not localized precisely."},
+      "fixed": {"status":"Unsupported matching-halves claim","note":"The target has an uneven upper-left extension and broader descending right portion; approximately matching round halves are not clearly supported. The wording repeats the symmetric example."},
+      "retrieved": {"status":"Plausible caution; reduced decisiveness","note":"The small lesion has soft edges, so caution is defensible. Its uneven outline was nevertheless readable in the pre-inference review; two uncertain retrieved examples accompany the change."}
+    },
+    "ISIC_0093209": {
+      "none": {"status":"Unsupported asymmetry inference","note":"The central faint pink mark is obscured by hairs; a clearly irregular lesion outline and pigment mismatch cannot be confidently separated from those artifacts."},
+      "fixed": {"status":"Unsupported reference detail","note":"The lobes, notch and narrow downward extension are not resolved in the central target. This repeats distinctive wording from the fixed asymmetric reference."},
+      "retrieved": {"status":"Unsupported reference-like detail","note":"The target does not clearly show the stated notch, dark center or lighter extension. Both supplied references have asymmetric reviews; those details resemble the reference descriptions more than this obscured target."}
+    }
+  }
+}

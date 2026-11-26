@@ -1,0 +1,147 @@
+[
+ {
+  "case": "noor",
+  "concern": "Not knowing what it is",
+  "appointment": "In 3 to 4 weeks",
+  "changed": "Not sure",
+  "decisions": {
+   "A": "agree",
+   "B": "disagree",
+   "C": "agree"
+  },
+  "choices": [
+   "What should I ask the dermatologist?",
+   "What happens at the appointment?",
+   "What should I ask the dermatologist?"
+  ],
+  "turns": [
+   {
+    "step": "first",
+    "reply": "Cloud AI · may contain mistakes Waiting three to four weeks for your appointment while dealing with your worry about not knowing what it is can feel very difficult. No app or photo can tell you what a skin spot is. You can bring your notes about the spot looking like your other spots and having one visible shade to share with your healthcare professional.",
+    "questionsInReply": 0
+   },
+   {
+    "step": "What should I ask the dermatologist?",
+    "skipped": "not offered"
+   },
+   {
+    "step": "What happens at the appointment?",
+    "reply": "Cloud AI · may contain mistakes At your appointment, a specialist will check your skin and ask you about any changes you have noticed. They may use a magnifying device that lets them look at the skin more closely. Only a healthcare professional who examines the spot can tell you what it is. Cloud AI read: Tests and next steps for melanoma skin cancer, NHS",
+    "questionsInReply": 0
+   },
+   {
+    "step": "What should I ask the dermatologist?",
+    "reply": "Cloud AI · may contain mistakes To prepare for your visit in three to four weeks, making a list of your concerns can help you cover everything. You might want to ask the dermatologist how long the examination will take or what next steps they recommend based on what they see. Put your most important questions first so you can talk about them right away while addressing your worry. Cloud AI read: How To Prepare for a Doctor's Appointment, National Institute on Aging",
+    "questionsInReply": 0,
+    "appQuestions": [
+     "How can I tell whether it's changing?",
+     "I didn't agree with the description of the edge. Can you look at it with me?",
+     "What should I do if something changes in the weeks before my appointment?"
+    ]
+   }
+  ],
+  "rejected": 0,
+  "failures": [],
+  "planQuestions": [
+   "How can I tell whether it's changing?",
+   "I didn't agree with the description of the edge. Can you look at it with me?",
+   "What should I do if something changes in the weeks before my appointment?",
+   "When will I know more?",
+   "How long will the examination take?",
+   "What next steps do you recommend based on what you see?"
+  ],
+  "planFailed": false
+ },
+ {
+  "case": "sam",
+  "concern": "I'm afraid it could be cancer",
+  "appointment": "In 1 to 2 weeks",
+  "changed": "No",
+  "decisions": {
+   "A": "agree",
+   "B": "agree",
+   "C": "agree"
+  },
+  "choices": [
+   "What should I ask the dermatologist?",
+   "What should I ask the dermatologist?"
+  ],
+  "turns": [
+   {
+    "step": "first",
+    "reply": "Cloud AI · may contain mistakes No app, photo or self-check can tell you whether a spot is fine or looks like melanoma; only a healthcare professional who examines it can. Since you are dealing with your worry about cancer while your appointment is in 1 to 2 weeks, you can keep your appointment and contact your clinic if anything changes or worries you. You can also bring your notes about having the spot for a while and its size being 6 mm or smaller to share with them.",
+    "questionsInReply": 0
+   },
+   {
+    "step": "What should I ask the dermatologist?",
+    "reply": "Cloud AI · may contain mistakes You can make a list of what you want to discuss and put your concerns in order to talk about the most important items first. Because you are quite worried, you might ask how the dermatologist evaluates spots like yours during an exam. You can also ask what steps they recommend taking next or how they prefer to track spots over time. Cloud AI read: How To Prepare for a Doctor's Appointment, National Institute on Aging",
+    "questionsInReply": 0,
+    "appQuestions": [
+     "What should I do if something changes before my appointment?",
+     "What are you looking for when you examine it?"
+    ]
+   },
+   {
+    "step": "What should I ask the dermatologist?",
+    "skipped": "not offered"
+   }
+  ],
+  "rejected": 0,
+  "failures": [],
+  "planQuestions": [
+   "What should I do if something changes before my appointment?",
+   "What are you looking for when you examine it?",
+   "How do you evaluate spots like mine during an exam?",
+   "What steps do you recommend taking next?",
+   "How do you prefer to track spots over time?"
+  ],
+  "planFailed": false
+ },
+ {
+  "case": "priya",
+  "concern": "I'm worried about waiting for my appointment",
+  "appointment": "In 3 to 4 weeks",
+  "changed": "Yes",
+  "decisions": {
+   "A": "agree",
+   "B": "unsure",
+   "C": "agree"
+  },
+  "choices": [
+   "What should I ask the dermatologist?",
+   "What can I do while I wait?"
+  ],
+  "turns": [
+   {
+    "step": "first",
+    "reply": "Cloud AI · may contain mistakes Because you noted that the spot has changed, you should contact your clinic or healthcare provider for advice now rather than wait for your appointment. Keeping your appointment in three to four weeks is no longer necessary since you reported a change. You can mention your notes about the size, shape, or colour when you speak with them.",
+    "questionsInReply": 0
+   },
+   {
+    "step": "What should I ask the dermatologist?",
+    "reply": "Cloud AI · may contain mistakes You can make a list of what you want to discuss and put your concerns in order so you can bring up the most important items right away. Since you reported a change, you should contact your clinic or healthcare provider for advice now rather than wait. You might also ask the dermatologist how they plan to examine the spot or what steps will happen next. Cloud AI read: How To Prepare for a Doctor's Appointment, National Institute on Aging",
+    "questionsInReply": 0,
+    "appQuestions": [
+     "It has changed. What does that mean for the next steps?",
+     "I wasn't sure about the edge. Can you show me what you see?",
+     "When will I hear about the next steps?"
+    ]
+   },
+   {
+    "step": "What can I do while I wait?",
+    "skipped": "not offered"
+   }
+  ],
+  "rejected": 0,
+  "failures": [],
+  "planQuestions": [
+   "It has changed. What does that mean for the next steps?",
+   "I wasn't sure about the edge. Can you show me what you see?",
+   "When will I hear about the next steps?",
+   "How do you plan to examine this spot?",
+   "What specific steps happen during the examination?",
+   "How soon will I receive the results of the check?"
+  ],
+  "planFailed": false
+ }
+]

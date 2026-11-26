@@ -1,0 +1,294 @@
+{
+  "frozenAt": "2026-11-18T17:30:28.975707+00:00",
+  "reviewer": "Codex informal visual review of original images beside contour proposals; no model answers, target labels or condition assignments shown. Not independent expert validation. Ratios visible for boundary/label consistency.",
+  "images": {
+    "ISIC_0114946": {
+      "reviewId": "R01",
+      "accepted": false,
+      "label": "UNCERTAIN",
+      "note": "Skin texture and disconnected core, not full contour."
+    },
+    "ISIC_0208664": {
+      "reviewId": "R02",
+      "accepted": false,
+      "label": "UNCERTAIN",
+      "note": "Automatic threshold stability fails."
+    },
+    "ISIC_0079762": {
+      "reviewId": "R03",
+      "accepted": true,
+      "label": "OVAL",
+      "note": "Readable central vertical oval; proposed footprint tracks broad edge."
+    },
+    "ISIC_0092194": {
+      "reviewId": "R04",
+      "accepted": false,
+      "label": "UNCERTAIN",
+      "note": "Low contrast and creases; unstable proposal."
+    },
+    "ISIC_0153491": {
+      "reviewId": "R05",
+      "accepted": true,
+      "label": "OVAL",
+      "note": "Vertical tapering oval; complete footprint retained."
+    },
+    "ISIC_0208899": {
+      "reviewId": "R06",
+      "accepted": true,
+      "label": "ROUND",
+      "note": "Small compact near-equal-axis spot; outline tracks it."
+    },
+    "ISIC_0154244": {
+      "reviewId": "R07",
+      "accepted": false,
+      "label": "UNCERTAIN",
+      "note": "Dark diffuse textured area; unstable proposal."
+    },
+    "ISIC_0131316": {
+      "reviewId": "R08",
+      "accepted": false,
+      "label": "UNCERTAIN",
+      "note": "Low contrast and irregular texture make the full footprint ambiguous."
+    },
+    "ISIC_0122604": {
+      "reviewId": "R09",
+      "accepted": true,
+      "label": "ROUND",
+      "note": "Compact approximately equal-axis footprint, with angular local edge."
+    },
+    "ISIC_0285132": {
+      "reviewId": "R10",
+      "accepted": false,
+      "label": "UNCERTAIN",
+      "note": "Proposal captures only core of larger pink patch."
+    },
+    "ISIC_0140793": {
+      "reviewId": "R11",
+      "accepted": false,
+      "label": "UNCERTAIN",
+      "note": "Hair included in proposed contour."
+    },
+    "ISIC_0198202": {
+      "reviewId": "R12",
+      "accepted": true,
+      "label": "ROUND",
+      "note": "Compact spot with soft but recoverable broad perimeter."
+    },
+    "ISIC_0077306": {
+      "reviewId": "R13",
+      "accepted": true,
+      "label": "ELONGATED",
+      "note": "Clearly diagonal stretched footprint; complete principal shape retained."
+    },
+    "ISIC_0192580": {
+      "reviewId": "R14",
+      "accepted": false,
+      "label": "UNCERTAIN",
+      "note": "Blur and padded boundary; failed gates."
+    },
+    "ISIC_0172036": {
+      "reviewId": "R15",
+      "accepted": true,
+      "label": "ROUND",
+      "note": "Compact approximately rounded central spot; separate lower marks excluded."
+    },
+    "ISIC_0296774": {
+      "reviewId": "R16",
+      "accepted": true,
+      "label": "ELONGATED",
+      "note": "Diagonal elongated spot; crossing lines do not dominate proposed boundary."
+    },
+    "ISIC_0080076": {
+      "reviewId": "R17",
+      "accepted": false,
+      "label": "UNCERTAIN",
+      "note": "Faint patch merges into skin lines; proposed contour unreliable."
+    },
+    "ISIC_0216737": {
+      "reviewId": "R18",
+      "accepted": false,
+      "label": "UNCERTAIN",
+      "note": "Shape is close to ROUND/OVAL boundary; omit from readable single-label bank."
+    },
+    "ISIC_0169638": {
+      "reviewId": "R19",
+      "accepted": false,
+      "label": "UNCERTAIN",
+      "note": "Faint patch cannot be separated confidently from surrounding spots."
+    },
+    "ISIC_0283762": {
+      "reviewId": "R20",
+      "accepted": true,
+      "label": "OVAL",
+      "note": "Vertical oval with readable whole boundary."
+    },
+    "ISIC_0251827": {
+      "reviewId": "R21",
+      "accepted": false,
+      "label": "UNCERTAIN",
+      "note": "Hairs dominate proposed extension."
+    },
+    "ISIC_0163162": {
+      "reviewId": "R22",
+      "accepted": false,
+      "label": "UNCERTAIN",
+      "note": "Dense hairs make the proposed contour unreliable."
+    },
+    "ISIC_0105107": {
+      "reviewId": "R23",
+      "accepted": false,
+      "label": "UNCERTAIN",
+      "note": "Irregular pink spot; threshold instability."
+    },
+    "ISIC_0248839": {
+      "reviewId": "R24",
+      "accepted": false,
+      "label": "UNCERTAIN",
+      "note": "Textured faint spot; full boundary ambiguous."
+    },
+    "ISIC_0126104": {
+      "reviewId": "R25",
+      "accepted": false,
+      "label": "UNCERTAIN",
+      "note": "Skin line creates long extension; unstable ratio."
+    },
+    "ISIC_0122580": {
+      "reviewId": "R26",
+      "accepted": true,
+      "label": "ELONGATED",
+      "note": "Faint but recoverable diagonal elongated footprint."
+    },
+    "ISIC_0108036": {
+      "reviewId": "R27",
+      "accepted": true,
+      "label": "OVAL",
+      "note": "Broad diagonal oval; proposal retains the whole main footprint."
+    },
+    "ISIC_0150241": {
+      "reviewId": "R28",
+      "accepted": false,
+      "label": "UNCERTAIN",
+      "note": "Large diffuse patch touches frame; failed gates."
+    },
+    "ISIC_0212432": {
+      "reviewId": "R29",
+      "accepted": false,
+      "label": "UNCERTAIN",
+      "note": "Multiple marks, padding and unstable merged contour."
+    },
+    "ISIC_0101243": {
+      "reviewId": "R30",
+      "accepted": false,
+      "label": "UNCERTAIN",
+      "note": "Faint patch with unstable area/ratio."
+    },
+    "ISIC_0132264": {
+      "reviewId": "R31",
+      "accepted": false,
+      "label": "UNCERTAIN",
+      "note": "Texture and extensive unstable contour."
+    },
+    "ISIC_0167435": {
+      "reviewId": "R32",
+      "accepted": false,
+      "label": "UNCERTAIN",
+      "note": "Clearly long horizontal mark but threshold ratio unstable; measurement not accepted."
+    },
+    "ISIC_0196286": {
+      "reviewId": "R33",
+      "accepted": true,
+      "label": "OVAL",
+      "note": "Horizontal oval/rounded rectangular footprint; axis contrast visible."
+    },
+    "ISIC_0105136": {
+      "reviewId": "R34",
+      "accepted": true,
+      "label": "ELONGATED",
+      "note": "Clearly diagonal stretched footprint, full broad contour retained."
+    },
+    "ISIC_0156119": {
+      "reviewId": "R35",
+      "accepted": false,
+      "label": "UNCERTAIN",
+      "note": "Hair merges into mask."
+    },
+    "ISIC_0171912": {
+      "reviewId": "R36",
+      "accepted": false,
+      "label": "UNCERTAIN",
+      "note": "Skin creases and faint lesion prevent reliable contour."
+    },
+    "ISIC_0245004": {
+      "reviewId": "R37",
+      "accepted": false,
+      "label": "UNCERTAIN",
+      "note": "Hair and surface highlight distort mask."
+    },
+    "ISIC_0105240": {
+      "reviewId": "R38",
+      "accepted": false,
+      "label": "UNCERTAIN",
+      "note": "Threshold ratio unstable."
+    },
+    "ISIC_0264727": {
+      "reviewId": "R39",
+      "accepted": false,
+      "label": "UNCERTAIN",
+      "note": "Blur and connected skin structure, not a usable lesion contour."
+    },
+    "ISIC_0135203": {
+      "reviewId": "R40",
+      "accepted": false,
+      "label": "UNCERTAIN",
+      "note": "Near OVAL/ELONGATED threshold; too borderline for single-label reference."
+    },
+    "ISIC_0278496": {
+      "reviewId": "R41",
+      "accepted": false,
+      "label": "UNCERTAIN",
+      "note": "Hair extension and unstable ratio."
+    },
+    "ISIC_0202856": {
+      "reviewId": "R42",
+      "accepted": false,
+      "label": "UNCERTAIN",
+      "note": "Textured faint patch; boundary not reliably separated."
+    },
+    "ISIC_0245109": {
+      "reviewId": "R43",
+      "accepted": false,
+      "label": "UNCERTAIN",
+      "note": "Diffuse patch and hair-like extension; failed area gate."
+    },
+    "ISIC_0084823": {
+      "reviewId": "R44",
+      "accepted": false,
+      "label": "UNCERTAIN",
+      "note": "Readable compact spot but automatic ratio stability fails."
+    },
+    "ISIC_0291706": {
+      "reviewId": "R45",
+      "accepted": false,
+      "label": "UNCERTAIN",
+      "note": "Hair dominates long contour."
+    },
+    "ISIC_0079639": {
+      "reviewId": "R46",
+      "accepted": false,
+      "label": "UNCERTAIN",
+      "note": "Automatic ratio stability fails."
+    },
+    "ISIC_0114551": {
+      "reviewId": "R47",
+      "accepted": false,
+      "label": "UNCERTAIN",
+      "note": "Merged faint patches and unstable boundary."
+    },
+    "ISIC_0100746": {
+      "reviewId": "R48",
+      "accepted": false,
+      "label": "UNCERTAIN",
+      "note": "Mask captures darker core; diffuse outer footprint not reliable."
+    }
+  }
+}

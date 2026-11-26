@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "29a745d20b9e0792364ca0c4034d28ab8747310643b7804b95d6788d0ef8c772",
+  "raw": "V073\tcannot_assess\tDiffuse red patch with indistinct edges and no clear single outline\nV074\tcannot_assess\tPen marking overlies the area and the pigment edge is diffuse and unclear\nV075\tsimilar\tSmall roundish pink spot with sides that look alike\nV076\tcannot_assess\tPen outline and faint, low-contrast edges hide the true spot border\nV077\tcannot_assess\tHair and a raised, crusty area with an unclear boundary\nV078\tcannot_assess\tFaint, low-contrast patch obscured by hairs, edge not discernible\nV079\tdifferent\tIrregular angular outline with uneven sides on both axes\nV080\tdifferent\tIrregular lesion with uneven dark and red areas that is clearly lopsided\nV081\tsimilar\tCompact oval pale spot with sides that look alike\nV082\tcannot_assess\tBlurry pink patch with no clear edge\nV083\tsimilar\tSmooth round dome with matching sides\nV084\tdifferent\tElongated spot with an uneven, notched outline, left and right ends differ",
+  "decisions": [
+    {
+      "handle": "V073",
+      "answer": "cannot_assess",
+      "reason": "Diffuse red patch with indistinct edges and no clear single outline"
+    },
+    {
+      "handle": "V074",
+      "answer": "cannot_assess",
+      "reason": "Pen marking overlies the area and the pigment edge is diffuse and unclear"
+    },
+    {
+      "handle": "V075",
+      "answer": "similar",
+      "reason": "Small roundish pink spot with sides that look alike"
+    },
+    {
+      "handle": "V076",
+      "answer": "cannot_assess",
+      "reason": "Pen outline and faint, low-contrast edges hide the true spot border"
+    },
+    {
+      "handle": "V077",
+      "answer": "cannot_assess",
+      "reason": "Hair and a raised, crusty area with an unclear boundary"
+    },
+    {
+      "handle": "V078",
+      "answer": "cannot_assess",
+      "reason": "Faint, low-contrast patch obscured by hairs, edge not discernible"
+    },
+    {
+      "handle": "V079",
+      "answer": "different",
+      "reason": "Irregular angular outline with uneven sides on both axes"
+    },
+    {
+      "handle": "V080",
+      "answer": "different",
+      "reason": "Irregular lesion with uneven dark and red areas that is clearly lopsided"
+    },
+    {
+      "handle": "V081",
+      "answer": "similar",
+      "reason": "Compact oval pale spot with sides that look alike"
+    },
+    {
+      "handle": "V082",
+      "answer": "cannot_assess",
+      "reason": "Blurry pink patch with no clear edge"
+    },
+    {
+      "handle": "V083",
+      "answer": "similar",
+      "reason": "Smooth round dome with matching sides"
+    },
+    {
+      "handle": "V084",
+      "answer": "different",
+      "reason": "Elongated spot with an uneven, notched outline, left and right ends differ"
+    }
+  ]
+}

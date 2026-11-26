@@ -1,0 +1,53 @@
+{
+  "archive": [
+    {
+      "wave": 0,
+      "tsvPrefixSha256": "17eac0ef0432060694c83b70eb95a90c07a5988453ae161625f1b150d1b5ea3c"
+    },
+    {
+      "wave": 1,
+      "tsvPrefixSha256": "6f240782b4a774a969aa77a5b8b29607b52bf8b813d897da46693e9da453c103"
+    },
+    {
+      "wave": 2,
+      "tsvPrefixSha256": "e50122fc8701beb46a83e4f1172c78e3d690fa4d308bbf6277f0db15aaae6b2b"
+    },
+    {
+      "wave": 3,
+      "tsvPrefixSha256": "352af7f9d8d42cd0988c30d666a198e6e2400a8da4dc214db1de01d5e55bb08f"
+    },
+    {
+      "wave": 4,
+      "tsvPrefixSha256": "5b008bd1ce8708e120f89d4abe0592497c7e46bd3fab8533bcd861ce3a310a2b"
+    },
+    {
+      "wave": 5,
+      "tsvPrefixSha256": "3429821525f0bc76e73690074ec36bbbf1b0c33bb9b1fd19c93e3c2e804ed665"
+    },
+    {
+      "wave": 6,
+      "tsvPrefixSha256": "bf5f5518a0353198d4b69069de225f89a49cf50f77e678f4f5ba2e5481e63fa3"
+    }
+  ],
+  "phone": [
+    {
+      "pass": 1,
+      "model": "claude-sonnet-5-5",
+      "tsvSha256": "080cef6fe67d52f3081fd27ae3c7cf1ab8e6176ee72e6ee2257567db8362eb7c",
+      "sheetSha256": "4e0235800b736cc80d22438645b687aab97ed8cd1a65cb5434c5af43feab9430"
+    },
+    {
+      "pass": 2,
+      "model": "claude-sonnet-5-5",
+      "tsvSha256": "9063160391bf20b2d3bb1d8a3e3999666e42b340693ba6325ff1794f53860ed0",
+      "sheetSha256": "3356669a2b3857656d71bd7e00a10eae288e9b685a737dad03b9252ced46de6a"
+    }
+  ],
+  "preInference": {
+    "archive-plan.json": "f46b665ae9ab6de9e2734200bc72340163d5db07392adbb3588a1c8b0f409e39",
+    "phone-plan.json": "37592ee96c38ea9b4131eff302e298cf83f3bf63b5114c94c9140d0a766b48df",
+    "protocol.json": "000d09c519c69ed534509c8680c045e79b7e72403574f1a9c53dc9df22836f04",
+    "score.py": "b9054cbf09bb68fe44f0454bd25e6aae8047883937e94413ed427a1bda353a16",
+    "measure.py": "a8e999ca71937357b7386e524bdf6775e52becb39a40e595d1ea32dd8413cdf3"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Molecula local Nano readability evaluation",
+  "version": "0.1.0",
+  "description": "Controlled readability prompts and pixel-preserving image crops.",
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'; connect-src 'none'"
+  }
+}

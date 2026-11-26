@@ -1,0 +1,49 @@
+{
+  "cohortSha256": "67775af880f64e940a4c99513001bcaa9e5e9f5eefba25a9793f2dd9d60c9799",
+  "assetsSha256": "89e1e1bfaa6f4c35eec513e603f9c22507b3908861637bafcfbe0fa076f17805",
+  "builtinPlanHashes": {
+    "gemma4-plan.json": "acaed7403497790b5a079e97d9f93f2b624d79e81710f47c6034d150a8ec4b87",
+    "v3Nano-plan.json": "bd9b79da477cd17e1a02937e8280f5f4800684adeed4e26934550f28a9225228"
+  },
+  "promptSha256": "da4e28d79ab2da9133bfea08a9c3b30624319d447c7d2f0795192fb406b791b4",
+  "passes": {
+    "1": {
+      "keySha256": "86234c1725f8c219b40d609c60bd8b54a1b397645a78e399cf4cf421d1fab163",
+      "sheets": {
+        "validation-1.png": "f26fa4746546793f548e77694097ec31be7c25405f510dd37b7252f522cfb0ad",
+        "validation-2.png": "33687557077a05bf72b65ec6338bff748eebb704e2d8d6413d680c3550eeda20",
+        "validation-3.png": "edfcd7ace0414fb1dad3e6eb4fcef424d8512b1ef226cc9d1f10f77f7739dcb1",
+        "validation-4.png": "acd0acaa6bf3af7be55ffa91fc58cf966ec9971b87147bfb7f4f382aa710ee6f",
+        "validation-5.png": "2b1271f255c6bcb0eb22231e95a46af0cb80a72fb412a04ceb28c47cc293e321",
+        "validation-6.png": "b31896d237f827cf3e2c67366f60d1da008c0cbbdb1212619b37cbe0e2d65415",
+        "validation-7.png": "90863c97332e3398b5cf2479a26c7aaabdcad5b90093ea463c20d580bf99aee1",
+        "validation-8.png": "392ff686546962d158df263a9667e2c995bd0981448826fc777974c325321901",
+        "validation-9.png": "c2080cfd3150720d19f53bf411e8dbe17650433f6cb5592406942f82469cb296",
+        "validation-10.png": "01d18134e29924ed794faacc9aa7a66247aadf20c05a7ac0c9ad8878f81ab2b6",
+        "validation-11.png": "8171b8cdb51686c3380731a31e101941022a98d80bf19e17dc35bd64981320a1",
+        "validation-12.png": "d262fe0a6d447d97ac9dcd054196944c57bf3f195495756f28bd035cdbdd857f",
+        "validation-13.png": "b55530e392de52bf7ac672caacedbad67f9da01aed5fbee91b2dd2bff0463846",
+        "validation-14.png": "e49ee7eab346e31204c375f05bd5f39bcae79ff52a059904722add76a8bce783"
+      }
+    },
+    "2": {
+      "keySha256": "2270c180d6a9183baf22a0baf293dec2640b1c46b1ef89cb2eb3d3b4954f35bc",
+      "sheets": {
+        "validation-1.png": "f8bb0c20f6684e0e48e5c6b5121906efda5eec95a744d01ad59b841eb44adc27",
+        "validation-2.png": "66c20b61425cfab1e9453718c22d19a4c0dd228d89afe16e0541ed92a625c824",
+        "validation-3.png": "42724b4d372fd5a96d06e89835dd1c7089ea41aa6a082f5a0f7baa0d6107a9ae",
+        "validation-4.png": "9d6474f9a6459397462ec0bf0ae16510398cc8555b8d77056e897d515c2da5a4",
+        "validation-5.png": "3717e14a9576da1abf6111692009e11132d45ab91f9eb85c5f05e326f734a5fc",
+        "validation-6.png": "6b614e35f58533d6f037a2c0ca87a9c5d3e765ed1c11fc07e36f6d2feb259f88",
+        "validation-7.png": "2dc641df20784567efb47055b802ed619a6dbc287d34e8ade979c550355c2433",
+        "validation-8.png": "a4d9b6ce463c28549ade7aa54678db41c3bd26594e9299e8e1aa3e416dd1892d",
+        "validation-9.png": "2628faf81c20a620649efdd9f8932792abf6ef772198e85e5feebef15fd5f0aa",
+        "validation-10.png": "65d70ffacee76f662d8730a6b4ca2a2e72b9085cd803e63abd5d4d70914b0e8f",
+        "validation-11.png": "6306a589b9a3fd31380bdad23492e484bdc56fce8f3b3c5a35d24f46cf4ae23d",
+        "validation-12.png": "4488ebffc7514c4fdd2842150179f552480d849619b3219eb768734f1f463ff7",
+        "validation-13.png": "52a7cd52185f50b58a2111beafdd779be5cb2d5f31facd341b2b1d9299fdd44b",
+        "validation-14.png": "d17e16920dd7410871264dca2f9f74f39d23075d97133e46b342cf104c3362e8"
+      }
+    }
+  }
+}

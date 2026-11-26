@@ -1,0 +1,1379 @@
+{
+  "trainingSourceCount": 3023,
+  "baseWeightsSha256": "7313ec11afa06a9582b12f7c7c2a3c85e122a903f3a2303a02f75e065155a8ec",
+  "modelCodeSha256": "b163ee774c8f0c60e6319e32b25406348fa70fa6c64b48758bf7dd9318aff24c",
+  "pairCodeSha256": "d78f4d688107c620d3d0d94ce617da8f91507654cfa95a50bd016bc6f3d21fa2",
+  "runnerSha256": "dfbed9455c836ee7f408663371919bf7de23e0f458bf00f3c047a197740d5f06",
+  "syntheticOrdering": {
+    "archive": {
+      "correctOrdering": 724,
+      "pairs": 1008
+    },
+    "control": {
+      "correctOrdering": 1000,
+      "pairs": 1008
+    },
+    "paired": {
+      "correctOrdering": 1003,
+      "pairs": 1008
+    }
+  },
+  "arms": {
+    "archive": {
+      "replication": {
+        "counts": {
+          "no": 10,
+          "yes": 11
+        },
+        "majorityCorrect": 11,
+        "metrics": {
+          "scorable": 21,
+          "correct": 13,
+          "accuracy": 0.6190476190476191,
+          "balancedAccuracy": 0.6272727272727273,
+          "coverage": 1.0,
+          "intervals95": {
+            "accuracy": [
+              0.42857142857142855,
+              0.8095238095238095
+            ],
+            "balancedAccuracy": [
+              0.43636363636363634,
+              0.8136363636363637
+            ],
+            "coverage": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "photos": [
+          {
+            "name": "PAT_2162_4820_913.png",
+            "reference": "no",
+            "logit": -2.1075124740600586,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_1597_2666_130.png",
+            "reference": "no",
+            "logit": -4.095573425292969,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_1197_713_520.png",
+            "reference": null,
+            "logit": 1.4993107318878174,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1401_1373_881.png",
+            "reference": "yes",
+            "logit": 1.7878193855285645,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1215_752_707.png",
+            "reference": null,
+            "logit": 6.637096405029297,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_900_1711_622.png",
+            "reference": null,
+            "logit": 2.620576858520508,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_884_1683_538.png",
+            "reference": "yes",
+            "logit": 2.1456544399261475,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1345_1223_175.png",
+            "reference": "yes",
+            "logit": -1.4511159658432007,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_1109_437_254.png",
+            "reference": "no",
+            "logit": -4.664139747619629,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_333_702_840.png",
+            "reference": "yes",
+            "logit": -6.441900730133057,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_1735_3241_207.png",
+            "reference": null,
+            "logit": 2.981182098388672,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1940_3901_900.png",
+            "reference": null,
+            "logit": 2.4241652488708496,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_622_1185_922.png",
+            "reference": "yes",
+            "logit": -0.47841429710388184,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_2159_4792_718.png",
+            "reference": null,
+            "logit": 2.6047043800354004,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_614_1166_885.png",
+            "reference": "yes",
+            "logit": -2.2950239181518555,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_1914_3821_427.png",
+            "reference": "no",
+            "logit": -3.852494478225708,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_465_901_627.png",
+            "reference": "no",
+            "logit": -5.553132057189941,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_756_1496_599.png",
+            "reference": "no",
+            "logit": -4.3245391845703125,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_486_929_274.png",
+            "reference": "yes",
+            "logit": -3.512180805206299,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_1288_1003_553.png",
+            "reference": "no",
+            "logit": -3.6759963035583496,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_471_909_353.png",
+            "reference": "yes",
+            "logit": -2.307339906692505,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_286_1459_666.png",
+            "reference": null,
+            "logit": 4.570648193359375,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1089_375_677.png",
+            "reference": "no",
+            "logit": -1.3123859167099,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_801_1518_78.png",
+            "reference": "yes",
+            "logit": -3.5615298748016357,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_100_393_898.png",
+            "reference": null,
+            "logit": -4.60694694519043,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_1216_759_365.png",
+            "reference": null,
+            "logit": 7.066245079040527,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1333_1177_261.png",
+            "reference": "no",
+            "logit": 0.5253381729125977,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_966_1825_584.png",
+            "reference": "yes",
+            "logit": 1.7669668197631836,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1364_1246_143.png",
+            "reference": "no",
+            "logit": 1.1567001342773438,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_995_1867_165.png",
+            "reference": null,
+            "logit": -0.4997712969779968,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_70_107_155.png",
+            "reference": "yes",
+            "logit": 2.379368305206299,
+            "answer": "yes"
+          }
+        ]
+      },
+      "earlier": {
+        "counts": {
+          "no": 15,
+          "yes": 9
+        },
+        "majorityCorrect": 15,
+        "metrics": {
+          "scorable": 24,
+          "correct": 16,
+          "accuracy": 0.6666666666666666,
+          "balancedAccuracy": 0.6444444444444444,
+          "coverage": 1.0,
+          "intervals95": {
+            "accuracy": [
+              0.4583333333333333,
+              0.8333333333333334
+            ],
+            "balancedAccuracy": [
+              0.4444444444444444,
+              0.8444444444444444
+            ],
+            "coverage": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "photos": [
+          {
+            "name": "PAT_1245_844_471.png",
+            "reference": "no",
+            "logit": -3.6699445247650146,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_1754_3308_783.png",
+            "reference": null,
+            "logit": 3.105074167251587,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_719_1361_234.png",
+            "reference": "yes",
+            "logit": -0.07031688094139099,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_615_1167_722.png",
+            "reference": "no",
+            "logit": -5.337305545806885,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_1624_2807_679.png",
+            "reference": "no",
+            "logit": 1.3958708047866821,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1308_1095_117.png",
+            "reference": "no",
+            "logit": -0.9769885540008545,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1350_1230_878.png",
+            "reference": "no",
+            "logit": -4.5748186111450195,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_641_3704_317.png",
+            "reference": "no",
+            "logit": -6.9347381591796875,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_115_1138_870.png",
+            "reference": "yes",
+            "logit": 4.375499725341797,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_433_852_20.png",
+            "reference": "no",
+            "logit": -4.104130268096924,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_746_1407_708.png",
+            "reference": "yes",
+            "logit": -2.2489988803863525,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_61_299_74.png",
+            "reference": "no",
+            "logit": -1.3898935317993164,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_1803_3463_639.png",
+            "reference": null,
+            "logit": -3.064816951751709,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_1520_1777_935.png",
+            "reference": null,
+            "logit": -3.731950283050537,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_798_1529_282.png",
+            "reference": "no",
+            "logit": 1.34751296043396,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_717_1347_899.png",
+            "reference": null,
+            "logit": 3.2335472106933594,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1568_2454_468.png",
+            "reference": "yes",
+            "logit": -1.6570777893066406,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_1514_1760_35.png",
+            "reference": "no",
+            "logit": -2.3579189777374268,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_1516_1765_530.png",
+            "reference": "no",
+            "logit": -1.690820336341858,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_2161_4819_719.png",
+            "reference": null,
+            "logit": 0.2516822814941406,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_262_402_14.png",
+            "reference": "yes",
+            "logit": 3.65543270111084,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_2062_4397_39.png",
+            "reference": "no",
+            "logit": 3.201787233352661,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1326_1156_139.png",
+            "reference": "no",
+            "logit": -3.254216194152832,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_1648_2902_292.png",
+            "reference": null,
+            "logit": 3.2971432209014893,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_2144_4738_120.png",
+            "reference": "no",
+            "logit": -6.339024066925049,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_1907_3801_88.png",
+            "reference": null,
+            "logit": -3.2208328247070312,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_1591_2648_723.png",
+            "reference": "yes",
+            "logit": -7.441745758056641,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_1148_542_708.png",
+            "reference": "no",
+            "logit": -4.606268882751465,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_890_1693_904.png",
+            "reference": null,
+            "logit": -0.3881458044052124,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1614_2747_533.png",
+            "reference": null,
+            "logit": -1.1393272876739502,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_2042_4301_636.png",
+            "reference": null,
+            "logit": 2.718592405319214,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_495_941_26.png",
+            "reference": "yes",
+            "logit": 9.27513599395752,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1689_3077_411.png",
+            "reference": "yes",
+            "logit": -3.971203327178955,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_656_1246_489.png",
+            "reference": "yes",
+            "logit": 0.6706277132034302,
+            "answer": "yes"
+          }
+        ]
+      }
+    },
+    "control": {
+      "replication": {
+        "counts": {
+          "no": 10,
+          "yes": 11
+        },
+        "majorityCorrect": 11,
+        "metrics": {
+          "scorable": 21,
+          "correct": 18,
+          "accuracy": 0.8571428571428571,
+          "balancedAccuracy": 0.85,
+          "coverage": 1.0,
+          "intervals95": {
+            "accuracy": [
+              0.7142857142857143,
+              1.0
+            ],
+            "balancedAccuracy": [
+              0.7,
+              1.0
+            ],
+            "coverage": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "photos": [
+          {
+            "name": "PAT_2162_4820_913.png",
+            "reference": "no",
+            "logit": 0.44026392698287964,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1597_2666_130.png",
+            "reference": "no",
+            "logit": -0.07432587444782257,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_1197_713_520.png",
+            "reference": null,
+            "logit": -1.0785770416259766,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_1401_1373_881.png",
+            "reference": "yes",
+            "logit": 1.4098808765411377,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1215_752_707.png",
+            "reference": null,
+            "logit": 5.590493202209473,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_900_1711_622.png",
+            "reference": null,
+            "logit": -1.631814956665039,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_884_1683_538.png",
+            "reference": "yes",
+            "logit": 6.36917781829834,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1345_1223_175.png",
+            "reference": "yes",
+            "logit": 2.0362141132354736,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1109_437_254.png",
+            "reference": "no",
+            "logit": 1.6685521602630615,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_333_702_840.png",
+            "reference": "yes",
+            "logit": 0.7934008836746216,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1735_3241_207.png",
+            "reference": null,
+            "logit": 4.719152450561523,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1940_3901_900.png",
+            "reference": null,
+            "logit": 2.719895124435425,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_622_1185_922.png",
+            "reference": "yes",
+            "logit": 4.763143539428711,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_2159_4792_718.png",
+            "reference": null,
+            "logit": 6.573039531707764,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_614_1166_885.png",
+            "reference": "yes",
+            "logit": 3.232736110687256,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1914_3821_427.png",
+            "reference": "no",
+            "logit": -2.4703116416931152,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_465_901_627.png",
+            "reference": "no",
+            "logit": -2.1176273822784424,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_756_1496_599.png",
+            "reference": "no",
+            "logit": -1.6078157424926758,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_486_929_274.png",
+            "reference": "yes",
+            "logit": 4.368656158447266,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1288_1003_553.png",
+            "reference": "no",
+            "logit": -1.162614107131958,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_471_909_353.png",
+            "reference": "yes",
+            "logit": 2.8469510078430176,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_286_1459_666.png",
+            "reference": null,
+            "logit": 0.837125301361084,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1089_375_677.png",
+            "reference": "no",
+            "logit": -1.0114076137542725,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_801_1518_78.png",
+            "reference": "yes",
+            "logit": 1.7537015676498413,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_100_393_898.png",
+            "reference": null,
+            "logit": 0.2838071584701538,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1216_759_365.png",
+            "reference": null,
+            "logit": 7.61037540435791,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1333_1177_261.png",
+            "reference": "no",
+            "logit": 1.495405912399292,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_966_1825_584.png",
+            "reference": "yes",
+            "logit": 1.8806517124176025,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1364_1246_143.png",
+            "reference": "no",
+            "logit": -1.91274094581604,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_995_1867_165.png",
+            "reference": null,
+            "logit": 5.021546363830566,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_70_107_155.png",
+            "reference": "yes",
+            "logit": 4.310093879699707,
+            "answer": "yes"
+          }
+        ]
+      },
+      "earlier": {
+        "counts": {
+          "no": 15,
+          "yes": 9
+        },
+        "majorityCorrect": 15,
+        "metrics": {
+          "scorable": 24,
+          "correct": 13,
+          "accuracy": 0.5416666666666666,
+          "balancedAccuracy": 0.611111111111111,
+          "coverage": 1.0,
+          "intervals95": {
+            "accuracy": [
+              0.375,
+              0.7083333333333334
+            ],
+            "balancedAccuracy": [
+              0.45555555555555555,
+              0.7666666666666666
+            ],
+            "coverage": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "photos": [
+          {
+            "name": "PAT_1245_844_471.png",
+            "reference": "no",
+            "logit": 1.1385447978973389,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1754_3308_783.png",
+            "reference": null,
+            "logit": -2.023797035217285,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_719_1361_234.png",
+            "reference": "yes",
+            "logit": 4.9102091789245605,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_615_1167_722.png",
+            "reference": "no",
+            "logit": -2.3021645545959473,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_1624_2807_679.png",
+            "reference": "no",
+            "logit": 0.6757770776748657,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1308_1095_117.png",
+            "reference": "no",
+            "logit": 2.067269802093506,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1350_1230_878.png",
+            "reference": "no",
+            "logit": 0.5913599729537964,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_641_3704_317.png",
+            "reference": "no",
+            "logit": -1.639812707901001,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_115_1138_870.png",
+            "reference": "yes",
+            "logit": 3.9904520511627197,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_433_852_20.png",
+            "reference": "no",
+            "logit": -0.7651057243347168,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_746_1407_708.png",
+            "reference": "yes",
+            "logit": 4.223801136016846,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_61_299_74.png",
+            "reference": "no",
+            "logit": 0.5541432499885559,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1803_3463_639.png",
+            "reference": null,
+            "logit": 1.1720770597457886,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1520_1777_935.png",
+            "reference": null,
+            "logit": 4.961349964141846,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_798_1529_282.png",
+            "reference": "no",
+            "logit": 2.465014934539795,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_717_1347_899.png",
+            "reference": null,
+            "logit": 6.412978172302246,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1568_2454_468.png",
+            "reference": "yes",
+            "logit": 1.4716932773590088,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1514_1760_35.png",
+            "reference": "no",
+            "logit": -1.9474718570709229,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_1516_1765_530.png",
+            "reference": "no",
+            "logit": -2.184765338897705,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_2161_4819_719.png",
+            "reference": null,
+            "logit": -1.5548367500305176,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_262_402_14.png",
+            "reference": "yes",
+            "logit": 3.587923765182495,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_2062_4397_39.png",
+            "reference": "no",
+            "logit": 0.749905526638031,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1326_1156_139.png",
+            "reference": "no",
+            "logit": 2.667206287384033,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1648_2902_292.png",
+            "reference": null,
+            "logit": 3.1289618015289307,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_2144_4738_120.png",
+            "reference": "no",
+            "logit": 3.4221673011779785,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1907_3801_88.png",
+            "reference": null,
+            "logit": 0.003635391592979431,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1591_2648_723.png",
+            "reference": "yes",
+            "logit": 1.6620368957519531,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1148_542_708.png",
+            "reference": "no",
+            "logit": 2.810821294784546,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_890_1693_904.png",
+            "reference": null,
+            "logit": 1.8313848972320557,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1614_2747_533.png",
+            "reference": null,
+            "logit": 2.790121555328369,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_2042_4301_636.png",
+            "reference": null,
+            "logit": -0.3573290705680847,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_495_941_26.png",
+            "reference": "yes",
+            "logit": -1.373896598815918,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_1689_3077_411.png",
+            "reference": "yes",
+            "logit": 2.3383708000183105,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_656_1246_489.png",
+            "reference": "yes",
+            "logit": 3.053093910217285,
+            "answer": "yes"
+          }
+        ]
+      }
+    },
+    "paired": {
+      "replication": {
+        "counts": {
+          "no": 10,
+          "yes": 11
+        },
+        "majorityCorrect": 11,
+        "metrics": {
+          "scorable": 21,
+          "correct": 18,
+          "accuracy": 0.8571428571428571,
+          "balancedAccuracy": 0.85,
+          "coverage": 1.0,
+          "intervals95": {
+            "accuracy": [
+              0.7142857142857143,
+              1.0
+            ],
+            "balancedAccuracy": [
+              0.7,
+              1.0
+            ],
+            "coverage": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "photos": [
+          {
+            "name": "PAT_2162_4820_913.png",
+            "reference": "no",
+            "logit": 1.229494571685791,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1597_2666_130.png",
+            "reference": "no",
+            "logit": -0.15084262192249298,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_1197_713_520.png",
+            "reference": null,
+            "logit": -1.9666941165924072,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_1401_1373_881.png",
+            "reference": "yes",
+            "logit": 2.2354559898376465,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1215_752_707.png",
+            "reference": null,
+            "logit": 9.306674003601074,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_900_1711_622.png",
+            "reference": null,
+            "logit": -2.4041733741760254,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_884_1683_538.png",
+            "reference": "yes",
+            "logit": 11.399324417114258,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1345_1223_175.png",
+            "reference": "yes",
+            "logit": 3.8693482875823975,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1109_437_254.png",
+            "reference": "no",
+            "logit": 3.1064677238464355,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_333_702_840.png",
+            "reference": "yes",
+            "logit": 1.4814677238464355,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1735_3241_207.png",
+            "reference": null,
+            "logit": 7.700884819030762,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1940_3901_900.png",
+            "reference": null,
+            "logit": 4.678689002990723,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_622_1185_922.png",
+            "reference": "yes",
+            "logit": 8.07258129119873,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_2159_4792_718.png",
+            "reference": null,
+            "logit": 10.251842498779297,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_614_1166_885.png",
+            "reference": "yes",
+            "logit": 7.021459102630615,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1914_3821_427.png",
+            "reference": "no",
+            "logit": -3.7925734519958496,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_465_901_627.png",
+            "reference": "no",
+            "logit": -3.633370876312256,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_756_1496_599.png",
+            "reference": "no",
+            "logit": -2.4226763248443604,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_486_929_274.png",
+            "reference": "yes",
+            "logit": 7.740724563598633,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1288_1003_553.png",
+            "reference": "no",
+            "logit": -2.092296838760376,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_471_909_353.png",
+            "reference": "yes",
+            "logit": 4.848428249359131,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_286_1459_666.png",
+            "reference": null,
+            "logit": 1.7259435653686523,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1089_375_677.png",
+            "reference": "no",
+            "logit": -1.5709518194198608,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_801_1518_78.png",
+            "reference": "yes",
+            "logit": 2.1809020042419434,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_100_393_898.png",
+            "reference": null,
+            "logit": 0.31854137778282166,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1216_759_365.png",
+            "reference": null,
+            "logit": 11.87021255493164,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1333_1177_261.png",
+            "reference": "no",
+            "logit": 2.8841702938079834,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_966_1825_584.png",
+            "reference": "yes",
+            "logit": 4.023710250854492,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1364_1246_143.png",
+            "reference": "no",
+            "logit": -3.058286190032959,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_995_1867_165.png",
+            "reference": null,
+            "logit": 8.490203857421875,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_70_107_155.png",
+            "reference": "yes",
+            "logit": 7.287827014923096,
+            "answer": "yes"
+          }
+        ]
+      },
+      "earlier": {
+        "counts": {
+          "no": 15,
+          "yes": 9
+        },
+        "majorityCorrect": 15,
+        "metrics": {
+          "scorable": 24,
+          "correct": 13,
+          "accuracy": 0.5416666666666666,
+          "balancedAccuracy": 0.611111111111111,
+          "coverage": 1.0,
+          "intervals95": {
+            "accuracy": [
+              0.375,
+              0.7083333333333334
+            ],
+            "balancedAccuracy": [
+              0.45555555555555555,
+              0.7666666666666666
+            ],
+            "coverage": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "photos": [
+          {
+            "name": "PAT_1245_844_471.png",
+            "reference": "no",
+            "logit": 1.348697543144226,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1754_3308_783.png",
+            "reference": null,
+            "logit": -3.073493719100952,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_719_1361_234.png",
+            "reference": "yes",
+            "logit": 8.282323837280273,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_615_1167_722.png",
+            "reference": "no",
+            "logit": -4.4124836921691895,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_1624_2807_679.png",
+            "reference": "no",
+            "logit": 1.3314208984375,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1308_1095_117.png",
+            "reference": "no",
+            "logit": 3.4742674827575684,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1350_1230_878.png",
+            "reference": "no",
+            "logit": 0.9936643838882446,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_641_3704_317.png",
+            "reference": "no",
+            "logit": -3.6286251544952393,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_115_1138_870.png",
+            "reference": "yes",
+            "logit": 5.524566173553467,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_433_852_20.png",
+            "reference": "no",
+            "logit": -1.4891722202301025,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_746_1407_708.png",
+            "reference": "yes",
+            "logit": 8.488601684570312,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_61_299_74.png",
+            "reference": "no",
+            "logit": 1.4971935749053955,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1803_3463_639.png",
+            "reference": null,
+            "logit": 1.5508372783660889,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1520_1777_935.png",
+            "reference": null,
+            "logit": 9.053031921386719,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_798_1529_282.png",
+            "reference": "no",
+            "logit": 4.2637200355529785,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_717_1347_899.png",
+            "reference": null,
+            "logit": 11.077873229980469,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1568_2454_468.png",
+            "reference": "yes",
+            "logit": 2.868467330932617,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1514_1760_35.png",
+            "reference": "no",
+            "logit": -2.675699234008789,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_1516_1765_530.png",
+            "reference": "no",
+            "logit": -3.447852611541748,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_2161_4819_719.png",
+            "reference": null,
+            "logit": -2.53782320022583,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_262_402_14.png",
+            "reference": "yes",
+            "logit": 6.034391403198242,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_2062_4397_39.png",
+            "reference": "no",
+            "logit": 1.3830183744430542,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1326_1156_139.png",
+            "reference": "no",
+            "logit": 4.680281639099121,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1648_2902_292.png",
+            "reference": null,
+            "logit": 5.316844940185547,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_2144_4738_120.png",
+            "reference": "no",
+            "logit": 5.416635513305664,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1907_3801_88.png",
+            "reference": null,
+            "logit": -0.8953758478164673,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_1591_2648_723.png",
+            "reference": "yes",
+            "logit": 1.9127676486968994,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1148_542_708.png",
+            "reference": "no",
+            "logit": 4.964839935302734,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_890_1693_904.png",
+            "reference": null,
+            "logit": 4.512913703918457,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_1614_2747_533.png",
+            "reference": null,
+            "logit": 4.991427898406982,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_2042_4301_636.png",
+            "reference": null,
+            "logit": -0.4783967137336731,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_495_941_26.png",
+            "reference": "yes",
+            "logit": -2.6416187286376953,
+            "answer": "no"
+          },
+          {
+            "name": "PAT_1689_3077_411.png",
+            "reference": "yes",
+            "logit": 3.844416856765747,
+            "answer": "yes"
+          },
+          {
+            "name": "PAT_656_1246_489.png",
+            "reference": "yes",
+            "logit": 6.630673885345459,
+            "answer": "yes"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "2b0a4de4126455e94cfa459afecb85fe72a22c9d31cdb1a0e45b7b3c55733087",
+  "raw": "V097\tcannot_assess\tOnly a faint thin line is visible, with hair over it, so there is no clear single spot.\nV098\tcannot_assess\tThe bump sits in a skin fold with shadow, so the outline is partly hidden.\nV099\tsimilar\tThe outline is a fairly even rounded oval, with both sides matching on each axis.\nV100\tdifferent\tThe brown patch is rounded at the top but extends to a tapered lower-left side, so the sides don't match.\nV101\tsimilar\tThe outline is a compact, even round ring with matching sides.\nV102\tsimilar\tThe dark rounded mass has a roughly even outline on both axes. The red top and the puckered skin around it don't change the overall shape.\nV103\tcannot_assess\tIt looks like a crease or linear mark with no distinct single spot.\nV104\tsimilar\tThe pink patch is a fairly even rounded oval with matching sides.\nV105\tcannot_assess\tThe pink area has faint, poorly defined edges with marker lines, so the outline is unclear.\nV106\tdifferent\tThe patch has an irregular, lobed edge, and the dark flecks and the pale area are unevenly spread, so the two sides clearly differ.\nV107\tsimilar\tThe nodule is a compact oval with matching sides.\nV108\tsimilar\tThe small brown dot on the palm is round and even.",
+  "decisions": [
+    {
+      "handle": "V097",
+      "answer": "cannot_assess",
+      "reason": "Only a faint thin line is visible, with hair over it, so there is no clear single spot."
+    },
+    {
+      "handle": "V098",
+      "answer": "cannot_assess",
+      "reason": "The bump sits in a skin fold with shadow, so the outline is partly hidden."
+    },
+    {
+      "handle": "V099",
+      "answer": "similar",
+      "reason": "The outline is a fairly even rounded oval, with both sides matching on each axis."
+    },
+    {
+      "handle": "V100",
+      "answer": "different",
+      "reason": "The brown patch is rounded at the top but extends to a tapered lower-left side, so the sides don't match."
+    },
+    {
+      "handle": "V101",
+      "answer": "similar",
+      "reason": "The outline is a compact, even round ring with matching sides."
+    },
+    {
+      "handle": "V102",
+      "answer": "similar",
+      "reason": "The dark rounded mass has a roughly even outline on both axes. The red top and the puckered skin around it don't change the overall shape."
+    },
+    {
+      "handle": "V103",
+      "answer": "cannot_assess",
+      "reason": "It looks like a crease or linear mark with no distinct single spot."
+    },
+    {
+      "handle": "V104",
+      "answer": "similar",
+      "reason": "The pink patch is a fairly even rounded oval with matching sides."
+    },
+    {
+      "handle": "V105",
+      "answer": "cannot_assess",
+      "reason": "The pink area has faint, poorly defined edges with marker lines, so the outline is unclear."
+    },
+    {
+      "handle": "V106",
+      "answer": "different",
+      "reason": "The patch has an irregular, lobed edge, and the dark flecks and the pale area are unevenly spread, so the two sides clearly differ."
+    },
+    {
+      "handle": "V107",
+      "answer": "similar",
+      "reason": "The nodule is a compact oval with matching sides."
+    },
+    {
+      "handle": "V108",
+      "answer": "similar",
+      "reason": "The small brown dot on the palm is round and even."
+    }
+  ]
+}

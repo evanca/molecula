@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "b7adf628f9f34cb12a1514a4c48bbbdfb0662b203a0b6d481dae0c7dc7173eb5",
+  "raw": "V049\tcannot_assess\tSmall red crack with no clear single outline.\nV050\tcannot_assess\tPink area has diffuse edges, and hair and a central crust obscure the outline.\nV051\tcannot_assess\tTwo separate crusts, so there is no single spot.\nV052\tsimilar\tRounded dome with a fairly even oval outline.\nV053\tcannot_assess\tBlurry and low contrast, so the edges are unclear.\nV054\tcannot_assess\tPink patch with a dark crust, but the outline is indistinct.\nV055\tcannot_assess\tFaint, low-contrast spot with hair over it.\nV056\tcannot_assess\tDense hair covers the area and hides the outline.\nV057\tdifferent\tBrown patch tapers to a point on the left and is broader on the right.\nV058\tsimilar\tRoughly round crusted spot with an even outline.\nV059\tcannot_assess\tNo distinct single spot is visible.\nV060\tsimilar\tTilted oval, leaf-shaped, with matching sides along both axes.",
+  "decisions": [
+    {
+      "handle": "V049",
+      "answer": "cannot_assess",
+      "reason": "Small red crack with no clear single outline."
+    },
+    {
+      "handle": "V050",
+      "answer": "cannot_assess",
+      "reason": "Pink area has diffuse edges, and hair and a central crust obscure the outline."
+    },
+    {
+      "handle": "V051",
+      "answer": "cannot_assess",
+      "reason": "Two separate crusts, so there is no single spot."
+    },
+    {
+      "handle": "V052",
+      "answer": "similar",
+      "reason": "Rounded dome with a fairly even oval outline."
+    },
+    {
+      "handle": "V053",
+      "answer": "cannot_assess",
+      "reason": "Blurry and low contrast, so the edges are unclear."
+    },
+    {
+      "handle": "V054",
+      "answer": "cannot_assess",
+      "reason": "Pink patch with a dark crust, but the outline is indistinct."
+    },
+    {
+      "handle": "V055",
+      "answer": "cannot_assess",
+      "reason": "Faint, low-contrast spot with hair over it."
+    },
+    {
+      "handle": "V056",
+      "answer": "cannot_assess",
+      "reason": "Dense hair covers the area and hides the outline."
+    },
+    {
+      "handle": "V057",
+      "answer": "different",
+      "reason": "Brown patch tapers to a point on the left and is broader on the right."
+    },
+    {
+      "handle": "V058",
+      "answer": "similar",
+      "reason": "Roughly round crusted spot with an even outline."
+    },
+    {
+      "handle": "V059",
+      "answer": "cannot_assess",
+      "reason": "No distinct single spot is visible."
+    },
+    {
+      "handle": "V060",
+      "answer": "similar",
+      "reason": "Tilted oval, leaf-shaped, with matching sides along both axes."
+    }
+  ]
+}

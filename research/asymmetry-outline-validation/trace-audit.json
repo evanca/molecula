@@ -1,0 +1,172 @@
+{
+  "cases": [
+    {
+      "imageId": "ISIC_0076308",
+      "case": 1,
+      "archiveScore": 0.3170732,
+      "humanMirrorLoss": 0.08819875776397512,
+      "automaticMirrorLoss": 0.31223980016652786,
+      "historicalAutomaticAccepted": false
+    },
+    {
+      "imageId": "ISIC_0128157",
+      "case": 2,
+      "archiveScore": 0.3095823,
+      "humanMirrorLoss": 0.15431472081218278,
+      "automaticMirrorLoss": 0.1757289204097715,
+      "historicalAutomaticAccepted": false
+    },
+    {
+      "imageId": "ISIC_0151213",
+      "case": 3,
+      "archiveScore": 0.200854700854701,
+      "humanMirrorLoss": 0.0997624703087886,
+      "automaticMirrorLoss": 0.14189693801344283,
+      "historicalAutomaticAccepted": true
+    },
+    {
+      "imageId": "ISIC_0223542",
+      "case": 4,
+      "archiveScore": 0.1946903,
+      "humanMirrorLoss": 0.16923076923076918,
+      "automaticMirrorLoss": 0.5833333333333333,
+      "historicalAutomaticAccepted": false
+    },
+    {
+      "imageId": "ISIC_0136183",
+      "case": 5,
+      "archiveScore": 0.304878,
+      "humanMirrorLoss": 0.17159763313609466,
+      "automaticMirrorLoss": 0.07692307692307687,
+      "historicalAutomaticAccepted": true
+    },
+    {
+      "imageId": "ISIC_0269099",
+      "case": 6,
+      "archiveScore": 0.221274326846174,
+      "humanMirrorLoss": 0.08299540416328732,
+      "automaticMirrorLoss": 0.19640516757161586,
+      "historicalAutomaticAccepted": false
+    },
+    {
+      "imageId": "ISIC_0111929",
+      "case": 7,
+      "archiveScore": 0.266409266409266,
+      "humanMirrorLoss": 0.2654867256637168,
+      "automaticMirrorLoss": 0.20773480662983423,
+      "historicalAutomaticAccepted": false
+    },
+    {
+      "imageId": "ISIC_0151457",
+      "case": 8,
+      "archiveScore": 0.1789216,
+      "humanMirrorLoss": 0.1380368098159509,
+      "automaticMirrorLoss": 0.09017341040462423,
+      "historicalAutomaticAccepted": true
+    },
+    {
+      "imageId": "ISIC_0174246",
+      "case": 10,
+      "archiveScore": 0.1674208,
+      "humanMirrorLoss": 0.13636363636363635,
+      "automaticMirrorLoss": 0.10629067245119306,
+      "historicalAutomaticAccepted": false
+    },
+    {
+      "imageId": "ISIC_0290539",
+      "case": 11,
+      "archiveScore": 0.236220472440945,
+      "humanMirrorLoss": 0.17013888888888884,
+      "automaticMirrorLoss": 0.490787269681742,
+      "historicalAutomaticAccepted": false
+    },
+    {
+      "imageId": "ISIC_0110461",
+      "case": 12,
+      "archiveScore": 0.354166666666667,
+      "humanMirrorLoss": 0.17103762827822122,
+      "automaticMirrorLoss": 0.40523690773067333,
+      "historicalAutomaticAccepted": false
+    },
+    {
+      "imageId": "ISIC_0293021",
+      "case": 13,
+      "archiveScore": 0.13302752293578,
+      "humanMirrorLoss": 0.04703476482617586,
+      "automaticMirrorLoss": 0.06422018348623848,
+      "historicalAutomaticAccepted": true
+    },
+    {
+      "imageId": "ISIC_0215795",
+      "case": 14,
+      "archiveScore": 0.273084479371316,
+      "humanMirrorLoss": 0.12323943661971826,
+      "automaticMirrorLoss": 0.4100755667506297,
+      "historicalAutomaticAccepted": false
+    },
+    {
+      "imageId": "ISIC_0266256",
+      "case": 16,
+      "archiveScore": 0.147869674185464,
+      "humanMirrorLoss": 0.10849393290506781,
+      "automaticMirrorLoss": 0.07533112582781454,
+      "historicalAutomaticAccepted": true
+    },
+    {
+      "imageId": "ISIC_0301199",
+      "case": 17,
+      "archiveScore": 0.289473684210526,
+      "humanMirrorLoss": 0.09571788413098237,
+      "automaticMirrorLoss": 0.10169491525423724,
+      "historicalAutomaticAccepted": true
+    },
+    {
+      "imageId": "ISIC_0124837",
+      "case": 18,
+      "archiveScore": 0.208333333333333,
+      "humanMirrorLoss": 0.1765913757700205,
+      "automaticMirrorLoss": 0.06926406926406925,
+      "historicalAutomaticAccepted": true
+    },
+    {
+      "imageId": "ISIC_0110707",
+      "case": 19,
+      "archiveScore": 0.304964539007092,
+      "humanMirrorLoss": 0.08215661103979466,
+      "automaticMirrorLoss": 0.5524296675191815,
+      "historicalAutomaticAccepted": false
+    },
+    {
+      "imageId": "ISIC_0206688",
+      "case": 20,
+      "archiveScore": 0.203208556149733,
+      "humanMirrorLoss": 0.1567239635995955,
+      "automaticMirrorLoss": 0.0571761960326721,
+      "historicalAutomaticAccepted": false
+    },
+    {
+      "imageId": "ISIC_0109936",
+      "case": 21,
+      "archiveScore": 0.5714286,
+      "humanMirrorLoss": 0.16296296296296298,
+      "automaticMirrorLoss": 0.30423102753525855,
+      "historicalAutomaticAccepted": false
+    },
+    {
+      "imageId": "ISIC_0206951",
+      "case": 24,
+      "archiveScore": 0.201680672268908,
+      "humanMirrorLoss": 0.13409090909090904,
+      "automaticMirrorLoss": 0.0684410646387833,
+      "historicalAutomaticAccepted": true
+    }
+  ],
+  "threshold": 0.13000247581657737,
+  "thresholdDisagreements": 11,
+  "thresholdDisagreementsHistoricallyAccepted": 5,
+  "historicallyAccepted": 8,
+  "spearmanAgainstArchive": {
+    "humanMirrorLoss": 0.20150375939849624,
+    "automaticMirrorLoss": 0.4947368421052631
+  }
+}

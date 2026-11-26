@@ -1,0 +1,254 @@
+[
+  {
+    "imageId": "PAT_973_1839_34.png",
+    "question": "asymmetry",
+    "first": "no",
+    "second": "cannot assess",
+    "status": "disagreed"
+  },
+  {
+    "imageId": "PAT_973_1839_34.png",
+    "question": "border",
+    "first": "cannot assess",
+    "second": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "imageId": "PAT_973_1839_34.png",
+    "question": "color",
+    "first": "yes",
+    "second": "cannot assess",
+    "status": "disagreed"
+  },
+  {
+    "imageId": "PAT_703_1329_112.png",
+    "question": "asymmetry",
+    "first": "cannot assess",
+    "second": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "imageId": "PAT_703_1329_112.png",
+    "question": "border",
+    "first": "cannot assess",
+    "second": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "imageId": "PAT_703_1329_112.png",
+    "question": "color",
+    "first": "no",
+    "second": "cannot assess",
+    "status": "disagreed"
+  },
+  {
+    "imageId": "PAT_296_640_206.png",
+    "question": "asymmetry",
+    "first": "no",
+    "second": "no",
+    "status": "confirmed"
+  },
+  {
+    "imageId": "PAT_296_640_206.png",
+    "question": "border",
+    "first": "no",
+    "second": "no",
+    "status": "confirmed"
+  },
+  {
+    "imageId": "PAT_296_640_206.png",
+    "question": "color",
+    "first": "yes",
+    "second": "yes",
+    "status": "confirmed"
+  },
+  {
+    "imageId": "PAT_1418_1448_307.png",
+    "question": "asymmetry",
+    "first": "yes",
+    "second": "yes",
+    "status": "confirmed"
+  },
+  {
+    "imageId": "PAT_1418_1448_307.png",
+    "question": "border",
+    "first": "yes",
+    "second": "yes",
+    "status": "confirmed"
+  },
+  {
+    "imageId": "PAT_1418_1448_307.png",
+    "question": "color",
+    "first": "yes",
+    "second": "yes",
+    "status": "confirmed"
+  },
+  {
+    "imageId": "PAT_1720_3208_130.png",
+    "question": "asymmetry",
+    "first": "cannot assess",
+    "second": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "imageId": "PAT_1720_3208_130.png",
+    "question": "border",
+    "first": "cannot assess",
+    "second": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "imageId": "PAT_1720_3208_130.png",
+    "question": "color",
+    "first": "cannot assess",
+    "second": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "imageId": "PAT_1414_1433_570.png",
+    "question": "asymmetry",
+    "first": "cannot assess",
+    "second": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "imageId": "PAT_1414_1433_570.png",
+    "question": "border",
+    "first": "cannot assess",
+    "second": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "imageId": "PAT_1414_1433_570.png",
+    "question": "color",
+    "first": "cannot assess",
+    "second": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "imageId": "PAT_722_1377_120.png",
+    "question": "asymmetry",
+    "first": "yes",
+    "second": "yes",
+    "status": "confirmed"
+  },
+  {
+    "imageId": "PAT_722_1377_120.png",
+    "question": "border",
+    "first": "cannot assess",
+    "second": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "imageId": "PAT_722_1377_120.png",
+    "question": "color",
+    "first": "yes",
+    "second": "yes",
+    "status": "confirmed"
+  },
+  {
+    "imageId": "PAT_468_4775_268.png",
+    "question": "asymmetry",
+    "first": "no",
+    "second": "cannot assess",
+    "status": "disagreed"
+  },
+  {
+    "imageId": "PAT_468_4775_268.png",
+    "question": "border",
+    "first": "cannot assess",
+    "second": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "imageId": "PAT_468_4775_268.png",
+    "question": "color",
+    "first": "no",
+    "second": "cannot assess",
+    "status": "disagreed"
+  },
+  {
+    "imageId": "PAT_815_1535_536.png",
+    "question": "asymmetry",
+    "first": "no",
+    "second": "cannot assess",
+    "status": "disagreed"
+  },
+  {
+    "imageId": "PAT_815_1535_536.png",
+    "question": "border",
+    "first": "no",
+    "second": "cannot assess",
+    "status": "disagreed"
+  },
+  {
+    "imageId": "PAT_815_1535_536.png",
+    "question": "color",
+    "first": "no",
+    "second": "cannot assess",
+    "status": "disagreed"
+  },
+  {
+    "imageId": "PAT_112_168_360.png",
+    "question": "asymmetry",
+    "first": "yes",
+    "second": "yes",
+    "status": "confirmed"
+  },
+  {
+    "imageId": "PAT_112_168_360.png",
+    "question": "border",
+    "first": "yes",
+    "second": "yes",
+    "status": "confirmed"
+  },
+  {
+    "imageId": "PAT_112_168_360.png",
+    "question": "color",
+    "first": "yes",
+    "second": "yes",
+    "status": "confirmed"
+  },
+  {
+    "imageId": "PAT_816_1544_933.png",
+    "question": "asymmetry",
+    "first": "cannot assess",
+    "second": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "imageId": "PAT_816_1544_933.png",
+    "question": "border",
+    "first": "cannot assess",
+    "second": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "imageId": "PAT_816_1544_933.png",
+    "question": "color",
+    "first": "no",
+    "second": "cannot assess",
+    "status": "disagreed"
+  },
+  {
+    "imageId": "PAT_252_383_31.png",
+    "question": "asymmetry",
+    "first": "cannot assess",
+    "second": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "imageId": "PAT_252_383_31.png",
+    "question": "border",
+    "first": "cannot assess",
+    "second": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "imageId": "PAT_252_383_31.png",
+    "question": "color",
+    "first": "cannot assess",
+    "second": "cannot assess",
+    "status": "could not assess"
+  }
+]

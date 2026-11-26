@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "3717e14a9576da1abf6111692009e11132d45ab91f9eb85c5f05e326f734a5fc",
+  "raw": "V049\tsimilar\tSmall compact oval with matching sides on both axes.\nV050\tcannot_assess\tMarker ink and skin creases surround a faint patch, so the outline is not reliably visible.\nV051\tsimilar\tCompact dark roughly round shape with matching sides.\nV052\tsimilar\tRounded outline with matching sides on both axes.\nV053\tsimilar\tRound outline with even sides on both axes.\nV054\tcannot_assess\tHair covers much of the edge, so the outline cannot be judged.\nV055\tcannot_assess\tLow-contrast patch with hair across it and no clear edge.\nV056\tcannot_assess\tSmall, faint, low-contrast streak with an unclear edge.\nV057\tcannot_assess\tSeveral separate patches, so there is no single spot.\nV058\tdifferent\tLarge dark round body with a smaller lobe attached at the bottom, so the two sides differ along the vertical axis.\nV059\tcannot_assess\tBlurred, low-contrast bluish area with no defined outline.\nV060\tsimilar\tDark tilted oval with matching sides along both axes.",
+  "decisions": [
+    {
+      "handle": "V049",
+      "answer": "similar",
+      "reason": "Small compact oval with matching sides on both axes."
+    },
+    {
+      "handle": "V050",
+      "answer": "cannot_assess",
+      "reason": "Marker ink and skin creases surround a faint patch, so the outline is not reliably visible."
+    },
+    {
+      "handle": "V051",
+      "answer": "similar",
+      "reason": "Compact dark roughly round shape with matching sides."
+    },
+    {
+      "handle": "V052",
+      "answer": "similar",
+      "reason": "Rounded outline with matching sides on both axes."
+    },
+    {
+      "handle": "V053",
+      "answer": "similar",
+      "reason": "Round outline with even sides on both axes."
+    },
+    {
+      "handle": "V054",
+      "answer": "cannot_assess",
+      "reason": "Hair covers much of the edge, so the outline cannot be judged."
+    },
+    {
+      "handle": "V055",
+      "answer": "cannot_assess",
+      "reason": "Low-contrast patch with hair across it and no clear edge."
+    },
+    {
+      "handle": "V056",
+      "answer": "cannot_assess",
+      "reason": "Small, faint, low-contrast streak with an unclear edge."
+    },
+    {
+      "handle": "V057",
+      "answer": "cannot_assess",
+      "reason": "Several separate patches, so there is no single spot."
+    },
+    {
+      "handle": "V058",
+      "answer": "different",
+      "reason": "Large dark round body with a smaller lobe attached at the bottom, so the two sides differ along the vertical axis."
+    },
+    {
+      "handle": "V059",
+      "answer": "cannot_assess",
+      "reason": "Blurred, low-contrast bluish area with no defined outline."
+    },
+    {
+      "handle": "V060",
+      "answer": "similar",
+      "reason": "Dark tilted oval with matching sides along both axes."
+    }
+  ]
+}

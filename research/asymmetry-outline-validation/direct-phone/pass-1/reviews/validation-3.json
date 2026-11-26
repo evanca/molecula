@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "935b1314f6a9f7ba1ab2e71b5197d814f6852a88eabdadcbfe9f8aabc7e7545e",
+  "raw": "V025\tcannot_assess\tMarker outline overlaps the spot and the center is unclear against textured skin\nV026\tcannot_assess\tMany scattered dark patches with hair; no single clear spot\nV027\tcannot_assess\tDiffuse pink area with faint, blurry borders; no clear single outline\nV028\tcannot_assess\tLow contrast and hair; the edges of the spot are not distinct\nV029\tcannot_assess\tNo distinct spot visible; uniform reddish skin\nV030\tcannot_assess\tBlurry image with indistinct borders around the central crusted area\nV031\tsimilar\tRoughly round oval with comparable sides on both axes\nV032\tcannot_assess\tMarker ring obscures the true edge; the inner outline is faint and irregular\nV033\tcannot_assess\tSmall central opening within diffuse pale area; outer edge not clearly defined\nV034\tcannot_assess\tHair and low contrast obscure the outline\nV035\tsimilar\tRounded oval with a well-defined edge and matching sides\nV036\tcannot_assess\tFaint pink area with indistinct borders and low contrast",
+  "decisions": [
+    {
+      "handle": "V025",
+      "answer": "cannot_assess",
+      "reason": "Marker outline overlaps the spot and the center is unclear against textured skin"
+    },
+    {
+      "handle": "V026",
+      "answer": "cannot_assess",
+      "reason": "Many scattered dark patches with hair; no single clear spot"
+    },
+    {
+      "handle": "V027",
+      "answer": "cannot_assess",
+      "reason": "Diffuse pink area with faint, blurry borders; no clear single outline"
+    },
+    {
+      "handle": "V028",
+      "answer": "cannot_assess",
+      "reason": "Low contrast and hair; the edges of the spot are not distinct"
+    },
+    {
+      "handle": "V029",
+      "answer": "cannot_assess",
+      "reason": "No distinct spot visible; uniform reddish skin"
+    },
+    {
+      "handle": "V030",
+      "answer": "cannot_assess",
+      "reason": "Blurry image with indistinct borders around the central crusted area"
+    },
+    {
+      "handle": "V031",
+      "answer": "similar",
+      "reason": "Roughly round oval with comparable sides on both axes"
+    },
+    {
+      "handle": "V032",
+      "answer": "cannot_assess",
+      "reason": "Marker ring obscures the true edge; the inner outline is faint and irregular"
+    },
+    {
+      "handle": "V033",
+      "answer": "cannot_assess",
+      "reason": "Small central opening within diffuse pale area; outer edge not clearly defined"
+    },
+    {
+      "handle": "V034",
+      "answer": "cannot_assess",
+      "reason": "Hair and low contrast obscure the outline"
+    },
+    {
+      "handle": "V035",
+      "answer": "similar",
+      "reason": "Rounded oval with a well-defined edge and matching sides"
+    },
+    {
+      "handle": "V036",
+      "answer": "cannot_assess",
+      "reason": "Faint pink area with indistinct borders and low contrast"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "b31896d237f827cf3e2c67366f60d1da008c0cbbdb1212619b37cbe0e2d65415",
+  "raw": "V061\tsimilar\tCompact oval spot with sides that look alike across both axes.\nV062\tdifferent\tLong irregular shape with uneven edges; the sides differ across the axes.\nV063\tdifferent\tMain dark body has an extra lobe at the lower right, so the outline is lopsided.\nV064\tsimilar\tRound dome-shaped spot with a smooth outline that looks balanced.\nV065\tcannot_assess\tA drawn marker circle surrounds a faint spot, so the spot's own outline is not clear.\nV066\tsimilar\tOval spot with sides that look alike across both axes.\nV067\tsimilar\tTilted oval with a fairly even outline on both sides.\nV068\tsimilar\tSmall rounded spot with a smooth, balanced outline.\nV069\tsimilar\tTilted oval with a fairly even outline on both sides.\nV070\tcannot_assess\tSmall central dot inside a pale ring; there is no clear single spot outline.\nV071\tdifferent\tLarge lumpy cluster with an uneven outline and hair along the edge.\nV072\tcannot_assess\tTiny dark dot beside a faint red patch; its outline is too small and unclear to judge.",
+  "decisions": [
+    {
+      "handle": "V061",
+      "answer": "similar",
+      "reason": "Compact oval spot with sides that look alike across both axes."
+    },
+    {
+      "handle": "V062",
+      "answer": "different",
+      "reason": "Long irregular shape with uneven edges; the sides differ across the axes."
+    },
+    {
+      "handle": "V063",
+      "answer": "different",
+      "reason": "Main dark body has an extra lobe at the lower right, so the outline is lopsided."
+    },
+    {
+      "handle": "V064",
+      "answer": "similar",
+      "reason": "Round dome-shaped spot with a smooth outline that looks balanced."
+    },
+    {
+      "handle": "V065",
+      "answer": "cannot_assess",
+      "reason": "A drawn marker circle surrounds a faint spot, so the spot's own outline is not clear."
+    },
+    {
+      "handle": "V066",
+      "answer": "similar",
+      "reason": "Oval spot with sides that look alike across both axes."
+    },
+    {
+      "handle": "V067",
+      "answer": "similar",
+      "reason": "Tilted oval with a fairly even outline on both sides."
+    },
+    {
+      "handle": "V068",
+      "answer": "similar",
+      "reason": "Small rounded spot with a smooth, balanced outline."
+    },
+    {
+      "handle": "V069",
+      "answer": "similar",
+      "reason": "Tilted oval with a fairly even outline on both sides."
+    },
+    {
+      "handle": "V070",
+      "answer": "cannot_assess",
+      "reason": "Small central dot inside a pale ring; there is no clear single spot outline."
+    },
+    {
+      "handle": "V071",
+      "answer": "different",
+      "reason": "Large lumpy cluster with an uneven outline and hair along the edge."
+    },
+    {
+      "handle": "V072",
+      "answer": "cannot_assess",
+      "reason": "Tiny dark dot beside a faint red patch; its outline is too small and unclear to judge."
+    }
+  ]
+}

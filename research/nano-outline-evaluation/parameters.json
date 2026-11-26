@@ -1,0 +1,14 @@
+{
+  "algorithm": "green-plane-outline-v1",
+  "gaussianSigma": 1.2,
+  "fractions": [0.2, 0.3, 0.4],
+  "selectedIndex": 1,
+  "minimumThreshold": 5,
+  "minimumPeakContrast": 12,
+  "maximumRatioSpread": 1.25,
+  "maximumAreaSpread": 2,
+  "areaFractionRange": [0.006, 0.35],
+  "opening": "one pixel four-connected cross; one erosion then dilation",
+  "holes": "fill only fully enclosed four-connected background",
+  "geometry": "original canvas; no resize, rotation, crop or manual editing"
+}

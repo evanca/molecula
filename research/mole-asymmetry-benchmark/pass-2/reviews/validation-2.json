@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "66c20b61425cfab1e9453718c22d19a4c0dd228d89afe16e0541ed92a625c824",
+  "raw": "V013\tcannot_assess\tHairs cross the dark spot and its edge, so the outline is not reliably visible.\nV014\tsimilar\tRound dome with an even, circular outline.\nV015\tdifferent\tPatch edge is ragged and uneven, wider at upper left than at lower right.\nV016\tsimilar\tSmall tilted oval with a smooth outline, mirrored across both axes.\nV017\tsimilar\tHorizontal oval with a smooth outline and matching sides.\nV018\tcannot_assess\tBlurry, low contrast and covered in hair, so no clear outline.\nV019\tcannot_assess\tTwo separate lumps, not a single spot.\nV020\tsimilar\tSmall roughly round spot with comparable sides, though edges are slightly rough.\nV021\tdifferent\tRounded on the left but bulges and notches at the lower right, so the sides do not match.\nV022\tsimilar\tRoughly round pale dome with matching sides.\nV023\tsimilar\tRound spot with an even outline around the dark center.\nV024\tsimilar\tTilted elongated oval whose two sides match. The purple ink mark beside it is not part of the spot.",
+  "decisions": [
+    {
+      "handle": "V013",
+      "answer": "cannot_assess",
+      "reason": "Hairs cross the dark spot and its edge, so the outline is not reliably visible."
+    },
+    {
+      "handle": "V014",
+      "answer": "similar",
+      "reason": "Round dome with an even, circular outline."
+    },
+    {
+      "handle": "V015",
+      "answer": "different",
+      "reason": "Patch edge is ragged and uneven, wider at upper left than at lower right."
+    },
+    {
+      "handle": "V016",
+      "answer": "similar",
+      "reason": "Small tilted oval with a smooth outline, mirrored across both axes."
+    },
+    {
+      "handle": "V017",
+      "answer": "similar",
+      "reason": "Horizontal oval with a smooth outline and matching sides."
+    },
+    {
+      "handle": "V018",
+      "answer": "cannot_assess",
+      "reason": "Blurry, low contrast and covered in hair, so no clear outline."
+    },
+    {
+      "handle": "V019",
+      "answer": "cannot_assess",
+      "reason": "Two separate lumps, not a single spot."
+    },
+    {
+      "handle": "V020",
+      "answer": "similar",
+      "reason": "Small roughly round spot with comparable sides, though edges are slightly rough."
+    },
+    {
+      "handle": "V021",
+      "answer": "different",
+      "reason": "Rounded on the left but bulges and notches at the lower right, so the sides do not match."
+    },
+    {
+      "handle": "V022",
+      "answer": "similar",
+      "reason": "Roughly round pale dome with matching sides."
+    },
+    {
+      "handle": "V023",
+      "answer": "similar",
+      "reason": "Round spot with an even outline around the dark center."
+    },
+    {
+      "handle": "V024",
+      "answer": "similar",
+      "reason": "Tilted elongated oval whose two sides match. The purple ink mark beside it is not part of the spot."
+    }
+  ]
+}

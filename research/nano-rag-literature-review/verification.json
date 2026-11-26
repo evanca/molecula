@@ -1,0 +1,16 @@
+{
+  "checked_date": "2026-11-18",
+  "claim_rows": 29,
+  "source_hashes_verified": 10,
+  "local_links": "pass",
+  "rendered_evidence_references": "pass",
+  "statuses": {
+    "verified": 18,
+    "qualified": 7,
+    "excluded": 2,
+    "unavailable": 1,
+    "unverified": 1
+  },
+  "external_experiments_reproduced": false,
+  "hackathon_scope": "Firebase AI Logic required; technical applicability reviewed; no full submission audit"
+}

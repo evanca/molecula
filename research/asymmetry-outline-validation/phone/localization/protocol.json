@@ -1,0 +1,17 @@
+{
+  "sourcePhoneProtocolSha256": "27805f7b7e7689772a7084f32541c5c0ae22749c1e68b4fcf401ed301be8eef9",
+  "keySha256": "2f220f562bfd0f8fbfcadf6291176bce37433b1fe050b9144fa7d50c180014cb",
+  "prompt": "Locate the one intended visible spot in each public photo. A drawn ink line or circle is not part of the spot. Do not judge symmetry, color, diagnosis, or risk. The overlay grid numbers are coordinates from 0 to 100 on the photo, with x increasing right and y increasing down. For each handle give a tight rectangle around the spot as integer coordinates x1,y1,x2,y2. If the target is unclear or cut off, answer U. Return one TSV line per handle in reading order with two columns: handle and comma-separated rectangle (or U).",
+  "reviewModel": "claude-sonnet-5-5",
+  "cropRule": "Center a square 2.5 times the longer side of the supplied spot box. Shift the square to fit the image and cap its size to the shorter image dimension. Reject a box the square cannot contain. Resize the crop to 128x128.",
+  "sheets": {
+    "locations-1.png": "9b9b007c7a40fff7df1a041da93c2ea44a8ed6fcabc6a1bc74d463c34839ff5b",
+    "locations-2.png": "cb414b35dc3b5ebbcbe90da3c24ed9665a254ec9d0f20e7fbd962fbe75e146f2",
+    "locations-3.png": "21dcecc5b9bca7ca9529e09e6f1fa3da32602ca4f1e05db14da4bad8152c3201",
+    "locations-4.png": "3df55ad12a40251049a783668e63e9de0dc598ced0044b184b9dc2204b64204a",
+    "locations-5.png": "fa651f02a6b0c4439c18c440486f858a55ff01a2f6a197f5f7311109f57c5df9",
+    "locations-6.png": "5a1bf141c80b13940474e2cdf1fd6d044ea3dae95638857db2be9c55b4fe9630",
+    "locations-7.png": "91253cb19d043e956937740f6bf45d1a57cd39ed14337a5172b7d0bc9798cc27",
+    "locations-8.png": "2e8f20251960cdcd736d024af00b7e779324bd043271575c3c138f66329ee5f4"
+  }
+}

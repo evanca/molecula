@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "7ae715b995b96d57cd870bea42487b9e67f188d7ea94a6c5037f571a16c93471",
+  "raw": "V085\tcannot_assess\tFaint pen-marked, low-contrast outline; edges are not reliably visible\nV086\tcannot_assess\tPale, low-contrast patch with indistinct borders and hair overlying it\nV087\tsimilar\tCompact rounded oval with matching sides on both axes\nV088\tdifferent\tIrregular dark outline with a notched, lobed side and uneven edges\nV089\tcannot_assess\tNo clearly visible single spot; low contrast and blurred\nV090\tsimilar\tRoughly round dark spot with comparable sides, though hair crosses nearby\nV091\tcannot_assess\tHair covers the area and no distinct single outline is visible\nV092\tdifferent\tIrregular dark outline with uneven bulges on one side\nV093\tcannot_assess\tHair and skin creases obscure it, with multiple pink areas and no single outline\nV094\tdifferent\tDark main body with a tan lobe extending from the lower right, so the sides differ\nV095\tcannot_assess\tLow-contrast, diffuse pink area with unclear edges\nV096\tcannot_assess\tDark center sits within a surrounding rim and nearby lesions, so the outline is unclear",
+  "decisions": [
+    {
+      "handle": "V085",
+      "answer": "cannot_assess",
+      "reason": "Faint pen-marked, low-contrast outline; edges are not reliably visible"
+    },
+    {
+      "handle": "V086",
+      "answer": "cannot_assess",
+      "reason": "Pale, low-contrast patch with indistinct borders and hair overlying it"
+    },
+    {
+      "handle": "V087",
+      "answer": "similar",
+      "reason": "Compact rounded oval with matching sides on both axes"
+    },
+    {
+      "handle": "V088",
+      "answer": "different",
+      "reason": "Irregular dark outline with a notched, lobed side and uneven edges"
+    },
+    {
+      "handle": "V089",
+      "answer": "cannot_assess",
+      "reason": "No clearly visible single spot; low contrast and blurred"
+    },
+    {
+      "handle": "V090",
+      "answer": "similar",
+      "reason": "Roughly round dark spot with comparable sides, though hair crosses nearby"
+    },
+    {
+      "handle": "V091",
+      "answer": "cannot_assess",
+      "reason": "Hair covers the area and no distinct single outline is visible"
+    },
+    {
+      "handle": "V092",
+      "answer": "different",
+      "reason": "Irregular dark outline with uneven bulges on one side"
+    },
+    {
+      "handle": "V093",
+      "answer": "cannot_assess",
+      "reason": "Hair and skin creases obscure it, with multiple pink areas and no single outline"
+    },
+    {
+      "handle": "V094",
+      "answer": "different",
+      "reason": "Dark main body with a tan lobe extending from the lower right, so the sides differ"
+    },
+    {
+      "handle": "V095",
+      "answer": "cannot_assess",
+      "reason": "Low-contrast, diffuse pink area with unclear edges"
+    },
+    {
+      "handle": "V096",
+      "answer": "cannot_assess",
+      "reason": "Dark center sits within a surrounding rim and nearby lesions, so the outline is unclear"
+    }
+  ]
+}

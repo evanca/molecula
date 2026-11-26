@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "f1822635e0d8d61ea55a4bfbba5cfbe3e73d9d8cc847f06c5b3dc35f37239b97",
+  "raw": "V013\tsimilar\tRoughly round crusted spot with a fairly even outline on both sides, though hair crosses the edge.\nV014\tcannot_assess\tOnly a tiny central crust in diffuse redness, with no clear outline.\nV015\tsimilar\tTilted oval with a pale rim that looks similar on both sides.\nV016\tcannot_assess\tThe marker ink and surrounding redness hide the true edge of the center spot.\nV017\tcannot_assess\tLow contrast, and the only visible outline is a pen mark around faint pink skin.\nV018\tcannot_assess\tThe edges are blurred and merge with the purple surrounding area, so there is no clear single outline.\nV019\tsimilar\tRounded dome with a smooth outline that looks even on both sides.\nV020\tcannot_assess\tA faint pen circle on very low-contrast skin, with no reliably visible spot.\nV021\tcannot_assess\tNo distinct spot is visible, only faint skin color variation.\nV022\tcannot_assess\tPart of the edge is lost in shadow and skin folds, so the outline is unclear.\nV023\tcannot_assess\tHairs cross the spot and the edges are obscured by redness and crust.\nV024\tdifferent\tDark spot with an uneven outline: a notch at the upper right and a bulge at the lower left.",
+  "decisions": [
+    {
+      "handle": "V013",
+      "answer": "similar",
+      "reason": "Roughly round crusted spot with a fairly even outline on both sides, though hair crosses the edge."
+    },
+    {
+      "handle": "V014",
+      "answer": "cannot_assess",
+      "reason": "Only a tiny central crust in diffuse redness, with no clear outline."
+    },
+    {
+      "handle": "V015",
+      "answer": "similar",
+      "reason": "Tilted oval with a pale rim that looks similar on both sides."
+    },
+    {
+      "handle": "V016",
+      "answer": "cannot_assess",
+      "reason": "The marker ink and surrounding redness hide the true edge of the center spot."
+    },
+    {
+      "handle": "V017",
+      "answer": "cannot_assess",
+      "reason": "Low contrast, and the only visible outline is a pen mark around faint pink skin."
+    },
+    {
+      "handle": "V018",
+      "answer": "cannot_assess",
+      "reason": "The edges are blurred and merge with the purple surrounding area, so there is no clear single outline."
+    },
+    {
+      "handle": "V019",
+      "answer": "similar",
+      "reason": "Rounded dome with a smooth outline that looks even on both sides."
+    },
+    {
+      "handle": "V020",
+      "answer": "cannot_assess",
+      "reason": "A faint pen circle on very low-contrast skin, with no reliably visible spot."
+    },
+    {
+      "handle": "V021",
+      "answer": "cannot_assess",
+      "reason": "No distinct spot is visible, only faint skin color variation."
+    },
+    {
+      "handle": "V022",
+      "answer": "cannot_assess",
+      "reason": "Part of the edge is lost in shadow and skin folds, so the outline is unclear."
+    },
+    {
+      "handle": "V023",
+      "answer": "cannot_assess",
+      "reason": "Hairs cross the spot and the edges are obscured by redness and crust."
+    },
+    {
+      "handle": "V024",
+      "answer": "different",
+      "reason": "Dark spot with an uneven outline: a notch at the upper right and a bulge at the lower left."
+    }
+  ]
+}

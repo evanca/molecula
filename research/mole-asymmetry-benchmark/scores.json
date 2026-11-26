@@ -1,0 +1,161 @@
+{
+  "reviewPlanSha256": "a4c732109705ffbd7c7d753f4b29cd5e31499ad3f01cdbf2f72ec2c63c6ff1e8",
+  "reviewHashes": {
+    "1": {
+      "validation-1.json": "47d4218f40286ced08f2d6ca124bfa3c1019bf8f60d85429bc88d2f7a357680d",
+      "validation-2.json": "651019187ab9cd21d3a1635df44e25069b8f7040b6fbcf487734898d7a0732d1",
+      "validation-3.json": "397a593477c2817e3ad2fbdaecd257d16a12f409950adad7bec4194135320b1e",
+      "validation-4.json": "261d2a6fa9e8fba3de5f87d26ed35d659c471b0dc6029cce25f4c48807234d49",
+      "validation-5.json": "19949890e783b339148f738641eb9101bc9a258e2085232d1099339c3e7148d2",
+      "validation-6.json": "931d4edbfd3112e0ab377ff4015406e1811a72cfc2e3480cb301b0cd45aa8e96",
+      "validation-7.json": "58fb54fb90da147267d9addbbb6abd2e12ba43646d1152562133fff0e777de87",
+      "validation-8.json": "8d571caac4a380980c9750b628d4bed8df548190b1a18d340f5b2dae7a0e98a0",
+      "validation-9.json": "cc43cfcb8603991a754c352c74565c985aa406e35c88b7c77b8c0b84ecc02ae5",
+      "validation-10.json": "735dd2502a0cb461a8543ae55ac2db93eb220fcee05fe7064d8c3aa939d291c0",
+      "validation-11.json": "a16d5ff29ecc450249a5212cd6ef59ab79a54a285150664a37911a1e50bd7e50",
+      "validation-12.json": "e470c038d6e4c33d0486ce0b69abcbb08c77fe77e98a36293af0b33e8c284c8e",
+      "validation-13.json": "c5970bc2f11a29a4ec9726fdd97148cbcbd239c3e28aba51ccb2ef2e11612423",
+      "validation-14.json": "ed02a1dcf38646860156ef120d60820e983471f28fb52226777ca97a11e37442"
+    },
+    "2": {
+      "validation-1.json": "11392e4e0fa237ae0dd48e9d95da0ad48371e037faf086c48f63dd79476737a7",
+      "validation-2.json": "cea9369f88ddf5fcb0a4cbd6970f435bced2214a305840e6306cae164b48f88b",
+      "validation-3.json": "b46e67f54a5f19faa40f53f1770ef0504b3c3459e4a00be069179de801ad51af",
+      "validation-4.json": "797ce5f6455d9d7f4f97f7e56d043081fa9d9487f66c31cd595b2c087f29605b",
+      "validation-5.json": "fbb537e56a81ea3d23b5a3d9c8f35d3373a399f1341ca46f2bb9ad21a330dbed",
+      "validation-6.json": "e725ab462f42251fe433a49ba13dcd97363427885c1d84bc4242d9cb715e7a0a",
+      "validation-7.json": "00be3357464649055d8e78f6e4a66fd4a2351593830bde44be70062e983a0088",
+      "validation-8.json": "3aa0a668999a857f628033a4062e25356c04b9400a2f9129d1ffcc41c41631f9",
+      "validation-9.json": "5036ca6babe8041d73706a44fc4f2f6ef8a4106813fce28b5246ca10205a4b2c",
+      "validation-10.json": "6867c4c94d0945529e45fdc3544cdeae4d7e2dedf61bca62f7b3296d4db4c4a6",
+      "validation-11.json": "a7be2a898eb2d4cbb78a823c4617a4a3afb47a01cfd7b09dd76b47d78af89178",
+      "validation-12.json": "d37bbcb0246b9db930ba651bdf74dd86e9b514500326aa3ccdb3975ae780f012",
+      "validation-13.json": "e7a65234ace5c2247af822bc785a6fa784499b234f59be97dd1f600d3b5ad5ff",
+      "validation-14.json": "1c6f525fb975faf9d441ad1e5c443f9609041c78976f3e4c94b947562e2674f9"
+    }
+  },
+  "browserEvidence": {
+    "gemma4": {
+      "sha256": "cfce946db5bfef1bdfd575b201cebf30b06d576571268679466861804c5123ca",
+      "chrome": "160.0.8173.0",
+      "component": "gemma4_component 2026.11.3.1140",
+      "errors": {}
+    },
+    "v3Nano": {
+      "sha256": "1c52f72bd34a3249b86ffc3fc50b1ea393fb70b4d2c2490ec096e992eb99ee96",
+      "chrome": "157.0.8103.79",
+      "component": "nano_v3_gpu_component 2025.8.8.1141",
+      "errors": {}
+    }
+  },
+  "shapeRepliesSha256": "4d1991e06a2aa49e74c3bc9e37644b1c4e4ad8cc1f3713266120a8b77720299f",
+  "referenceCounts": {
+    "similar": 47,
+    "different": 29,
+    "bothCannotAssess": 50,
+    "split": 37
+  },
+  "majorityLabel": "no",
+  "arms": {
+    "majority": {
+      "scores": {
+        "scorable": 76,
+        "correct": 47,
+        "accuracy": 0.618421052631579,
+        "balancedAccuracy": 0.5,
+        "coverage": 1.0,
+        "intervals95": {
+          "accuracy": [
+            0.618421052631579,
+            0.618421052631579
+          ],
+          "balancedAccuracy": [
+            0.5,
+            0.5
+          ],
+          "coverage": [
+            1.0,
+            1.0
+          ]
+        },
+        "pass": false
+      },
+      "answeredUnassessable": 50
+    },
+    "shape": {
+      "scores": {
+        "scorable": 76,
+        "correct": 54,
+        "accuracy": 0.7105263157894737,
+        "balancedAccuracy": 0.6603081438004402,
+        "coverage": 1.0,
+        "intervals95": {
+          "accuracy": [
+            0.618421052631579,
+            0.8026315789473685
+          ],
+          "balancedAccuracy": [
+            0.5568598679383713,
+            0.7611885546588408
+          ],
+          "coverage": [
+            1.0,
+            1.0
+          ]
+        },
+        "pass": false
+      },
+      "answeredUnassessable": 50
+    },
+    "gemma4": {
+      "scores": {
+        "scorable": 76,
+        "correct": 40,
+        "accuracy": 0.5263157894736842,
+        "balancedAccuracy": 0.458547322083639,
+        "coverage": 0.8421052631578947,
+        "intervals95": {
+          "accuracy": [
+            0.4342105263157895,
+            0.618421052631579
+          ],
+          "balancedAccuracy": [
+            0.36830520909757886,
+            0.5528246515040351
+          ],
+          "coverage": [
+            0.7631578947368421,
+            0.9210526315789473
+          ]
+        },
+        "pass": false
+      },
+      "answeredUnassessable": 47
+    },
+    "v3Nano": {
+      "scores": {
+        "scorable": 76,
+        "correct": 50,
+        "accuracy": 0.6578947368421053,
+        "balancedAccuracy": 0.6771826852531181,
+        "coverage": 1.0,
+        "intervals95": {
+          "accuracy": [
+            0.5526315789473685,
+            0.7631578947368421
+          ],
+          "balancedAccuracy": [
+            0.5682318415260454,
+            0.7780630961115187
+          ],
+          "coverage": [
+            1.0,
+            1.0
+          ]
+        },
+        "pass": false
+      },
+      "answeredUnassessable": 50
+    }
+  }
+}

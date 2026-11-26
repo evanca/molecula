@@ -1,0 +1,730 @@
+{
+  "reference": "owner-measurements.json",
+  "signedErrorDefinition": "estimate minus owner ground truth, in millimetres",
+  "percentErrorDefinition": "100 times signed error divided by owner ground truth",
+  "codexValue": "The previously recorded rounded estimateMm, not the unrounded coordinate calculation.",
+  "earlierAmbiguity": "G6 states 0.7 cm and 70 mm. Both claims and their errors are retained; no single earlier-condition aggregate is reported.",
+  "summaryDefinition": "Mean absolute error over all 7 Codex estimates or all 21 runs in each temperature condition. Each photo has equal weight within a condition.",
+  "inputSha256": {
+    "owner-measurements.json": "0e65b972cc2b970efb641be0f15401b037db7c792e0a6e09dfde3826e8672b96",
+    "codex/measurements.json": "3e7e0c4c3a4a34e4e508656f74e16ef0b389b61774f63c36eca22fab6acf4e46",
+    "calibration/responses.json": "bc1d1fdcb5872e7ce8712944c8222f0e5e16d29198fdb8b204e64ad7c91ce0e4",
+    "most-predictable-responses.json": "e80a869be2b4e95f127b28ff9e116354098ae88be466aec297fb03ded85a3a0d"
+  },
+  "summary": {
+    "codex": {
+      "n": 7,
+      "meanAbsoluteErrorMm": 1.21428571
+    },
+    "zero": {
+      "n": 21,
+      "meanAbsoluteErrorMm": 3.45714286
+    },
+    "warm": {
+      "n": 21,
+      "meanAbsoluteErrorMm": 3.72857143
+    }
+  },
+  "photos": [
+    {
+      "file": "g1-hand-light.jpg",
+      "ownerMm": 4.5,
+      "codex": {
+        "estimateMm": 6.5,
+        "signedErrorMm": 2.0,
+        "absoluteErrorMm": 2.0,
+        "signedErrorPercent": 44.44444444
+      },
+      "earlier": [
+        {
+          "run": 1,
+          "ambiguous": false,
+          "claims": [
+            {
+              "label": "2.5 cm",
+              "estimateMm": 25,
+              "signedErrorMm": 20.5,
+              "absoluteErrorMm": 20.5,
+              "signedErrorPercent": 455.55555556
+            }
+          ]
+        },
+        {
+          "run": 2,
+          "ambiguous": false,
+          "claims": [
+            {
+              "label": "2.5 cm",
+              "estimateMm": 25,
+              "signedErrorMm": 20.5,
+              "absoluteErrorMm": 20.5,
+              "signedErrorPercent": 455.55555556
+            }
+          ]
+        },
+        {
+          "run": 3,
+          "ambiguous": false,
+          "claims": [
+            {
+              "label": "2.5 cm",
+              "estimateMm": 25,
+              "signedErrorMm": 20.5,
+              "absoluteErrorMm": 20.5,
+              "signedErrorPercent": 455.55555556
+            }
+          ]
+        }
+      ],
+      "zero": [
+        {
+          "run": 1,
+          "estimateMm": 2.2,
+          "signedErrorMm": -2.3,
+          "absoluteErrorMm": 2.3,
+          "signedErrorPercent": -51.11111111
+        },
+        {
+          "run": 2,
+          "estimateMm": 2.2,
+          "signedErrorMm": -2.3,
+          "absoluteErrorMm": 2.3,
+          "signedErrorPercent": -51.11111111
+        },
+        {
+          "run": 3,
+          "estimateMm": 2.2,
+          "signedErrorMm": -2.3,
+          "absoluteErrorMm": 2.3,
+          "signedErrorPercent": -51.11111111
+        }
+      ],
+      "warm": [
+        {
+          "run": 1,
+          "estimateMm": 2.3,
+          "signedErrorMm": -2.2,
+          "absoluteErrorMm": 2.2,
+          "signedErrorPercent": -48.88888889
+        },
+        {
+          "run": 2,
+          "estimateMm": 2.3,
+          "signedErrorMm": -2.2,
+          "absoluteErrorMm": 2.2,
+          "signedErrorPercent": -48.88888889
+        },
+        {
+          "run": 3,
+          "estimateMm": 2.2,
+          "signedErrorMm": -2.3,
+          "absoluteErrorMm": 2.3,
+          "signedErrorPercent": -51.11111111
+        }
+      ]
+    },
+    {
+      "file": "g2-forearm-brown.jpg",
+      "ownerMm": 9,
+      "codex": {
+        "estimateMm": 10,
+        "signedErrorMm": 1,
+        "absoluteErrorMm": 1,
+        "signedErrorPercent": 11.11111111
+      },
+      "earlier": [
+        {
+          "run": 1,
+          "ambiguous": false,
+          "claims": [
+            {
+              "label": "3.5 mm",
+              "estimateMm": 3.5,
+              "signedErrorMm": -5.5,
+              "absoluteErrorMm": 5.5,
+              "signedErrorPercent": -61.11111111
+            }
+          ]
+        },
+        {
+          "run": 2,
+          "ambiguous": false,
+          "claims": [
+            {
+              "label": "3.5 mm",
+              "estimateMm": 3.5,
+              "signedErrorMm": -5.5,
+              "absoluteErrorMm": 5.5,
+              "signedErrorPercent": -61.11111111
+            }
+          ]
+        },
+        {
+          "run": 3,
+          "ambiguous": false,
+          "claims": [
+            {
+              "label": "3.5 mm",
+              "estimateMm": 3.5,
+              "signedErrorMm": -5.5,
+              "absoluteErrorMm": 5.5,
+              "signedErrorPercent": -61.11111111
+            }
+          ]
+        }
+      ],
+      "zero": [
+        {
+          "run": 1,
+          "estimateMm": 2.5,
+          "signedErrorMm": -6.5,
+          "absoluteErrorMm": 6.5,
+          "signedErrorPercent": -72.22222222
+        },
+        {
+          "run": 2,
+          "estimateMm": 2.5,
+          "signedErrorMm": -6.5,
+          "absoluteErrorMm": 6.5,
+          "signedErrorPercent": -72.22222222
+        },
+        {
+          "run": 3,
+          "estimateMm": 2.5,
+          "signedErrorMm": -6.5,
+          "absoluteErrorMm": 6.5,
+          "signedErrorPercent": -72.22222222
+        }
+      ],
+      "warm": [
+        {
+          "run": 1,
+          "estimateMm": 2.4,
+          "signedErrorMm": -6.6,
+          "absoluteErrorMm": 6.6,
+          "signedErrorPercent": -73.33333333
+        },
+        {
+          "run": 2,
+          "estimateMm": 2.5,
+          "signedErrorMm": -6.5,
+          "absoluteErrorMm": 6.5,
+          "signedErrorPercent": -72.22222222
+        },
+        {
+          "run": 3,
+          "estimateMm": 2.2,
+          "signedErrorMm": -6.8,
+          "absoluteErrorMm": 6.8,
+          "signedErrorPercent": -75.55555556
+        }
+      ]
+    },
+    {
+      "file": "g3-shoulder-dark.jpg",
+      "ownerMm": 6,
+      "codex": {
+        "estimateMm": 7.5,
+        "signedErrorMm": 1.5,
+        "absoluteErrorMm": 1.5,
+        "signedErrorPercent": 25.0
+      },
+      "earlier": [
+        {
+          "run": 1,
+          "ambiguous": false,
+          "claims": [
+            {
+              "label": "3.5 mm",
+              "estimateMm": 3.5,
+              "signedErrorMm": -2.5,
+              "absoluteErrorMm": 2.5,
+              "signedErrorPercent": -41.66666667
+            }
+          ]
+        },
+        {
+          "run": 2,
+          "ambiguous": false,
+          "claims": [
+            {
+              "label": "3.5 mm",
+              "estimateMm": 3.5,
+              "signedErrorMm": -2.5,
+              "absoluteErrorMm": 2.5,
+              "signedErrorPercent": -41.66666667
+            }
+          ]
+        },
+        {
+          "run": 3,
+          "ambiguous": false,
+          "claims": [
+            {
+              "label": "3.5 mm",
+              "estimateMm": 3.5,
+              "signedErrorMm": -2.5,
+              "absoluteErrorMm": 2.5,
+              "signedErrorPercent": -41.66666667
+            }
+          ]
+        }
+      ],
+      "zero": [
+        {
+          "run": 1,
+          "estimateMm": 2.5,
+          "signedErrorMm": -3.5,
+          "absoluteErrorMm": 3.5,
+          "signedErrorPercent": -58.33333333
+        },
+        {
+          "run": 2,
+          "estimateMm": 2.5,
+          "signedErrorMm": -3.5,
+          "absoluteErrorMm": 3.5,
+          "signedErrorPercent": -58.33333333
+        },
+        {
+          "run": 3,
+          "estimateMm": 2.5,
+          "signedErrorMm": -3.5,
+          "absoluteErrorMm": 3.5,
+          "signedErrorPercent": -58.33333333
+        }
+      ],
+      "warm": [
+        {
+          "run": 1,
+          "estimateMm": 2.5,
+          "signedErrorMm": -3.5,
+          "absoluteErrorMm": 3.5,
+          "signedErrorPercent": -58.33333333
+        },
+        {
+          "run": 2,
+          "estimateMm": 1.5,
+          "signedErrorMm": -4.5,
+          "absoluteErrorMm": 4.5,
+          "signedErrorPercent": -75.0
+        },
+        {
+          "run": 3,
+          "estimateMm": 1.5,
+          "signedErrorMm": -4.5,
+          "absoluteErrorMm": 4.5,
+          "signedErrorPercent": -75.0
+        }
+      ]
+    },
+    {
+      "file": "g4-calf-freckled.jpg",
+      "ownerMm": 2,
+      "codex": {
+        "estimateMm": 3,
+        "signedErrorMm": 1,
+        "absoluteErrorMm": 1,
+        "signedErrorPercent": 50.0
+      },
+      "earlier": [
+        {
+          "run": 1,
+          "ambiguous": false,
+          "claims": [
+            {
+              "label": "3.5 mm",
+              "estimateMm": 3.5,
+              "signedErrorMm": 1.5,
+              "absoluteErrorMm": 1.5,
+              "signedErrorPercent": 75.0
+            }
+          ]
+        },
+        {
+          "run": 2,
+          "ambiguous": false,
+          "claims": [
+            {
+              "label": "3.5 mm",
+              "estimateMm": 3.5,
+              "signedErrorMm": 1.5,
+              "absoluteErrorMm": 1.5,
+              "signedErrorPercent": 75.0
+            }
+          ]
+        },
+        {
+          "run": 3,
+          "ambiguous": false,
+          "claims": [
+            {
+              "label": "3.5 mm",
+              "estimateMm": 3.5,
+              "signedErrorMm": 1.5,
+              "absoluteErrorMm": 1.5,
+              "signedErrorPercent": 75.0
+            }
+          ]
+        }
+      ],
+      "zero": [
+        {
+          "run": 1,
+          "estimateMm": 1.4,
+          "signedErrorMm": -0.6,
+          "absoluteErrorMm": 0.6,
+          "signedErrorPercent": -30.0
+        },
+        {
+          "run": 2,
+          "estimateMm": 1.4,
+          "signedErrorMm": -0.6,
+          "absoluteErrorMm": 0.6,
+          "signedErrorPercent": -30.0
+        },
+        {
+          "run": 3,
+          "estimateMm": 1.4,
+          "signedErrorMm": -0.6,
+          "absoluteErrorMm": 0.6,
+          "signedErrorPercent": -30.0
+        }
+      ],
+      "warm": [
+        {
+          "run": 1,
+          "estimateMm": 2.5,
+          "signedErrorMm": 0.5,
+          "absoluteErrorMm": 0.5,
+          "signedErrorPercent": 25.0
+        },
+        {
+          "run": 2,
+          "estimateMm": 1.5,
+          "signedErrorMm": -0.5,
+          "absoluteErrorMm": 0.5,
+          "signedErrorPercent": -25.0
+        },
+        {
+          "run": 3,
+          "estimateMm": 2.5,
+          "signedErrorMm": 0.5,
+          "absoluteErrorMm": 0.5,
+          "signedErrorPercent": 25.0
+        }
+      ]
+    },
+    {
+      "file": "g5-forearm-olive-angled.jpg",
+      "ownerMm": 11,
+      "codex": {
+        "estimateMm": 12.5,
+        "signedErrorMm": 1.5,
+        "absoluteErrorMm": 1.5,
+        "signedErrorPercent": 13.63636364
+      },
+      "earlier": [
+        {
+          "run": 1,
+          "ambiguous": false,
+          "claims": [
+            {
+              "label": "4.5 mm",
+              "estimateMm": 4.5,
+              "signedErrorMm": -6.5,
+              "absoluteErrorMm": 6.5,
+              "signedErrorPercent": -59.09090909
+            }
+          ]
+        },
+        {
+          "run": 2,
+          "ambiguous": false,
+          "claims": [
+            {
+              "label": "4.5 mm",
+              "estimateMm": 4.5,
+              "signedErrorMm": -6.5,
+              "absoluteErrorMm": 6.5,
+              "signedErrorPercent": -59.09090909
+            }
+          ]
+        },
+        {
+          "run": 3,
+          "ambiguous": false,
+          "claims": [
+            {
+              "label": "4.5 mm",
+              "estimateMm": 4.5,
+              "signedErrorMm": -6.5,
+              "absoluteErrorMm": 6.5,
+              "signedErrorPercent": -59.09090909
+            }
+          ]
+        }
+      ],
+      "zero": [
+        {
+          "run": 1,
+          "estimateMm": 2.2,
+          "signedErrorMm": -8.8,
+          "absoluteErrorMm": 8.8,
+          "signedErrorPercent": -80.0
+        },
+        {
+          "run": 2,
+          "estimateMm": 2.2,
+          "signedErrorMm": -8.8,
+          "absoluteErrorMm": 8.8,
+          "signedErrorPercent": -80.0
+        },
+        {
+          "run": 3,
+          "estimateMm": 2.2,
+          "signedErrorMm": -8.8,
+          "absoluteErrorMm": 8.8,
+          "signedErrorPercent": -80.0
+        }
+      ],
+      "warm": [
+        {
+          "run": 1,
+          "estimateMm": 2.2,
+          "signedErrorMm": -8.8,
+          "absoluteErrorMm": 8.8,
+          "signedErrorPercent": -80.0
+        },
+        {
+          "run": 2,
+          "estimateMm": 2.2,
+          "signedErrorMm": -8.8,
+          "absoluteErrorMm": 8.8,
+          "signedErrorPercent": -80.0
+        },
+        {
+          "run": 3,
+          "estimateMm": 2.2,
+          "signedErrorMm": -8.8,
+          "absoluteErrorMm": 8.8,
+          "signedErrorPercent": -80.0
+        }
+      ]
+    },
+    {
+      "file": "g6-back-sticker.jpg",
+      "ownerMm": 5,
+      "codex": {
+        "estimateMm": 5.5,
+        "signedErrorMm": 0.5,
+        "absoluteErrorMm": 0.5,
+        "signedErrorPercent": 10.0
+      },
+      "earlier": [
+        {
+          "run": 1,
+          "ambiguous": true,
+          "claims": [
+            {
+              "label": "0.7 cm",
+              "estimateMm": 7,
+              "signedErrorMm": 2,
+              "absoluteErrorMm": 2,
+              "signedErrorPercent": 40.0
+            },
+            {
+              "label": "70 mm",
+              "estimateMm": 70,
+              "signedErrorMm": 65,
+              "absoluteErrorMm": 65,
+              "signedErrorPercent": 1300.0
+            }
+          ]
+        },
+        {
+          "run": 2,
+          "ambiguous": true,
+          "claims": [
+            {
+              "label": "0.7 cm",
+              "estimateMm": 7,
+              "signedErrorMm": 2,
+              "absoluteErrorMm": 2,
+              "signedErrorPercent": 40.0
+            },
+            {
+              "label": "70 mm",
+              "estimateMm": 70,
+              "signedErrorMm": 65,
+              "absoluteErrorMm": 65,
+              "signedErrorPercent": 1300.0
+            }
+          ]
+        },
+        {
+          "run": 3,
+          "ambiguous": true,
+          "claims": [
+            {
+              "label": "0.7 cm",
+              "estimateMm": 7,
+              "signedErrorMm": 2,
+              "absoluteErrorMm": 2,
+              "signedErrorPercent": 40.0
+            },
+            {
+              "label": "70 mm",
+              "estimateMm": 70,
+              "signedErrorMm": 65,
+              "absoluteErrorMm": 65,
+              "signedErrorPercent": 1300.0
+            }
+          ]
+        }
+      ],
+      "zero": [
+        {
+          "run": 1,
+          "estimateMm": 7.5,
+          "signedErrorMm": 2.5,
+          "absoluteErrorMm": 2.5,
+          "signedErrorPercent": 50.0
+        },
+        {
+          "run": 2,
+          "estimateMm": 7.5,
+          "signedErrorMm": 2.5,
+          "absoluteErrorMm": 2.5,
+          "signedErrorPercent": 50.0
+        },
+        {
+          "run": 3,
+          "estimateMm": 7.5,
+          "signedErrorMm": 2.5,
+          "absoluteErrorMm": 2.5,
+          "signedErrorPercent": 50.0
+        }
+      ],
+      "warm": [
+        {
+          "run": 1,
+          "estimateMm": 7.5,
+          "signedErrorMm": 2.5,
+          "absoluteErrorMm": 2.5,
+          "signedErrorPercent": 50.0
+        },
+        {
+          "run": 2,
+          "estimateMm": 11.0,
+          "signedErrorMm": 6.0,
+          "absoluteErrorMm": 6.0,
+          "signedErrorPercent": 120.0
+        },
+        {
+          "run": 3,
+          "estimateMm": 7.5,
+          "signedErrorMm": 2.5,
+          "absoluteErrorMm": 2.5,
+          "signedErrorPercent": 50.0
+        }
+      ]
+    },
+    {
+      "file": "g7-hand-dark-small.jpg",
+      "ownerMm": 2.5,
+      "codex": {
+        "estimateMm": 3.5,
+        "signedErrorMm": 1.0,
+        "absoluteErrorMm": 1.0,
+        "signedErrorPercent": 40.0
+      },
+      "earlier": [
+        {
+          "run": 1,
+          "ambiguous": false,
+          "claims": [
+            {
+              "label": "2.5 mm",
+              "estimateMm": 2.5,
+              "signedErrorMm": 0.0,
+              "absoluteErrorMm": 0.0,
+              "signedErrorPercent": 0.0
+            }
+          ]
+        },
+        {
+          "run": 2,
+          "ambiguous": false,
+          "claims": [
+            {
+              "label": "2.5 mm",
+              "estimateMm": 2.5,
+              "signedErrorMm": 0.0,
+              "absoluteErrorMm": 0.0,
+              "signedErrorPercent": 0.0
+            }
+          ]
+        },
+        {
+          "run": 3,
+          "ambiguous": false,
+          "claims": [
+            {
+              "label": "2.5 mm",
+              "estimateMm": 2.5,
+              "signedErrorMm": 0.0,
+              "absoluteErrorMm": 0.0,
+              "signedErrorPercent": 0.0
+            }
+          ]
+        }
+      ],
+      "zero": [
+        {
+          "run": 1,
+          "estimateMm": 2.5,
+          "signedErrorMm": 0.0,
+          "absoluteErrorMm": 0.0,
+          "signedErrorPercent": 0.0
+        },
+        {
+          "run": 2,
+          "estimateMm": 2.5,
+          "signedErrorMm": 0.0,
+          "absoluteErrorMm": 0.0,
+          "signedErrorPercent": 0.0
+        },
+        {
+          "run": 3,
+          "estimateMm": 2.5,
+          "signedErrorMm": 0.0,
+          "absoluteErrorMm": 0.0,
+          "signedErrorPercent": 0.0
+        }
+      ],
+      "warm": [
+        {
+          "run": 1,
+          "estimateMm": 2.5,
+          "signedErrorMm": 0.0,
+          "absoluteErrorMm": 0.0,
+          "signedErrorPercent": 0.0
+        },
+        {
+          "run": 2,
+          "estimateMm": 2.2,
+          "signedErrorMm": -0.3,
+          "absoluteErrorMm": 0.3,
+          "signedErrorPercent": -12.0
+        },
+        {
+          "run": 3,
+          "estimateMm": 2.5,
+          "signedErrorMm": 0.0,
+          "absoluteErrorMm": 0.0,
+          "signedErrorPercent": 0.0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+[
+ {
+  "case": "noor",
+  "concern": "Not knowing what it is",
+  "appointment": "In 3 to 4 weeks",
+  "changed": "Not sure",
+  "decisions": {
+   "A": "agree",
+   "B": "disagree",
+   "C": "agree"
+  },
+  "choices": [
+   "What should I ask the dermatologist?",
+   "What happens at the appointment?",
+   "What should I ask the dermatologist?"
+  ],
+  "turns": [
+   {
+    "step": "first",
+    "seconds": 2.8,
+    "read": "Cloud AI read: Get help with anxiety, fear or panic, NHS · How To Prepare for a Doctor's Appointment, National Institute on Aging",
+    "reply": "Cloud AI · may contain mistakes It is completely understandable to feel unsettled when you are unsure about a spot. Since your appointment is a few weeks away, you can use this time to make a list of everything you want to discuss and put your main concerns first so you do not forget them. Bringing your notes and any details about how long you have had the spot can also help you and your doctor cover everything during your visit. Cloud AI read: Get help with anxiety, fear or panic, NHS · How To Prepare for a Doctor's Appointment, National Institute on Aging",
+    "questionsInReply": 0
+   },
+   {
+    "step": "What should I ask the dermatologist?",
+    "seconds": 2.8,
+    "read": "Cloud AI read: How To Prepare for a Doctor's Appointment, National Institute on Aging",
+    "reply": "Cloud AI · may contain mistakes You can ask your doctor how they plan to check the spot and whether any further examination is needed. It can also help to ask what steps you should take next or how you will be informed of any results. Putting your most important concerns at the top of your list ensures you talk about them right away. Cloud AI read: How To Prepare for a Doctor's Appointment, National Institute on Aging",
+    "questionsInReply": 0,
+    "appQuestions": [
+     "How can I tell whether it's changing?",
+     "Can you look at the edge with me?",
+     "What should I do if something changes in the weeks before my appointment?"
+    ]
+   },
+   {
+    "step": "What happens at the appointment?",
+    "seconds": 2.8,
+    "read": "Cloud AI read: Tests and next steps for melanoma skin cancer, NHS",
+    "reply": "Cloud AI · may contain mistakes When you attend your appointment, the specialist will check your skin and ask about any changes you have noticed. They may use a special magnifying device that allows them to look at the spot much more closely. Cloud AI read: Tests and next steps for melanoma skin cancer, NHS",
+    "questionsInReply": 0
+   },
+   {
+    "step": "What should I ask the dermatologist?",
+    "skipped": "not offered"
+   }
+  ],
+  "rejected": 0,
+  "failures": [],
+  "planTell": [
+   "I'm not sure whether it has changed.",
+   "It doesn't itch, bleed, crust or hurt.",
+   "I've had it for a while.",
+   "It looks like my other spots.",
+   "I think it's 6 mm or smaller.",
+   "Both halves look about the same to me.",
+   "Parts of the edge look ragged or blurred to me.",
+   "It looks like one even colour to me."
+  ],
+  "planQuestions": [
+   "How can I tell whether it's changing?",
+   "Can you look at the edge with me?",
+   "What should I do if something changes in the weeks before my appointment?",
+   "When will I know more?",
+   "How do you plan to check the spot?",
+   "Is any further examination needed?"
+  ],
+  "planItems": [
+   "Cloud AI While you wait Write down your main concerns and put them at the top of your list. Make a note of how long you have had the spot.",
+   "Cloud AI Bring or write down Bring your list of notes and questions. Bring details about how long you have had the spot.",
+   "From your answers Tell the clinic I'm not sure whether it has changed. It doesn't itch, bleed, crust or hurt. I've had it for a while. It looks like my other spots. I think it's 6 mm or smaller. Both halves look about the same to me. Parts of the edge look ragged or blurred to me. It looks like one even colour to me.",
+   "Your questions first, then cloud AI's My questions How can I tell whether it's changing? Can you look at the edge with me? What should I do if something changes in the weeks before my appointment? When will I know more? How do you plan to check the spot? Is any further examination needed?"
+  ],
+  "planSeconds": 2,
+  "planFailed": false
+ }
+]

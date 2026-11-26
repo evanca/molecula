@@ -1,0 +1,13 @@
+{
+  "coordinateSystem": "Original JPEG pixels: [left, top, width, height]",
+  "transformation": "Axis-aligned crop only. No resize, rotation, enhancement, annotation or generation. Retain the entire connected spot and a skin margin.",
+  "images": [
+    {"file":"g1-hand-light.jpg","rect":[1080,770,250,230]},
+    {"file":"g2-forearm-brown.jpg","rect":[1020,760,300,220]},
+    {"file":"g3-shoulder-dark.jpg","rect":[1020,770,260,230]},
+    {"file":"g4-calf-freckled.jpg","rect":[1090,740,240,225]},
+    {"file":"g5-forearm-olive-angled.jpg","rect":[940,695,440,350]},
+    {"file":"g6-back-sticker.jpg","rect":[1030,700,330,290]},
+    {"file":"g7-hand-dark-small.jpg","rect":[1115,750,180,200]}
+  ]
+}

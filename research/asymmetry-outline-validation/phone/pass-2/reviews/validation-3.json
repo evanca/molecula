@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "12810e822946cbb1b1897af221907e72eb6409e07b87bb67761a1c1f88788721",
+  "raw": "V025\tcannot_assess\tHair crosses the area and the pink center blends into surrounding skin; the marker circle is irregular and the actual spot outline is unclear\nV026\tdifferent\tGray patch has a lumpy outline with a protrusion on the right and a flatter left side\nV027\tsimilar\tRoughly round pink spot with a fairly even outline, though hair crosses it\nV028\tcannot_assess\tLow contrast and mottled skin; no single clear spot outline\nV029\tcannot_assess\tFaint scattered pink and brown areas with no single defined spot\nV030\tcannot_assess\tRed central area sits within widespread pink skin, so the outer outline is unclear\nV031\tcannot_assess\tHair covers the spot and its edge is indistinct\nV032\tcannot_assess\tThe faint spot is low contrast and the marker ring does not define its true outline\nV033\tsimilar\tRoughly round, evenly outlined spot, though marker ink partly defines the edge\nV034\tsimilar\tSmall, roughly round spot with an even outline\nV035\tdifferent\tBrown spot has an uneven outline, with a pointed top and a broader lower right\nV036\tcannot_assess\tNo distinct single spot visible, only mottled skin and hair",
+  "decisions": [
+    {
+      "handle": "V025",
+      "answer": "cannot_assess",
+      "reason": "Hair crosses the area and the pink center blends into surrounding skin; the marker circle is irregular and the actual spot outline is unclear"
+    },
+    {
+      "handle": "V026",
+      "answer": "different",
+      "reason": "Gray patch has a lumpy outline with a protrusion on the right and a flatter left side"
+    },
+    {
+      "handle": "V027",
+      "answer": "similar",
+      "reason": "Roughly round pink spot with a fairly even outline, though hair crosses it"
+    },
+    {
+      "handle": "V028",
+      "answer": "cannot_assess",
+      "reason": "Low contrast and mottled skin; no single clear spot outline"
+    },
+    {
+      "handle": "V029",
+      "answer": "cannot_assess",
+      "reason": "Faint scattered pink and brown areas with no single defined spot"
+    },
+    {
+      "handle": "V030",
+      "answer": "cannot_assess",
+      "reason": "Red central area sits within widespread pink skin, so the outer outline is unclear"
+    },
+    {
+      "handle": "V031",
+      "answer": "cannot_assess",
+      "reason": "Hair covers the spot and its edge is indistinct"
+    },
+    {
+      "handle": "V032",
+      "answer": "cannot_assess",
+      "reason": "The faint spot is low contrast and the marker ring does not define its true outline"
+    },
+    {
+      "handle": "V033",
+      "answer": "similar",
+      "reason": "Roughly round, evenly outlined spot, though marker ink partly defines the edge"
+    },
+    {
+      "handle": "V034",
+      "answer": "similar",
+      "reason": "Small, roughly round spot with an even outline"
+    },
+    {
+      "handle": "V035",
+      "answer": "different",
+      "reason": "Brown spot has an uneven outline, with a pointed top and a broader lower right"
+    },
+    {
+      "handle": "V036",
+      "answer": "cannot_assess",
+      "reason": "No distinct single spot visible, only mottled skin and hair"
+    }
+  ]
+}

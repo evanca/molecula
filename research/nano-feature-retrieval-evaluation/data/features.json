@@ -1,0 +1,4106 @@
+{
+  "createdAt": "2026-11-18T17:28:18.183543+00:00",
+  "implementationSha256": "742ce894cba12de5fcbe2f78041ebd12b2ad67a1bc1bf584765d3d523c209bfa",
+  "images": {
+    "ISIC_0114946": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 13.873245651007636,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.3028698208687322,
+          "areaFraction": 0.07893213996373596,
+          "pixels": 2046,
+          "bbox": [
+            1,
+            1,
+            87,
+            67
+          ],
+          "touchesEdge": true
+        },
+        {
+          "ratio": 1.5656654853120153,
+          "areaFraction": 0.03132595193086687,
+          "pixels": 812,
+          "bbox": [
+            45,
+            67,
+            97,
+            112
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.4898493347833923,
+          "areaFraction": 0.027390918560240732,
+          "pixels": 710,
+          "bbox": [
+            46,
+            69,
+            96,
+            111
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.5656654853120153,
+        "areaFraction": 0.03132595193086687,
+        "pixels": 812,
+        "bbox": [
+          45,
+          67,
+          97,
+          112
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "unstable area",
+        "boundary touches frame"
+      ]
+    },
+    "ISIC_0208664": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 23.30990998999483,
+      "thresholdMeasurements": [
+        {
+          "ratio": 2.0286785988483196,
+          "areaFraction": 0.03389591130569875,
+          "pixels": 480,
+          "bbox": [
+            40,
+            40,
+            70,
+            81
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.5785042446060118,
+          "areaFraction": 0.02478638514229221,
+          "pixels": 351,
+          "bbox": [
+            49,
+            41,
+            69,
+            70
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.5763383357570446,
+          "areaFraction": 0.02146741049360921,
+          "pixels": 304,
+          "bbox": [
+            50,
+            43,
+            69,
+            70
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.5785042446060118,
+        "areaFraction": 0.02478638514229221,
+        "pixels": 351,
+        "bbox": [
+          49,
+          41,
+          69,
+          70
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "unstable axis ratio"
+      ]
+    },
+    "ISIC_0079762": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 30.71594406105649,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.4419901515055524,
+          "areaFraction": 0.027813895641359037,
+          "pixels": 492,
+          "bbox": [
+            56,
+            52,
+            78,
+            84
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.656890749849259,
+          "areaFraction": 0.021878003278873875,
+          "pixels": 387,
+          "bbox": [
+            57,
+            53,
+            76,
+            83
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.6864857832427833,
+          "areaFraction": 0.018994855559952513,
+          "pixels": 336,
+          "bbox": [
+            57,
+            54,
+            76,
+            82
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.656890749849259,
+        "areaFraction": 0.021878003278873875,
+        "pixels": 387,
+        "bbox": [
+          57,
+          53,
+          76,
+          83
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0092194": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 33.649390473666934,
+      "thresholdMeasurements": [
+        {
+          "ratio": 2.2098685996865175,
+          "areaFraction": 0.1542543655204561,
+          "pixels": 4302,
+          "bbox": [
+            51,
+            12,
+            113,
+            132
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 2.07358135107294,
+          "areaFraction": 0.13403133852056368,
+          "pixels": 3738,
+          "bbox": [
+            55,
+            19,
+            112,
+            131
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.7655491561378043,
+          "areaFraction": 0.10821470830793503,
+          "pixels": 3018,
+          "bbox": [
+            57,
+            34,
+            111,
+            129
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 2.07358135107294,
+        "areaFraction": 0.13403133852056368,
+        "pixels": 3738,
+        "bbox": [
+          55,
+          19,
+          112,
+          131
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "unstable axis ratio"
+      ]
+    },
+    "ISIC_0153491": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 40.462235078193416,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.8532350172371586,
+          "areaFraction": 0.02994299110234962,
+          "pixels": 562,
+          "bbox": [
+            56,
+            46,
+            79,
+            85
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.7111399342319618,
+          "areaFraction": 0.026639671799243432,
+          "pixels": 500,
+          "bbox": [
+            57,
+            48,
+            78,
+            83
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.652686913542553,
+          "areaFraction": 0.024082263306516062,
+          "pixels": 452,
+          "bbox": [
+            57,
+            50,
+            78,
+            82
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.7111399342319618,
+        "areaFraction": 0.026639671799243432,
+        "pixels": 500,
+        "bbox": [
+          57,
+          48,
+          78,
+          83
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0208899": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 27.506584662940604,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.1290901257239971,
+          "areaFraction": 0.023289224952741022,
+          "pixels": 308,
+          "bbox": [
+            46,
+            49,
+            67,
+            68
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.087813127812772,
+          "areaFraction": 0.020718336483931947,
+          "pixels": 274,
+          "bbox": [
+            47,
+            49,
+            67,
+            68
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.1520935205465483,
+          "areaFraction": 0.018601134215500945,
+          "pixels": 246,
+          "bbox": [
+            47,
+            49,
+            67,
+            67
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.087813127812772,
+        "areaFraction": 0.020718336483931947,
+        "pixels": 274,
+        "bbox": [
+          47,
+          49,
+          67,
+          68
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0154244": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 13.298211176113519,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.8604519693231114,
+          "areaFraction": 0.04769535300216797,
+          "pixels": 506,
+          "bbox": [
+            28,
+            37,
+            69,
+            65
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.480320990075293,
+          "areaFraction": 0.04043736450183806,
+          "pixels": 429,
+          "bbox": [
+            38,
+            37,
+            68,
+            64
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.4829876303814413,
+          "areaFraction": 0.03638420209256292,
+          "pixels": 386,
+          "bbox": [
+            39,
+            38,
+            68,
+            64
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.480320990075293,
+        "areaFraction": 0.04043736450183806,
+        "pixels": 429,
+        "bbox": [
+          38,
+          37,
+          68,
+          64
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "unstable axis ratio"
+      ]
+    },
+    "ISIC_0131316": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 27.150332614724974,
+      "thresholdMeasurements": [
+        {
+          "ratio": 2.196170810142056,
+          "areaFraction": 0.054641076429205654,
+          "pixels": 800,
+          "bbox": [
+            44,
+            39,
+            88,
+            85
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 2.265306466261935,
+          "areaFraction": 0.04753773649340892,
+          "pixels": 696,
+          "bbox": [
+            45,
+            40,
+            87,
+            84
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.886906165062966,
+          "areaFraction": 0.03169182432893928,
+          "pixels": 464,
+          "bbox": [
+            45,
+            48,
+            76,
+            75
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 2.265306466261935,
+        "areaFraction": 0.04753773649340892,
+        "pixels": 696,
+        "bbox": [
+          45,
+          40,
+          87,
+          84
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0122604": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 27.435836256606933,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.1872998870858533,
+          "areaFraction": 0.03637860082304527,
+          "pixels": 663,
+          "bbox": [
+            53,
+            50,
+            85,
+            85
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.0704633844650717,
+          "areaFraction": 0.03083676268861454,
+          "pixels": 562,
+          "bbox": [
+            54,
+            51,
+            82,
+            82
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.1098791367952752,
+          "areaFraction": 0.026941015089163238,
+          "pixels": 491,
+          "bbox": [
+            55,
+            51,
+            82,
+            80
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.0704633844650717,
+        "areaFraction": 0.03083676268861454,
+        "pixels": 562,
+        "bbox": [
+          54,
+          51,
+          82,
+          82
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0285132": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 28.2759376731074,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.4810788837913151,
+          "areaFraction": 0.031124062248124498,
+          "pixels": 502,
+          "bbox": [
+            51,
+            53,
+            82,
+            76
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.5368561754946022,
+          "areaFraction": 0.028148056296112594,
+          "pixels": 454,
+          "bbox": [
+            51,
+            54,
+            82,
+            75
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.423703468418254,
+          "areaFraction": 0.024366048732097464,
+          "pixels": 393,
+          "bbox": [
+            52,
+            54,
+            81,
+            75
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.5368561754946022,
+        "areaFraction": 0.028148056296112594,
+        "pixels": 454,
+        "bbox": [
+          51,
+          54,
+          82,
+          75
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0140793": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 21.35077973874465,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.753326780452187,
+          "areaFraction": 0.043584124665205747,
+          "pixels": 537,
+          "bbox": [
+            25,
+            38,
+            70,
+            83
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.790556989747946,
+          "areaFraction": 0.03782160538917296,
+          "pixels": 466,
+          "bbox": [
+            26,
+            38,
+            68,
+            83
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.6941486495357547,
+          "areaFraction": 0.025971917863809757,
+          "pixels": 320,
+          "bbox": [
+            45,
+            39,
+            67,
+            71
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.790556989747946,
+        "areaFraction": 0.03782160538917296,
+        "pixels": 466,
+        "bbox": [
+          26,
+          38,
+          68,
+          83
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0198202": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 23.84283352897505,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.0448150648498378,
+          "areaFraction": 0.03400747714066934,
+          "pixels": 755,
+          "bbox": [
+            57,
+            57,
+            95,
+            95
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.114286368925223,
+          "areaFraction": 0.029773433629115807,
+          "pixels": 661,
+          "bbox": [
+            60,
+            58,
+            92,
+            94
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.0085752452523233,
+          "areaFraction": 0.025944777262285484,
+          "pixels": 576,
+          "bbox": [
+            61,
+            59,
+            91,
+            90
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.114286368925223,
+        "areaFraction": 0.029773433629115807,
+        "pixels": 661,
+        "bbox": [
+          60,
+          58,
+          92,
+          94
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0077306": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 23.832771889428585,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.7922341165296527,
+          "areaFraction": 0.0351591972234797,
+          "pixels": 699,
+          "bbox": [
+            54,
+            52,
+            97,
+            91
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.9341158884410556,
+          "areaFraction": 0.02444545043005885,
+          "pixels": 486,
+          "bbox": [
+            56,
+            58,
+            87,
+            89
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 2.007187188396395,
+          "areaFraction": 0.021628690709722852,
+          "pixels": 430,
+          "bbox": [
+            57,
+            58,
+            86,
+            88
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.9341158884410556,
+        "areaFraction": 0.02444545043005885,
+        "pixels": 486,
+        "bbox": [
+          56,
+          58,
+          87,
+          89
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0192580": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 23.32719592523046,
+      "thresholdMeasurements": [
+        {
+          "ratio": 3.3718052394072413,
+          "areaFraction": 0.046033633429590624,
+          "pixels": 1897,
+          "bbox": [
+            0,
+            75,
+            203,
+            128
+          ],
+          "touchesEdge": true
+        },
+        {
+          "ratio": 1.3182209193720786,
+          "areaFraction": 0.028149190710767064,
+          "pixels": 1160,
+          "bbox": [
+            80,
+            79,
+            119,
+            123
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.4578128376994515,
+          "areaFraction": 0.022956150355504867,
+          "pixels": 946,
+          "bbox": [
+            81,
+            82,
+            118,
+            122
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.3182209193720786,
+        "areaFraction": 0.028149190710767064,
+        "pixels": 1160,
+        "bbox": [
+          80,
+          79,
+          119,
+          123
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "unstable axis ratio",
+        "unstable area",
+        "boundary touches frame"
+      ]
+    },
+    "ISIC_0172036": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 43.316211370110466,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.0516098710066524,
+          "areaFraction": 0.02690197633683654,
+          "pixels": 407,
+          "bbox": [
+            50,
+            51,
+            72,
+            74
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.0097116278705949,
+          "areaFraction": 0.02399365457069205,
+          "pixels": 363,
+          "bbox": [
+            50,
+            52,
+            72,
+            74
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.069335042480861,
+          "areaFraction": 0.02108533280454756,
+          "pixels": 319,
+          "bbox": [
+            51,
+            52,
+            71,
+            73
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.0097116278705949,
+        "areaFraction": 0.02399365457069205,
+        "pixels": 363,
+        "bbox": [
+          50,
+          52,
+          72,
+          74
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0296774": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 47.728688723406115,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.9542528213947683,
+          "areaFraction": 0.03900006009254252,
+          "pixels": 649,
+          "bbox": [
+            43,
+            50,
+            81,
+            82
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.8813271401008202,
+          "areaFraction": 0.03473348957394387,
+          "pixels": 578,
+          "bbox": [
+            45,
+            50,
+            80,
+            81
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.8819407033424655,
+          "areaFraction": 0.02980590108767502,
+          "pixels": 496,
+          "bbox": [
+            46,
+            50,
+            80,
+            79
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.8813271401008202,
+        "areaFraction": 0.03473348957394387,
+        "pixels": 578,
+        "bbox": [
+          45,
+          50,
+          80,
+          81
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0080076": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 19.901643774604132,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.9859364390559262,
+          "areaFraction": 0.048164526613032124,
+          "pixels": 904,
+          "bbox": [
+            22,
+            57,
+            84,
+            93
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 2.1363722255842563,
+          "areaFraction": 0.02887740423037988,
+          "pixels": 542,
+          "bbox": [
+            37,
+            58,
+            84,
+            81
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.8461806211255773,
+          "areaFraction": 0.025254408865682774,
+          "pixels": 474,
+          "bbox": [
+            46,
+            58,
+            83,
+            80
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 2.1363722255842563,
+        "areaFraction": 0.02887740423037988,
+        "pixels": 542,
+        "bbox": [
+          37,
+          58,
+          84,
+          81
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0216737": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 38.63184168549729,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.1981254135010961,
+          "areaFraction": 0.03543076349299377,
+          "pixels": 665,
+          "bbox": [
+            49,
+            55,
+            85,
+            87
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.2823105718354704,
+          "areaFraction": 0.030262667163940542,
+          "pixels": 568,
+          "bbox": [
+            53,
+            55,
+            84,
+            81
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.2903789805850787,
+          "areaFraction": 0.026799509830038894,
+          "pixels": 503,
+          "bbox": [
+            54,
+            56,
+            83,
+            80
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.2823105718354704,
+        "areaFraction": 0.030262667163940542,
+        "pixels": 568,
+        "bbox": [
+          53,
+          55,
+          84,
+          81
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0169638": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 23.85432611324401,
+      "thresholdMeasurements": [
+        {
+          "ratio": 2.4327527738971186,
+          "areaFraction": 0.0443281807372176,
+          "pixels": 932,
+          "bbox": [
+            35,
+            57,
+            103,
+            84
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 2.149015597285069,
+          "areaFraction": 0.03376932223543401,
+          "pixels": 710,
+          "bbox": [
+            44,
+            58,
+            99,
+            83
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 2.138187050367313,
+          "areaFraction": 0.028347205707491083,
+          "pixels": 596,
+          "bbox": [
+            48,
+            59,
+            97,
+            82
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 2.149015597285069,
+        "areaFraction": 0.03376932223543401,
+        "pixels": 710,
+        "bbox": [
+          44,
+          58,
+          99,
+          83
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0283762": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 59.68917907087777,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.3751841974736743,
+          "areaFraction": 0.061190135510478916,
+          "pixels": 727,
+          "bbox": [
+            42,
+            36,
+            68,
+            72
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.4159863887551163,
+          "areaFraction": 0.05100580759195354,
+          "pixels": 606,
+          "bbox": [
+            43,
+            37,
+            67,
+            71
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.3478175664194754,
+          "areaFraction": 0.04359902365120781,
+          "pixels": 518,
+          "bbox": [
+            43,
+            39,
+            66,
+            70
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.4159863887551163,
+        "areaFraction": 0.05100580759195354,
+        "pixels": 606,
+        "bbox": [
+          43,
+          37,
+          67,
+          71
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0251827": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 24.494212464479237,
+      "thresholdMeasurements": [
+        {
+          "ratio": 2.8552605300080045,
+          "areaFraction": 0.04886835304252486,
+          "pixels": 624,
+          "bbox": [
+            29,
+            43,
+            85,
+            67
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 2.7306823314630906,
+          "areaFraction": 0.040645312867100006,
+          "pixels": 519,
+          "bbox": [
+            32,
+            44,
+            85,
+            67
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 2.3247001611007962,
+          "areaFraction": 0.031874070013313494,
+          "pixels": 407,
+          "bbox": [
+            36,
+            44,
+            77,
+            67
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 2.7306823314630906,
+        "areaFraction": 0.040645312867100006,
+        "pixels": 519,
+        "bbox": [
+          32,
+          44,
+          85,
+          67
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0163162": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 32.495935382781184,
+      "thresholdMeasurements": [
+        {
+          "ratio": 2.398650862055179,
+          "areaFraction": 0.073344,
+          "pixels": 1146,
+          "bbox": [
+            30,
+            37,
+            80,
+            89
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 2.2971880908779028,
+          "areaFraction": 0.061056,
+          "pixels": 954,
+          "bbox": [
+            33,
+            38,
+            79,
+            88
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 2.2410526325085303,
+          "areaFraction": 0.05088,
+          "pixels": 795,
+          "bbox": [
+            36,
+            38,
+            78,
+            87
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 2.2971880908779028,
+        "areaFraction": 0.061056,
+        "pixels": 954,
+        "bbox": [
+          33,
+          38,
+          79,
+          88
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0105107": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 26.578839974332325,
+      "thresholdMeasurements": [
+        {
+          "ratio": 2.12500509819225,
+          "areaFraction": 0.10426592797783933,
+          "pixels": 941,
+          "bbox": [
+            20,
+            24,
+            92,
+            65
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.3151069352875195,
+          "areaFraction": 0.060166204986149587,
+          "pixels": 543,
+          "bbox": [
+            25,
+            30,
+            62,
+            60
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.2628221270406634,
+          "areaFraction": 0.04886426592797784,
+          "pixels": 441,
+          "bbox": [
+            31,
+            31,
+            60,
+            60
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.3151069352875195,
+        "areaFraction": 0.060166204986149587,
+        "pixels": 543,
+        "bbox": [
+          25,
+          30,
+          62,
+          60
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "unstable axis ratio",
+        "unstable area"
+      ]
+    },
+    "ISIC_0248839": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 25.924294495885423,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.7010093525184715,
+          "areaFraction": 0.040265525373395054,
+          "pixels": 461,
+          "bbox": [
+            43,
+            38,
+            73,
+            66
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.644268468230591,
+          "areaFraction": 0.03511223687658311,
+          "pixels": 402,
+          "bbox": [
+            44,
+            39,
+            72,
+            65
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.5054282304306195,
+          "areaFraction": 0.029784260634116516,
+          "pixels": 341,
+          "bbox": [
+            44,
+            40,
+            69,
+            64
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.644268468230591,
+        "areaFraction": 0.03511223687658311,
+        "pixels": 402,
+        "bbox": [
+          44,
+          39,
+          72,
+          65
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0126104": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 17.0781773822434,
+      "thresholdMeasurements": [
+        {
+          "ratio": 2.4071880058369155,
+          "areaFraction": 0.029863519661276518,
+          "pixels": 663,
+          "bbox": [
+            63,
+            34,
+            87,
+            92
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 2.116850418726319,
+          "areaFraction": 0.022566551056258728,
+          "pixels": 501,
+          "bbox": [
+            63,
+            42,
+            86,
+            90
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.7419673149490496,
+          "areaFraction": 0.018152335480383766,
+          "pixels": 403,
+          "bbox": [
+            65,
+            57,
+            84,
+            90
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 2.116850418726319,
+        "areaFraction": 0.022566551056258728,
+        "pixels": 501,
+        "bbox": [
+          63,
+          42,
+          86,
+          90
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "unstable axis ratio"
+      ]
+    },
+    "ISIC_0122580": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 19.506275643847225,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.973515532155156,
+          "areaFraction": 0.030504061008122016,
+          "pixels": 492,
+          "bbox": [
+            44,
+            49,
+            78,
+            80
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.9568446252443021,
+          "areaFraction": 0.024366048732097464,
+          "pixels": 393,
+          "bbox": [
+            47,
+            51,
+            78,
+            79
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.9092119977295299,
+          "areaFraction": 0.020026040052080103,
+          "pixels": 323,
+          "bbox": [
+            50,
+            52,
+            77,
+            73
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.9568446252443021,
+        "areaFraction": 0.024366048732097464,
+        "pixels": 393,
+        "bbox": [
+          47,
+          51,
+          78,
+          79
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0108036": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 44.92596568029284,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.4740656946615005,
+          "areaFraction": 0.1025581259833343,
+          "pixels": 1760,
+          "bbox": [
+            42,
+            34,
+            92,
+            91
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.4465611098366327,
+          "areaFraction": 0.08880601363556902,
+          "pixels": 1524,
+          "bbox": [
+            43,
+            36,
+            90,
+            90
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.622937299342938,
+          "areaFraction": 0.07598624788765224,
+          "pixels": 1304,
+          "bbox": [
+            44,
+            40,
+            90,
+            88
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.4465611098366327,
+        "areaFraction": 0.08880601363556902,
+        "pixels": 1524,
+        "bbox": [
+          43,
+          36,
+          90,
+          90
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0150241": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 32.758174946851526,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.579177495906642,
+          "areaFraction": 0.27558720374109896,
+          "pixels": 2593,
+          "bbox": [
+            0,
+            23,
+            80,
+            86
+          ],
+          "touchesEdge": true
+        },
+        {
+          "ratio": 1.9944752129251133,
+          "areaFraction": 0.20629184823041768,
+          "pixels": 1941,
+          "bbox": [
+            0,
+            26,
+            79,
+            77
+          ],
+          "touchesEdge": true
+        },
+        {
+          "ratio": 1.8225643171500634,
+          "areaFraction": 0.12509299606759486,
+          "pixels": 1177,
+          "bbox": [
+            11,
+            27,
+            77,
+            63
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.9944752129251133,
+        "areaFraction": 0.20629184823041768,
+        "pixels": 1941,
+        "bbox": [
+          0,
+          26,
+          79,
+          77
+        ],
+        "touchesEdge": true
+      },
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "unstable axis ratio",
+        "unstable area",
+        "boundary touches frame"
+      ]
+    },
+    "ISIC_0212432": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 13.776312514381036,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.503857012688254,
+          "areaFraction": 0.10822666907036836,
+          "pixels": 1801,
+          "bbox": [
+            50,
+            10,
+            129,
+            75
+          ],
+          "touchesEdge": true
+        },
+        {
+          "ratio": 1.3675271321992495,
+          "areaFraction": 0.07132984796586743,
+          "pixels": 1187,
+          "bbox": [
+            50,
+            27,
+            119,
+            74
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.3748582621324161,
+          "areaFraction": 0.060993930653205936,
+          "pixels": 1015,
+          "bbox": [
+            51,
+            28,
+            118,
+            73
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.3675271321992495,
+        "areaFraction": 0.07132984796586743,
+        "pixels": 1187,
+        "bbox": [
+          50,
+          27,
+          119,
+          74
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "boundary touches frame"
+      ]
+    },
+    "ISIC_0101243": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 22.231032505975598,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.9270686394800915,
+          "areaFraction": 0.07287419651056015,
+          "pixels": 1984,
+          "bbox": [
+            17,
+            35,
+            144,
+            97
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.2762074291203336,
+          "areaFraction": 0.034269972451790635,
+          "pixels": 933,
+          "bbox": [
+            63,
+            60,
+            110,
+            97
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.4045929571127918,
+          "areaFraction": 0.027842056932966024,
+          "pixels": 758,
+          "bbox": [
+            63,
+            63,
+            106,
+            96
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.2762074291203336,
+        "areaFraction": 0.034269972451790635,
+        "pixels": 933,
+        "bbox": [
+          63,
+          60,
+          110,
+          97
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "unstable axis ratio",
+        "unstable area"
+      ]
+    },
+    "ISIC_0132264": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 27.964628293812456,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.6572416545747655,
+          "areaFraction": 0.21411935200041407,
+          "pixels": 4137,
+          "bbox": [
+            14,
+            41,
+            122,
+            139
+          ],
+          "touchesEdge": true
+        },
+        {
+          "ratio": 1.5532369225524398,
+          "areaFraction": 0.16096475337715438,
+          "pixels": 3110,
+          "bbox": [
+            14,
+            42,
+            115,
+            126
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.3549489953790657,
+          "areaFraction": 0.060659386160136636,
+          "pixels": 1172,
+          "bbox": [
+            51,
+            52,
+            114,
+            119
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.5532369225524398,
+        "areaFraction": 0.16096475337715438,
+        "pixels": 3110,
+        "bbox": [
+          14,
+          42,
+          115,
+          126
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "unstable area",
+        "boundary touches frame"
+      ]
+    },
+    "ISIC_0167435": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 41.856616485032376,
+      "thresholdMeasurements": [
+        {
+          "ratio": 3.354684436696482,
+          "areaFraction": 0.12152975746677777,
+          "pixels": 2771,
+          "bbox": [
+            13,
+            58,
+            133,
+            97
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 3.771282595321708,
+          "areaFraction": 0.10508311038989518,
+          "pixels": 2396,
+          "bbox": [
+            16,
+            60,
+            131,
+            96
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 4.218767973265567,
+          "areaFraction": 0.08828560150870576,
+          "pixels": 2013,
+          "bbox": [
+            19,
+            60,
+            130,
+            93
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 3.771282595321708,
+        "areaFraction": 0.10508311038989518,
+        "pixels": 2396,
+        "bbox": [
+          16,
+          60,
+          131,
+          96
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "unstable axis ratio"
+      ]
+    },
+    "ISIC_0196286": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 33.19452546890538,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.6007432283127179,
+          "areaFraction": 0.04222865616834969,
+          "pixels": 598,
+          "bbox": [
+            40,
+            47,
+            76,
+            72
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.6170789592458532,
+          "areaFraction": 0.0386272155921192,
+          "pixels": 547,
+          "bbox": [
+            40,
+            48,
+            75,
+            71
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.593335989220641,
+          "areaFraction": 0.03424899371513311,
+          "pixels": 485,
+          "bbox": [
+            41,
+            48,
+            74,
+            71
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.6170789592458532,
+        "areaFraction": 0.0386272155921192,
+        "pixels": 547,
+        "bbox": [
+          40,
+          48,
+          75,
+          71
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0105136": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 41.930849448231115,
+      "thresholdMeasurements": [
+        {
+          "ratio": 2.339526133076062,
+          "areaFraction": 0.08883401920438957,
+          "pixels": 1619,
+          "bbox": [
+            40,
+            38,
+            104,
+            92
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 2.5371236656082377,
+          "areaFraction": 0.07643347050754458,
+          "pixels": 1393,
+          "bbox": [
+            41,
+            44,
+            102,
+            91
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 2.509121396046652,
+          "areaFraction": 0.06474622770919067,
+          "pixels": 1180,
+          "bbox": [
+            42,
+            45,
+            98,
+            90
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 2.5371236656082377,
+        "areaFraction": 0.07643347050754458,
+        "pixels": 1393,
+        "bbox": [
+          41,
+          44,
+          102,
+          91
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0156119": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 27.674133563806336,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.5491847965207572,
+          "areaFraction": 0.050332383665717,
+          "pixels": 689,
+          "bbox": [
+            43,
+            34,
+            84,
+            76
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.4600939594618199,
+          "areaFraction": 0.04339250493096647,
+          "pixels": 594,
+          "bbox": [
+            43,
+            34,
+            83,
+            75
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.585456218875942,
+          "areaFraction": 0.03513770180436847,
+          "pixels": 481,
+          "bbox": [
+            44,
+            42,
+            82,
+            74
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.4600939594618199,
+        "areaFraction": 0.04339250493096647,
+        "pixels": 594,
+        "bbox": [
+          43,
+          34,
+          83,
+          75
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0171912": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 23.57188547337167,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.8109944295708718,
+          "areaFraction": 0.044561326612608664,
+          "pixels": 610,
+          "bbox": [
+            34,
+            42,
+            84,
+            74
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.5452054938463589,
+          "areaFraction": 0.034699393673752646,
+          "pixels": 475,
+          "bbox": [
+            43,
+            43,
+            77,
+            73
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.6350599489546442,
+          "areaFraction": 0.02746730951859157,
+          "pixels": 376,
+          "bbox": [
+            44,
+            48,
+            72,
+            70
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.5452054938463589,
+        "areaFraction": 0.034699393673752646,
+        "pixels": 475,
+        "bbox": [
+          43,
+          43,
+          77,
+          73
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0245004": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 38.28475450874442,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.7921118074766584,
+          "areaFraction": 0.10475564321718168,
+          "pixels": 1434,
+          "bbox": [
+            21,
+            30,
+            103,
+            77
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.648703077673408,
+          "areaFraction": 0.08247497991087735,
+          "pixels": 1129,
+          "bbox": [
+            23,
+            32,
+            91,
+            77
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.4635993877830344,
+          "areaFraction": 0.05749141646577544,
+          "pixels": 787,
+          "bbox": [
+            26,
+            37,
+            79,
+            76
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.648703077673408,
+        "areaFraction": 0.08247497991087735,
+        "pixels": 1129,
+        "bbox": [
+          23,
+          32,
+          91,
+          77
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0105240": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 20.16499359456771,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.3435432797805567,
+          "areaFraction": 0.030417807820057107,
+          "pixels": 522,
+          "bbox": [
+            45,
+            50,
+            77,
+            79
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.3912155112325986,
+          "areaFraction": 0.02523162985839986,
+          "pixels": 433,
+          "bbox": [
+            47,
+            52,
+            76,
+            78
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.7379504690336556,
+          "areaFraction": 0.019928908571761553,
+          "pixels": 342,
+          "bbox": [
+            53,
+            53,
+            74,
+            78
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.3912155112325986,
+        "areaFraction": 0.02523162985839986,
+        "pixels": 433,
+        "bbox": [
+          47,
+          52,
+          76,
+          78
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "unstable axis ratio"
+      ]
+    },
+    "ISIC_0264727": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 24.624344235911497,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.791447141979924,
+          "areaFraction": 0.10867944388404017,
+          "pixels": 2478,
+          "bbox": [
+            54,
+            31,
+            146,
+            151
+          ],
+          "touchesEdge": true
+        },
+        {
+          "ratio": 2.5651192747236164,
+          "areaFraction": 0.07245296258936011,
+          "pixels": 1652,
+          "bbox": [
+            55,
+            56,
+            138,
+            151
+          ],
+          "touchesEdge": true
+        },
+        {
+          "ratio": 1.184124564187284,
+          "areaFraction": 0.022367440024560325,
+          "pixels": 510,
+          "bbox": [
+            56,
+            58,
+            86,
+            97
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 2.5651192747236164,
+        "areaFraction": 0.07245296258936011,
+        "pixels": 1652,
+        "bbox": [
+          55,
+          56,
+          138,
+          151
+        ],
+        "touchesEdge": true
+      },
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "unstable axis ratio",
+        "unstable area",
+        "boundary touches frame"
+      ]
+    },
+    "ISIC_0135203": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 24.982975228536993,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.6809884141913323,
+          "areaFraction": 0.030349546072540676,
+          "pixels": 692,
+          "bbox": [
+            60,
+            59,
+            105,
+            86
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.8509084828163658,
+          "areaFraction": 0.025919915793166968,
+          "pixels": 591,
+          "bbox": [
+            60,
+            62,
+            104,
+            86
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.921933921966294,
+          "areaFraction": 0.02280601727994386,
+          "pixels": 520,
+          "bbox": [
+            61,
+            63,
+            103,
+            85
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.8509084828163658,
+        "areaFraction": 0.025919915793166968,
+        "pixels": 591,
+        "bbox": [
+          60,
+          62,
+          104,
+          86
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0278496": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 30.178296169031785,
+      "thresholdMeasurements": [
+        {
+          "ratio": 2.3437660121107893,
+          "areaFraction": 0.08590712973642615,
+          "pixels": 2011,
+          "bbox": [
+            52,
+            18,
+            104,
+            119
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.919444484154106,
+          "areaFraction": 0.0638643256867017,
+          "pixels": 1495,
+          "bbox": [
+            55,
+            21,
+            100,
+            105
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.4208219461920806,
+          "areaFraction": 0.051305053611858685,
+          "pixels": 1201,
+          "bbox": [
+            57,
+            42,
+            100,
+            104
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.919444484154106,
+        "areaFraction": 0.0638643256867017,
+        "pixels": 1495,
+        "bbox": [
+          55,
+          21,
+          100,
+          105
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "unstable axis ratio"
+      ]
+    },
+    "ISIC_0202856": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 30.829973525121893,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.178550894074939,
+          "areaFraction": 0.05738492444755001,
+          "pixels": 657,
+          "bbox": [
+            37,
+            38,
+            72,
+            70
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.1390970319468663,
+          "areaFraction": 0.0495239758930911,
+          "pixels": 567,
+          "bbox": [
+            37,
+            40,
+            71,
+            69
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.0538790944593113,
+          "areaFraction": 0.04113896410166827,
+          "pixels": 471,
+          "bbox": [
+            37,
+            41,
+            69,
+            69
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.1390970319468663,
+        "areaFraction": 0.0495239758930911,
+        "pixels": 567,
+        "bbox": [
+          37,
+          40,
+          71,
+          69
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0245109": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 17.01052864677124,
+      "thresholdMeasurements": [
+        {
+          "ratio": 2.668272646685688,
+          "areaFraction": 0.06749108204518431,
+          "pixels": 1419,
+          "bbox": [
+            51,
+            10,
+            127,
+            87
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 2.451437902736399,
+          "areaFraction": 0.0539833531510107,
+          "pixels": 1135,
+          "bbox": [
+            51,
+            10,
+            113,
+            86
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 2.3161756796312982,
+          "areaFraction": 0.023638525564803805,
+          "pixels": 497,
+          "bbox": [
+            57,
+            47,
+            91,
+            85
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 2.451437902736399,
+        "areaFraction": 0.0539833531510107,
+        "pixels": 1135,
+        "bbox": [
+          51,
+          10,
+          113,
+          86
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "unstable area"
+      ]
+    },
+    "ISIC_0084823": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 66.88776821021182,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.3745287741366532,
+          "areaFraction": 0.05498467640165856,
+          "pixels": 915,
+          "bbox": [
+            45,
+            43,
+            80,
+            88
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.2001056010091762,
+          "areaFraction": 0.04681209061955411,
+          "pixels": 779,
+          "bbox": [
+            47,
+            47,
+            79,
+            81
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.087749626140155,
+          "areaFraction": 0.03984135568775915,
+          "pixels": 663,
+          "bbox": [
+            49,
+            48,
+            78,
+            78
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.2001056010091762,
+        "areaFraction": 0.04681209061955411,
+        "pixels": 779,
+        "bbox": [
+          47,
+          47,
+          79,
+          81
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "unstable axis ratio"
+      ]
+    },
+    "ISIC_0291706": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 21.370514710417986,
+      "thresholdMeasurements": [
+        {
+          "ratio": 3.739335112411637,
+          "areaFraction": 0.05400224733954657,
+          "pixels": 817,
+          "bbox": [
+            41,
+            14,
+            107,
+            76
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 3.9019163937889494,
+          "areaFraction": 0.04567387137286007,
+          "pixels": 691,
+          "bbox": [
+            43,
+            15,
+            106,
+            75
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 4.041274802818989,
+          "areaFraction": 0.03714720074030008,
+          "pixels": 562,
+          "bbox": [
+            46,
+            15,
+            105,
+            74
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 3.9019163937889494,
+        "areaFraction": 0.04567387137286007,
+        "pixels": 691,
+        "bbox": [
+          43,
+          15,
+          106,
+          75
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0079639": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 38.94301058740411,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.462546692860356,
+          "areaFraction": 0.042816,
+          "pixels": 669,
+          "bbox": [
+            50,
+            33,
+            81,
+            77
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.1151958487039852,
+          "areaFraction": 0.03072,
+          "pixels": 480,
+          "bbox": [
+            52,
+            47,
+            78,
+            76
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.0239198528609834,
+          "areaFraction": 0.024768,
+          "pixels": 387,
+          "bbox": [
+            52,
+            50,
+            77,
+            75
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.1151958487039852,
+        "areaFraction": 0.03072,
+        "pixels": 480,
+        "bbox": [
+          52,
+          47,
+          78,
+          76
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "unstable axis ratio"
+      ]
+    },
+    "ISIC_0114551": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 24.326834788583255,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.921245168600793,
+          "areaFraction": 0.11905704109898807,
+          "pixels": 2106,
+          "bbox": [
+            0,
+            41,
+            89,
+            90
+          ],
+          "touchesEdge": true
+        },
+        {
+          "ratio": 1.6727383217013525,
+          "areaFraction": 0.07937136073265871,
+          "pixels": 1404,
+          "bbox": [
+            15,
+            45,
+            88,
+            90
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.539792113769281,
+          "areaFraction": 0.05528859743343321,
+          "pixels": 978,
+          "bbox": [
+            24,
+            48,
+            88,
+            89
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.6727383217013525,
+        "areaFraction": 0.07937136073265871,
+        "pixels": 1404,
+        "bbox": [
+          15,
+          45,
+          88,
+          90
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "unstable area",
+        "boundary touches frame"
+      ]
+    },
+    "ISIC_0100746": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 25.758182521607292,
+      "thresholdMeasurements": [
+        {
+          "ratio": 2.110938153024436,
+          "areaFraction": 0.029948867786705625,
+          "pixels": 369,
+          "bbox": [
+            42,
+            39,
+            68,
+            69
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 2.1252029018915217,
+          "areaFraction": 0.026215404593782972,
+          "pixels": 323,
+          "bbox": [
+            43,
+            40,
+            67,
+            68
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.8885539255985502,
+          "areaFraction": 0.021670318967616266,
+          "pixels": 267,
+          "bbox": [
+            43,
+            44,
+            66,
+            67
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 2.1252029018915217,
+        "areaFraction": 0.026215404593782972,
+        "pixels": 323,
+        "bbox": [
+          43,
+          40,
+          67,
+          68
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0076308": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 24.104187646695372,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.7291008513176562,
+          "areaFraction": 0.060736,
+          "pixels": 949,
+          "bbox": [
+            46,
+            42,
+            80,
+            94
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.6445855067359714,
+          "areaFraction": 0.04896,
+          "pixels": 765,
+          "bbox": [
+            48,
+            45,
+            79,
+            88
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.4660505489180353,
+          "areaFraction": 0.037312,
+          "pixels": 583,
+          "bbox": [
+            50,
+            47,
+            75,
+            82
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.6445855067359714,
+        "areaFraction": 0.04896,
+        "pixels": 765,
+        "bbox": [
+          48,
+          45,
+          79,
+          88
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0128157": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 43.47742549384526,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.8730525528925144,
+          "areaFraction": 0.07711221911071649,
+          "pixels": 1129,
+          "bbox": [
+            32,
+            45,
+            96,
+            84
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.9159615675155957,
+          "areaFraction": 0.05955877330783416,
+          "pixels": 872,
+          "bbox": [
+            37,
+            45,
+            89,
+            77
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.9147201296186862,
+          "areaFraction": 0.04746943514787241,
+          "pixels": 695,
+          "bbox": [
+            38,
+            46,
+            87,
+            73
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.9159615675155957,
+        "areaFraction": 0.05955877330783416,
+        "pixels": 872,
+        "bbox": [
+          37,
+          45,
+          89,
+          77
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0151213": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 49.64294851340332,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.3404978459772896,
+          "areaFraction": 0.05873147831189789,
+          "pixels": 1201,
+          "bbox": [
+            48,
+            50,
+            97,
+            87
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.4609923039482635,
+          "areaFraction": 0.04425644285784146,
+          "pixels": 905,
+          "bbox": [
+            50,
+            55,
+            95,
+            86
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.5940590531555485,
+          "areaFraction": 0.036089784341532594,
+          "pixels": 738,
+          "bbox": [
+            52,
+            59,
+            92,
+            84
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.4609923039482635,
+        "areaFraction": 0.04425644285784146,
+        "pixels": 905,
+        "bbox": [
+          50,
+          55,
+          95,
+          86
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0223542": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 38.121884825892785,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.2255784214269927,
+          "areaFraction": 0.04045785639958377,
+          "pixels": 972,
+          "bbox": [
+            24,
+            40,
+            94,
+            90
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.6843775272240238,
+          "areaFraction": 0.021560874089490114,
+          "pixels": 518,
+          "bbox": [
+            60,
+            66,
+            94,
+            90
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.758593879565818,
+          "areaFraction": 0.01906347554630593,
+          "pixels": 458,
+          "bbox": [
+            61,
+            68,
+            93,
+            89
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.6843775272240238,
+        "areaFraction": 0.021560874089490114,
+        "pixels": 518,
+        "bbox": [
+          60,
+          66,
+          94,
+          90
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "unstable axis ratio",
+        "unstable area"
+      ]
+    },
+    "ISIC_0136183": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 19.310553273706965,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.1523509997490888,
+          "areaFraction": 0.018509664640393417,
+          "pixels": 271,
+          "bbox": [
+            50,
+            50,
+            69,
+            70
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.2002604998955446,
+          "areaFraction": 0.016255720237688683,
+          "pixels": 238,
+          "bbox": [
+            51,
+            51,
+            69,
+            69
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.202319440639411,
+          "areaFraction": 0.014821391981422034,
+          "pixels": 217,
+          "bbox": [
+            52,
+            51,
+            69,
+            69
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.2002604998955446,
+        "areaFraction": 0.016255720237688683,
+        "pixels": 238,
+        "bbox": [
+          51,
+          51,
+          69,
+          69
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0269099": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 60.87155258044413,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.000272091306884,
+          "areaFraction": 0.28873457746915493,
+          "pixels": 4657,
+          "bbox": [
+            15,
+            13,
+            113,
+            111
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.1392170087339275,
+          "areaFraction": 0.22220844441688883,
+          "pixels": 3584,
+          "bbox": [
+            17,
+            31,
+            101,
+            107
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.1951756687305664,
+          "areaFraction": 0.17794035588071175,
+          "pixels": 2870,
+          "bbox": [
+            24,
+            36,
+            95,
+            106
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.1392170087339275,
+        "areaFraction": 0.22220844441688883,
+        "pixels": 3584,
+        "bbox": [
+          17,
+          31,
+          101,
+          107
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0111929": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 25.235832117810887,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.7621611114980333,
+          "areaFraction": 0.06858209560912264,
+          "pixels": 845,
+          "bbox": [
+            37,
+            39,
+            86,
+            75
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.7583029709276972,
+          "areaFraction": 0.05502800097394692,
+          "pixels": 678,
+          "bbox": [
+            40,
+            40,
+            84,
+            75
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.6852348275904103,
+          "areaFraction": 0.04033763493222953,
+          "pixels": 497,
+          "bbox": [
+            41,
+            41,
+            71,
+            74
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.7583029709276972,
+        "areaFraction": 0.05502800097394692,
+        "pixels": 678,
+        "bbox": [
+          40,
+          40,
+          84,
+          75
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0151457": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 79.30406243711118,
+      "thresholdMeasurements": [
+        {
+          "ratio": 2.1579902567882856,
+          "areaFraction": 0.06484863241619998,
+          "pixels": 799,
+          "bbox": [
+            40,
+            30,
+            69,
+            78
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 2.120835646576299,
+          "areaFraction": 0.05486567648729811,
+          "pixels": 676,
+          "bbox": [
+            41,
+            33,
+            68,
+            77
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 2.1518211293722636,
+          "areaFraction": 0.046668289911533156,
+          "pixels": 575,
+          "bbox": [
+            42,
+            36,
+            67,
+            76
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 2.120835646576299,
+        "areaFraction": 0.05486567648729811,
+        "pixels": 676,
+        "bbox": [
+          41,
+          33,
+          68,
+          77
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0153871": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 25.167641806803665,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.152242201129099,
+          "areaFraction": 0.2238542475813855,
+          "pixels": 3170,
+          "bbox": [
+            20,
+            14,
+            99,
+            99
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.2807007035946192,
+          "areaFraction": 0.16538380057905516,
+          "pixels": 2342,
+          "bbox": [
+            27,
+            23,
+            84,
+            96
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.239612548015807,
+          "areaFraction": 0.13134665630958264,
+          "pixels": 1860,
+          "bbox": [
+            27,
+            24,
+            83,
+            94
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.2807007035946192,
+        "areaFraction": 0.16538380057905516,
+        "pixels": 2342,
+        "bbox": [
+          27,
+          23,
+          84,
+          96
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0174246": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 47.28920004922652,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.1741180689718014,
+          "areaFraction": 0.038733860891295296,
+          "pixels": 837,
+          "bbox": [
+            59,
+            56,
+            89,
+            92
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.2079498127328159,
+          "areaFraction": 0.031746031746031744,
+          "pixels": 686,
+          "bbox": [
+            61,
+            57,
+            88,
+            91
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.3139084234451388,
+          "areaFraction": 0.025961404970151324,
+          "pixels": 561,
+          "bbox": [
+            61,
+            58,
+            85,
+            90
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.2079498127328159,
+        "areaFraction": 0.031746031746031744,
+        "pixels": 686,
+        "bbox": [
+          61,
+          57,
+          88,
+          91
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0290539": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 21.67165561953311,
+      "thresholdMeasurements": [
+        {
+          "ratio": 2.666538233126995,
+          "areaFraction": 0.0722467899195482,
+          "pixels": 1356,
+          "bbox": [
+            0,
+            0,
+            87,
+            117
+          ],
+          "touchesEdge": true
+        },
+        {
+          "ratio": 2.1859810453468125,
+          "areaFraction": 0.05104161116735042,
+          "pixels": 958,
+          "bbox": [
+            0,
+            25,
+            70,
+            114
+          ],
+          "touchesEdge": true
+        },
+        {
+          "ratio": 1.0324538789851976,
+          "areaFraction": 0.022377324311364483,
+          "pixels": 420,
+          "bbox": [
+            55,
+            59,
+            83,
+            86
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 2.1859810453468125,
+        "areaFraction": 0.05104161116735042,
+        "pixels": 958,
+        "bbox": [
+          0,
+          25,
+          70,
+          114
+        ],
+        "touchesEdge": true
+      },
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "unstable axis ratio",
+        "unstable area",
+        "boundary touches frame"
+      ]
+    },
+    "ISIC_0110461": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 32.59427110825939,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.9906379462613217,
+          "areaFraction": 0.03618137677186937,
+          "pixels": 462,
+          "bbox": [
+            37,
+            69,
+            71,
+            92
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.9340707932874628,
+          "areaFraction": 0.03171744067663874,
+          "pixels": 405,
+          "bbox": [
+            38,
+            70,
+            70,
+            92
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.9262151416171007,
+          "areaFraction": 0.028193280601456653,
+          "pixels": 360,
+          "bbox": [
+            38,
+            71,
+            69,
+            91
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.9340707932874628,
+        "areaFraction": 0.03171744067663874,
+        "pixels": 405,
+        "bbox": [
+          38,
+          70,
+          70,
+          92
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0293021": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 64.3779271257505,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.8973439891983663,
+          "areaFraction": 0.034424711724602305,
+          "pixels": 409,
+          "bbox": [
+            41,
+            42,
+            67,
+            67
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.9009671633553014,
+          "areaFraction": 0.029963807760289538,
+          "pixels": 356,
+          "bbox": [
+            42,
+            43,
+            65,
+            66
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.9126337926445764,
+          "areaFraction": 0.026512919787896643,
+          "pixels": 315,
+          "bbox": [
+            42,
+            43,
+            65,
+            66
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.9009671633553014,
+        "areaFraction": 0.029963807760289538,
+        "pixels": 356,
+        "bbox": [
+          42,
+          43,
+          65,
+          66
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0215795": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 36.0365138339192,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.2933074159923632,
+          "areaFraction": 0.09686184666204913,
+          "pixels": 1818,
+          "bbox": [
+            46,
+            24,
+            103,
+            91
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.232235214842658,
+          "areaFraction": 0.07352549416591188,
+          "pixels": 1380,
+          "bbox": [
+            49,
+            39,
+            90,
+            91
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.0313274501493142,
+          "areaFraction": 0.06153764185625233,
+          "pixels": 1155,
+          "bbox": [
+            50,
+            46,
+            90,
+            90
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.232235214842658,
+        "areaFraction": 0.07352549416591188,
+        "pixels": 1380,
+        "bbox": [
+          49,
+          39,
+          90,
+          91
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "unstable axis ratio"
+      ]
+    },
+    "ISIC_0251086": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 3.3448232704573364,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.5928765923717576,
+          "areaFraction": 0.0019659735349716444,
+          "pixels": 26,
+          "bbox": [
+            55,
+            55,
+            63,
+            60
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.5928765923717576,
+          "areaFraction": 0.0019659735349716444,
+          "pixels": 26,
+          "bbox": [
+            55,
+            55,
+            63,
+            60
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.5928765923717576,
+          "areaFraction": 0.0019659735349716444,
+          "pixels": 26,
+          "bbox": [
+            55,
+            55,
+            63,
+            60
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.5928765923717576,
+        "areaFraction": 0.0019659735349716444,
+        "pixels": 26,
+        "bbox": [
+          55,
+          55,
+          63,
+          60
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "weak contrast",
+        "implausible area"
+      ]
+    },
+    "ISIC_0266256": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 80.47261679996896,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.5343029124841847,
+          "areaFraction": 0.0580453699512097,
+          "pixels": 1154,
+          "bbox": [
+            48,
+            53,
+            96,
+            86
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.5360401030232966,
+          "areaFraction": 0.0517076605804537,
+          "pixels": 1028,
+          "bbox": [
+            49,
+            53,
+            94,
+            85
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.4730173441345924,
+          "areaFraction": 0.04552084905185856,
+          "pixels": 905,
+          "bbox": [
+            50,
+            54,
+            92,
+            85
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.5360401030232966,
+        "areaFraction": 0.0517076605804537,
+        "pixels": 1028,
+        "bbox": [
+          49,
+          53,
+          94,
+          85
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0301199": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 28.723516624045313,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.3019368322876526,
+          "areaFraction": 0.02941398865784499,
+          "pixels": 389,
+          "bbox": [
+            43,
+            47,
+            71,
+            68
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.2319382152774492,
+          "areaFraction": 0.025935727788279773,
+          "pixels": 343,
+          "bbox": [
+            46,
+            48,
+            70,
+            67
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.2586023499796721,
+          "areaFraction": 0.02283553875236295,
+          "pixels": 302,
+          "bbox": [
+            47,
+            49,
+            70,
+            67
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.2319382152774492,
+        "areaFraction": 0.025935727788279773,
+        "pixels": 343,
+        "bbox": [
+          46,
+          48,
+          70,
+          67
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0124837": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 59.701923987062926,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.8605384332558985,
+          "areaFraction": 0.028488333663824444,
+          "pixels": 431,
+          "bbox": [
+            47,
+            50,
+            77,
+            73
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.6982884794546744,
+          "areaFraction": 0.024258047458523366,
+          "pixels": 367,
+          "bbox": [
+            49,
+            51,
+            76,
+            72
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.6890530432331148,
+          "areaFraction": 0.021481922136294535,
+          "pixels": 325,
+          "bbox": [
+            50,
+            52,
+            75,
+            72
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.6982884794546744,
+        "areaFraction": 0.024258047458523366,
+        "pixels": 367,
+        "bbox": [
+          49,
+          51,
+          76,
+          72
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0110707": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 28.521612113637257,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.3082317153778336,
+          "areaFraction": 0.024855967078189302,
+          "pixels": 453,
+          "bbox": [
+            52,
+            55,
+            80,
+            79
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.2898054570210264,
+          "areaFraction": 0.02233196159122085,
+          "pixels": 407,
+          "bbox": [
+            53,
+            56,
+            80,
+            78
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.399231013210216,
+          "areaFraction": 0.020356652949245543,
+          "pixels": 371,
+          "bbox": [
+            53,
+            57,
+            80,
+            78
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.2898054570210264,
+        "areaFraction": 0.02233196159122085,
+        "pixels": 407,
+        "bbox": [
+          53,
+          56,
+          80,
+          78
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0206688": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 40.6791540093647,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.0666740902409033,
+          "areaFraction": 0.04176802442937736,
+          "pixels": 807,
+          "bbox": [
+            53,
+            52,
+            86,
+            86
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.0374695654440285,
+          "areaFraction": 0.03695460897469075,
+          "pixels": 714,
+          "bbox": [
+            54,
+            53,
+            85,
+            85
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.0697218188486775,
+          "areaFraction": 0.032555250763418045,
+          "pixels": 629,
+          "bbox": [
+            55,
+            54,
+            84,
+            85
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.0374695654440285,
+        "areaFraction": 0.03695460897469075,
+        "pixels": 714,
+        "bbox": [
+          54,
+          53,
+          85,
+          85
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    },
+    "ISIC_0109936": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 23.51851366812973,
+      "thresholdMeasurements": [
+        {
+          "ratio": 2.4484472733924747,
+          "areaFraction": 0.06820582465670741,
+          "pixels": 1356,
+          "bbox": [
+            48,
+            43,
+            136,
+            95
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.9559843899195444,
+          "areaFraction": 0.04868970373723656,
+          "pixels": 968,
+          "bbox": [
+            49,
+            44,
+            117,
+            89
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.4447500443124661,
+          "areaFraction": 0.03415321160907399,
+          "pixels": 679,
+          "bbox": [
+            54,
+            44,
+            88,
+            87
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.9559843899195444,
+        "areaFraction": 0.04868970373723656,
+        "pixels": 968,
+        "bbox": [
+          49,
+          44,
+          117,
+          89
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "unstable axis ratio"
+      ]
+    },
+    "ISIC_0111820": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 20.151772550283205,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.9038445956178565,
+          "areaFraction": 0.07681755829903979,
+          "pixels": 2744,
+          "bbox": [
+            39,
+            40,
+            125,
+            122
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 2.5206207415220607,
+          "areaFraction": 0.06209232664259119,
+          "pixels": 2218,
+          "bbox": [
+            40,
+            40,
+            114,
+            121
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 2.588547882426534,
+          "areaFraction": 0.04801097393689986,
+          "pixels": 1715,
+          "bbox": [
+            41,
+            41,
+            113,
+            120
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 2.5206207415220607,
+        "areaFraction": 0.06209232664259119,
+        "pixels": 2218,
+        "bbox": [
+          40,
+          40,
+          114,
+          121
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "unstable axis ratio"
+      ]
+    },
+    "ISIC_0167043": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 10.937290519543112,
+      "thresholdMeasurements": [
+        {
+          "ratio": 2.4172011359464443,
+          "areaFraction": 0.06271604938271605,
+          "pixels": 1143,
+          "bbox": [
+            0,
+            6,
+            71,
+            56
+          ],
+          "touchesEdge": true
+        },
+        {
+          "ratio": 2.4172011359464443,
+          "areaFraction": 0.06271604938271605,
+          "pixels": 1143,
+          "bbox": [
+            0,
+            6,
+            71,
+            56
+          ],
+          "touchesEdge": true
+        },
+        {
+          "ratio": 2.4615373177605147,
+          "areaFraction": 0.058161865569272976,
+          "pixels": 1060,
+          "bbox": [
+            0,
+            6,
+            70,
+            56
+          ],
+          "touchesEdge": true
+        }
+      ],
+      "measurement": {
+        "ratio": 2.4172011359464443,
+        "areaFraction": 0.06271604938271605,
+        "pixels": 1143,
+        "bbox": [
+          0,
+          6,
+          71,
+          56
+        ],
+        "touchesEdge": true
+      },
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "weak contrast",
+        "boundary touches frame"
+      ]
+    },
+    "ISIC_0206951": {
+      "algorithm": "green-plane-v1",
+      "peakContrast": 50.83602192663101,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.2850072677502171,
+          "areaFraction": 0.016938733693053754,
+          "pixels": 248,
+          "bbox": [
+            50,
+            52,
+            70,
+            68
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.3474779720140573,
+          "areaFraction": 0.014753090635885526,
+          "pixels": 216,
+          "bbox": [
+            51,
+            53,
+            70,
+            67
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.32308027664513,
+          "areaFraction": 0.013660269107301413,
+          "pixels": 200,
+          "bbox": [
+            51,
+            53,
+            69,
+            67
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "measurement": {
+        "ratio": 1.3474779720140573,
+        "areaFraction": 0.014753090635885526,
+        "pixels": 216,
+        "bbox": [
+          51,
+          53,
+          70,
+          67
+        ],
+        "touchesEdge": false
+      },
+      "automaticUsable": true,
+      "automaticRejectReasons": []
+    }
+  }
+}

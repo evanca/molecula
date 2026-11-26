@@ -1,0 +1,24 @@
+{
+  "checkedAt": "2026-11-19T06:25:40.122661+00:00",
+  "method": "CUA browser interactions and persisted JSON assertions against a disposable three-photo study",
+  "checks": {
+    "emptyOutlineRejected": true,
+    "invalidPolygonRejectedWithoutAdvancing": true,
+    "serverFailurePreservesOutline": true,
+    "confirmPersistsAndAdvances": true,
+    "unreadableWithoutNotePersistsAndAdvances": true,
+    "reloadResumesFirstUnreviewed": true,
+    "lastReviewShowsCompletion": true,
+    "advanceScrollsToPhoto": true,
+    "seededFixtureRecordPreserved": true,
+    "actualHumanRecordsPreserved": 5,
+    "liveResumedAtPhoto": 6
+  },
+  "liveScreenshot": "figures/tracing-interface.jpg",
+  "noHumanTraceSavedByTest": true,
+  "serverBoundaryChecks": "test_tracing_server.py passed against an isolated temporary study",
+  "limitations": [
+    "Synthetic UI interactions validate persistence and navigation, not contour quality or model accuracy.",
+    "No human-arm inference was run."
+  ]
+}

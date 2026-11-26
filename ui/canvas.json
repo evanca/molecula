@@ -1,0 +1,323 @@
+{
+  "v": 3,
+  "createdOnFiles": {
+    "v": 1,
+    "at": "2026-11-16T16:40:00Z"
+  },
+  "title": "Molecula Check Wireframes",
+  "launch": {
+    "view": "canvas"
+  },
+  "pages": [],
+  "boards": {
+    "Main.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1592,
+      "h": 960,
+      "title": "Journey map"
+    },
+    "Logos.dc.html": {
+      "x": 4632,
+      "y": 0,
+      "w": 1600,
+      "h": 760,
+      "title": "Logo and favicon"
+    },
+    "Start.dc.html": {
+      "x": 0,
+      "y": 1360,
+      "w": 1280,
+      "h": 3403,
+      "title": "Start (landing)",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "StartPhone.dc.html": {
+      "x": 0,
+      "y": 5243,
+      "w": 390,
+      "h": 6048,
+      "title": "Start · phone",
+      "is_interactive": true
+    },
+    "Photo.dc.html": {
+      "x": 1360,
+      "y": 1360,
+      "w": 1280,
+      "h": 1380,
+      "title": "1 · Photo",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "PhotoCheck.dc.html": {
+      "x": 2720,
+      "y": 1360,
+      "w": 1280,
+      "h": 1242,
+      "title": "1b · Photo check",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Observations.dc.html": {
+      "x": 5440,
+      "y": 1360,
+      "w": 1280,
+      "h": 1768,
+      "title": "2 · Observations (A, B, C)",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Size.dc.html": {
+      "x": 6800,
+      "y": 1360,
+      "w": 1280,
+      "h": 900,
+      "title": "3 · Size question (D)",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Questions.dc.html": {
+      "x": 8160,
+      "y": 1360,
+      "w": 1280,
+      "h": 1075,
+      "title": "4 · Questions (E)",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Report.dc.html": {
+      "x": 9520,
+      "y": 1360,
+      "w": 1280,
+      "h": 2141,
+      "title": "5 · Summary",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Analyzing.dc.html": {
+      "x": 4080,
+      "y": 1360,
+      "w": 1280,
+      "h": 1049,
+      "title": "1c · Analyzing the photo",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Unsupported.dc.html": {
+      "x": 7270,
+      "y": 5243,
+      "w": 1280,
+      "h": 900,
+      "title": "State · Can't run here",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "StartOver.dc.html": {
+      "x": 8630,
+      "y": 5243,
+      "w": 1280,
+      "h": 1219,
+      "title": "Dialog · Clear this check",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "ObservationsStates.dc.html": {
+      "x": 4550,
+      "y": 5243,
+      "w": 1280,
+      "h": 7094,
+      "title": "State · Observations review",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "PhotoProblems.dc.html": {
+      "x": 1830,
+      "y": 5243,
+      "w": 1280,
+      "h": 5741,
+      "title": "State · Photo problems",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "AIStates.dc.html": {
+      "x": 3190,
+      "y": 5243,
+      "w": 1280,
+      "h": 2291,
+      "title": "State · On-device AI",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Privacy.dc.html": {
+      "x": 9990,
+      "y": 5243,
+      "w": 1280,
+      "h": 900,
+      "title": "Dialog · Privacy and limitations",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Accessibility.dc.html": {
+      "x": 0,
+      "y": 17530,
+      "w": 1600,
+      "h": 1950,
+      "title": "Accessibility notes"
+    },
+    "Walkthrough.dc.html": {
+      "x": 1680,
+      "y": 17530,
+      "w": 1600,
+      "h": 1500,
+      "title": "Walkthrough storyboard"
+    },
+    "Worry.dc.html": {
+      "x": 10880,
+      "y": 1360,
+      "w": 1280,
+      "h": 1419,
+      "title": "6 · Your worry",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Conversation.dc.html": {
+      "x": 12240,
+      "y": 1360,
+      "w": 1280,
+      "h": 1533,
+      "title": "7 · Talk it through (cloud)",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Plan.dc.html": {
+      "x": 13600,
+      "y": 1360,
+      "w": 1280,
+      "h": 1729,
+      "title": "8 · Your plan",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Closing.dc.html": {
+      "x": 14960,
+      "y": 1360,
+      "w": 1280,
+      "h": 900,
+      "title": "9 · Closing",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "ConversationStates.dc.html": {
+      "x": 5910,
+      "y": 5243,
+      "w": 1280,
+      "h": 11807,
+      "title": "State · Conversation",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "StartStates.dc.html": {
+      "x": 470,
+      "y": 5243,
+      "w": 1280,
+      "h": 1618,
+      "title": "State · Landing readiness",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "About.dc.html": {
+      "x": 11350,
+      "y": 5243,
+      "w": 1280,
+      "h": 900,
+      "title": "Dialog · About Molecula",
+      "expand": "fill",
+      "is_interactive": true
+    }
+  },
+  "order": [
+    "Main.dc.html",
+    "Start.dc.html",
+    "Photo.dc.html",
+    "PhotoCheck.dc.html",
+    "Analyzing.dc.html",
+    "Observations.dc.html",
+    "Size.dc.html",
+    "Questions.dc.html",
+    "Report.dc.html",
+    "Worry.dc.html",
+    "Conversation.dc.html",
+    "Plan.dc.html",
+    "Closing.dc.html",
+    "StartPhone.dc.html",
+    "StartStates.dc.html",
+    "PhotoProblems.dc.html",
+    "AIStates.dc.html",
+    "ObservationsStates.dc.html",
+    "ConversationStates.dc.html",
+    "Unsupported.dc.html",
+    "StartOver.dc.html",
+    "Privacy.dc.html",
+    "About.dc.html",
+    "Accessibility.dc.html",
+    "Walkthrough.dc.html",
+    "Logos.dc.html"
+  ],
+  "notes": {
+    "issues": {
+      "x": 1672,
+      "y": 0,
+      "w": 560,
+      "size": "m",
+      "fill": "blue",
+      "text": "Where each screen gets its detail\n\n• Start, footer, Privacy dialog → #18 privacy and limits copy\n• About dialog → who built Molecula and the credits, the only place credits appear\n• Photo, Photo check, Photo problems → #13 instructions and retry states\n• Observations, Observations review → #16, #28 AI suggestions and your review; #63 fixed answers from Chrome's built-in AI\n• Size question → #62 yes/no answer\n• Questions → #15 changes and symptoms\n• Summary → #16 summary, #17 general warning signs (same for everyone), #44 contact-your-clinic lines\n• Your worry, Talk it through, Your plan, Closing and the conversation states → #75 design, #76 sources, #74 instruction, #70 build, #77 user tests\n• Observations loading, On-device AI, Can't run here, Accessibility notes → #19 loading, error and accessibility\n• Walkthrough → #20 video storyboard"
+    },
+    "decisions": {
+      "x": 2312,
+      "y": 0,
+      "w": 560,
+      "size": "m",
+      "fill": "orange",
+      "text": "Decisions to confirm\n\n1. No screen says what the spot is, that it's fine or that it's safe to wait. A concerning spot means contacting the clinic (vision.md, 22 November 2026).\n2. The summary lists general warning signs. The list is the same for everyone and never says which signs apply.\n3. An AI suggestion only reaches the summary after the person confirms or corrects it.\n4. Clear my photo deletes the photo, the AI observations, the corrections, the answers, the worry choices, and the conversation and plan. Talk it through clears the photo first, so after it Delete everything on the closing screen does this and confirms with Deleted. Start over deletes everything.\n5. The summary has no save, print or share.\n6. Logo: the owner's Molecula logo, a blue M with a dot beside a rounded wordmark (22 November 2026)."
+    },
+    "restyle": {
+      "x": 2952,
+      "y": 0,
+      "w": 560,
+      "size": "m",
+      "fill": "green",
+      "text": "Current UI, 23 November 2026\n\nThe journey and state boards are captures of the running app, with the hand sample and sample replies and plan.\n\n• Top row: landing to closing, in order.\n• Second row: the phone landing, landing readiness, the photo, AI, review and conversation states, and the dialogs.\n• Third row: accessibility notes and the video walkthrough.\n\nPrimary buttons stay disabled until answered, as in the app. Use the progress pills to move between boards.\n\nLive site: molecula.web.app. Its cloud conversation isn't available until #36 is done."
+    },
+    "happy": {
+      "x": 0,
+      "y": 1080,
+      "kind": "title1",
+      "maxW": 14880,
+      "text": "Happy path"
+    },
+    "states": {
+      "x": 0,
+      "y": 4963,
+      "kind": "title1",
+      "maxW": 10800,
+      "text": "Branches and states"
+    },
+    "reference": {
+      "x": 0,
+      "y": 17250,
+      "kind": "title1",
+      "maxW": 4640,
+      "text": "Privacy, accessibility and video"
+    },
+    "worry": {
+      "x": 16320,
+      "y": 1360,
+      "w": 560,
+      "size": "m",
+      "fill": "orange",
+      "text": "Worry-guided flow (#75)\n\nFrom the summary, the person picks what worries them most, how worried they are and when the appointment is, and presses Talk it through. Only then do their choices and A to E answers go to cloud AI, as Molecula's short fixed sentences; the photo never leaves. Cloud AI replies up to four times; every next step is a choice, never a text box. Make my plan is always there. The plan always carries the contact-your-clinic card, then cloud AI's suggestions, the person's notes for the clinic and their questions. The closing screen ends the experience."
+    }
+  },
+  "designSystems": []
+}

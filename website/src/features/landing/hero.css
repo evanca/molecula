@@ -1,0 +1,128 @@
+/* The landing's video hero, from the Start and Start · phone boards. Tokens come from src/app/styles.css. */
+
+/* The landing runs edge to edge, without the check's page width. */
+.landing > .lp-main { max-width: none; margin: 0; padding: 0; }
+
+
+.lp-shell { padding: 12px; container-type: inline-size; }
+.lp-hero {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  /* About 1416:840, kept on screen, between 640 and 920 px. It grows rather than let its copy overlap the nav. */
+  min-height: clamp(640px, min(100cqw * 840 / 1416, 100svh - 24px), 920px);
+  padding-top: 96px;
+  overflow: hidden;
+  border: 1px solid rgba(21, 23, 26, 0.06);
+  border-radius: var(--radius-hero);
+  background: var(--color-media);
+}
+.lp-video {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  display: block;
+  width: auto;
+  height: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  transform: translateX(-50%);
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 8%, #000 92%, transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0, #000 8%, #000 92%, transparent 100%);
+}
+.lp-scrim {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(to top, rgba(236, 236, 238, 0.82) 0, rgba(236, 236, 238, 0.4) 18%, rgba(236, 236, 238, 0) 40%);
+}
+
+/* Copy */
+.lp-bottom {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 28px 48px;
+  margin: 0 176px 52px 56px;
+}
+.lp-copy { flex: 1 1 440px; max-width: 640px; }
+.lp-aside { flex: 0 1 380px; }
+.landing .lp-eyebrow { margin: 0 0 16px; color: var(--color-body); font-size: 17px; line-height: 1.4; }
+.landing .lp-title { margin: 0; font-size: clamp(38px, 4.2vw, 60px); line-height: 1.03; font-weight: 500; letter-spacing: -0.025em; }
+/* A shade darker than body text, for reading over the video. */
+.landing .lp-lead { margin: 0; color: #2E3137; font-size: 15px; line-height: 1.55; }
+.lp-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; margin-top: 24px; }
+.lp-how-link { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; color: var(--color-ink); font-size: 15px; font-weight: 500; text-decoration: none; }
+.landing p.lp-ready { display: flex; align-items: flex-start; gap: 8px; margin: 18px 0 0; color: var(--color-body); font-size: 14px; line-height: 1.45; }
+.lp-ready svg { flex: none; margin-top: 1px; }
+/* When the check can't run, the note moves above Start in ink, so it isn't missed (#77). It stays one live region. */
+.lp-aside-start { display: flex; flex-direction: column; }
+.lp-aside-start .lp-lead { order: -2; }
+.lp-blocked p.lp-ready { order: -1; }
+.landing .lp-blocked p.lp-ready { color: var(--color-ink); font-weight: 500; }
+
+/* Video controls */
+.lp-controls { position: absolute; right: 28px; bottom: 28px; z-index: 2; display: flex; gap: 10px; }
+.lp-control {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  padding: 0;
+  border: 1px solid rgba(21, 23, 26, 0.14);
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.6);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  color: var(--color-ink);
+  cursor: pointer;
+}
+.lp-control:hover { background: rgba(255, 255, 255, 0.85); }
+.lp-control-dark { border: 0; background: rgba(21, 23, 26, 0.82); color: var(--color-on-dark); }
+.lp-control-dark:hover { background: rgba(21, 23, 26, 0.94); }
+
+/* Phone note */
+.lp-phone-note { display: flex; flex-direction: column; gap: 10px; margin-top: 22px; padding: 18px; border-radius: 18px; background: var(--color-page); }
+.landing .lp-phone-note h2 { display: flex; align-items: center; gap: 10px; margin: 0; font-size: 17px; line-height: 1.3; font-weight: 600; letter-spacing: -0.01em; }
+.lp-phone-note h2 svg { flex: none; }
+.landing .lp-phone-note p { margin: 0; color: var(--color-body); font-size: 15px; line-height: 1.45; }
+.lp-phone-note .btn { gap: 10px; margin-top: 4px; }
+.landing .lp-phone-note .lp-phone-photo { margin-top: 6px; padding-top: 14px; border-top: 1px solid var(--color-chrome-rule); color: var(--color-secondary); font-size: 14px; }
+.lp-how-centred { display: flex; justify-content: center; margin-top: 10px; }
+
+/* Start · phone: the video becomes a block at the top and the copy stacks below it. */
+@media (max-width: 760px) {
+  .lp-shell { padding: 8px; }
+  .lp-hero { justify-content: flex-start; min-height: 0; padding-top: 0; border-radius: var(--radius-card); }
+  .lp-video {
+    position: relative;
+    left: auto;
+    flex: none;
+    width: 100%;
+    height: 340px;
+    aspect-ratio: auto;
+    object-position: 50% 30%;
+    transform: none;
+    -webkit-mask-image: linear-gradient(to bottom, #000 74%, transparent);
+    mask-image: linear-gradient(to bottom, #000 74%, transparent);
+  }
+  .lp-scrim { display: none; }
+  .lp-bottom { display: block; margin: 0; padding: 4px 20px 24px; }
+  .landing .lp-eyebrow { margin-bottom: 12px; color: var(--color-secondary); font-size: 14px; }
+  .landing .lp-title { font-size: 34px; line-height: 1.04; }
+  .lp-aside { margin-top: 14px; }
+  .landing .lp-lead { color: var(--color-body); line-height: 1.5; }
+  .lp-controls { top: 272px; right: 12px; bottom: auto; gap: 8px; }
+  .lp-control { width: 48px; height: 48px; }
+  .lp-control svg { width: 18px; height: 18px; }
+  .lp-control-dark svg { width: 20px; height: 20px; }
+}
+
+/* Where neither the clipboard nor the share sheet is available, the address shows to copy by hand. */
+.landing p.lp-copy-fallback { margin: 10px 0 0; color: var(--color-body); font-size: 14px; line-height: 1.45; }
+.lp-url { font-weight: 600; overflow-wrap: anywhere; user-select: all; }

@@ -1,0 +1,127 @@
+{
+  "frozenAt": "2026-11-18T18:43:14.935541+00:00",
+  "preparedSha256": "008deec5498f9eb57ce01214d5f4b8fb9b2dc2f1a6f5e5c8eef50a934d4f3692",
+  "reviewer": "Codex image inspection of qc-1/2/3.png before any new model answer; prior development annotations and prior QC known. Subjective assisted acceptance, not independent expert validation or an automated quality gate. No masks edited.",
+  "images": {
+    "ISIC_0076308": {
+      "visualBoundaryUsable": false,
+      "accepted": false,
+      "note": "Faint perimeter is not recoverable; proposal includes neighboring texture."
+    },
+    "ISIC_0128157": {
+      "visualBoundaryUsable": false,
+      "accepted": false,
+      "note": "Hair contributes the long right extension."
+    },
+    "ISIC_0151213": {
+      "visualBoundaryUsable": true,
+      "accepted": true,
+      "note": "Broad whole compact footprint retained; local boundary approximate."
+    },
+    "ISIC_0223542": {
+      "visualBoundaryUsable": false,
+      "accepted": false,
+      "note": "Diagonal hair is merged into the spot."
+    },
+    "ISIC_0136183": {
+      "visualBoundaryUsable": true,
+      "accepted": true,
+      "note": "Main compact spot retained, separate marks excluded."
+    },
+    "ISIC_0269099": {
+      "visualBoundaryUsable": false,
+      "accepted": false,
+      "note": "Upper hair branches merge into the diffuse patch."
+    },
+    "ISIC_0111929": {
+      "visualBoundaryUsable": false,
+      "accepted": false,
+      "note": "Ambiguous dim connected marks; full boundary not reliably identified."
+    },
+    "ISIC_0151457": {
+      "visualBoundaryUsable": true,
+      "accepted": true,
+      "note": "Broad full long footprint retained; separate lower marks excluded."
+    },
+    "ISIC_0153871": {
+      "visualBoundaryUsable": false,
+      "accepted": false,
+      "note": "Texture branches merged into diffuse patch."
+    },
+    "ISIC_0174246": {
+      "visualBoundaryUsable": false,
+      "accepted": false,
+      "note": "Upper fading taper omitted; mask emphasizes the darker core."
+    },
+    "ISIC_0290539": {
+      "visualBoundaryUsable": false,
+      "accepted": false,
+      "note": "Crossing hair and patch are not separable in the proposal."
+    },
+    "ISIC_0110461": {
+      "visualBoundaryUsable": false,
+      "accepted": false,
+      "note": "Hair included and true perimeter obscured."
+    },
+    "ISIC_0293021": {
+      "visualBoundaryUsable": true,
+      "accepted": true,
+      "note": "Whole diagonal footprint retained."
+    },
+    "ISIC_0215795": {
+      "visualBoundaryUsable": false,
+      "accepted": false,
+      "note": "Right vertical skin crease merged into central mark."
+    },
+    "ISIC_0251086": {
+      "visualBoundaryUsable": false,
+      "accepted": false,
+      "note": "Tiny weak-contrast fragment does not establish the target perimeter."
+    },
+    "ISIC_0266256": {
+      "visualBoundaryUsable": true,
+      "accepted": true,
+      "note": "Broad entire horizontal oval retained."
+    },
+    "ISIC_0301199": {
+      "visualBoundaryUsable": true,
+      "accepted": true,
+      "note": "Whole compact footprint retained with approximate soft perimeter."
+    },
+    "ISIC_0124837": {
+      "visualBoundaryUsable": true,
+      "accepted": true,
+      "note": "Main diagonal footprint retained; enclosed slit filled by declared rule."
+    },
+    "ISIC_0110707": {
+      "visualBoundaryUsable": false,
+      "accepted": false,
+      "note": "Long skin crease included to left of the spot."
+    },
+    "ISIC_0206688": {
+      "visualBoundaryUsable": false,
+      "accepted": false,
+      "note": "Diffuse upper extension omitted; mask mostly follows darker rounded core."
+    },
+    "ISIC_0109936": {
+      "visualBoundaryUsable": false,
+      "accepted": false,
+      "note": "Hair contributes right-hand extension and obscures boundary."
+    },
+    "ISIC_0111820": {
+      "visualBoundaryUsable": false,
+      "accepted": false,
+      "note": "Blurred ambiguous patch; proposal connects toward padded upper region."
+    },
+    "ISIC_0167043": {
+      "visualBoundaryUsable": false,
+      "accepted": false,
+      "note": "Wrong connected skin structures; target itself ambiguous."
+    },
+    "ISIC_0206951": {
+      "visualBoundaryUsable": true,
+      "accepted": true,
+      "note": "Full small compact spot retained above padding."
+    }
+  }
+}

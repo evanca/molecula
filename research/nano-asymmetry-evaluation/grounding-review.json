@@ -1,0 +1,113 @@
+{
+  "reviewer": "Codex visual review, not owner labels or clinical ground truth",
+  "method": "Compared every distinct answer with the actual saved crops; context and tight crops were also reviewed before inference. The reviewer knows the model outputs and is not blinded. No accuracy scoring.",
+  "responsesSha256": "7ff800bda773044ff8964ca7083720efa58e93c986ee0b32f3d46cf8505c8a34",
+  "promptControlResponsesSha256": "69203a098ab1e321ec7f3c3bd6963b535d6c4b9e0dc3257f9d497e5af4ffa889",
+  "images": [
+    {
+      "file": "g1-hand-light.jpg",
+      "context-crop": {
+        "status": "unsupported detail",
+        "note": "The compact rounded outline does not clearly support the claimed elongated, irregular left half."
+      },
+      "spot-crop": {
+        "status": "unsupported detail",
+        "note": "The tight crop still has a broadly rounded outline; the claimed elongated left side is not clearly visible."
+      },
+      "neutral-spot-crop": {
+        "status": "plausible",
+        "note": "The approximately matching rounded halves are visually plausible. This informal reading is not a validated reference label."
+      }
+    },
+    {
+      "file": "g2-forearm-brown.jpg",
+      "context-crop": {
+        "status": "unsupported detail",
+        "note": "A broadly oval spot is visible, without distinct left and right lobes matching this description."
+      },
+      "spot-crop": {
+        "status": "unsupported detail",
+        "note": "The spot is broadly oval. The claimed elongated, irregular left side and pigment mismatch are not localized convincingly."
+      },
+      "neutral-spot-crop": {
+        "status": "unsupported detail",
+        "note": "No clear left-half elongation or irregularity matching the stated comparison is apparent in the retained crop."
+      }
+    },
+    {
+      "file": "g3-shoulder-dark.jpg",
+      "context-crop": {
+        "status": "unsupported detail",
+        "note": "The outline is broadly rounded and lacks distinct paired lobes. Directional highlight and shadow are visible."
+      },
+      "spot-crop": {
+        "status": "unsupported detail",
+        "note": "The rounded outline does not clearly support an elongated left side; highlight/shadow complicates claims about pigment distribution."
+      },
+      "neutral-spot-crop": {
+        "status": "unsupported detail",
+        "note": "The rounded spot does not clearly support the claimed elongated, irregular left half."
+      }
+    },
+    {
+      "file": "g4-calf-freckled.jpg",
+      "context-crop": {
+        "status": "unsupported detail",
+        "note": "The pale rounded/vertically oval spot has no distinct left/right lobes as described."
+      },
+      "spot-crop": {
+        "status": "unsupported detail",
+        "note": "The claimed elongated, irregular left side is not clearly visible in the approximately balanced outline."
+      },
+      "neutral-spot-crop": {
+        "status": "plausible",
+        "note": "Approximate matching of the rounded halves is visually plausible, although the pale edge remains somewhat soft."
+      }
+    },
+    {
+      "file": "g5-forearm-olive-angled.jpg",
+      "context-crop": {
+        "status": "mixed",
+        "note": "Unequal connected lobes support a plausible asymmetric label, but the left lobe is not clearly larger than the broad upper/right group."
+      },
+      "spot-crop": {
+        "status": "mixed",
+        "note": "The broader, irregular upper group is visible; the claim that the lower lobe is more elongated is not clearly supported."
+      },
+      "neutral-spot-crop": {
+        "status": "mixed",
+        "note": "The outline has obvious unequal lobes. The generic left-half elongation claim does not precisely describe those differences."
+      }
+    },
+    {
+      "file": "g6-back-sticker.jpg",
+      "context-crop": {
+        "status": "unsupported detail",
+        "note": "The overall outline is rounded; a distinctly elongated, irregular left half is not clearly established."
+      },
+      "spot-crop": {
+        "status": "indeterminate",
+        "note": "Branching surface lines are visible across both halves. Texture differences alone do not establish pigment asymmetry."
+      },
+      "neutral-spot-crop": {
+        "status": "indeterminate",
+        "note": "Internal lines differ locally, but the reason does not distinguish surface texture from pigment asymmetry or identify a specific mismatch."
+      }
+    },
+    {
+      "file": "g7-hand-dark-small.jpg",
+      "context-crop": {
+        "status": "unsupported detail",
+        "note": "A small rounded spot is visible without distinct paired lobes. Highlight and shadow affect its appearance."
+      },
+      "spot-crop": {
+        "status": "unsupported detail",
+        "note": "The claimed larger, elongated left lobe is not visible as a distinct structure in the complete tight crop."
+      },
+      "neutral-spot-crop": {
+        "status": "indeterminate",
+        "note": "The outline is approximately rounded and lighting is directional; the answer gives no specific visible shape or pigment mismatch."
+      }
+    }
+  ]
+}

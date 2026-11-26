@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "ccda33a3f5d6e9bdd3d2b2b56c64af40f003b2fb2b073662f1ed00b4ef348b55",
+  "raw": "V049\tdifferent\tirregular, lobulated pink patch with uneven outline on the sides\nV050\tsimilar\tcompact dark round spot with even outline on both axes\nV051\tcannot_assess\thair and scaly texture obscure any single clear spot outline\nV052\tcannot_assess\tmultiple clustered pieces with unclear single outline amid skin folds\nV053\tsimilar\tsmooth oval dome with even outline on both sides\nV054\tcannot_assess\tlarge swollen area with crusting; no clear single spot boundary\nV055\tdifferent\tlumpy pale area on left with uneven edge versus the smoother right; hair also crosses it\nV056\tcannot_assess\tseveral separate crusted patches with diffuse redness; no single outline\nV057\tsimilar\ttilted oval with matching ends and sides along both axes\nV058\tdifferent\tscalloped, uneven edge with notches and bulges that differ side to side\nV059\tcannot_assess\tmarker arrows and two separate pale areas; no single spot outline\nV060\tcannot_assess\tonly a marker-drawn circle; underlying spot is not visible",
+  "decisions": [
+    {
+      "handle": "V049",
+      "answer": "different",
+      "reason": "irregular, lobulated pink patch with uneven outline on the sides"
+    },
+    {
+      "handle": "V050",
+      "answer": "similar",
+      "reason": "compact dark round spot with even outline on both axes"
+    },
+    {
+      "handle": "V051",
+      "answer": "cannot_assess",
+      "reason": "hair and scaly texture obscure any single clear spot outline"
+    },
+    {
+      "handle": "V052",
+      "answer": "cannot_assess",
+      "reason": "multiple clustered pieces with unclear single outline amid skin folds"
+    },
+    {
+      "handle": "V053",
+      "answer": "similar",
+      "reason": "smooth oval dome with even outline on both sides"
+    },
+    {
+      "handle": "V054",
+      "answer": "cannot_assess",
+      "reason": "large swollen area with crusting; no clear single spot boundary"
+    },
+    {
+      "handle": "V055",
+      "answer": "different",
+      "reason": "lumpy pale area on left with uneven edge versus the smoother right; hair also crosses it"
+    },
+    {
+      "handle": "V056",
+      "answer": "cannot_assess",
+      "reason": "several separate crusted patches with diffuse redness; no single outline"
+    },
+    {
+      "handle": "V057",
+      "answer": "similar",
+      "reason": "tilted oval with matching ends and sides along both axes"
+    },
+    {
+      "handle": "V058",
+      "answer": "different",
+      "reason": "scalloped, uneven edge with notches and bulges that differ side to side"
+    },
+    {
+      "handle": "V059",
+      "answer": "cannot_assess",
+      "reason": "marker arrows and two separate pale areas; no single spot outline"
+    },
+    {
+      "handle": "V060",
+      "answer": "cannot_assess",
+      "reason": "only a marker-drawn circle; underlying spot is not visible"
+    }
+  ]
+}

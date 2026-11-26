@@ -1,0 +1,9 @@
+{
+  "date": "2026-11-18",
+  "command": "npm --prefix website test -- tests/unit/cloud-adapter.test.ts tests/unit/local-adapter.test.ts tests/unit/education-references.test.ts",
+  "runner": "vitest 5.1.0",
+  "testFilesPassed": 5,
+  "testsPassed": 52,
+  "exitCode": 0,
+  "scope": "Existing unit suite selected by the npm script, including local/cloud adapter and education reference boundaries; no new tests or product code changes."
+}

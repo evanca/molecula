@@ -1,0 +1,21 @@
+{
+  "recordedBeforeHumanInferenceAt": "2026-11-19T06:37:00.576236+00:00",
+  "authorization": "Owner requested trace \u2192 Confirm \u2192 next, or Unreadable \u2192 next in this chat.",
+  "change": "Review button replaces the separate attestation checkbox; Unreadable supplies the disclosed default reason; saved reviews resume at the first unreviewed photo.",
+  "firstFiveRecordsPreservedEvidence": "tracing-flow-verification.json",
+  "studyRulesChanged": false,
+  "files": {
+    "ui/index.html": {
+      "originalSha256": "6b27bcf25fae71107bbc38a775e788b429bbbd41e252457146f59fca5b4fd6f7",
+      "currentSha256": "a2ad71bb0ea8d4a15be09ce49f5afef190cb00e2d08dc1164dbcf3273fc02f7f"
+    },
+    "ui/tracing.js": {
+      "originalSha256": "b8c6ff728119fcbce4964e74f50cf80d32fa68974341ad9aa915721a34372482",
+      "currentSha256": "585f5ebca649627425af45cfd933acb3a9ef15ce980d31221bc62dd10bd32a81"
+    },
+    "ui/style.css": {
+      "originalSha256": "22f08d27d845046677c341d94b2e3c68071e1257040208c078f504726bee1939",
+      "currentSha256": "ce6bf93cca832bef8cc710d0312855e056d7cb959e5c1289dd622d9f5112fbdb"
+    }
+  }
+}

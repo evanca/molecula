@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "0b2eb4dcf02a0593c11ea3430fb9f80fb5fdbeb83aa9716012af00015b29afbe",
+  "raw": "V061\tcannot_assess\tPink area fades into the surrounding skin, so there is no reliable edge to judge.\nV062\tdifferent\tThe red patch has an uneven, lobed outline with notches, so its sides do not match.\nV063\tcannot_assess\tHair crosses the lesion and the ink outline is lumpy, so the true edge is unclear.\nV064\tsimilar\tThe brown spot inside the blue ring is a compact, even oval.\nV065\tcannot_assess\tSeveral separate spots are visible and none is clearly the single center spot.\nV066\tsimilar\tThe pink lesion is a compact rounded oval with matching sides.\nV067\tsimilar\tThe small pink area around the two dark crusts is roughly round with matching sides.\nV068\tcannot_assess\tThe pale pink patch has low contrast and no clear edge.\nV069\tcannot_assess\tHeavy ink marking, hair and mottled pigment hide the outline.\nV070\tdifferent\tThe dome is lobulated, with a bulge on the upper right that has no counterpart on the other side.\nV071\tcannot_assess\tOnly a small ink circle is visible, and hair and mottled skin hide the edge.\nV072\tsimilar\tThe whitish crusted spot is roughly round with matching sides; the nearby ink mark is separate.",
+  "decisions": [
+    {
+      "handle": "V061",
+      "answer": "cannot_assess",
+      "reason": "Pink area fades into the surrounding skin, so there is no reliable edge to judge."
+    },
+    {
+      "handle": "V062",
+      "answer": "different",
+      "reason": "The red patch has an uneven, lobed outline with notches, so its sides do not match."
+    },
+    {
+      "handle": "V063",
+      "answer": "cannot_assess",
+      "reason": "Hair crosses the lesion and the ink outline is lumpy, so the true edge is unclear."
+    },
+    {
+      "handle": "V064",
+      "answer": "similar",
+      "reason": "The brown spot inside the blue ring is a compact, even oval."
+    },
+    {
+      "handle": "V065",
+      "answer": "cannot_assess",
+      "reason": "Several separate spots are visible and none is clearly the single center spot."
+    },
+    {
+      "handle": "V066",
+      "answer": "similar",
+      "reason": "The pink lesion is a compact rounded oval with matching sides."
+    },
+    {
+      "handle": "V067",
+      "answer": "similar",
+      "reason": "The small pink area around the two dark crusts is roughly round with matching sides."
+    },
+    {
+      "handle": "V068",
+      "answer": "cannot_assess",
+      "reason": "The pale pink patch has low contrast and no clear edge."
+    },
+    {
+      "handle": "V069",
+      "answer": "cannot_assess",
+      "reason": "Heavy ink marking, hair and mottled pigment hide the outline."
+    },
+    {
+      "handle": "V070",
+      "answer": "different",
+      "reason": "The dome is lobulated, with a bulge on the upper right that has no counterpart on the other side."
+    },
+    {
+      "handle": "V071",
+      "answer": "cannot_assess",
+      "reason": "Only a small ink circle is visible, and hair and mottled skin hide the edge."
+    },
+    {
+      "handle": "V072",
+      "answer": "similar",
+      "reason": "The whitish crusted spot is roughly round with matching sides; the nearby ink mark is separate."
+    }
+  ]
+}

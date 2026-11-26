@@ -1,0 +1,17 @@
+/* The on-device test page (?on-device). */
+
+.intro { margin-bottom: 24px; }
+.panels { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: start; }
+.panels .review-card:not(.review-card-describe), .panels .review-record { background: var(--color-page); }
+.panels .review-card:not(.review-card-describe) .ai-box { background: var(--color-card); }
+.panel-review { display: flex; flex-direction: column; gap: 16px; margin-top: 16px; }
+.panels .media-frame img { height: 146px; object-fit: contain; }
+.panels input[type="file"] { margin: 8px 0 14px; }
+
+.source { display: flex; align-items: center; gap: 10px; color: var(--color-secondary); font-size: 14px; font-weight: 600; }
+.panel-heading { margin: 14px 0 8px; }
+
+
+@media (max-width: 700px) {
+  .panels { grid-template-columns: 1fr; }
+}

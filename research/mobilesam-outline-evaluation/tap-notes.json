@@ -1,0 +1,12 @@
+{
+  "reviewer": "Codex, from the unedited center-tap sheet before inference",
+  "default": "tap appears to hit the intended central spot",
+  "exceptions": {
+    "1": "ambiguous, diffuse faint patches around the center",
+    "9": "ambiguous, surrounding texture obscures the footprint",
+    "12": "ambiguous, heavy hair and a darker area below the tap",
+    "15": "ambiguous, central contrast is weak among bright texture",
+    "22": "ambiguous, heavy blur",
+    "23": "ambiguous, a separate brighter spot appears below and to the right"
+  }
+}

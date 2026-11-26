@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Molecula local Nano measurement evaluation",
+  "version": "0.1.0",
+  "description": "Local research harness for two-pass ruler calibration and numeric sampling controls.",
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'; connect-src 'none'"
+  }
+}

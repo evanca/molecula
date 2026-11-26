@@ -1,0 +1,1131 @@
+{
+  "computedAt": "2026-11-18T17:46:22.370967+00:00",
+  "warning": "This compares noisy pixel-derived axis measurements, not ground-truth target shape. Label compatibility uses informal target annotations after selection and never enters selection.",
+  "bankSize": 13,
+  "ratioQueries": 8,
+  "fallbackQueries": 16,
+  "meanRatioAbsoluteError": {
+    "shape2": 0.06802706211432238,
+    "random2": 0.2985378778581053
+  },
+  "pairedRatioErrorChangeShapeMinusRandom": {
+    "nPatients": 8,
+    "meanChange": -0.23051081574378296,
+    "pairedBootstrap95CI": [
+      -0.3444466074748489,
+      -0.12597892523313997
+    ],
+    "increased": 0,
+    "decreased": 8,
+    "improved": 8,
+    "worsened": 0,
+    "unchanged": 0,
+    "lowerIsBetter": true
+  },
+  "perQuery": [
+    {
+      "queryId": "ISIC_0076308",
+      "method": "ResNet-fallback",
+      "measuredRatio": null,
+      "targetSoftwareEccentricityForAnalysisOnly": 0.7611423,
+      "shape2": {
+        "ids": [
+          "ISIC_0196286",
+          "ISIC_0122604"
+        ],
+        "reviewedLabels": [
+          "OVAL",
+          "ROUND"
+        ],
+        "continuousRatios": [
+          1.6170789592458532,
+          1.0704633844650717
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.778769859470936,
+          0.7036139
+        ],
+        "ratioAbsoluteError": null,
+        "referencesWithAdmissibleTargetClass": null
+      },
+      "random2": {
+        "ids": [
+          "ISIC_0296774",
+          "ISIC_0077306"
+        ],
+        "reviewedLabels": [
+          "ELONGATED",
+          "ELONGATED"
+        ],
+        "continuousRatios": [
+          1.8813271401008202,
+          1.9341158884410556
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.8090735,
+          0.8927152
+        ],
+        "ratioAbsoluteError": null,
+        "referencesWithAdmissibleTargetClass": null
+      }
+    },
+    {
+      "queryId": "ISIC_0128157",
+      "method": "ResNet-fallback",
+      "measuredRatio": null,
+      "targetSoftwareEccentricityForAnalysisOnly": 0.8759888,
+      "shape2": {
+        "ids": [
+          "ISIC_0198202",
+          "ISIC_0108036"
+        ],
+        "reviewedLabels": [
+          "ROUND",
+          "OVAL"
+        ],
+        "continuousRatios": [
+          1.114286368925223,
+          1.4465611098366327
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.160536,
+          0.812069020373654
+        ],
+        "ratioAbsoluteError": null,
+        "referencesWithAdmissibleTargetClass": 2
+      },
+      "random2": {
+        "ids": [
+          "ISIC_0079762",
+          "ISIC_0296774"
+        ],
+        "reviewedLabels": [
+          "OVAL",
+          "ELONGATED"
+        ],
+        "continuousRatios": [
+          1.656890749849259,
+          1.8813271401008202
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.782187847631792,
+          0.8090735
+        ],
+        "ratioAbsoluteError": null,
+        "referencesWithAdmissibleTargetClass": 1
+      }
+    },
+    {
+      "queryId": "ISIC_0151213",
+      "method": "axis-ratio",
+      "measuredRatio": 1.4609923039482635,
+      "targetSoftwareEccentricityForAnalysisOnly": 0.773957464605629,
+      "shape2": {
+        "ids": [
+          "ISIC_0108036",
+          "ISIC_0283762"
+        ],
+        "reviewedLabels": [
+          "OVAL",
+          "OVAL"
+        ],
+        "continuousRatios": [
+          1.4465611098366327,
+          1.4159863887551163
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.812069020373654,
+          0.6196447
+        ],
+        "ratioAbsoluteError": 0.02971855465238904,
+        "referencesWithAdmissibleTargetClass": 2
+      },
+      "random2": {
+        "ids": [
+          "ISIC_0283762",
+          "ISIC_0077306"
+        ],
+        "reviewedLabels": [
+          "OVAL",
+          "ELONGATED"
+        ],
+        "continuousRatios": [
+          1.4159863887551163,
+          1.9341158884410556
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.6196447,
+          0.8927152
+        ],
+        "ratioAbsoluteError": 0.21405883464982245,
+        "referencesWithAdmissibleTargetClass": 1
+      }
+    },
+    {
+      "queryId": "ISIC_0223542",
+      "method": "ResNet-fallback",
+      "measuredRatio": null,
+      "targetSoftwareEccentricityForAnalysisOnly": 0.805455,
+      "shape2": {
+        "ids": [
+          "ISIC_0077306",
+          "ISIC_0172036"
+        ],
+        "reviewedLabels": [
+          "ELONGATED",
+          "ROUND"
+        ],
+        "continuousRatios": [
+          1.9341158884410556,
+          1.0097116278705949
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.8927152,
+          0.612054303169959
+        ],
+        "ratioAbsoluteError": null,
+        "referencesWithAdmissibleTargetClass": 0
+      },
+      "random2": {
+        "ids": [
+          "ISIC_0296774",
+          "ISIC_0283762"
+        ],
+        "reviewedLabels": [
+          "ELONGATED",
+          "OVAL"
+        ],
+        "continuousRatios": [
+          1.8813271401008202,
+          1.4159863887551163
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.8090735,
+          0.6196447
+        ],
+        "ratioAbsoluteError": null,
+        "referencesWithAdmissibleTargetClass": 1
+      }
+    },
+    {
+      "queryId": "ISIC_0136183",
+      "method": "axis-ratio",
+      "measuredRatio": 1.2002604998955446,
+      "targetSoftwareEccentricityForAnalysisOnly": 0.6834385,
+      "shape2": {
+        "ids": [
+          "ISIC_0198202",
+          "ISIC_0208899"
+        ],
+        "reviewedLabels": [
+          "ROUND",
+          "ROUND"
+        ],
+        "continuousRatios": [
+          1.114286368925223,
+          1.087813127812772
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.160536,
+          0.726618411417459
+        ],
+        "ratioAbsoluteError": 0.09921075152654701,
+        "referencesWithAdmissibleTargetClass": 2
+      },
+      "random2": {
+        "ids": [
+          "ISIC_0077306",
+          "ISIC_0208899"
+        ],
+        "reviewedLabels": [
+          "ELONGATED",
+          "ROUND"
+        ],
+        "continuousRatios": [
+          1.9341158884410556,
+          1.087813127812772
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.8927152,
+          0.726618411417459
+        ],
+        "ratioAbsoluteError": 0.31070400823136923,
+        "referencesWithAdmissibleTargetClass": 1
+      }
+    },
+    {
+      "queryId": "ISIC_0269099",
+      "method": "ResNet-fallback",
+      "measuredRatio": null,
+      "targetSoftwareEccentricityForAnalysisOnly": 0.484562520738773,
+      "shape2": {
+        "ids": [
+          "ISIC_0296774",
+          "ISIC_0172036"
+        ],
+        "reviewedLabels": [
+          "ELONGATED",
+          "ROUND"
+        ],
+        "continuousRatios": [
+          1.8813271401008202,
+          1.0097116278705949
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.8090735,
+          0.612054303169959
+        ],
+        "ratioAbsoluteError": null,
+        "referencesWithAdmissibleTargetClass": 0
+      },
+      "random2": {
+        "ids": [
+          "ISIC_0108036",
+          "ISIC_0105136"
+        ],
+        "reviewedLabels": [
+          "OVAL",
+          "ELONGATED"
+        ],
+        "continuousRatios": [
+          1.4465611098366327,
+          2.5371236656082377
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.812069020373654,
+          0.8791556
+        ],
+        "ratioAbsoluteError": null,
+        "referencesWithAdmissibleTargetClass": 1
+      }
+    },
+    {
+      "queryId": "ISIC_0111929",
+      "method": "ResNet-fallback",
+      "measuredRatio": null,
+      "targetSoftwareEccentricityForAnalysisOnly": 0.599045493125801,
+      "shape2": {
+        "ids": [
+          "ISIC_0198202",
+          "ISIC_0079762"
+        ],
+        "reviewedLabels": [
+          "ROUND",
+          "OVAL"
+        ],
+        "continuousRatios": [
+          1.114286368925223,
+          1.656890749849259
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.160536,
+          0.782187847631792
+        ],
+        "ratioAbsoluteError": null,
+        "referencesWithAdmissibleTargetClass": null
+      },
+      "random2": {
+        "ids": [
+          "ISIC_0296774",
+          "ISIC_0079762"
+        ],
+        "reviewedLabels": [
+          "ELONGATED",
+          "OVAL"
+        ],
+        "continuousRatios": [
+          1.8813271401008202,
+          1.656890749849259
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.8090735,
+          0.782187847631792
+        ],
+        "ratioAbsoluteError": null,
+        "referencesWithAdmissibleTargetClass": null
+      }
+    },
+    {
+      "queryId": "ISIC_0151457",
+      "method": "axis-ratio",
+      "measuredRatio": 2.120835646576299,
+      "targetSoftwareEccentricityForAnalysisOnly": 0.8372845,
+      "shape2": {
+        "ids": [
+          "ISIC_0122580",
+          "ISIC_0077306"
+        ],
+        "reviewedLabels": [
+          "ELONGATED",
+          "ELONGATED"
+        ],
+        "continuousRatios": [
+          1.9568446252443021,
+          1.9341158884410556
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.810302794456802,
+          0.8927152
+        ],
+        "ratioAbsoluteError": 0.1753553897336202,
+        "referencesWithAdmissibleTargetClass": 2
+      },
+      "random2": {
+        "ids": [
+          "ISIC_0198202",
+          "ISIC_0122580"
+        ],
+        "reviewedLabels": [
+          "ROUND",
+          "ELONGATED"
+        ],
+        "continuousRatios": [
+          1.114286368925223,
+          1.9568446252443021
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.160536,
+          0.810302794456802
+        ],
+        "ratioAbsoluteError": 0.5852701494915367,
+        "referencesWithAdmissibleTargetClass": 1
+      }
+    },
+    {
+      "queryId": "ISIC_0153871",
+      "method": "ResNet-fallback",
+      "measuredRatio": null,
+      "targetSoftwareEccentricityForAnalysisOnly": 0.9060733,
+      "shape2": {
+        "ids": [
+          "ISIC_0198202",
+          "ISIC_0122604"
+        ],
+        "reviewedLabels": [
+          "ROUND",
+          "ROUND"
+        ],
+        "continuousRatios": [
+          1.114286368925223,
+          1.0704633844650717
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.160536,
+          0.7036139
+        ],
+        "ratioAbsoluteError": null,
+        "referencesWithAdmissibleTargetClass": 0
+      },
+      "random2": {
+        "ids": [
+          "ISIC_0196286",
+          "ISIC_0108036"
+        ],
+        "reviewedLabels": [
+          "OVAL",
+          "OVAL"
+        ],
+        "continuousRatios": [
+          1.6170789592458532,
+          1.4465611098366327
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.778769859470936,
+          0.812069020373654
+        ],
+        "ratioAbsoluteError": null,
+        "referencesWithAdmissibleTargetClass": 2
+      }
+    },
+    {
+      "queryId": "ISIC_0174246",
+      "method": "ResNet-fallback",
+      "measuredRatio": null,
+      "targetSoftwareEccentricityForAnalysisOnly": 0.8421648,
+      "shape2": {
+        "ids": [
+          "ISIC_0079762",
+          "ISIC_0172036"
+        ],
+        "reviewedLabels": [
+          "OVAL",
+          "ROUND"
+        ],
+        "continuousRatios": [
+          1.656890749849259,
+          1.0097116278705949
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.782187847631792,
+          0.612054303169959
+        ],
+        "ratioAbsoluteError": null,
+        "referencesWithAdmissibleTargetClass": 1
+      },
+      "random2": {
+        "ids": [
+          "ISIC_0283762",
+          "ISIC_0105136"
+        ],
+        "reviewedLabels": [
+          "OVAL",
+          "ELONGATED"
+        ],
+        "continuousRatios": [
+          1.4159863887551163,
+          2.5371236656082377
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.6196447,
+          0.8791556
+        ],
+        "ratioAbsoluteError": null,
+        "referencesWithAdmissibleTargetClass": 2
+      }
+    },
+    {
+      "queryId": "ISIC_0290539",
+      "method": "ResNet-fallback",
+      "measuredRatio": null,
+      "targetSoftwareEccentricityForAnalysisOnly": 0.73384295814602,
+      "shape2": {
+        "ids": [
+          "ISIC_0198202",
+          "ISIC_0196286"
+        ],
+        "reviewedLabels": [
+          "ROUND",
+          "OVAL"
+        ],
+        "continuousRatios": [
+          1.114286368925223,
+          1.6170789592458532
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.160536,
+          0.778769859470936
+        ],
+        "ratioAbsoluteError": null,
+        "referencesWithAdmissibleTargetClass": null
+      },
+      "random2": {
+        "ids": [
+          "ISIC_0153491",
+          "ISIC_0283762"
+        ],
+        "reviewedLabels": [
+          "OVAL",
+          "OVAL"
+        ],
+        "continuousRatios": [
+          1.7111399342319618,
+          1.4159863887551163
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.7749535,
+          0.6196447
+        ],
+        "ratioAbsoluteError": null,
+        "referencesWithAdmissibleTargetClass": null
+      }
+    },
+    {
+      "queryId": "ISIC_0110461",
+      "method": "ResNet-fallback",
+      "measuredRatio": null,
+      "targetSoftwareEccentricityForAnalysisOnly": 0.859228695854726,
+      "shape2": {
+        "ids": [
+          "ISIC_0296774",
+          "ISIC_0153491"
+        ],
+        "reviewedLabels": [
+          "ELONGATED",
+          "OVAL"
+        ],
+        "continuousRatios": [
+          1.8813271401008202,
+          1.7111399342319618
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.8090735,
+          0.7749535
+        ],
+        "ratioAbsoluteError": null,
+        "referencesWithAdmissibleTargetClass": null
+      },
+      "random2": {
+        "ids": [
+          "ISIC_0198202",
+          "ISIC_0208899"
+        ],
+        "reviewedLabels": [
+          "ROUND",
+          "ROUND"
+        ],
+        "continuousRatios": [
+          1.114286368925223,
+          1.087813127812772
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.160536,
+          0.726618411417459
+        ],
+        "ratioAbsoluteError": null,
+        "referencesWithAdmissibleTargetClass": null
+      }
+    },
+    {
+      "queryId": "ISIC_0293021",
+      "method": "axis-ratio",
+      "measuredRatio": 1.9009671633553014,
+      "targetSoftwareEccentricityForAnalysisOnly": 0.720903420982797,
+      "shape2": {
+        "ids": [
+          "ISIC_0296774",
+          "ISIC_0077306"
+        ],
+        "reviewedLabels": [
+          "ELONGATED",
+          "ELONGATED"
+        ],
+        "continuousRatios": [
+          1.8813271401008202,
+          1.9341158884410556
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.8090735,
+          0.8927152
+        ],
+        "ratioAbsoluteError": 0.006754350915636476,
+        "referencesWithAdmissibleTargetClass": 2
+      },
+      "random2": {
+        "ids": [
+          "ISIC_0296774",
+          "ISIC_0196286"
+        ],
+        "reviewedLabels": [
+          "ELONGATED",
+          "OVAL"
+        ],
+        "continuousRatios": [
+          1.8813271401008202,
+          1.6170789592458532
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.8090735,
+          0.778769859470936
+        ],
+        "ratioAbsoluteError": 0.15176411368196474,
+        "referencesWithAdmissibleTargetClass": 1
+      }
+    },
+    {
+      "queryId": "ISIC_0215795",
+      "method": "ResNet-fallback",
+      "measuredRatio": null,
+      "targetSoftwareEccentricityForAnalysisOnly": 0.710852904733866,
+      "shape2": {
+        "ids": [
+          "ISIC_0198202",
+          "ISIC_0079762"
+        ],
+        "reviewedLabels": [
+          "ROUND",
+          "OVAL"
+        ],
+        "continuousRatios": [
+          1.114286368925223,
+          1.656890749849259
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.160536,
+          0.782187847631792
+        ],
+        "ratioAbsoluteError": null,
+        "referencesWithAdmissibleTargetClass": null
+      },
+      "random2": {
+        "ids": [
+          "ISIC_0079762",
+          "ISIC_0198202"
+        ],
+        "reviewedLabels": [
+          "OVAL",
+          "ROUND"
+        ],
+        "continuousRatios": [
+          1.656890749849259,
+          1.114286368925223
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.782187847631792,
+          0.160536
+        ],
+        "ratioAbsoluteError": null,
+        "referencesWithAdmissibleTargetClass": null
+      }
+    },
+    {
+      "queryId": "ISIC_0251086",
+      "method": "ResNet-fallback",
+      "measuredRatio": null,
+      "targetSoftwareEccentricityForAnalysisOnly": 0.845227996194719,
+      "shape2": {
+        "ids": [
+          "ISIC_0172036",
+          "ISIC_0208899"
+        ],
+        "reviewedLabels": [
+          "ROUND",
+          "ROUND"
+        ],
+        "continuousRatios": [
+          1.0097116278705949,
+          1.087813127812772
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.612054303169959,
+          0.726618411417459
+        ],
+        "ratioAbsoluteError": null,
+        "referencesWithAdmissibleTargetClass": null
+      },
+      "random2": {
+        "ids": [
+          "ISIC_0198202",
+          "ISIC_0079762"
+        ],
+        "reviewedLabels": [
+          "ROUND",
+          "OVAL"
+        ],
+        "continuousRatios": [
+          1.114286368925223,
+          1.656890749849259
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.160536,
+          0.782187847631792
+        ],
+        "ratioAbsoluteError": null,
+        "referencesWithAdmissibleTargetClass": null
+      }
+    },
+    {
+      "queryId": "ISIC_0266256",
+      "method": "axis-ratio",
+      "measuredRatio": 1.5360401030232966,
+      "targetSoftwareEccentricityForAnalysisOnly": 0.768107197098185,
+      "shape2": {
+        "ids": [
+          "ISIC_0196286",
+          "ISIC_0108036"
+        ],
+        "reviewedLabels": [
+          "OVAL",
+          "OVAL"
+        ],
+        "continuousRatios": [
+          1.6170789592458532,
+          1.4465611098366327
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.778769859470936,
+          0.812069020373654
+        ],
+        "ratioAbsoluteError": 0.004220068482053696,
+        "referencesWithAdmissibleTargetClass": 2
+      },
+      "random2": {
+        "ids": [
+          "ISIC_0153491",
+          "ISIC_0108036"
+        ],
+        "reviewedLabels": [
+          "OVAL",
+          "OVAL"
+        ],
+        "continuousRatios": [
+          1.7111399342319618,
+          1.4465611098366327
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.7749535,
+          0.812069020373654
+        ],
+        "ratioAbsoluteError": 0.04281041901100058,
+        "referencesWithAdmissibleTargetClass": 2
+      }
+    },
+    {
+      "queryId": "ISIC_0301199",
+      "method": "axis-ratio",
+      "measuredRatio": 1.2319382152774492,
+      "targetSoftwareEccentricityForAnalysisOnly": 0.577842805611678,
+      "shape2": {
+        "ids": [
+          "ISIC_0198202",
+          "ISIC_0208899"
+        ],
+        "reviewedLabels": [
+          "ROUND",
+          "ROUND"
+        ],
+        "continuousRatios": [
+          1.114286368925223,
+          1.087813127812772
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.160536,
+          0.726618411417459
+        ],
+        "ratioAbsoluteError": 0.13088846690845157,
+        "referencesWithAdmissibleTargetClass": 2
+      },
+      "random2": {
+        "ids": [
+          "ISIC_0153491",
+          "ISIC_0198202"
+        ],
+        "reviewedLabels": [
+          "OVAL",
+          "ROUND"
+        ],
+        "continuousRatios": [
+          1.7111399342319618,
+          1.114286368925223
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.7749535,
+          0.160536
+        ],
+        "ratioAbsoluteError": 0.18077493630114327,
+        "referencesWithAdmissibleTargetClass": 1
+      }
+    },
+    {
+      "queryId": "ISIC_0124837",
+      "method": "axis-ratio",
+      "measuredRatio": 1.6982884794546744,
+      "targetSoftwareEccentricityForAnalysisOnly": 0.796670816330818,
+      "shape2": {
+        "ids": [
+          "ISIC_0153491",
+          "ISIC_0079762"
+        ],
+        "reviewedLabels": [
+          "OVAL",
+          "OVAL"
+        ],
+        "continuousRatios": [
+          1.7111399342319618,
+          1.656890749849259
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.7749535,
+          0.782187847631792
+        ],
+        "ratioAbsoluteError": 0.014273137414063886,
+        "referencesWithAdmissibleTargetClass": 0
+      },
+      "random2": {
+        "ids": [
+          "ISIC_0122580",
+          "ISIC_0105136"
+        ],
+        "reviewedLabels": [
+          "ELONGATED",
+          "ELONGATED"
+        ],
+        "continuousRatios": [
+          1.9568446252443021,
+          2.5371236656082377
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.810302794456802,
+          0.8791556
+        ],
+        "ratioAbsoluteError": 0.5486956659715956,
+        "referencesWithAdmissibleTargetClass": 2
+      }
+    },
+    {
+      "queryId": "ISIC_0110707",
+      "method": "ResNet-fallback",
+      "measuredRatio": null,
+      "targetSoftwareEccentricityForAnalysisOnly": 0.78787658352498,
+      "shape2": {
+        "ids": [
+          "ISIC_0196286",
+          "ISIC_0122604"
+        ],
+        "reviewedLabels": [
+          "OVAL",
+          "ROUND"
+        ],
+        "continuousRatios": [
+          1.6170789592458532,
+          1.0704633844650717
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.778769859470936,
+          0.7036139
+        ],
+        "ratioAbsoluteError": null,
+        "referencesWithAdmissibleTargetClass": null
+      },
+      "random2": {
+        "ids": [
+          "ISIC_0283762",
+          "ISIC_0296774"
+        ],
+        "reviewedLabels": [
+          "OVAL",
+          "ELONGATED"
+        ],
+        "continuousRatios": [
+          1.4159863887551163,
+          1.8813271401008202
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.6196447,
+          0.8090735
+        ],
+        "ratioAbsoluteError": null,
+        "referencesWithAdmissibleTargetClass": null
+      }
+    },
+    {
+      "queryId": "ISIC_0206688",
+      "method": "ResNet-fallback",
+      "measuredRatio": null,
+      "targetSoftwareEccentricityForAnalysisOnly": 0.61206515764469,
+      "shape2": {
+        "ids": [
+          "ISIC_0122580",
+          "ISIC_0196286"
+        ],
+        "reviewedLabels": [
+          "ELONGATED",
+          "OVAL"
+        ],
+        "continuousRatios": [
+          1.9568446252443021,
+          1.6170789592458532
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.810302794456802,
+          0.778769859470936
+        ],
+        "ratioAbsoluteError": null,
+        "referencesWithAdmissibleTargetClass": 1
+      },
+      "random2": {
+        "ids": [
+          "ISIC_0122580",
+          "ISIC_0077306"
+        ],
+        "reviewedLabels": [
+          "ELONGATED",
+          "ELONGATED"
+        ],
+        "continuousRatios": [
+          1.9568446252443021,
+          1.9341158884410556
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.810302794456802,
+          0.8927152
+        ],
+        "ratioAbsoluteError": null,
+        "referencesWithAdmissibleTargetClass": 0
+      }
+    },
+    {
+      "queryId": "ISIC_0109936",
+      "method": "ResNet-fallback",
+      "measuredRatio": null,
+      "targetSoftwareEccentricityForAnalysisOnly": 0.8733331,
+      "shape2": {
+        "ids": [
+          "ISIC_0172036",
+          "ISIC_0196286"
+        ],
+        "reviewedLabels": [
+          "ROUND",
+          "OVAL"
+        ],
+        "continuousRatios": [
+          1.0097116278705949,
+          1.6170789592458532
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.612054303169959,
+          0.778769859470936
+        ],
+        "ratioAbsoluteError": null,
+        "referencesWithAdmissibleTargetClass": null
+      },
+      "random2": {
+        "ids": [
+          "ISIC_0079762",
+          "ISIC_0283762"
+        ],
+        "reviewedLabels": [
+          "OVAL",
+          "OVAL"
+        ],
+        "continuousRatios": [
+          1.656890749849259,
+          1.4159863887551163
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.782187847631792,
+          0.6196447
+        ],
+        "ratioAbsoluteError": null,
+        "referencesWithAdmissibleTargetClass": null
+      }
+    },
+    {
+      "queryId": "ISIC_0111820",
+      "method": "ResNet-fallback",
+      "measuredRatio": null,
+      "targetSoftwareEccentricityForAnalysisOnly": 0.819433595070596,
+      "shape2": {
+        "ids": [
+          "ISIC_0079762",
+          "ISIC_0196286"
+        ],
+        "reviewedLabels": [
+          "OVAL",
+          "OVAL"
+        ],
+        "continuousRatios": [
+          1.656890749849259,
+          1.6170789592458532
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.782187847631792,
+          0.778769859470936
+        ],
+        "ratioAbsoluteError": null,
+        "referencesWithAdmissibleTargetClass": null
+      },
+      "random2": {
+        "ids": [
+          "ISIC_0198202",
+          "ISIC_0077306"
+        ],
+        "reviewedLabels": [
+          "ROUND",
+          "ELONGATED"
+        ],
+        "continuousRatios": [
+          1.114286368925223,
+          1.9341158884410556
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.160536,
+          0.8927152
+        ],
+        "ratioAbsoluteError": null,
+        "referencesWithAdmissibleTargetClass": null
+      }
+    },
+    {
+      "queryId": "ISIC_0167043",
+      "method": "ResNet-fallback",
+      "measuredRatio": null,
+      "targetSoftwareEccentricityForAnalysisOnly": 0.9474317,
+      "shape2": {
+        "ids": [
+          "ISIC_0196286",
+          "ISIC_0198202"
+        ],
+        "reviewedLabels": [
+          "OVAL",
+          "ROUND"
+        ],
+        "continuousRatios": [
+          1.6170789592458532,
+          1.114286368925223
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.778769859470936,
+          0.160536
+        ],
+        "ratioAbsoluteError": null,
+        "referencesWithAdmissibleTargetClass": null
+      },
+      "random2": {
+        "ids": [
+          "ISIC_0153491",
+          "ISIC_0105136"
+        ],
+        "reviewedLabels": [
+          "OVAL",
+          "ELONGATED"
+        ],
+        "continuousRatios": [
+          1.7111399342319618,
+          2.5371236656082377
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.7749535,
+          0.8791556
+        ],
+        "ratioAbsoluteError": null,
+        "referencesWithAdmissibleTargetClass": null
+      }
+    },
+    {
+      "queryId": "ISIC_0206951",
+      "method": "axis-ratio",
+      "measuredRatio": 1.3474779720140573,
+      "targetSoftwareEccentricityForAnalysisOnly": 0.719130548860731,
+      "shape2": {
+        "ids": [
+          "ISIC_0283762",
+          "ISIC_0108036"
+        ],
+        "reviewedLabels": [
+          "OVAL",
+          "OVAL"
+        ],
+        "continuousRatios": [
+          1.4159863887551163,
+          1.4465611098366327
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.6196447,
+          0.812069020373654
+        ],
+        "ratioAbsoluteError": 0.0837957772818172,
+        "referencesWithAdmissibleTargetClass": 0
+      },
+      "random2": {
+        "ids": [
+          "ISIC_0122580",
+          "ISIC_0108036"
+        ],
+        "reviewedLabels": [
+          "ELONGATED",
+          "OVAL"
+        ],
+        "continuousRatios": [
+          1.9568446252443021,
+          1.4465611098366327
+        ],
+        "softwareEccentricitiesForAnalysisOnly": [
+          0.810302794456802,
+          0.812069020373654
+        ],
+        "ratioAbsoluteError": 0.35422489552641023,
+        "referencesWithAdmissibleTargetClass": 0
+      }
+    }
+  ]
+}

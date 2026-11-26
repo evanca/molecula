@@ -1,0 +1,1650 @@
+{
+  "protocolSha256": "0e253cc2e9242df1ae1b6071cb7ea3ac41e7e9e2f8ac1a2a937d9424d03bfee4",
+  "counts": {
+    "no": 22,
+    "yes": 13
+  },
+  "ungradableBoth": 59,
+  "results": {
+    "direct": {
+      "scores": {
+        "scorable": 35,
+        "correct": 19,
+        "accuracy": 0.5428571428571428,
+        "balancedAccuracy": 0.5891608391608392,
+        "coverage": 1.0,
+        "intervals95": {
+          "accuracy": [
+            0.37142857142857144,
+            0.6857142857142857
+          ],
+          "balancedAccuracy": [
+            0.42832167832167833,
+            0.7342657342657343
+          ],
+          "coverage": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "answeredOverall": 120,
+      "answeredUngradable": 59,
+      "passed": false
+    },
+    "combined": {
+      "scores": {
+        "scorable": 35,
+        "correct": 19,
+        "accuracy": 0.5428571428571428,
+        "balancedAccuracy": 0.5891608391608392,
+        "coverage": 1.0,
+        "intervals95": {
+          "accuracy": [
+            0.37142857142857144,
+            0.6857142857142857
+          ],
+          "balancedAccuracy": [
+            0.42832167832167833,
+            0.7342657342657343
+          ],
+          "coverage": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "answeredOverall": 120,
+      "answeredUngradable": 59,
+      "passed": false
+    },
+    "selective": {
+      "scores": {
+        "scorable": 35,
+        "correct": 9,
+        "accuracy": 0.2571428571428571,
+        "balancedAccuracy": 0.3146853146853147,
+        "coverage": 0.6,
+        "intervals95": {
+          "accuracy": [
+            0.14285714285714285,
+            0.37142857142857144
+          ],
+          "balancedAccuracy": [
+            0.1765734265734266,
+            0.4597902097902098
+          ],
+          "coverage": [
+            0.42857142857142855,
+            0.7714285714285715
+          ]
+        }
+      },
+      "answeredOverall": 94,
+      "answeredUngradable": 56,
+      "passed": false
+    }
+  },
+  "photos": [
+    {
+      "name": "PAT_2116_4614_671.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_1443_1536_166.png",
+      "review": [
+        "cannot_assess",
+        "different"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_2076_4459_450.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_1021_112_40.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_264_405_118.png",
+      "review": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "no",
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_1029_135_983.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_99_153_636.png",
+      "review": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "no",
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_996_6_367.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_106_158_249.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_1243_837_806.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_742_1402_818.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_115_1138_870.png",
+      "review": [
+        "different",
+        "different"
+      ],
+      "confirmed": "yes",
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_433_852_20.png",
+      "review": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "no",
+      "predictions": {
+        "direct": "no",
+        "combined": "no",
+        "selective": "no"
+      }
+    },
+    {
+      "name": "PAT_1374_1284_208.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_1626_2811_850.png",
+      "review": [
+        "cannot_assess",
+        "different"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_582_1363_358.png",
+      "review": [
+        "cannot_assess",
+        "different"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_882_1678_192.png",
+      "review": [
+        "cannot_assess",
+        "different"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "no",
+        "combined": "yes",
+        "selective": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_237_363_858.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_1807_3481_801.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_746_1407_708.png",
+      "review": [
+        "different",
+        "different"
+      ],
+      "confirmed": "yes",
+      "predictions": {
+        "direct": "no",
+        "combined": "no",
+        "selective": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_813_1619_543.png",
+      "review": [
+        "cannot_assess",
+        "different"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_1551_1889_948.png",
+      "review": [
+        "cannot_assess",
+        "similar"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_1696_3115_917.png",
+      "review": [
+        "cannot_assess",
+        "similar"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_1719_3203_18.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_1408_1406_950.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_242_368_261.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_1850_3631_519.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_1902_3790_168.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_61_299_74.png",
+      "review": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "no",
+      "predictions": {
+        "direct": "no",
+        "combined": "no",
+        "selective": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_889_1689_986.png",
+      "review": [
+        "different",
+        "different"
+      ],
+      "confirmed": "yes",
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_1819_3569_217.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_1506_1735_733.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_1505_1733_128.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_677_1349_541.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_747_1408_742.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "no",
+        "combined": "no",
+        "selective": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_1521_1778_763.png",
+      "review": [
+        "different",
+        "different"
+      ],
+      "confirmed": "yes",
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_1415_1439_295.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_2022_4184_111.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_380_773_362.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_931_1762_69.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_1913_3818_991.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_104_1754_276.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_657_1247_455.png",
+      "review": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "no",
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_40_1026_312.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_558_1072_486.png",
+      "review": [
+        "cannot_assess",
+        "similar"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_537_1014_961.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_503_949_409.png",
+      "review": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "no",
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_230_350_872.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_576_1089_435.png",
+      "review": [
+        "different",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_887_1688_436.png",
+      "review": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "no",
+      "predictions": {
+        "direct": "no",
+        "combined": "no",
+        "selective": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_1594_2656_679.png",
+      "review": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "no",
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_87_133_159.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_238_364_387.png",
+      "review": [
+        "different",
+        "similar"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_354_1814_619.png",
+      "review": [
+        "different",
+        "different"
+      ],
+      "confirmed": "yes",
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_1971_3984_534.png",
+      "review": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "no",
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_766_1670_458.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_1274_954_677.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_844_1605_308.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_1260_894_63.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_1803_3463_639.png",
+      "review": [
+        "different",
+        "similar"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "no",
+        "combined": "no",
+        "selective": "no"
+      }
+    },
+    {
+      "name": "PAT_535_1012_145.png",
+      "review": [
+        "different",
+        "different"
+      ],
+      "confirmed": "yes",
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_2092_4537_438.png",
+      "review": [
+        "similar",
+        "different"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_108_424_944.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_851_4520_743.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_682_1292_978.png",
+      "review": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "no",
+      "predictions": {
+        "direct": "no",
+        "combined": "no",
+        "selective": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_372_760_267.png",
+      "review": [
+        "cannot_assess",
+        "different"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_1554_2392_767.png",
+      "review": [
+        "different",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_935_1785_530.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_1520_1777_935.png",
+      "review": [
+        "similar",
+        "different"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "no",
+        "combined": "no",
+        "selective": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_1780_3380_542.png",
+      "review": [
+        "different",
+        "different"
+      ],
+      "confirmed": "yes",
+      "predictions": {
+        "direct": "no",
+        "combined": "no",
+        "selective": "no"
+      }
+    },
+    {
+      "name": "PAT_1983_4032_502.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_1704_3142_702.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_524_987_738.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_963_1817_593.png",
+      "review": [
+        "different",
+        "different"
+      ],
+      "confirmed": "yes",
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_704_1324_359.png",
+      "review": [
+        "cannot_assess",
+        "different"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_798_1529_282.png",
+      "review": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "no",
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_1404_1393_540.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_179_277_436.png",
+      "review": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "no",
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_864_1645_626.png",
+      "review": [
+        "similar",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_778_1471_835.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_717_1347_899.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_1568_2454_468.png",
+      "review": [
+        "different",
+        "different"
+      ],
+      "confirmed": "yes",
+      "predictions": {
+        "direct": "no",
+        "combined": "no",
+        "selective": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_1119_472_513.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_2126_4654_644.png",
+      "review": [
+        "similar",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_343_717_927.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_867_1650_825.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_1026_124_206.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_527_1359_165.png",
+      "review": [
+        "similar",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_159_244_102.png",
+      "review": [
+        "different",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_9_17_80.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_200_304_139.png",
+      "review": [
+        "different",
+        "different"
+      ],
+      "confirmed": "yes",
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_1070_304_845.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_1514_1760_35.png",
+      "review": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "no",
+      "predictions": {
+        "direct": "no",
+        "combined": "no",
+        "selective": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_155_240_211.png",
+      "review": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "no",
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_943_1793_256.png",
+      "review": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "no",
+      "predictions": {
+        "direct": "no",
+        "combined": "no",
+        "selective": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_937_1768_126.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_1516_1765_530.png",
+      "review": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "no",
+      "predictions": {
+        "direct": "no",
+        "combined": "no",
+        "selective": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_526_991_109.png",
+      "review": [
+        "different",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "no",
+        "combined": "yes",
+        "selective": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_220_338_339.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_901_1716_497.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_430_847_315.png",
+      "review": [
+        "different",
+        "different"
+      ],
+      "confirmed": "yes",
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_388_1590_518.png",
+      "review": [
+        "cannot_assess",
+        "different"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_726_1371_397.png",
+      "review": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "no",
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_1051_220_356.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_2061_4395_587.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_987_1859_859.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_41_57_2.png",
+      "review": [
+        "different",
+        "similar"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_1577_2543_510.png",
+      "review": [
+        "different",
+        "different"
+      ],
+      "confirmed": "yes",
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_2093_4542_192.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_416_824_540.png",
+      "review": [
+        "cannot_assess",
+        "different"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_567_1078_978.png",
+      "review": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "no",
+      "predictions": {
+        "direct": "no",
+        "combined": "no",
+        "selective": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_2161_4819_719.png",
+      "review": [
+        "different",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_75_113_647.png",
+      "review": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "no",
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_464_900_548.png",
+      "review": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "no",
+      "predictions": {
+        "direct": "no",
+        "combined": "no",
+        "selective": "no"
+      }
+    },
+    {
+      "name": "PAT_412_818_61.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_903_1719_943.png",
+      "review": [
+        "similar",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_363_745_516.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_262_402_14.png",
+      "review": [
+        "different",
+        "different"
+      ],
+      "confirmed": "yes",
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_58_91_143.png",
+      "review": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "no",
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    },
+    {
+      "name": "PAT_2062_4397_39.png",
+      "review": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "no",
+      "predictions": {
+        "direct": "yes",
+        "combined": "yes",
+        "selective": "yes"
+      }
+    }
+  ]
+}

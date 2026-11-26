@@ -1,0 +1,40 @@
+{
+  "metadataPrefixSha256": "f259821728160b63df337f9cc174c3287fef087d8fdac2c52db0dad4fbddb0a9",
+  "first5000RowsSha256": "577ae1079a252fdb58fe7fd1d0e837e9cb879cae5b34a84063fc967a64533f55",
+  "referenceCount": 4621,
+  "poolCount": 813,
+  "counts": {
+    "asymmetry": {
+      "no": 132,
+      "yes": 32
+    },
+    "border": {
+      "no": 153,
+      "yes": 21
+    },
+    "color": {
+      "no": 112,
+      "yes": 68
+    }
+  },
+  "keySha256": "75f15f9d392b481dda279841e840520a8d649125c7dcf92c311d5ac8debbd2e4",
+  "sheets": {
+    "asymmetry-01.png": "3b4cf9a6d68d38dd5a11ea986f3ef002d29ca5177ab241b591386e7ac3bd0060",
+    "asymmetry-02.png": "0b0b5eabc209b8fdf113210715650817f224fd42835f2553d29b27dc2e9cda57",
+    "asymmetry-03.png": "d87d614dfd1e732586022a35868bd490f0bfbda66a742f6e585ce9acc70189c9",
+    "asymmetry-04.png": "d8f9814e5b78e0bfeb662805c465851fbae36494d87623bfa08ca75abf7b0be3",
+    "asymmetry-05.png": "c1f9cbcd580549a791f37939e310fcc361d89ef1142f54931279984d9018ed6a",
+    "asymmetry-06.png": "ec93df691a1dcbcd650d6683109876bcffc5536067932f41cd2b60ad15c39bb5",
+    "border-01.png": "a76aaf2799b1a94569ca856a1d59e37761384aae4d424ae38298fa22ebf30052",
+    "border-02.png": "d169f6d327f82e0a74523f5aa8b6251c49074978f3f224def936b3aa0c6bd2ef",
+    "border-03.png": "082427fdb1e9408121802d9e1fca65307d8af10756b4f12941c914aa61d957a3",
+    "border-04.png": "f193cbcad4ad7bd48fab18eb5048f670362dd67dd718b7524b63e1d0e6f1f010",
+    "color-01.png": "e84f8295088c2f091ba4a904498a78284c1d6c551fd2a1dac0270a264483a5ba",
+    "color-02.png": "816d2333ca7983f1f34efa7a37afbc639545aa6db6fe8711f86affc9079523ac",
+    "color-03.png": "eb39f82a2d27e7a284a642bb5ca4af9b437dd382f33a121fb16643e24f179df6",
+    "color-04.png": "72a677448fa9aebb785e7cccd68eb4fd04a0b9d5c3735b8403a18450d32ef740",
+    "color-05.png": "cf4e8cd99784bbc0f48f922ccabfe241ec9ebba09339028af16d23152ff44568",
+    "color-06.png": "9387e6bae8d2844c6fa5a77518c85346a6367118244f22fe5d3103e91350fbfa",
+    "color-07.png": "1acb4454195f1dbbad286f8d2af9cadb1c66aea71466e1342b1bfe4f923bbbcf"
+  }
+}

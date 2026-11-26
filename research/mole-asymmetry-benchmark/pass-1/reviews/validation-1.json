@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "f26fa4746546793f548e77694097ec31be7c25405f510dd37b7252f522cfb0ad",
+  "raw": "V001\tcannot_assess\thair covers the spot and the outline is unclear\nV002\tsimilar\telongated oval with comparable sides along both axes\nV003\tcannot_assess\tvery faint, low contrast, and hair obscures the outline\nV004\tsimilar\tcompact round shape with comparable sides\nV005\tdifferent\tirregular, lobed outline with uneven sides\nV006\tdifferent\tuneven outline with a bulge on the upper right and a flatter left side\nV007\tcannot_assess\tno clear single spot outline; tiny dark dot within diffuse redness\nV008\tsimilar\tround-oval shape with comparable sides\nV009\tsimilar\tround shape with comparable sides\nV010\tdifferent\tirregular outline with uneven, bumpy sides and a protrusion on the left\nV011\tsimilar\tsmooth oval with comparable sides along both axes\nV012\tsimilar\tround shape with comparable sides",
+  "decisions": [
+    {
+      "handle": "V001",
+      "answer": "cannot_assess",
+      "reason": "hair covers the spot and the outline is unclear"
+    },
+    {
+      "handle": "V002",
+      "answer": "similar",
+      "reason": "elongated oval with comparable sides along both axes"
+    },
+    {
+      "handle": "V003",
+      "answer": "cannot_assess",
+      "reason": "very faint, low contrast, and hair obscures the outline"
+    },
+    {
+      "handle": "V004",
+      "answer": "similar",
+      "reason": "compact round shape with comparable sides"
+    },
+    {
+      "handle": "V005",
+      "answer": "different",
+      "reason": "irregular, lobed outline with uneven sides"
+    },
+    {
+      "handle": "V006",
+      "answer": "different",
+      "reason": "uneven outline with a bulge on the upper right and a flatter left side"
+    },
+    {
+      "handle": "V007",
+      "answer": "cannot_assess",
+      "reason": "no clear single spot outline; tiny dark dot within diffuse redness"
+    },
+    {
+      "handle": "V008",
+      "answer": "similar",
+      "reason": "round-oval shape with comparable sides"
+    },
+    {
+      "handle": "V009",
+      "answer": "similar",
+      "reason": "round shape with comparable sides"
+    },
+    {
+      "handle": "V010",
+      "answer": "different",
+      "reason": "irregular outline with uneven, bumpy sides and a protrusion on the left"
+    },
+    {
+      "handle": "V011",
+      "answer": "similar",
+      "reason": "smooth oval with comparable sides along both axes"
+    },
+    {
+      "handle": "V012",
+      "answer": "similar",
+      "reason": "round shape with comparable sides"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "9eb8b11c51ee44e18a6e90cc0dde1692e3c375565229bd042382001e339757c2",
+  "raw": "V013\tcannot_assess\tFaint brownish mark with low contrast against surrounding skin; the outline is unclear.\nV014\tcannot_assess\tPale patch with soft, indistinct edges against reddish skin; no reliable outline.\nV015\tcannot_assess\tDiffuse mottled areas and no single distinct spot.\nV016\tcannot_assess\tDark area is partly covered by hair and has blurred edges.\nV017\tsimilar\tCompact rounded oval with a smooth, even outline; both axes look mirrored.\nV018\tdifferent\tIrregular crusted outline with a dark extension at the lower edge; the sides do not match.\nV019\tcannot_assess\tScattered faint marks and no single central spot.\nV020\tcannot_assess\tPatch edges blend into the skin folds and low contrast prevents a reliable outline.\nV021\tcannot_assess\tSeveral small separate marks and no single central spot.\nV022\tcannot_assess\tOnly a drawn marker ring is clearly visible; the spot's own outline is unclear.\nV023\tcannot_assess\tHair crosses the center and obscures the outline.\nV024\tdifferent\tLobulated, uneven outline with a broader upper-left side than the lower-right; the sides differ.",
+  "decisions": [
+    {
+      "handle": "V013",
+      "answer": "cannot_assess",
+      "reason": "Faint brownish mark with low contrast against surrounding skin; the outline is unclear."
+    },
+    {
+      "handle": "V014",
+      "answer": "cannot_assess",
+      "reason": "Pale patch with soft, indistinct edges against reddish skin; no reliable outline."
+    },
+    {
+      "handle": "V015",
+      "answer": "cannot_assess",
+      "reason": "Diffuse mottled areas and no single distinct spot."
+    },
+    {
+      "handle": "V016",
+      "answer": "cannot_assess",
+      "reason": "Dark area is partly covered by hair and has blurred edges."
+    },
+    {
+      "handle": "V017",
+      "answer": "similar",
+      "reason": "Compact rounded oval with a smooth, even outline; both axes look mirrored."
+    },
+    {
+      "handle": "V018",
+      "answer": "different",
+      "reason": "Irregular crusted outline with a dark extension at the lower edge; the sides do not match."
+    },
+    {
+      "handle": "V019",
+      "answer": "cannot_assess",
+      "reason": "Scattered faint marks and no single central spot."
+    },
+    {
+      "handle": "V020",
+      "answer": "cannot_assess",
+      "reason": "Patch edges blend into the skin folds and low contrast prevents a reliable outline."
+    },
+    {
+      "handle": "V021",
+      "answer": "cannot_assess",
+      "reason": "Several small separate marks and no single central spot."
+    },
+    {
+      "handle": "V022",
+      "answer": "cannot_assess",
+      "reason": "Only a drawn marker ring is clearly visible; the spot's own outline is unclear."
+    },
+    {
+      "handle": "V023",
+      "answer": "cannot_assess",
+      "reason": "Hair crosses the center and obscures the outline."
+    },
+    {
+      "handle": "V024",
+      "answer": "different",
+      "reason": "Lobulated, uneven outline with a broader upper-left side than the lower-right; the sides differ."
+    }
+  ]
+}

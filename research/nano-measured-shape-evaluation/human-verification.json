@@ -1,0 +1,26 @@
+{
+  "checkedAt": "2026-11-19T06:43:50.110180+00:00",
+  "humanRecordsVerified": 24,
+  "frozenHashesChecked": 39,
+  "newCallsVerified": 20,
+  "unreadableOrAmbiguousFailures": 4,
+  "inferenceRetries": 0,
+  "humanMasksRecomputed": 20,
+  "textOnlyNativeInputsExactlyMatchFrozenMeasurements": true,
+  "sessionsFreshAndDestroyed": true,
+  "inferenceSource": "on_device",
+  "pageOffline": true,
+  "externalInferencePageRequests": 0,
+  "browserWideNetworkMeasured": false,
+  "runtimeBaseModelSpec": {
+    "name": "v3Nano",
+    "version": "2025.06.30.1229",
+    "supported_performance_hints": [
+      2,
+      1
+    ]
+  },
+  "nano4IdentityVerified": false,
+  "holdoutOpened": false,
+  "reservedGroupsUntouched": 40
+}

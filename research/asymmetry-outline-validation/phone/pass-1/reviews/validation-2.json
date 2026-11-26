@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "00f5b1b3cfe8240bce8713a6ce3bb385e0ffaa0dabd92c91b5e0e46a10a1a0d8",
+  "raw": "V013\tcannot_assess\tBroad area on the nose with ink marks and crust; the outline is not clearly defined.\nV014\tsimilar\tSmall, roughly round spot with an even edge; surrounding hairs do not obscure it.\nV015\tcannot_assess\tLarge area covered by hair and blue ink; the true edge is not reliably visible.\nV016\tsimilar\tCompact, dark, oval dome with a smooth outline and no clear side-to-side difference.\nV017\tcannot_assess\tFaint reddish area with low contrast against the surrounding skin; no clear edge.\nV018\tsimilar\tRound, pale-pink dome with an even, well-defined edge.\nV019\tdifferent\tOutline is angular, with a flatter, pointed upper-left side and a rounded lower-right side.\nV020\tcannot_assess\tNo distinct single spot is visible; the skin is uniformly reddened and textured.\nV021\tsimilar\tRoughly round central spot with a crust; the outline is mostly even on both sides.\nV022\tcannot_assess\tOnly a blue ink outline is clear; the spot inside has low contrast and no discernible edge.\nV023\tcannot_assess\tSeveral reddish and brownish areas with vessels; no single spot with a clear outline.\nV024\tcannot_assess\tBlurry reddish patch partly covered by hair; the edge is unclear.",
+  "decisions": [
+    {
+      "handle": "V013",
+      "answer": "cannot_assess",
+      "reason": "Broad area on the nose with ink marks and crust; the outline is not clearly defined."
+    },
+    {
+      "handle": "V014",
+      "answer": "similar",
+      "reason": "Small, roughly round spot with an even edge; surrounding hairs do not obscure it."
+    },
+    {
+      "handle": "V015",
+      "answer": "cannot_assess",
+      "reason": "Large area covered by hair and blue ink; the true edge is not reliably visible."
+    },
+    {
+      "handle": "V016",
+      "answer": "similar",
+      "reason": "Compact, dark, oval dome with a smooth outline and no clear side-to-side difference."
+    },
+    {
+      "handle": "V017",
+      "answer": "cannot_assess",
+      "reason": "Faint reddish area with low contrast against the surrounding skin; no clear edge."
+    },
+    {
+      "handle": "V018",
+      "answer": "similar",
+      "reason": "Round, pale-pink dome with an even, well-defined edge."
+    },
+    {
+      "handle": "V019",
+      "answer": "different",
+      "reason": "Outline is angular, with a flatter, pointed upper-left side and a rounded lower-right side."
+    },
+    {
+      "handle": "V020",
+      "answer": "cannot_assess",
+      "reason": "No distinct single spot is visible; the skin is uniformly reddened and textured."
+    },
+    {
+      "handle": "V021",
+      "answer": "similar",
+      "reason": "Roughly round central spot with a crust; the outline is mostly even on both sides."
+    },
+    {
+      "handle": "V022",
+      "answer": "cannot_assess",
+      "reason": "Only a blue ink outline is clear; the spot inside has low contrast and no discernible edge."
+    },
+    {
+      "handle": "V023",
+      "answer": "cannot_assess",
+      "reason": "Several reddish and brownish areas with vessels; no single spot with a clear outline."
+    },
+    {
+      "handle": "V024",
+      "answer": "cannot_assess",
+      "reason": "Blurry reddish patch partly covered by hair; the edge is unclear."
+    }
+  ]
+}

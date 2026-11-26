@@ -1,0 +1,1014 @@
+{
+  "createdAt": "2026-11-19T06:37:00.940435+00:00",
+  "records": {
+    "ISIC_0076308": {
+      "trace": {
+        "id": "ISIC_0076308",
+        "status": "traced",
+        "points": [
+          [
+            48.25,
+            79
+          ],
+          [
+            40.5,
+            61
+          ],
+          [
+            52.25,
+            47
+          ],
+          [
+            65,
+            48.75
+          ],
+          [
+            74.75,
+            70
+          ],
+          [
+            61,
+            80.25
+          ]
+        ],
+        "ambiguous": false,
+        "note": "",
+        "durationMs": 72845.0,
+        "humanAttested": true,
+        "savedAt": "2026-11-19T06:15:56.372398+00:00",
+        "sourceSha256": "13a971e964fa93d5b373a946767400d44dea799bc071c993643169cdd4cbc37d",
+        "method": "human click polygon on original photo; no suggested outline"
+      },
+      "usable": true,
+      "measurements": {
+        "lengthPx": 35.145558033294705,
+        "widthPx": 32.83328886807719,
+        "ratio": 1.0704245369541905,
+        "angleDegreesClockwiseFromRight": 78.13066092844971,
+        "pixels": 805,
+        "codeCategory": "ROUND"
+      },
+      "maskFile": "human-masks/ISIC_0076308.png",
+      "maskSha256": "6f03b5316aa2b206dab7f9b6816cc264230421eee242a48af4021ad0c6085d69",
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=35.146 px; width=32.833 px; length/width=1.070425; axis angle=78.131 degrees clockwise from image right, modulo 180. CODE CATEGORY: ROUND."
+    },
+    "ISIC_0128157": {
+      "trace": {
+        "id": "ISIC_0128157",
+        "status": "traced",
+        "points": [
+          [
+            39.25,
+            68.75
+          ],
+          [
+            52.25,
+            43.5
+          ],
+          [
+            66.25,
+            48.25
+          ],
+          [
+            84.5,
+            67.5
+          ],
+          [
+            59.5,
+            81
+          ]
+        ],
+        "ambiguous": false,
+        "note": "",
+        "durationMs": 10872.0,
+        "humanAttested": true,
+        "savedAt": "2026-11-19T06:16:13.443895+00:00",
+        "sourceSha256": "3e7e99070c5217a5c23e970f860d71ed37c69fe7de038af0d2f69539c72f4691",
+        "method": "human click polygon on original photo; no suggested outline"
+      },
+      "usable": true,
+      "measurements": {
+        "lengthPx": 43.768795005302145,
+        "widthPx": 35.327649018493176,
+        "ratio": 1.238938797834813,
+        "angleDegreesClockwiseFromRight": 16.88821785328619,
+        "pixels": 985,
+        "codeCategory": "ROUND"
+      },
+      "maskFile": "human-masks/ISIC_0128157.png",
+      "maskSha256": "549a7cffcface1763ed8248e26e923c52d99d8a0e16aa5403f862f491c3bdc5e",
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=43.769 px; width=35.328 px; length/width=1.238939; axis angle=16.888 degrees clockwise from image right, modulo 180. CODE CATEGORY: ROUND."
+    },
+    "ISIC_0151213": {
+      "trace": {
+        "id": "ISIC_0151213",
+        "status": "traced",
+        "points": [
+          [
+            52.25,
+            76.25
+          ],
+          [
+            66.5,
+            56
+          ],
+          [
+            90.25,
+            65.25
+          ],
+          [
+            90.50000000000001,
+            85
+          ],
+          [
+            73.24999999999999,
+            86.25
+          ],
+          [
+            60,
+            83.25
+          ]
+        ],
+        "ambiguous": false,
+        "note": "",
+        "durationMs": 11048.0,
+        "humanAttested": true,
+        "savedAt": "2026-11-19T06:16:27.927935+00:00",
+        "sourceSha256": "8d72eae8af574a8e6eb194839b885c89a7c9b4e80b721961bf6d540c19fff137",
+        "method": "human click polygon on original photo; no suggested outline"
+      },
+      "usable": true,
+      "measurements": {
+        "lengthPx": 39.88553756503211,
+        "widthPx": 29.725225363207027,
+        "ratio": 1.3418077433451927,
+        "angleDegreesClockwiseFromRight": 8.044344433915432,
+        "pixels": 842,
+        "codeCategory": "OVAL"
+      },
+      "maskFile": "human-masks/ISIC_0151213.png",
+      "maskSha256": "db2d589dcfb23e0ed9c71fd9495846910957d3a7420dddabcc6a4014a8ea81d2",
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=39.886 px; width=29.725 px; length/width=1.341808; axis angle=8.044 degrees clockwise from image right, modulo 180. CODE CATEGORY: OVAL."
+    },
+    "ISIC_0223542": {
+      "trace": {
+        "id": "ISIC_0223542",
+        "status": "traced",
+        "points": [
+          [
+            62.25,
+            73.25
+          ],
+          [
+            79.5,
+            66.75
+          ],
+          [
+            96,
+            82.25
+          ],
+          [
+            82,
+            92.25000000000001
+          ]
+        ],
+        "ambiguous": false,
+        "note": "",
+        "durationMs": 7863.0,
+        "humanAttested": true,
+        "savedAt": "2026-11-19T06:16:37.874694+00:00",
+        "sourceSha256": "11513a6474d1d35505ef010ddfd4d70eec69dfcf14b8b6a4e86b34211f8dbc17",
+        "method": "human click polygon on original photo; no suggested outline"
+      },
+      "usable": true,
+      "measurements": {
+        "lengthPx": 35.0408776814388,
+        "widthPx": 22.181410088806675,
+        "ratio": 1.5797407622485349,
+        "angleDegreesClockwiseFromRight": 29.390451828245826,
+        "pixels": 455,
+        "codeCategory": "OVAL"
+      },
+      "maskFile": "human-masks/ISIC_0223542.png",
+      "maskSha256": "88215169e7072005ded4cc4ac4750a1f19cb159517af03e7eaac3a97a8a93987",
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=35.041 px; width=22.181 px; length/width=1.579741; axis angle=29.390 degrees clockwise from image right, modulo 180. CODE CATEGORY: OVAL."
+    },
+    "ISIC_0136183": {
+      "trace": {
+        "id": "ISIC_0136183",
+        "status": "traced",
+        "points": [
+          [
+            54.75,
+            67.25
+          ],
+          [
+            55,
+            51
+          ],
+          [
+            68.75,
+            61.25000000000001
+          ],
+          [
+            64.5,
+            69
+          ]
+        ],
+        "ambiguous": false,
+        "note": "",
+        "durationMs": 7898.0,
+        "humanAttested": true,
+        "savedAt": "2026-11-19T06:16:47.462465+00:00",
+        "sourceSha256": "2d5563f60f257147a605614c1dbaf8249e080f8e5337002ec337b5ac7c24c992",
+        "method": "human click polygon on original photo; no suggested outline"
+      },
+      "usable": true,
+      "measurements": {
+        "lengthPx": 21.080794097435597,
+        "widthPx": 16.11316471167931,
+        "ratio": 1.3082963200987823,
+        "angleDegreesClockwiseFromRight": 59.65333223049923,
+        "pixels": 169,
+        "codeCategory": "OVAL"
+      },
+      "maskFile": "human-masks/ISIC_0136183.png",
+      "maskSha256": "8635f32dbcf2463e1c904e164134fa9121a06ab9572ff34519722bfaa4c3c7b2",
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=21.081 px; width=16.113 px; length/width=1.308296; axis angle=59.653 degrees clockwise from image right, modulo 180. CODE CATEGORY: OVAL."
+    },
+    "ISIC_0269099": {
+      "trace": {
+        "id": "ISIC_0269099",
+        "status": "traced",
+        "points": [
+          [
+            14.75,
+            67.75
+          ],
+          [
+            41.5,
+            33.25
+          ],
+          [
+            88.75,
+            52
+          ],
+          [
+            84,
+            99
+          ],
+          [
+            41.5,
+            104.25
+          ]
+        ],
+        "ambiguous": false,
+        "note": "",
+        "durationMs": 41994.0,
+        "humanAttested": true,
+        "savedAt": "2026-11-19T06:28:21.056259+00:00",
+        "sourceSha256": "70a5b7ce9c62095361297e1d03bef68ce247363df96f33f9e44391632f387ecf",
+        "method": "human click polygon on original photo; no suggested outline"
+      },
+      "usable": true,
+      "measurements": {
+        "lengthPx": 77.41700966541244,
+        "widthPx": 69.87756067308082,
+        "ratio": 1.1078951371471681,
+        "angleDegreesClockwiseFromRight": 31.424074590790653,
+        "pixels": 3699,
+        "codeCategory": "ROUND"
+      },
+      "maskFile": "human-masks/ISIC_0269099.png",
+      "maskSha256": "d52d371bc1351e76eb1cda87c405d2c446e265fd3238913ec3f8bcd1c6d41180",
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=77.417 px; width=69.878 px; length/width=1.107895; axis angle=31.424 degrees clockwise from image right, modulo 180. CODE CATEGORY: ROUND."
+    },
+    "ISIC_0111929": {
+      "trace": {
+        "id": "ISIC_0111929",
+        "status": "traced",
+        "points": [
+          [
+            42.5,
+            59.25
+          ],
+          [
+            45.75,
+            40
+          ],
+          [
+            61.5,
+            38.75
+          ],
+          [
+            70.25,
+            69.75
+          ],
+          [
+            50.25,
+            78.75
+          ],
+          [
+            32.25,
+            77.75
+          ],
+          [
+            32,
+            68
+          ]
+        ],
+        "ambiguous": false,
+        "note": "",
+        "durationMs": 12698.0,
+        "humanAttested": true,
+        "savedAt": "2026-11-19T06:28:33.770194+00:00",
+        "sourceSha256": "e0e4e611c5a06e467820c49f4d5655fa18e3fe6cf917bfece9d70e9d819cb163",
+        "method": "human click polygon on original photo; no suggested outline"
+      },
+      "usable": true,
+      "measurements": {
+        "lengthPx": 49.25821678497334,
+        "widthPx": 37.11326336525087,
+        "ratio": 1.327240245628569,
+        "angleDegreesClockwiseFromRight": 119.83097290281314,
+        "pixels": 1017,
+        "codeCategory": "OVAL"
+      },
+      "maskFile": "human-masks/ISIC_0111929.png",
+      "maskSha256": "bc4d42a0418803a9f8eb4a10f714230ca445ee7a93d94f68e04baad4b72c5a45",
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=49.258 px; width=37.113 px; length/width=1.327240; axis angle=119.831 degrees clockwise from image right, modulo 180. CODE CATEGORY: OVAL."
+    },
+    "ISIC_0151457": {
+      "trace": {
+        "id": "ISIC_0151457",
+        "status": "traced",
+        "points": [
+          [
+            37.5,
+            44
+          ],
+          [
+            47.25,
+            25.5
+          ],
+          [
+            65.75,
+            48.5
+          ],
+          [
+            71.5,
+            67.5
+          ],
+          [
+            63.75,
+            75.75
+          ],
+          [
+            41.25,
+            61.99999999999999
+          ]
+        ],
+        "ambiguous": false,
+        "note": "",
+        "durationMs": 16894.0,
+        "humanAttested": true,
+        "savedAt": "2026-11-19T06:28:50.686850+00:00",
+        "sourceSha256": "3104ccbddd693e7d43b585ff5c58351335dadb4bde5cbeaabe03688944109e69",
+        "method": "human click polygon on original photo; no suggested outline"
+      },
+      "usable": true,
+      "measurements": {
+        "lengthPx": 52.61628251815914,
+        "widthPx": 28.294546252038174,
+        "ratio": 1.8595909632008667,
+        "angleDegreesClockwiseFromRight": 61.741808009275104,
+        "pixels": 978,
+        "codeCategory": "ELONGATED"
+      },
+      "maskFile": "human-masks/ISIC_0151457.png",
+      "maskSha256": "d7bd8fb7a535415cfff52edc1ac9d31f95750b2b6a9acef061669d530493ee65",
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=52.616 px; width=28.295 px; length/width=1.859591; axis angle=61.742 degrees clockwise from image right, modulo 180. CODE CATEGORY: ELONGATED."
+    },
+    "ISIC_0153871": {
+      "trace": {
+        "id": "ISIC_0153871",
+        "status": "unreadable",
+        "points": [],
+        "ambiguous": false,
+        "note": "Full edge is unclear (Unreadable selected by reviewer).",
+        "durationMs": 3889.0,
+        "humanAttested": true,
+        "savedAt": "2026-11-19T06:28:54.588524+00:00",
+        "sourceSha256": "581f9a444ec62c4c8f778d52154a552a190367df1deb813d9b8fb7f6fc1b6d5f",
+        "method": "human click polygon on original photo; no suggested outline"
+      },
+      "usable": false,
+      "measurements": null,
+      "maskFile": null,
+      "maskSha256": null,
+      "suppliedText": null
+    },
+    "ISIC_0174246": {
+      "trace": {
+        "id": "ISIC_0174246",
+        "status": "traced",
+        "points": [
+          [
+            60.75,
+            86.5
+          ],
+          [
+            61,
+            72
+          ],
+          [
+            71.25,
+            56.75
+          ],
+          [
+            83.5,
+            77.75
+          ],
+          [
+            75,
+            92.75
+          ]
+        ],
+        "ambiguous": false,
+        "note": "",
+        "durationMs": 6902.0,
+        "humanAttested": true,
+        "savedAt": "2026-11-19T06:29:01.510133+00:00",
+        "sourceSha256": "405da08f813d5a064cacae56446ee53823400bddd6b45223d31eaaf3e9325dc7",
+        "method": "human click polygon on original photo; no suggested outline"
+      },
+      "usable": true,
+      "measurements": {
+        "lengthPx": 36.93592857181857,
+        "widthPx": 23.952396734426237,
+        "ratio": 1.5420556440070734,
+        "angleDegreesClockwiseFromRight": 90.85973649931994,
+        "pixels": 528,
+        "codeCategory": "OVAL"
+      },
+      "maskFile": "human-masks/ISIC_0174246.png",
+      "maskSha256": "63d20677460795c326c403b430d5d09ccf535838d9c90acb10b7b6cec0c14349",
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=36.936 px; width=23.952 px; length/width=1.542056; axis angle=90.860 degrees clockwise from image right, modulo 180. CODE CATEGORY: OVAL."
+    },
+    "ISIC_0290539": {
+      "trace": {
+        "id": "ISIC_0290539",
+        "status": "traced",
+        "points": [
+          [
+            57,
+            71.5
+          ],
+          [
+            64,
+            56.25
+          ],
+          [
+            80.25,
+            61.5
+          ],
+          [
+            74.25,
+            75.5
+          ]
+        ],
+        "ambiguous": false,
+        "note": "",
+        "durationMs": 5618.0,
+        "humanAttested": true,
+        "savedAt": "2026-11-19T06:29:07.138982+00:00",
+        "sourceSha256": "f06112ec5d32a8c3b5fb4de2eb53db194c7ad507cf55cbdf44bd50244bbe5cd7",
+        "method": "human click polygon on original photo; no suggested outline"
+      },
+      "usable": true,
+      "measurements": {
+        "lengthPx": 25.390357133070435,
+        "widthPx": 21.451518398126893,
+        "ratio": 1.1836158476915775,
+        "angleDegreesClockwiseFromRight": 169.96769337736316,
+        "pixels": 288,
+        "codeCategory": "ROUND"
+      },
+      "maskFile": "human-masks/ISIC_0290539.png",
+      "maskSha256": "21278218ea83c46f56a2c6bb714652df842ff7f2064530bdbe2bd26cfa869118",
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=25.390 px; width=21.452 px; length/width=1.183616; axis angle=169.968 degrees clockwise from image right, modulo 180. CODE CATEGORY: ROUND."
+    },
+    "ISIC_0110461": {
+      "trace": {
+        "id": "ISIC_0110461",
+        "status": "traced",
+        "points": [
+          [
+            44,
+            56.5
+          ],
+          [
+            65.25,
+            45.25
+          ],
+          [
+            69,
+            83.25
+          ],
+          [
+            47.75,
+            92.5
+          ]
+        ],
+        "ambiguous": false,
+        "note": "",
+        "durationMs": 6127.0,
+        "humanAttested": true,
+        "savedAt": "2026-11-19T06:29:13.286318+00:00",
+        "sourceSha256": "2c32d39612621e808cd237083c179c00d59aca2a558bff024f19aa1dd834798b",
+        "method": "human click polygon on original photo; no suggested outline"
+      },
+      "usable": true,
+      "measurements": {
+        "lengthPx": 49.50615376382784,
+        "widthPx": 28.467829846385747,
+        "ratio": 1.7390209942579484,
+        "angleDegreesClockwiseFromRight": 95.48850815221046,
+        "pixels": 877,
+        "codeCategory": "OVAL"
+      },
+      "maskFile": "human-masks/ISIC_0110461.png",
+      "maskSha256": "b1d8a735d345e96e405b0079cb6b445a26aa9ee7714fd7f81f16dddd64e033a1",
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=49.506 px; width=28.468 px; length/width=1.739021; axis angle=95.489 degrees clockwise from image right, modulo 180. CODE CATEGORY: OVAL."
+    },
+    "ISIC_0293021": {
+      "trace": {
+        "id": "ISIC_0293021",
+        "status": "traced",
+        "points": [
+          [
+            39.5,
+            63.25
+          ],
+          [
+            41,
+            52
+          ],
+          [
+            56.75000000000001,
+            41
+          ],
+          [
+            67.25,
+            42
+          ],
+          [
+            65.5,
+            56
+          ],
+          [
+            49.75,
+            67.5
+          ]
+        ],
+        "ambiguous": false,
+        "note": "",
+        "durationMs": 6144.0,
+        "humanAttested": true,
+        "savedAt": "2026-11-19T06:29:19.447456+00:00",
+        "sourceSha256": "a086944a54d6c4a61f71c035bfb4a0b877fa502462142218665efb83b833cf86",
+        "method": "human click polygon on original photo; no suggested outline"
+      },
+      "usable": true,
+      "measurements": {
+        "lengthPx": 35.99893816111341,
+        "widthPx": 19.10850626183784,
+        "ratio": 1.8839221479602488,
+        "angleDegreesClockwiseFromRight": 142.68379502472575,
+        "pixels": 489,
+        "codeCategory": "ELONGATED"
+      },
+      "maskFile": "human-masks/ISIC_0293021.png",
+      "maskSha256": "ca64d87c1e53971dfee0d0787588c6addbe6c0ecf2c983e84ae0c1f5ae351587",
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=35.999 px; width=19.109 px; length/width=1.883922; axis angle=142.684 degrees clockwise from image right, modulo 180. CODE CATEGORY: ELONGATED."
+    },
+    "ISIC_0215795": {
+      "trace": {
+        "id": "ISIC_0215795",
+        "status": "traced",
+        "points": [
+          [
+            50.25,
+            92
+          ],
+          [
+            35.75,
+            64.5
+          ],
+          [
+            53.00000000000001,
+            37.24999999999999
+          ],
+          [
+            88,
+            38.75
+          ],
+          [
+            93.25,
+            88.5
+          ]
+        ],
+        "ambiguous": false,
+        "note": "",
+        "durationMs": 11022.0,
+        "humanAttested": true,
+        "savedAt": "2026-11-19T06:29:30.494772+00:00",
+        "sourceSha256": "d7d95a032b56d3ae1080c53fbb81f617caab231986864f6e329376591f8a43a7",
+        "method": "human click polygon on original photo; no suggested outline"
+      },
+      "usable": true,
+      "measurements": {
+        "lengthPx": 63.271839293255056,
+        "widthPx": 63.097756025138565,
+        "ratio": 1.002758945469426,
+        "angleDegreesClockwiseFromRight": 15.260346200655363,
+        "pixels": 2556,
+        "codeCategory": "ROUND"
+      },
+      "maskFile": "human-masks/ISIC_0215795.png",
+      "maskSha256": "dbebaace68d71a22d19c48d0b8df112464949130dd4b03d2720d7eb9c13972f6",
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=63.272 px; width=63.098 px; length/width=1.002759; axis angle=15.260 degrees clockwise from image right, modulo 180. CODE CATEGORY: ROUND."
+    },
+    "ISIC_0251086": {
+      "trace": {
+        "id": "ISIC_0251086",
+        "status": "unreadable",
+        "points": [],
+        "ambiguous": false,
+        "note": "Full edge is unclear (Unreadable selected by reviewer).",
+        "durationMs": 4994.0,
+        "humanAttested": true,
+        "savedAt": "2026-11-19T06:29:35.498431+00:00",
+        "sourceSha256": "8bcee31628cd377428317a0956dec4290bbc896efd9feacdc7dcf65b91419468",
+        "method": "human click polygon on original photo; no suggested outline"
+      },
+      "usable": false,
+      "measurements": null,
+      "maskFile": null,
+      "maskSha256": null,
+      "suppliedText": null
+    },
+    "ISIC_0266256": {
+      "trace": {
+        "id": "ISIC_0266256",
+        "status": "traced",
+        "points": [
+          [
+            46.75,
+            84.75
+          ],
+          [
+            48.75000000000001,
+            64.75
+          ],
+          [
+            74,
+            49.5
+          ],
+          [
+            100.25,
+            64.25
+          ],
+          [
+            86.50000000000001,
+            86.50000000000001
+          ]
+        ],
+        "ambiguous": false,
+        "note": "",
+        "durationMs": 27722.0,
+        "humanAttested": true,
+        "savedAt": "2026-11-19T06:30:03.247939+00:00",
+        "sourceSha256": "718faf24e91eb14633b157c8938c6faa60ed2f82805f30a3ff8a1242669d8f65",
+        "method": "human click polygon on original photo; no suggested outline"
+      },
+      "usable": true,
+      "measurements": {
+        "lengthPx": 57.76526296445809,
+        "widthPx": 39.57998507006034,
+        "ratio": 1.4594564111686268,
+        "angleDegreesClockwiseFromRight": 169.3543705750467,
+        "pixels": 1401,
+        "codeCategory": "OVAL"
+      },
+      "maskFile": "human-masks/ISIC_0266256.png",
+      "maskSha256": "294e24237074abdaf54b2461cb5f0d44b243d14268f8816ac68e602d4e91a6e5",
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=57.765 px; width=39.580 px; length/width=1.459456; axis angle=169.354 degrees clockwise from image right, modulo 180. CODE CATEGORY: OVAL."
+    },
+    "ISIC_0301199": {
+      "trace": {
+        "id": "ISIC_0301199",
+        "status": "traced",
+        "points": [
+          [
+            47.5,
+            64
+          ],
+          [
+            48.5,
+            50.75
+          ],
+          [
+            65.25,
+            45.5
+          ],
+          [
+            70.75,
+            57.5
+          ],
+          [
+            63.25000000000001,
+            68
+          ]
+        ],
+        "ambiguous": false,
+        "note": "",
+        "durationMs": 6257.0,
+        "humanAttested": true,
+        "savedAt": "2026-11-19T06:30:09.514818+00:00",
+        "sourceSha256": "2ae6ccdb9467514cf82abbde10015ea1cd2a4c1efd7da204aa72fdeb796b8290",
+        "method": "human click polygon on original photo; no suggested outline"
+      },
+      "usable": true,
+      "measurements": {
+        "lengthPx": 25.295044356942356,
+        "widthPx": 23.440006999838268,
+        "ratio": 1.0791397953557305,
+        "angleDegreesClockwiseFromRight": 156.9156174429063,
+        "pixels": 397,
+        "codeCategory": "ROUND"
+      },
+      "maskFile": "human-masks/ISIC_0301199.png",
+      "maskSha256": "1b94b510f0b288e9d9515e1d4bc421c8c52083924d765b20506e0246f8a2dff6",
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=25.295 px; width=23.440 px; length/width=1.079140; axis angle=156.916 degrees clockwise from image right, modulo 180. CODE CATEGORY: ROUND."
+    },
+    "ISIC_0124837": {
+      "trace": {
+        "id": "ISIC_0124837",
+        "status": "traced",
+        "points": [
+          [
+            51,
+            74.25
+          ],
+          [
+            48.25,
+            58.75
+          ],
+          [
+            75.25,
+            45.25
+          ],
+          [
+            73.5,
+            66.5
+          ]
+        ],
+        "ambiguous": false,
+        "note": "",
+        "durationMs": 5967.0,
+        "humanAttested": true,
+        "savedAt": "2026-11-19T06:30:15.493488+00:00",
+        "sourceSha256": "e7bff81e1873eeeafa2a2971df0ceeaf9760d95761f53a957e1149f763855935",
+        "method": "human click polygon on original photo; no suggested outline"
+      },
+      "usable": true,
+      "measurements": {
+        "lengthPx": 37.46943490698803,
+        "widthPx": 22.178817652070506,
+        "ratio": 1.689424364039084,
+        "angleDegreesClockwiseFromRight": 143.9554985509907,
+        "pixels": 487,
+        "codeCategory": "OVAL"
+      },
+      "maskFile": "human-masks/ISIC_0124837.png",
+      "maskSha256": "08477bb2d45c6539be23512a62d69ee6fce1ea0188cf48ba68a2217c62d19a99",
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=37.469 px; width=22.179 px; length/width=1.689424; axis angle=143.955 degrees clockwise from image right, modulo 180. CODE CATEGORY: OVAL."
+    },
+    "ISIC_0110707": {
+      "trace": {
+        "id": "ISIC_0110707",
+        "status": "traced",
+        "points": [
+          [
+            49.75,
+            76.25
+          ],
+          [
+            55.75,
+            51.25
+          ],
+          [
+            82.75,
+            51.25
+          ],
+          [
+            77.99999999999999,
+            79.25
+          ]
+        ],
+        "ambiguous": false,
+        "note": "",
+        "durationMs": 5265.0,
+        "humanAttested": true,
+        "savedAt": "2026-11-19T06:30:20.778328+00:00",
+        "sourceSha256": "2175c7b27900d18f8aa85f7b2fc2870bd49e4dbd6751fb3a36011f1c28d59e55",
+        "method": "human click polygon on original photo; no suggested outline"
+      },
+      "usable": true,
+      "measurements": {
+        "lengthPx": 42.248398390519796,
+        "widthPx": 36.4188796233572,
+        "ratio": 1.1600685915506266,
+        "angleDegreesClockwiseFromRight": 147.76590561567383,
+        "pixels": 779,
+        "codeCategory": "ROUND"
+      },
+      "maskFile": "human-masks/ISIC_0110707.png",
+      "maskSha256": "ff8a45a8a278886a3b94e209f7f75998ba3e5af572ada65f93d8b429a7c97b9d",
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=42.248 px; width=36.419 px; length/width=1.160069; axis angle=147.766 degrees clockwise from image right, modulo 180. CODE CATEGORY: ROUND."
+    },
+    "ISIC_0206688": {
+      "trace": {
+        "id": "ISIC_0206688",
+        "status": "traced",
+        "points": [
+          [
+            51.49999999999999,
+            79.75
+          ],
+          [
+            56.75,
+            50.75
+          ],
+          [
+            87.75,
+            54.5
+          ],
+          [
+            79.25,
+            87.5
+          ]
+        ],
+        "ambiguous": false,
+        "note": "",
+        "durationMs": 6600.0,
+        "humanAttested": true,
+        "savedAt": "2026-11-19T06:30:27.470615+00:00",
+        "sourceSha256": "9b23c22161bf5e42e89b265c399020584980f2e429161bc2ccee5cfaba5db451",
+        "method": "human click polygon on original photo; no suggested outline"
+      },
+      "usable": true,
+      "measurements": {
+        "lengthPx": 39.46858836677782,
+        "widthPx": 38.127647435803524,
+        "ratio": 1.0351697789178331,
+        "angleDegreesClockwiseFromRight": 116.58746378264175,
+        "pixels": 989,
+        "codeCategory": "ROUND"
+      },
+      "maskFile": "human-masks/ISIC_0206688.png",
+      "maskSha256": "1f7f73f702b92c75169042b718960f9bae83a2a683bafe47c924be75e07c1de8",
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=39.469 px; width=38.128 px; length/width=1.035170; axis angle=116.587 degrees clockwise from image right, modulo 180. CODE CATEGORY: ROUND."
+    },
+    "ISIC_0109936": {
+      "trace": {
+        "id": "ISIC_0109936",
+        "status": "traced",
+        "points": [
+          [
+            57.75,
+            81.25
+          ],
+          [
+            52.75,
+            52.25
+          ],
+          [
+            74.5,
+            48.5
+          ],
+          [
+            83,
+            83.5
+          ]
+        ],
+        "ambiguous": false,
+        "note": "",
+        "durationMs": 5846.0,
+        "humanAttested": true,
+        "savedAt": "2026-11-19T06:30:33.354430+00:00",
+        "sourceSha256": "9392e0b236fb50c73cb7c3485fc0978ea61292bab53ecebc635464a3e76e0b91",
+        "method": "human click polygon on original photo; no suggested outline"
+      },
+      "usable": true,
+      "measurements": {
+        "lengthPx": 41.7703565175142,
+        "widthPx": 29.842230100062707,
+        "ratio": 1.399706267844454,
+        "angleDegreesClockwiseFromRight": 66.57023519350851,
+        "pixels": 810,
+        "codeCategory": "OVAL"
+      },
+      "maskFile": "human-masks/ISIC_0109936.png",
+      "maskSha256": "5a8f0715af45941325d2b8efddcf0835df1a4b0d55a41d09927e0ea5836e17bb",
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=41.770 px; width=29.842 px; length/width=1.399706; axis angle=66.570 degrees clockwise from image right, modulo 180. CODE CATEGORY: OVAL."
+    },
+    "ISIC_0111820": {
+      "trace": {
+        "id": "ISIC_0111820",
+        "status": "unreadable",
+        "points": [],
+        "ambiguous": false,
+        "note": "Full edge is unclear (Unreadable selected by reviewer).",
+        "durationMs": 2252.0,
+        "humanAttested": true,
+        "savedAt": "2026-11-19T06:30:35.614944+00:00",
+        "sourceSha256": "b63c540780318f391390e76b82b7c56f76939d0841b4c2cea91f5a147bafdca3",
+        "method": "human click polygon on original photo; no suggested outline"
+      },
+      "usable": false,
+      "measurements": null,
+      "maskFile": null,
+      "maskSha256": null,
+      "suppliedText": null
+    },
+    "ISIC_0167043": {
+      "trace": {
+        "id": "ISIC_0167043",
+        "status": "unreadable",
+        "points": [],
+        "ambiguous": false,
+        "note": "Full edge is unclear (Unreadable selected by reviewer).",
+        "durationMs": 3782.0,
+        "humanAttested": true,
+        "savedAt": "2026-11-19T06:30:39.407002+00:00",
+        "sourceSha256": "676e3688d8168e596c6b9b6589f4803f57b80eecdf14fd9783772146a2231dec",
+        "method": "human click polygon on original photo; no suggested outline"
+      },
+      "usable": false,
+      "measurements": null,
+      "maskFile": null,
+      "maskSha256": null,
+      "suppliedText": null
+    },
+    "ISIC_0206951": {
+      "trace": {
+        "id": "ISIC_0206951",
+        "status": "traced",
+        "points": [
+          [
+            49.75,
+            69.625
+          ],
+          [
+            46.25,
+            55.625
+          ],
+          [
+            61.99999999999999,
+            47.125
+          ],
+          [
+            74.25,
+            62.12500000000001
+          ],
+          [
+            66,
+            69.375
+          ]
+        ],
+        "ambiguous": false,
+        "note": "",
+        "durationMs": 49464.0,
+        "humanAttested": true,
+        "savedAt": "2026-11-19T06:35:18.651870+00:00",
+        "sourceSha256": "823a797225d65fba59c585fd43ec568e6ddffa996c48e0f2bfc70c30f23b8e5c",
+        "method": "human click polygon on original photo; no suggested outline"
+      },
+      "usable": true,
+      "measurements": {
+        "lengthPx": 29.424552602503177,
+        "widthPx": 23.79276309331786,
+        "ratio": 1.2367017856268654,
+        "angleDegreesClockwiseFromRight": 4.0509777039126,
+        "pixels": 440,
+        "codeCategory": "ROUND"
+      },
+      "maskFile": "human-masks/ISIC_0206951.png",
+      "maskSha256": "a50a0f059faa4c4ad8af532a4c5d1c2360d8d3c871ec809cf1e8e9857cdfc4aa",
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=29.425 px; width=23.793 px; length/width=1.236702; axis angle=4.051 degrees clockwise from image right, modulo 180. CODE CATEGORY: ROUND."
+    }
+  },
+  "traceSha256": "d035bd6a22e9236bfb5ab206591c1f809292ad116b90fe9f315399ecfa21103b"
+}

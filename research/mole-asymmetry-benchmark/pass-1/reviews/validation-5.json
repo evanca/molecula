@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "2b1271f255c6bcb0eb22231e95a46af0cb80a72fb412a04ceb28c47cc293e321",
+  "raw": "V049\tcannot_assess\thair across the spot and a mottled, blurred outline make the edge unclear\nV050\tsimilar\telongated tilted oval with comparable sides along both axes\nV051\tcannot_assess\tlow contrast, with a diffuse and faded edge against the skin texture\nV052\tdifferent\tone side bulges and the edge is irregular, so the two halves do not match\nV053\tsimilar\tsmooth elongated oval with matching sides across its axis\nV054\tsimilar\tcompact rounded shape with comparable sides, small notch at the upper right is minor\nV055\tcannot_assess\thair overlies the spot and the border is fuzzy\nV056\tcannot_assess\tfaint pink area with no clear outline, surrounded by hairs\nV057\tcannot_assess\tsmall bluish-gray spot with a faint edge, and hair crosses it\nV058\tdifferent\tjagged, lobed outline with uneven projections on opposite sides\nV059\tdifferent\tprotrusion at the top and an uneven lower edge, so the sides do not match\nV060\tdifferent\ttwo separate lumps of unequal size rather than a single symmetric spot",
+  "decisions": [
+    {
+      "handle": "V049",
+      "answer": "cannot_assess",
+      "reason": "hair across the spot and a mottled, blurred outline make the edge unclear"
+    },
+    {
+      "handle": "V050",
+      "answer": "similar",
+      "reason": "elongated tilted oval with comparable sides along both axes"
+    },
+    {
+      "handle": "V051",
+      "answer": "cannot_assess",
+      "reason": "low contrast, with a diffuse and faded edge against the skin texture"
+    },
+    {
+      "handle": "V052",
+      "answer": "different",
+      "reason": "one side bulges and the edge is irregular, so the two halves do not match"
+    },
+    {
+      "handle": "V053",
+      "answer": "similar",
+      "reason": "smooth elongated oval with matching sides across its axis"
+    },
+    {
+      "handle": "V054",
+      "answer": "similar",
+      "reason": "compact rounded shape with comparable sides, small notch at the upper right is minor"
+    },
+    {
+      "handle": "V055",
+      "answer": "cannot_assess",
+      "reason": "hair overlies the spot and the border is fuzzy"
+    },
+    {
+      "handle": "V056",
+      "answer": "cannot_assess",
+      "reason": "faint pink area with no clear outline, surrounded by hairs"
+    },
+    {
+      "handle": "V057",
+      "answer": "cannot_assess",
+      "reason": "small bluish-gray spot with a faint edge, and hair crosses it"
+    },
+    {
+      "handle": "V058",
+      "answer": "different",
+      "reason": "jagged, lobed outline with uneven projections on opposite sides"
+    },
+    {
+      "handle": "V059",
+      "answer": "different",
+      "reason": "protrusion at the top and an uneven lower edge, so the sides do not match"
+    },
+    {
+      "handle": "V060",
+      "answer": "different",
+      "reason": "two separate lumps of unequal size rather than a single symmetric spot"
+    }
+  ]
+}

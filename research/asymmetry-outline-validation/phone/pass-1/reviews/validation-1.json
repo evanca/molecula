@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "83a238ebb689c84537f43169ba1f3f848053f5fa1fb6e20092a6f91bf1f40153",
+  "raw": "V001\tsimilar\tRound dark spot with an even, rounded outline on both axes\nV002\tcannot_assess\tPale, irregular area with crusting and no clearly defined single outline\nV003\tcannot_assess\tReddened patch with fuzzy edges blending into the surrounding skin and hair\nV004\tcannot_assess\tCrusted area is surrounded by dense hair and has an unclear edge\nV005\tcannot_assess\tSeveral separate crusted areas on curved skin with no single clear spot\nV006\tsimilar\tSmall, smooth oval brown spot with matching sides on both axes\nV007\tcannot_assess\tFaint, low-contrast marks without a distinct single outline\nV008\tcannot_assess\tMarker circle is visible, but the spot inside is hairy and low in contrast\nV009\tcannot_assess\tReddish spot has a marker nearby and a second brown spot at the edge, so the center outline is unclear\nV010\tcannot_assess\tDiffuse redness and scattered pale patches with no single spot\nV011\tcannot_assess\tHair covers the area and the edges are indistinct\nV012\tcannot_assess\tVery faint spot with low contrast, partly covered by hair",
+  "decisions": [
+    {
+      "handle": "V001",
+      "answer": "similar",
+      "reason": "Round dark spot with an even, rounded outline on both axes"
+    },
+    {
+      "handle": "V002",
+      "answer": "cannot_assess",
+      "reason": "Pale, irregular area with crusting and no clearly defined single outline"
+    },
+    {
+      "handle": "V003",
+      "answer": "cannot_assess",
+      "reason": "Reddened patch with fuzzy edges blending into the surrounding skin and hair"
+    },
+    {
+      "handle": "V004",
+      "answer": "cannot_assess",
+      "reason": "Crusted area is surrounded by dense hair and has an unclear edge"
+    },
+    {
+      "handle": "V005",
+      "answer": "cannot_assess",
+      "reason": "Several separate crusted areas on curved skin with no single clear spot"
+    },
+    {
+      "handle": "V006",
+      "answer": "similar",
+      "reason": "Small, smooth oval brown spot with matching sides on both axes"
+    },
+    {
+      "handle": "V007",
+      "answer": "cannot_assess",
+      "reason": "Faint, low-contrast marks without a distinct single outline"
+    },
+    {
+      "handle": "V008",
+      "answer": "cannot_assess",
+      "reason": "Marker circle is visible, but the spot inside is hairy and low in contrast"
+    },
+    {
+      "handle": "V009",
+      "answer": "cannot_assess",
+      "reason": "Reddish spot has a marker nearby and a second brown spot at the edge, so the center outline is unclear"
+    },
+    {
+      "handle": "V010",
+      "answer": "cannot_assess",
+      "reason": "Diffuse redness and scattered pale patches with no single spot"
+    },
+    {
+      "handle": "V011",
+      "answer": "cannot_assess",
+      "reason": "Hair covers the area and the edges are indistinct"
+    },
+    {
+      "handle": "V012",
+      "answer": "cannot_assess",
+      "reason": "Very faint spot with low contrast, partly covered by hair"
+    }
+  ]
+}

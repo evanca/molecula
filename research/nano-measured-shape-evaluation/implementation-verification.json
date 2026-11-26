@@ -1,0 +1,43 @@
+{
+  "checkedAt": "2026-11-19T06:44:29.876510+00:00",
+  "geometryTests": {
+    "passed": 4,
+    "covers": [
+      "threshold boundary values",
+      "known rectangle categories",
+      "rotation and translation",
+      "invalid polygons",
+      "original-pixel rasterization"
+    ]
+  },
+  "syntheticTracingPersistence": {
+    "passed": true,
+    "isolatedTemporaryStudy": true,
+    "covers": [
+      "save/reload",
+      "unreadable overwrite",
+      "self-intersection rejection",
+      "human attestation required",
+      "cross-origin rejection",
+      "freeze locks editing"
+    ]
+  },
+  "tracingBrowserEvidence": "tracing-verification.json",
+  "reportBrowserEvidence": "report-verification.json",
+  "pythonSourcesParsed": true,
+  "modelQualityNotEstablishedByTests": true,
+  "existingGeometryAndTracingChecksAsOf": "2026-11-18T19:18:43.471495+00:00",
+  "humanArmEvidence": "human-verification.json",
+  "tracingFlowEvidence": "tracing-flow-verification.json",
+  "scoringChecks": {
+    "conditionCasePairs": 96,
+    "humanCorrect": 9,
+    "humanDenominator": 24,
+    "humanUnsupported": 5,
+    "humanFaithful": 19,
+    "humanCalls": 20,
+    "studyComplete": true,
+    "passingCandidates": [],
+    "holdoutOpened": false
+  }
+}

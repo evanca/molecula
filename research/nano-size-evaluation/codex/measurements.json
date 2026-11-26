@@ -1,0 +1,336 @@
+{
+  "method": "Codex visually selected approximate widest pigment-span endpoints and nearby numbered ruler marks on the original 2400 x 1792 JPEGs. Diameter = spot span in pixels / reference span in pixels * nominal reference millimetres.",
+  "status": "Approximate image-based reference estimates, not ground truth or clinically validated measurements.",
+  "coordinateSystem": "Original-image pixels, x increasing right and y increasing down from the top-left corner.",
+  "rangeMeaning": "Judgmental visual ranges for edge selection, perspective, raised spots and imperfect generated rulers; not statistical confidence intervals.",
+  "assumptions": [
+    "The selected major metric ruler intervals represent their printed nominal lengths.",
+    "The ruler and spot have sufficiently similar local image scale for a rough estimate; no 3D or projective correction is applied.",
+    "The entire visible pigmented patch is measured, including all connected lobes of G5.",
+    "Codex had already seen Nano's answers. These references are not a blinded evaluation, and no image-generation target sizes were used."
+  ],
+  "images": [
+    {
+      "file": "g1-hand-light.jpg",
+      "label": "G1 · Light hand",
+      "spotEndpointsPx": [
+        [
+          1141,
+          848
+        ],
+        [
+          1254,
+          925
+        ]
+      ],
+      "rulerEndpointsPx": [
+        [
+          1009,
+          1024
+        ],
+        [
+          1215,
+          1024
+        ]
+      ],
+      "rulerDistanceMm": 10,
+      "rulerLabel": "1 cm to 2 cm",
+      "roiPx": [
+        900,
+        720,
+        1480,
+        1290
+      ],
+      "estimateMm": 6.5,
+      "rangeMm": [
+        5.5,
+        7
+      ],
+      "notes": "Use the diagonal across the round brown patch and the nearby numbered centimetre interval. Minor tick subdivisions are not a reliable calibration in this generated image.",
+      "sourceSha256": "e9ff1dd40ef63e32c1b2dc653870db13d4d96e7b6c6e97ef4358c306483bdcd8",
+      "computed": {
+        "spotSpanPx": 136.7406,
+        "rulerSpanPx": 206.0,
+        "pixelsPerMm": 20.6,
+        "diameterMm": 6.6379
+      },
+      "referenceFigure": "g1-reference.webp"
+    },
+    {
+      "file": "g2-forearm-brown.jpg",
+      "label": "G2 · Brown forearm",
+      "spotEndpointsPx": [
+        [
+          1081,
+          903
+        ],
+        [
+          1256,
+          846
+        ]
+      ],
+      "rulerEndpointsPx": [
+        [
+          1061,
+          1010
+        ],
+        [
+          1437,
+          1010
+        ]
+      ],
+      "rulerDistanceMm": 20,
+      "rulerLabel": "0 to 2 on the upper metric scale",
+      "roiPx": [
+        1000,
+        730,
+        1540,
+        1240
+      ],
+      "estimateMm": 10,
+      "rangeMm": [
+        9,
+        11
+      ],
+      "notes": "Use the widest oblique brown span, excluding the diffuse cast shadow where possible. Average the first two nominal centimetres. This generated ruler later skips from 2 to 4, and adjacent major intervals differ in pixel width.",
+      "sourceSha256": "9d935dd4728e82c41d534cbec2e851fbcae21e4adc80b351f04195e6b3055f3b",
+      "computed": {
+        "spotSpanPx": 184.0489,
+        "rulerSpanPx": 376.0,
+        "pixelsPerMm": 18.8,
+        "diameterMm": 9.7898
+      },
+      "referenceFigure": "g2-reference.webp"
+    },
+    {
+      "file": "g3-shoulder-dark.jpg",
+      "label": "G3 · Dark shoulder",
+      "spotEndpointsPx": [
+        [
+          1070,
+          863
+        ],
+        [
+          1208,
+          902
+        ]
+      ],
+      "rulerEndpointsPx": [
+        [
+          1223,
+          1023
+        ],
+        [
+          1418,
+          1028
+        ]
+      ],
+      "rulerDistanceMm": 10,
+      "rulerLabel": "1 cm to 2 cm on the tape",
+      "roiPx": [
+        980,
+        740,
+        1520,
+        1290
+      ],
+      "estimateMm": 7.5,
+      "rangeMm": [
+        6.5,
+        8
+      ],
+      "notes": "Measure the dark raised spot across its visible outline. The nearby tape is slightly tilted, and elevation/skin curvature can change the projected scale.",
+      "sourceSha256": "a0583ff06450c038098cf2fcf8ec22cf69d4428c28d70429f29ca5699c152756",
+      "computed": {
+        "spotSpanPx": 143.405,
+        "rulerSpanPx": 195.0641,
+        "pixelsPerMm": 19.5064,
+        "diameterMm": 7.3517
+      },
+      "referenceFigure": "g3-reference.webp"
+    },
+    {
+      "file": "g4-calf-freckled.jpg",
+      "label": "G4 · Freckled calf",
+      "spotEndpointsPx": [
+        [
+          1157,
+          799
+        ],
+        [
+          1244,
+          904
+        ]
+      ],
+      "rulerEndpointsPx": [
+        [
+          747,
+          980
+        ],
+        [
+          1190,
+          980
+        ]
+      ],
+      "rulerDistanceMm": 10,
+      "rulerLabel": "5 cm to 6 cm",
+      "roiPx": [
+        690,
+        700,
+        1700,
+        1540
+      ],
+      "estimateMm": 3,
+      "rangeMm": [
+        2.5,
+        3.5
+      ],
+      "notes": "Measure the main light-brown spot, excluding surrounding freckles. Include its visible pale-brown edge; glare and low edge contrast limit precision.",
+      "sourceSha256": "00e211047c108806127040a76093c1e6cfc847c5960b077ade8c7eedd511b51d",
+      "computed": {
+        "spotSpanPx": 136.3598,
+        "rulerSpanPx": 443.0,
+        "pixelsPerMm": 44.3,
+        "diameterMm": 3.0781
+      },
+      "referenceFigure": "g4-reference.webp"
+    },
+    {
+      "file": "g5-forearm-olive-angled.jpg",
+      "label": "G5 · Angled forearm",
+      "spotEndpointsPx": [
+        [
+          997,
+          897
+        ],
+        [
+          1326,
+          825
+        ]
+      ],
+      "rulerEndpointsPx": [
+        [
+          894,
+          1120
+        ],
+        [
+          1426,
+          1007
+        ]
+      ],
+      "rulerDistanceMm": 20,
+      "rulerLabel": "Zero tick to 2 cm along the angled ruler",
+      "roiPx": [
+        850,
+        660,
+        1530,
+        1370
+      ],
+      "estimateMm": 12.5,
+      "rangeMm": [
+        11,
+        14
+      ],
+      "notes": "Measure the full connected multi-lobed pigmented patch, not an individual dark lobe. Use Euclidean distances along both angled spans; the faint connecting pigment and perspective add uncertainty.",
+      "sourceSha256": "92527415c4b115f91ec0240a8c07546a2b1d27e12c60cf133515b5e8480e371c",
+      "computed": {
+        "spotSpanPx": 336.7863,
+        "rulerSpanPx": 543.8686,
+        "pixelsPerMm": 27.1934,
+        "diameterMm": 12.3848
+      },
+      "referenceFigure": "g5-reference.webp"
+    },
+    {
+      "file": "g6-back-sticker.jpg",
+      "label": "G6 · Measuring strip",
+      "spotEndpointsPx": [
+        [
+          1074,
+          830
+        ],
+        [
+          1310,
+          878
+        ]
+      ],
+      "rulerEndpointsPx": [
+        [
+          1519,
+          1009
+        ],
+        [
+          1966,
+          1009
+        ]
+      ],
+      "rulerDistanceMm": 10,
+      "rulerLabel": "1 cm to 2 cm on the sticker",
+      "roiPx": [
+        990,
+        670,
+        2030,
+        1430
+      ],
+      "estimateMm": 5.5,
+      "rangeMm": [
+        5,
+        6
+      ],
+      "notes": "Compare the broad brown outline with the clearly labelled centimetre interval. There are many minor gaps in that interval, not the two reported by Nano.",
+      "sourceSha256": "1f1328d1f75b07cc47da311747f9d2ccb7033902d383f5babf635e892dca9bdb",
+      "computed": {
+        "spotSpanPx": 240.8319,
+        "rulerSpanPx": 447.0,
+        "pixelsPerMm": 44.7,
+        "diameterMm": 5.3877
+      },
+      "referenceFigure": "g6-reference.webp"
+    },
+    {
+      "file": "g7-hand-dark-small.jpg",
+      "label": "G7 · Small hand spot",
+      "spotEndpointsPx": [
+        [
+          1157,
+          825
+        ],
+        [
+          1243,
+          874
+        ]
+      ],
+      "rulerEndpointsPx": [
+        [
+          1176,
+          969
+        ],
+        [
+          1447,
+          965
+        ]
+      ],
+      "rulerDistanceMm": 10,
+      "rulerLabel": "7 cm to 8 cm",
+      "roiPx": [
+        1070,
+        730,
+        1540,
+        1360
+      ],
+      "estimateMm": 3.5,
+      "rangeMm": [
+        3,
+        4
+      ],
+      "notes": "Use the small dark spot's oblique visible span and the nearby major ruler interval. The raised edge, shadow and hand curvature limit precision.",
+      "sourceSha256": "9641d391d52d71d0ec4b942536dec7fd8210807e100196963e98ef6083629f10",
+      "computed": {
+        "spotSpanPx": 98.9798,
+        "rulerSpanPx": 271.0295,
+        "pixelsPerMm": 27.103,
+        "diameterMm": 3.652
+      },
+      "referenceFigure": "g7-reference.webp"
+    }
+  ]
+}

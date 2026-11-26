@@ -1,0 +1,2311 @@
+{
+  "stage": "synthetic",
+  "images": {
+    "asymmetry-00-order-1": {
+      "file": "nano-twin-comparison/synthetic/asymmetry-00-order-1.png",
+      "sha256": "21bd8d9bfca6a257903f9368d0d4db78378da6bc207ca294d99c855179299a22"
+    },
+    "asymmetry-00-order-2": {
+      "file": "nano-twin-comparison/synthetic/asymmetry-00-order-2.png",
+      "sha256": "21bd8d9bfca6a257903f9368d0d4db78378da6bc207ca294d99c855179299a22"
+    },
+    "asymmetry-01-order-1": {
+      "file": "nano-twin-comparison/synthetic/asymmetry-01-order-1.png",
+      "sha256": "5053117b517a613d771153a5c560a3dc8b5f9477235769ffb6776ee24ed69a5b"
+    },
+    "asymmetry-01-order-2": {
+      "file": "nano-twin-comparison/synthetic/asymmetry-01-order-2.png",
+      "sha256": "5053117b517a613d771153a5c560a3dc8b5f9477235769ffb6776ee24ed69a5b"
+    },
+    "asymmetry-02-order-1": {
+      "file": "nano-twin-comparison/synthetic/asymmetry-02-order-1.png",
+      "sha256": "20d64796787eeffb0613dc63f1d3277d490e9b2044eae6a661250954fe951e6d"
+    },
+    "asymmetry-02-order-2": {
+      "file": "nano-twin-comparison/synthetic/asymmetry-02-order-2.png",
+      "sha256": "20d64796787eeffb0613dc63f1d3277d490e9b2044eae6a661250954fe951e6d"
+    },
+    "asymmetry-03-order-1": {
+      "file": "nano-twin-comparison/synthetic/asymmetry-03-order-1.png",
+      "sha256": "392134001c4f34c4633689c3f894bc4998870fb43027c814fcd4b1212f30d110"
+    },
+    "asymmetry-03-order-2": {
+      "file": "nano-twin-comparison/synthetic/asymmetry-03-order-2.png",
+      "sha256": "392134001c4f34c4633689c3f894bc4998870fb43027c814fcd4b1212f30d110"
+    },
+    "asymmetry-04-order-1": {
+      "file": "nano-twin-comparison/synthetic/asymmetry-04-order-1.png",
+      "sha256": "63c25200a0ddfb61b27553c16bf54cf0c68828695e2c7f31d5145e0bf17619c8"
+    },
+    "asymmetry-04-order-2": {
+      "file": "nano-twin-comparison/synthetic/asymmetry-04-order-2.png",
+      "sha256": "63c25200a0ddfb61b27553c16bf54cf0c68828695e2c7f31d5145e0bf17619c8"
+    },
+    "asymmetry-05-order-1": {
+      "file": "nano-twin-comparison/synthetic/asymmetry-05-order-1.png",
+      "sha256": "bdc43691c26918b2784a58b744e942bd151f8764f1daaacfd180dcc6a4232b42"
+    },
+    "asymmetry-05-order-2": {
+      "file": "nano-twin-comparison/synthetic/asymmetry-05-order-2.png",
+      "sha256": "82b6f41227ab0e5e31a2e313b95a84b7f3d8c759b16946640ac7805b6277a15e"
+    },
+    "asymmetry-06-order-1": {
+      "file": "nano-twin-comparison/synthetic/asymmetry-06-order-1.png",
+      "sha256": "dbab7ba0a5115eaed3e47a5b22ae48c290fcbb93af5a441b0b160f33d3d3b683"
+    },
+    "asymmetry-06-order-2": {
+      "file": "nano-twin-comparison/synthetic/asymmetry-06-order-2.png",
+      "sha256": "a03160977488d112c3ac50914e43fd57108b1563fdec5569fef1d3ae7133455a"
+    },
+    "asymmetry-07-order-1": {
+      "file": "nano-twin-comparison/synthetic/asymmetry-07-order-1.png",
+      "sha256": "eb49120eee3c2d998f7c9350f72618e73751bf9532f360c86f0a96ed5a252375"
+    },
+    "asymmetry-07-order-2": {
+      "file": "nano-twin-comparison/synthetic/asymmetry-07-order-2.png",
+      "sha256": "821323adbe956037c2178849b15da291a1aecdd118a7a97a34112e9be679e653"
+    },
+    "asymmetry-08-order-1": {
+      "file": "nano-twin-comparison/synthetic/asymmetry-08-order-1.png",
+      "sha256": "4a819ff97671df0438c66e208c14a6b1ab06de031002bb108c176fc7e58ba4bf"
+    },
+    "asymmetry-08-order-2": {
+      "file": "nano-twin-comparison/synthetic/asymmetry-08-order-2.png",
+      "sha256": "06d6f8c58fcd2acdc0e3ae5f85ee1b81d4abd2f672a51182bbadc65202ee336f"
+    },
+    "asymmetry-09-order-1": {
+      "file": "nano-twin-comparison/synthetic/asymmetry-09-order-1.png",
+      "sha256": "849fe3eb8ddf087ea9f667ca8c00fbe697c574d4bde1625c719f129d9356acf5"
+    },
+    "asymmetry-09-order-2": {
+      "file": "nano-twin-comparison/synthetic/asymmetry-09-order-2.png",
+      "sha256": "06b6d12cd970caf4e3560156129cfbe8213b4a2967620f87a5386787465f60de"
+    },
+    "border-00-order-1": {
+      "file": "nano-twin-comparison/synthetic/border-00-order-1.png",
+      "sha256": "21bd8d9bfca6a257903f9368d0d4db78378da6bc207ca294d99c855179299a22"
+    },
+    "border-00-order-2": {
+      "file": "nano-twin-comparison/synthetic/border-00-order-2.png",
+      "sha256": "21bd8d9bfca6a257903f9368d0d4db78378da6bc207ca294d99c855179299a22"
+    },
+    "border-01-order-1": {
+      "file": "nano-twin-comparison/synthetic/border-01-order-1.png",
+      "sha256": "5053117b517a613d771153a5c560a3dc8b5f9477235769ffb6776ee24ed69a5b"
+    },
+    "border-01-order-2": {
+      "file": "nano-twin-comparison/synthetic/border-01-order-2.png",
+      "sha256": "5053117b517a613d771153a5c560a3dc8b5f9477235769ffb6776ee24ed69a5b"
+    },
+    "border-02-order-1": {
+      "file": "nano-twin-comparison/synthetic/border-02-order-1.png",
+      "sha256": "20d64796787eeffb0613dc63f1d3277d490e9b2044eae6a661250954fe951e6d"
+    },
+    "border-02-order-2": {
+      "file": "nano-twin-comparison/synthetic/border-02-order-2.png",
+      "sha256": "20d64796787eeffb0613dc63f1d3277d490e9b2044eae6a661250954fe951e6d"
+    },
+    "border-03-order-1": {
+      "file": "nano-twin-comparison/synthetic/border-03-order-1.png",
+      "sha256": "392134001c4f34c4633689c3f894bc4998870fb43027c814fcd4b1212f30d110"
+    },
+    "border-03-order-2": {
+      "file": "nano-twin-comparison/synthetic/border-03-order-2.png",
+      "sha256": "392134001c4f34c4633689c3f894bc4998870fb43027c814fcd4b1212f30d110"
+    },
+    "border-04-order-1": {
+      "file": "nano-twin-comparison/synthetic/border-04-order-1.png",
+      "sha256": "63c25200a0ddfb61b27553c16bf54cf0c68828695e2c7f31d5145e0bf17619c8"
+    },
+    "border-04-order-2": {
+      "file": "nano-twin-comparison/synthetic/border-04-order-2.png",
+      "sha256": "63c25200a0ddfb61b27553c16bf54cf0c68828695e2c7f31d5145e0bf17619c8"
+    },
+    "border-05-order-1": {
+      "file": "nano-twin-comparison/synthetic/border-05-order-1.png",
+      "sha256": "9f427c846cac2350bec6c9615b93252d4513e9b99eca3612e7262f05ffa5d45b"
+    },
+    "border-05-order-2": {
+      "file": "nano-twin-comparison/synthetic/border-05-order-2.png",
+      "sha256": "aeefe1ad9a64a1f04a9a534ab94f79d447ced0dc20f0f1db87785c9a29e0c1df"
+    },
+    "border-06-order-1": {
+      "file": "nano-twin-comparison/synthetic/border-06-order-1.png",
+      "sha256": "9ca54411a1ca27378fab633f14b79814d1a9665e16d46abe14cb27071c031985"
+    },
+    "border-06-order-2": {
+      "file": "nano-twin-comparison/synthetic/border-06-order-2.png",
+      "sha256": "ebf9b5f6549bb839735b623abf1c3c25c2e8b2cf9ebac2fe8744d219c68e0f68"
+    },
+    "border-07-order-1": {
+      "file": "nano-twin-comparison/synthetic/border-07-order-1.png",
+      "sha256": "6361837ff53895dba22ca69454b291e81902314536f31e31ecd40e9b34de73a7"
+    },
+    "border-07-order-2": {
+      "file": "nano-twin-comparison/synthetic/border-07-order-2.png",
+      "sha256": "015782a02e67493fc2f0c5d24126cabdbd887f019abddfcc0ba4569191472c43"
+    },
+    "border-08-order-1": {
+      "file": "nano-twin-comparison/synthetic/border-08-order-1.png",
+      "sha256": "fd6f14330926264a57a638bd13d35576ec093636089800e2e692f5c79e638c2d"
+    },
+    "border-08-order-2": {
+      "file": "nano-twin-comparison/synthetic/border-08-order-2.png",
+      "sha256": "8434c7ecfffbbea407c1e281c1dea49e0c96dfdb0a7721b07c978543b9502a96"
+    },
+    "border-09-order-1": {
+      "file": "nano-twin-comparison/synthetic/border-09-order-1.png",
+      "sha256": "d4e5e655868d22cf9f0a134aec877a601fa036664ee9eaa5b045798729941912"
+    },
+    "border-09-order-2": {
+      "file": "nano-twin-comparison/synthetic/border-09-order-2.png",
+      "sha256": "7c534bf878a99284941233814f408cebe5562dfd3e064796dd80b1a87dbb254f"
+    },
+    "color-00-order-1": {
+      "file": "nano-twin-comparison/synthetic/color-00-order-1.png",
+      "sha256": "21bd8d9bfca6a257903f9368d0d4db78378da6bc207ca294d99c855179299a22"
+    },
+    "color-00-order-2": {
+      "file": "nano-twin-comparison/synthetic/color-00-order-2.png",
+      "sha256": "21bd8d9bfca6a257903f9368d0d4db78378da6bc207ca294d99c855179299a22"
+    },
+    "color-01-order-1": {
+      "file": "nano-twin-comparison/synthetic/color-01-order-1.png",
+      "sha256": "5053117b517a613d771153a5c560a3dc8b5f9477235769ffb6776ee24ed69a5b"
+    },
+    "color-01-order-2": {
+      "file": "nano-twin-comparison/synthetic/color-01-order-2.png",
+      "sha256": "5053117b517a613d771153a5c560a3dc8b5f9477235769ffb6776ee24ed69a5b"
+    },
+    "color-02-order-1": {
+      "file": "nano-twin-comparison/synthetic/color-02-order-1.png",
+      "sha256": "20d64796787eeffb0613dc63f1d3277d490e9b2044eae6a661250954fe951e6d"
+    },
+    "color-02-order-2": {
+      "file": "nano-twin-comparison/synthetic/color-02-order-2.png",
+      "sha256": "20d64796787eeffb0613dc63f1d3277d490e9b2044eae6a661250954fe951e6d"
+    },
+    "color-03-order-1": {
+      "file": "nano-twin-comparison/synthetic/color-03-order-1.png",
+      "sha256": "392134001c4f34c4633689c3f894bc4998870fb43027c814fcd4b1212f30d110"
+    },
+    "color-03-order-2": {
+      "file": "nano-twin-comparison/synthetic/color-03-order-2.png",
+      "sha256": "392134001c4f34c4633689c3f894bc4998870fb43027c814fcd4b1212f30d110"
+    },
+    "color-04-order-1": {
+      "file": "nano-twin-comparison/synthetic/color-04-order-1.png",
+      "sha256": "63c25200a0ddfb61b27553c16bf54cf0c68828695e2c7f31d5145e0bf17619c8"
+    },
+    "color-04-order-2": {
+      "file": "nano-twin-comparison/synthetic/color-04-order-2.png",
+      "sha256": "63c25200a0ddfb61b27553c16bf54cf0c68828695e2c7f31d5145e0bf17619c8"
+    },
+    "color-05-order-1": {
+      "file": "nano-twin-comparison/synthetic/color-05-order-1.png",
+      "sha256": "f0d85bc4544351782ffe9b8c64a7c5c6f7ae720f3c29aafc45d5bf4a33fdd0cc"
+    },
+    "color-05-order-2": {
+      "file": "nano-twin-comparison/synthetic/color-05-order-2.png",
+      "sha256": "02cfe34de28205b214fa1d100d543c79587fdd622ef47702687e239f7644a160"
+    },
+    "color-06-order-1": {
+      "file": "nano-twin-comparison/synthetic/color-06-order-1.png",
+      "sha256": "37734c00064de1d7cf16a522372e3dcde4d345e6364928be6e15c5667c112b35"
+    },
+    "color-06-order-2": {
+      "file": "nano-twin-comparison/synthetic/color-06-order-2.png",
+      "sha256": "1afb8b0d2c7157410e3d0e4c3784a4bdb50d77961995b8a79b2195c6b3e91b15"
+    },
+    "color-07-order-1": {
+      "file": "nano-twin-comparison/synthetic/color-07-order-1.png",
+      "sha256": "a30f3db849cf97a84d09c0bdc9b728d62522fa6be9afae627286040d302348ed"
+    },
+    "color-07-order-2": {
+      "file": "nano-twin-comparison/synthetic/color-07-order-2.png",
+      "sha256": "9e229f4bb831c8c9736f418802e0309604b0a70e7bf5dd70e6239f1c9d14355f"
+    },
+    "color-08-order-1": {
+      "file": "nano-twin-comparison/synthetic/color-08-order-1.png",
+      "sha256": "fa05e692490cf5c086f29599f47fc4b8fcce2de4ca2875825d9e72c6df3be95f"
+    },
+    "color-08-order-2": {
+      "file": "nano-twin-comparison/synthetic/color-08-order-2.png",
+      "sha256": "b85d0d8a60c76e7772137b68ea82255476834f91dfe4a5081eb4c3cb1be50c49"
+    },
+    "color-09-order-1": {
+      "file": "nano-twin-comparison/synthetic/color-09-order-1.png",
+      "sha256": "439690aec9ae7d2a1ba44b2efb5ebf0ae70880a80b494152a56087dd226e6c12"
+    },
+    "color-09-order-2": {
+      "file": "nano-twin-comparison/synthetic/color-09-order-2.png",
+      "sha256": "45b9191de285e9458e4c989706c054331e81b56cb101bd5f5255d7d753a076a0"
+    }
+  },
+  "calls": [
+    {
+      "arm": 1,
+      "imageId": "asymmetry-00-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "asymmetry-00-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "asymmetry-00-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "asymmetry-00-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "asymmetry-01-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "asymmetry-01-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "asymmetry-01-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "asymmetry-01-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "asymmetry-02-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "asymmetry-02-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "asymmetry-02-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "asymmetry-02-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "asymmetry-03-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "asymmetry-03-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "asymmetry-03-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "asymmetry-03-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "asymmetry-04-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "asymmetry-04-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "asymmetry-04-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "asymmetry-04-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "asymmetry-05-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "asymmetry-05-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "asymmetry-05-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "asymmetry-05-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "asymmetry-06-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "asymmetry-06-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "asymmetry-06-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "asymmetry-06-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "asymmetry-07-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "asymmetry-07-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "asymmetry-07-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "asymmetry-07-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "asymmetry-08-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "asymmetry-08-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "asymmetry-08-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "asymmetry-08-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "asymmetry-09-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "asymmetry-09-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "asymmetry-09-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "asymmetry-09-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "border-00-order-1",
+      "question": "border",
+      "parts": [
+        {
+          "image": "border-00-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "border-00-order-2",
+      "question": "border",
+      "parts": [
+        {
+          "image": "border-00-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "border-01-order-1",
+      "question": "border",
+      "parts": [
+        {
+          "image": "border-01-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "border-01-order-2",
+      "question": "border",
+      "parts": [
+        {
+          "image": "border-01-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "border-02-order-1",
+      "question": "border",
+      "parts": [
+        {
+          "image": "border-02-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "border-02-order-2",
+      "question": "border",
+      "parts": [
+        {
+          "image": "border-02-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "border-03-order-1",
+      "question": "border",
+      "parts": [
+        {
+          "image": "border-03-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "border-03-order-2",
+      "question": "border",
+      "parts": [
+        {
+          "image": "border-03-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "border-04-order-1",
+      "question": "border",
+      "parts": [
+        {
+          "image": "border-04-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "border-04-order-2",
+      "question": "border",
+      "parts": [
+        {
+          "image": "border-04-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "border-05-order-1",
+      "question": "border",
+      "parts": [
+        {
+          "image": "border-05-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "border-05-order-2",
+      "question": "border",
+      "parts": [
+        {
+          "image": "border-05-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "border-06-order-1",
+      "question": "border",
+      "parts": [
+        {
+          "image": "border-06-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "border-06-order-2",
+      "question": "border",
+      "parts": [
+        {
+          "image": "border-06-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "border-07-order-1",
+      "question": "border",
+      "parts": [
+        {
+          "image": "border-07-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "border-07-order-2",
+      "question": "border",
+      "parts": [
+        {
+          "image": "border-07-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "border-08-order-1",
+      "question": "border",
+      "parts": [
+        {
+          "image": "border-08-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "border-08-order-2",
+      "question": "border",
+      "parts": [
+        {
+          "image": "border-08-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "border-09-order-1",
+      "question": "border",
+      "parts": [
+        {
+          "image": "border-09-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "border-09-order-2",
+      "question": "border",
+      "parts": [
+        {
+          "image": "border-09-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "color-00-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "color-00-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "color-00-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "color-00-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "color-01-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "color-01-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "color-01-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "color-01-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "color-02-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "color-02-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "color-02-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "color-02-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "color-03-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "color-03-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "color-03-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "color-03-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "color-04-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "color-04-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "color-04-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "color-04-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "color-05-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "color-05-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "color-05-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "color-05-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "color-06-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "color-06-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "color-06-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "color-06-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "color-07-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "color-07-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "color-07-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "color-07-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "color-08-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "color-08-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "color-08-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "color-08-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "color-09-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "color-09-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "color-09-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "color-09-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "orders": [
+        "asymmetry-00-order-1",
+        "asymmetry-00-order-2"
+      ],
+      "id": "asymmetry-00",
+      "question": "asymmetry",
+      "answer": "same",
+      "control": "identical"
+    },
+    {
+      "orders": [
+        "asymmetry-01-order-1",
+        "asymmetry-01-order-2"
+      ],
+      "id": "asymmetry-01",
+      "question": "asymmetry",
+      "answer": "same",
+      "control": "identical"
+    },
+    {
+      "orders": [
+        "asymmetry-02-order-1",
+        "asymmetry-02-order-2"
+      ],
+      "id": "asymmetry-02",
+      "question": "asymmetry",
+      "answer": "same",
+      "control": "trait_already_absent"
+    },
+    {
+      "orders": [
+        "asymmetry-03-order-1",
+        "asymmetry-03-order-2"
+      ],
+      "id": "asymmetry-03",
+      "question": "asymmetry",
+      "answer": "same",
+      "control": "trait_already_absent"
+    },
+    {
+      "orders": [
+        "asymmetry-04-order-1",
+        "asymmetry-04-order-2"
+      ],
+      "id": "asymmetry-04",
+      "question": "asymmetry",
+      "answer": "same",
+      "control": "trait_already_absent"
+    },
+    {
+      "orders": [
+        "asymmetry-05-order-1",
+        "asymmetry-05-order-2"
+      ],
+      "id": "asymmetry-05",
+      "question": "asymmetry",
+      "answer": "different",
+      "control": null
+    },
+    {
+      "orders": [
+        "asymmetry-06-order-1",
+        "asymmetry-06-order-2"
+      ],
+      "id": "asymmetry-06",
+      "question": "asymmetry",
+      "answer": "different",
+      "control": null
+    },
+    {
+      "orders": [
+        "asymmetry-07-order-1",
+        "asymmetry-07-order-2"
+      ],
+      "id": "asymmetry-07",
+      "question": "asymmetry",
+      "answer": "different",
+      "control": null
+    },
+    {
+      "orders": [
+        "asymmetry-08-order-1",
+        "asymmetry-08-order-2"
+      ],
+      "id": "asymmetry-08",
+      "question": "asymmetry",
+      "answer": "different",
+      "control": null
+    },
+    {
+      "orders": [
+        "asymmetry-09-order-1",
+        "asymmetry-09-order-2"
+      ],
+      "id": "asymmetry-09",
+      "question": "asymmetry",
+      "answer": "different",
+      "control": null
+    },
+    {
+      "orders": [
+        "border-00-order-1",
+        "border-00-order-2"
+      ],
+      "id": "border-00",
+      "question": "border",
+      "answer": "same",
+      "control": "identical"
+    },
+    {
+      "orders": [
+        "border-01-order-1",
+        "border-01-order-2"
+      ],
+      "id": "border-01",
+      "question": "border",
+      "answer": "same",
+      "control": "identical"
+    },
+    {
+      "orders": [
+        "border-02-order-1",
+        "border-02-order-2"
+      ],
+      "id": "border-02",
+      "question": "border",
+      "answer": "same",
+      "control": "trait_already_absent"
+    },
+    {
+      "orders": [
+        "border-03-order-1",
+        "border-03-order-2"
+      ],
+      "id": "border-03",
+      "question": "border",
+      "answer": "same",
+      "control": "trait_already_absent"
+    },
+    {
+      "orders": [
+        "border-04-order-1",
+        "border-04-order-2"
+      ],
+      "id": "border-04",
+      "question": "border",
+      "answer": "same",
+      "control": "trait_already_absent"
+    },
+    {
+      "orders": [
+        "border-05-order-1",
+        "border-05-order-2"
+      ],
+      "id": "border-05",
+      "question": "border",
+      "answer": "different",
+      "control": null
+    },
+    {
+      "orders": [
+        "border-06-order-1",
+        "border-06-order-2"
+      ],
+      "id": "border-06",
+      "question": "border",
+      "answer": "different",
+      "control": null
+    },
+    {
+      "orders": [
+        "border-07-order-1",
+        "border-07-order-2"
+      ],
+      "id": "border-07",
+      "question": "border",
+      "answer": "different",
+      "control": null
+    },
+    {
+      "orders": [
+        "border-08-order-1",
+        "border-08-order-2"
+      ],
+      "id": "border-08",
+      "question": "border",
+      "answer": "different",
+      "control": null
+    },
+    {
+      "orders": [
+        "border-09-order-1",
+        "border-09-order-2"
+      ],
+      "id": "border-09",
+      "question": "border",
+      "answer": "different",
+      "control": null
+    },
+    {
+      "orders": [
+        "color-00-order-1",
+        "color-00-order-2"
+      ],
+      "id": "color-00",
+      "question": "color",
+      "answer": "same",
+      "control": "identical"
+    },
+    {
+      "orders": [
+        "color-01-order-1",
+        "color-01-order-2"
+      ],
+      "id": "color-01",
+      "question": "color",
+      "answer": "same",
+      "control": "identical"
+    },
+    {
+      "orders": [
+        "color-02-order-1",
+        "color-02-order-2"
+      ],
+      "id": "color-02",
+      "question": "color",
+      "answer": "same",
+      "control": "trait_already_absent"
+    },
+    {
+      "orders": [
+        "color-03-order-1",
+        "color-03-order-2"
+      ],
+      "id": "color-03",
+      "question": "color",
+      "answer": "same",
+      "control": "trait_already_absent"
+    },
+    {
+      "orders": [
+        "color-04-order-1",
+        "color-04-order-2"
+      ],
+      "id": "color-04",
+      "question": "color",
+      "answer": "same",
+      "control": "trait_already_absent"
+    },
+    {
+      "orders": [
+        "color-05-order-1",
+        "color-05-order-2"
+      ],
+      "id": "color-05",
+      "question": "color",
+      "answer": "different",
+      "control": null
+    },
+    {
+      "orders": [
+        "color-06-order-1",
+        "color-06-order-2"
+      ],
+      "id": "color-06",
+      "question": "color",
+      "answer": "different",
+      "control": null
+    },
+    {
+      "orders": [
+        "color-07-order-1",
+        "color-07-order-2"
+      ],
+      "id": "color-07",
+      "question": "color",
+      "answer": "different",
+      "control": null
+    },
+    {
+      "orders": [
+        "color-08-order-1",
+        "color-08-order-2"
+      ],
+      "id": "color-08",
+      "question": "color",
+      "answer": "different",
+      "control": null
+    },
+    {
+      "orders": [
+        "color-09-order-1",
+        "color-09-order-2"
+      ],
+      "id": "color-09",
+      "question": "color",
+      "answer": "different",
+      "control": null
+    }
+  ],
+  "targets": [],
+  "options": {
+    "expectedInputs": [
+      {
+        "type": "text",
+        "languages": [
+          "en"
+        ]
+      },
+      {
+        "type": "image"
+      }
+    ],
+    "expectedOutputs": [
+      {
+        "type": "text",
+        "languages": [
+          "en"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "planSha256": "b0da2eaceecbd0811feb441565aa712c96b3e0bef0532c2b9735dc6eca58be62",
+  "referenceSha256": "e2f93dc9666a035601246dab12b66a262801272eec91a55363fd2e96afa26292",
+  "threshold": 0.09360929043808047,
+  "thresholdSourceSha256": "c7875a63df473dcf1b1d8ca388a6abb94564a9ac8109a682098fcc268fa2239f",
+  "opencv": "4.11.0",
+  "codeSha256": {
+    "evaluate_grabcut.py": "1da89040a26f8846c1ee87bb23bd14d0ad9f6c15ab1fadeec276c2d6ad842ceb",
+    "grabcut_outline.py": "4ec39c844e4ee34a74338b4b45e16c500523d65782246e603562992f8db39a92",
+    "evaluate_smoothed_shape.py": "92821438d8fe9e1daa6c8cb8ea8f075a35296e595380da5b66f3a8bf79cd4f56"
+  },
+  "scores": {
+    "scorable": 21,
+    "correct": 16,
+    "accuracy": 0.7619047619047619,
+    "balancedAccuracy": 0.7636363636363637,
+    "coverage": 0.8571428571428571,
+    "intervals95": {
+      "accuracy": [
+        0.5714285714285714,
+        0.9523809523809523
+      ],
+      "balancedAccuracy": [
+        0.5727272727272728,
+        0.95
+      ],
+      "coverage": [
+        0.7142857142857143,
+        1.0
+      ]
+    }
+  },
+  "bothCannotAssess": 5,
+  "answeredUnassessable": 2,
+  "photos": {
+    "PAT_2162_4820_913.png": {
+      "prediction": "no",
+      "loss": 0.06201947719118406,
+      "rejection": [],
+      "reference": "no",
+      "bothCannotAssess": false
+    },
+    "PAT_1597_2666_130.png": {
+      "prediction": "no",
+      "loss": 0.03116883116883118,
+      "rejection": [],
+      "reference": "no",
+      "bothCannotAssess": false
+    },
+    "PAT_1197_713_520.png": {
+      "prediction": "yes",
+      "loss": 0.13979496738117425,
+      "rejection": [],
+      "reference": null,
+      "bothCannotAssess": true
+    },
+    "PAT_1401_1373_881.png": {
+      "prediction": "yes",
+      "loss": 0.1922310756972112,
+      "rejection": [],
+      "reference": "yes",
+      "bothCannotAssess": false
+    },
+    "PAT_1215_752_707.png": {
+      "prediction": "cannot assess",
+      "loss": null,
+      "rejection": [
+        "outline unstable across seed strengths"
+      ],
+      "reference": null,
+      "bothCannotAssess": true
+    },
+    "PAT_900_1711_622.png": {
+      "prediction": "cannot assess",
+      "loss": null,
+      "rejection": [
+        "outline unstable across seed strengths"
+      ],
+      "reference": null,
+      "bothCannotAssess": true
+    },
+    "PAT_884_1683_538.png": {
+      "prediction": "yes",
+      "loss": 0.14422592032274328,
+      "rejection": [],
+      "reference": "yes",
+      "bothCannotAssess": false
+    },
+    "PAT_1345_1223_175.png": {
+      "prediction": "yes",
+      "loss": 0.10306242638398111,
+      "rejection": [],
+      "reference": "yes",
+      "bothCannotAssess": false
+    },
+    "PAT_1109_437_254.png": {
+      "prediction": "cannot assess",
+      "loss": null,
+      "rejection": [
+        "outline unstable across seed strengths"
+      ],
+      "reference": "no",
+      "bothCannotAssess": false
+    },
+    "PAT_333_702_840.png": {
+      "prediction": "cannot assess",
+      "loss": null,
+      "rejection": [
+        "outline unstable across seed strengths"
+      ],
+      "reference": "yes",
+      "bothCannotAssess": false
+    },
+    "PAT_1735_3241_207.png": {
+      "prediction": "cannot assess",
+      "loss": null,
+      "rejection": [
+        "outline unstable across seed strengths"
+      ],
+      "reference": null,
+      "bothCannotAssess": true
+    },
+    "PAT_1940_3901_900.png": {
+      "prediction": "cannot assess",
+      "loss": null,
+      "rejection": [
+        "weak contrast"
+      ],
+      "reference": null,
+      "bothCannotAssess": false
+    },
+    "PAT_622_1185_922.png": {
+      "prediction": "cannot assess",
+      "loss": null,
+      "rejection": [
+        "outline unstable across seed strengths"
+      ],
+      "reference": "yes",
+      "bothCannotAssess": false
+    },
+    "PAT_2159_4792_718.png": {
+      "prediction": "yes",
+      "loss": 0.2974537037037037,
+      "rejection": [],
+      "reference": null,
+      "bothCannotAssess": false
+    },
+    "PAT_614_1166_885.png": {
+      "prediction": "yes",
+      "loss": 0.2159372419488026,
+      "rejection": [],
+      "reference": "yes",
+      "bothCannotAssess": false
+    },
+    "PAT_1914_3821_427.png": {
+      "prediction": "no",
+      "loss": 0.04727793696275073,
+      "rejection": [],
+      "reference": "no",
+      "bothCannotAssess": false
+    },
+    "PAT_465_901_627.png": {
+      "prediction": "no",
+      "loss": 0.0808695652173913,
+      "rejection": [],
+      "reference": "no",
+      "bothCannotAssess": false
+    },
+    "PAT_756_1496_599.png": {
+      "prediction": "yes",
+      "loss": 0.09365079365079365,
+      "rejection": [],
+      "reference": "no",
+      "bothCannotAssess": false
+    },
+    "PAT_486_929_274.png": {
+      "prediction": "yes",
+      "loss": 0.35978112175102595,
+      "rejection": [],
+      "reference": "yes",
+      "bothCannotAssess": false
+    },
+    "PAT_1288_1003_553.png": {
+      "prediction": "no",
+      "loss": 0.060702875399361034,
+      "rejection": [],
+      "reference": "no",
+      "bothCannotAssess": false
+    },
+    "PAT_471_909_353.png": {
+      "prediction": "yes",
+      "loss": 0.106687898089172,
+      "rejection": [],
+      "reference": "yes",
+      "bothCannotAssess": false
+    },
+    "PAT_286_1459_666.png": {
+      "prediction": "no",
+      "loss": 0.046176046176046204,
+      "rejection": [],
+      "reference": null,
+      "bothCannotAssess": true
+    },
+    "PAT_1089_375_677.png": {
+      "prediction": "no",
+      "loss": 0.07540983606557372,
+      "rejection": [],
+      "reference": "no",
+      "bothCannotAssess": false
+    },
+    "PAT_801_1518_78.png": {
+      "prediction": "no",
+      "loss": 0.08076009501187653,
+      "rejection": [],
+      "reference": "yes",
+      "bothCannotAssess": false
+    },
+    "PAT_100_393_898.png": {
+      "prediction": "no",
+      "loss": 0.04669887278582929,
+      "rejection": [],
+      "reference": null,
+      "bothCannotAssess": false
+    },
+    "PAT_1216_759_365.png": {
+      "prediction": "cannot assess",
+      "loss": null,
+      "rejection": [
+        "implausible area"
+      ],
+      "reference": null,
+      "bothCannotAssess": false
+    },
+    "PAT_1333_1177_261.png": {
+      "prediction": "no",
+      "loss": 0.0478395061728395,
+      "rejection": [],
+      "reference": "no",
+      "bothCannotAssess": false
+    },
+    "PAT_966_1825_584.png": {
+      "prediction": "yes",
+      "loss": 0.12335329341317369,
+      "rejection": [],
+      "reference": "yes",
+      "bothCannotAssess": false
+    },
+    "PAT_1364_1246_143.png": {
+      "prediction": "no",
+      "loss": 0.06976744186046513,
+      "rejection": [],
+      "reference": "no",
+      "bothCannotAssess": false
+    },
+    "PAT_995_1867_165.png": {
+      "prediction": "yes",
+      "loss": 0.1448744769874477,
+      "rejection": [],
+      "reference": null,
+      "bothCannotAssess": false
+    },
+    "PAT_70_107_155.png": {
+      "prediction": "yes",
+      "loss": 0.10917573872472786,
+      "rejection": [],
+      "reference": "yes",
+      "bothCannotAssess": false
+    }
+  }
+}

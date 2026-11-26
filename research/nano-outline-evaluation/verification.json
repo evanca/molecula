@@ -1,0 +1,31 @@
+{
+  "checkedAt": "2026-11-18T18:53:15.501213+00:00",
+  "frozenArtifactHashes": 30,
+  "developmentSourceAndMaskPixels": 24,
+  "originalBrowserDecodedPixelsMatchPrior": 24,
+  "firebaseGenerations": 32,
+  "freshContexts": 32,
+  "sourceOnDevice": 32,
+  "candidateMaskRejections": 16,
+  "retries": 0,
+  "preservedHarnessInterruptions": 1,
+  "holdoutGroupsUnused": 40,
+  "reservedImagesUnused": 217,
+  "groupingVerified": 578,
+  "externalInferencePageRequests": 0,
+  "contextWindowObserved": 9216,
+  "cloudPayloadsFixedGenericOnly": 2,
+  "invalidCloudInputsRejected": 4,
+  "cloudAnswersSucceeded": 0,
+  "cloudAppCheckExchangeStatuses": [
+    403,
+    403
+  ],
+  "cloudInferenceStatuses": [
+    401,
+    401
+  ],
+  "nano4IdentityVerified": false,
+  "productionFilesMatchFrozenHashes": true,
+  "browserWideNetworkMeasured": false
+}

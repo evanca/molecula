@@ -1,0 +1,22 @@
+{
+  "verifiedDate": "2026-11-18",
+  "method": "pdftoppm PNG rendering followed by visual inspection",
+  "pages": [
+    {
+      "file": "gemini-table-3.png",
+      "sourceURL": "https://storage.googleapis.com/deepmind-media/gemini/gemini_1_report.pdf",
+      "pdfFile": "2023-gemini-report.pdf",
+      "pdfPageOneBased": 9,
+      "printedPage": "9",
+      "verified": "Table 3 raw accuracy columns; Nano 1 18.8/38.6 and Nano 2 24.8/46.5 closed/retrieved."
+    },
+    {
+      "file": "doubledipper-tables-8-9.png",
+      "sourceURL": "https://aclanthology.org/2025.findings-ijcnlp.42.pdf",
+      "pdfFile": "2025-12-20-doubledipper.pdf",
+      "pdfPageOneBased": 14,
+      "printedPage": "735",
+      "verified": "Nano Table 8 averages 41.6/56.5/62.1; Table 9 k=3 62.12 and k=10 62.33. Metrics clarified using section 4, PDF page 5."
+    }
+  ]
+}

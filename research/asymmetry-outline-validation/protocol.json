@@ -1,0 +1,49 @@
+{
+  "archiveURL": "https://isic-archive.s3.amazonaws.com/challenges/2024/ISIC_2024_Permissive_Training_Input.zip",
+  "archiveETag": "\"840c5b58c39cd04ea27954968412b132-13\"",
+  "metadataSha256": "0b453abd9007ea1c2bc8039b4dc647285a72af20324e2098d88445177c1b0bc9",
+  "validationRows": "5001 through end of archive metadata",
+  "first5000RowsSha256": "577ae1079a252fdb58fe7fd1d0e837e9cb879cae5b34a84063fc967a64533f55",
+  "sample": "26 different candidates followed by 19 similar candidates in fixed hash order; one photo per patient; exclude the first 5000 patients by membership and the earlier 30-photo pilot patients; then shuffle by a separately salted hash.",
+  "candidateCounts": {
+    "yes": 26,
+    "no": 19
+  },
+  "archiveCutoffs": {
+    "no": 0.18,
+    "yes": 0.35
+  },
+  "filters": {
+    "contrastMinimum": 4,
+    "sizeMinimumMm": 2.5,
+    "moleLikenessMinimum": 50
+  },
+  "threshold": 0.13000247581657737,
+  "trainingN": 35,
+  "trainingSha256": "ed0d5f0c9cb7f532d795a75ee514109e38367b88eea13e6aaa84b6f2ad4b2511",
+  "rule": "Use the exact #57 contrast outline and mirror loss. With a usable outline, predict different at or above the threshold. Otherwise abstain.",
+  "review": "Independent, isolated blind Claude Sonnet 5.5 vision calls. Keep a photo only when the reviewer agrees with the archive label. No resampling after blind review.",
+  "gate": {
+    "minPerAnswer": 8,
+    "balancedAccuracyAtLeast": 0.7,
+    "beatMajorityCorrect": true
+  },
+  "candidateKeySha256": "3fd193e0e5fd41a7b5f8bb783adae639d6f2265ccd73bc5f411ecb83669008b4",
+  "sheets": {
+    "validation-1.png": "44dd10aa6d6a8d1e60e0e6a0d5765a8d19b78da850e7ca4e5127b8e2df005953",
+    "validation-2.png": "aa5d455d37045c5080bfce398e09a1f37adeebb2b1e701ed98acc58d8d6f8149",
+    "validation-3.png": "7b8cc323c78448fe86bf4efeeb6b3550e20f990adaaa88f232869b8ce9d2565f",
+    "validation-4.png": "577276e54bad937076de839fa045cb5621232bf3b78f2cf364f02f1e416f3536"
+  },
+  "codeHashes": {
+    "asymmetry-outline-validation/assemble.py": "f904d8683b37af9707ac2dea575116f9e8b8f1c6ff9b1c11dfd9fad9027b20ff",
+    "asymmetry-outline-validation/evaluate.py": "9f7f72b56d576c8fc75217489be7be3ec60d8fb2d8b060a30ee9629664e3123e",
+    "asymmetry-outline-validation/review-vision.py": "5c4a4ce4beb9a45abee31d062a1119c803d6d3ab52c6d2487f09a8154fab482f",
+    "asymmetry-outline-validation/review-prompt.txt": "da4e28d79ab2da9133bfea08a9c3b30624319d447c7d2f0795192fb406b791b4",
+    "nano-observation-benchmark/measure.py": "a8e999ca71937357b7386e524bdf6775e52becb39a40e595d1ea32dd8413cdf3",
+    "nano-observation-benchmark/score.py": "b9054cbf09bb68fe44f0454bd25e6aae8047883937e94413ed427a1bda353a16",
+    "nano-outline-evaluation/silhouette.py": "1dc01faa3f2ea3d2b483157b1ea8781f285a39ad0c388e0e76e18c2ca70319e5",
+    "nano-outline-evaluation/parameters.json": "aaae17514e7d53e0607f76b6f6e03c42e261640ebf7817fd99d3abc10be56f79",
+    "nano-feature-retrieval-evaluation/shape_features.py": "742ce894cba12de5fcbe2f78041ebd12b2ad67a1bc1bf584765d3d523c209bfa"
+  }
+}

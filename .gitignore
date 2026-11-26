@@ -1,0 +1,17 @@
+/node_modules/
+/bun.lock
+.env*
+!.env.example
+.playwright-cli/
+test-results/
+playwright-report/
+
+__pycache__/
+
+# Original downloaded documentation pages include provider-owned API identifiers.
+# Retain them locally; source URLs and exact hashes remain in the evidence manifest.
+/research/nano-rag-literature-review/evidence/*.html
+
+
+# A worry-conversation run writes here unless WORRY_OUTPUT names a file to keep.
+research/worry-conversation-tests/results.json

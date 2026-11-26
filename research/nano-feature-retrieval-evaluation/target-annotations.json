@@ -1,0 +1,205 @@
+{
+  "frozenAt": "2026-11-18T17:30:28.977736+00:00",
+  "reviewer": "Codex informal image-only review of original metadata-free sheets. Prior development exposure disclosed; no new Nano answer seen. Not independent or expert labels.",
+  "images": {
+    "ISIC_0076308": {
+      "reviewId": "T01",
+      "admissibleLabels": [],
+      "readable": false,
+      "note": "Faint reddish-brown central patch with an uneven soft edge. Border and pigment comparison are limited by low contrast; no pronounced long thin outline is clearly resolved.",
+      "categoryAmbiguity": false
+    },
+    "ISIC_0128157": {
+      "reviewId": "T02",
+      "admissibleLabels": [
+        "ROUND",
+        "OVAL"
+      ],
+      "readable": true,
+      "note": "Small brown cluster is crossed by a diagonal hair. Darker upper/left material and paler lower/right area are visible, but hair complicates the contour; roughly compact rather than strongly long and thin.",
+      "categoryAmbiguity": true
+    },
+    "ISIC_0151213": {
+      "reviewId": "T03",
+      "admissibleLabels": [
+        "ROUND",
+        "OVAL"
+      ],
+      "readable": true,
+      "note": "Compact reddish approximately round-to-oval spot, somewhat wider than tall, with soft edges and broadly even central color. Surrounding diagonal skin texture should not be called lesion elongation.",
+      "categoryAmbiguity": true
+    },
+    "ISIC_0223542": {
+      "reviewId": "T04",
+      "admissibleLabels": [
+        "OVAL"
+      ],
+      "readable": true,
+      "note": "Small diagonal oval reddish-brown spot amid crossing hairs. Outline is soft but broadly oval; no obvious multiple lobes or pronounced side-specific pigment contrast is resolved.",
+      "categoryAmbiguity": false
+    },
+    "ISIC_0136183": {
+      "reviewId": "T05",
+      "admissibleLabels": [
+        "ROUND"
+      ],
+      "readable": true,
+      "note": "Compact dark brown spot with a small upper extension and irregular local edge; surrounding marks are separate. Pigment is concentrated centrally; fine color asymmetry is difficult to judge.",
+      "categoryAmbiguity": false
+    },
+    "ISIC_0269099": {
+      "reviewId": "T06",
+      "admissibleLabels": [
+        "OVAL"
+      ],
+      "readable": true,
+      "note": "Broad pink-brown vertical oval with a soft diffuse perimeter; pigment varies mildly across its textured center. Hairs cross the upper/right area. Clearly taller than wide but not a thin line.",
+      "categoryAmbiguity": false
+    },
+    "ISIC_0111929": {
+      "reviewId": "T07",
+      "admissibleLabels": [],
+      "readable": false,
+      "note": "Central darker brown group has irregular connected portions and uneven pigment concentrations; a separate mark lies below/left. Shape is not cleanly round and the dim crop limits boundary confidence.",
+      "categoryAmbiguity": false
+    },
+    "ISIC_0151457": {
+      "reviewId": "T08",
+      "admissibleLabels": [
+        "ELONGATED"
+      ],
+      "readable": true,
+      "note": "A diagonally vertical brown oval, darker toward its upper/left center and tapering/paling downward. Overall elongation is apparent; lower spots are separate. Edge is soft.",
+      "categoryAmbiguity": false
+    },
+    "ISIC_0153871": {
+      "reviewId": "T09",
+      "admissibleLabels": [
+        "OVAL"
+      ],
+      "readable": true,
+      "note": "Broad vertically oval reddish-brown area with granular pale surface texture. Texture crosses the patch and complicates pigment-asymmetry claims; perimeter is diffuse.",
+      "categoryAmbiguity": false
+    },
+    "ISIC_0174246": {
+      "reviewId": "T10",
+      "admissibleLabels": [
+        "OVAL",
+        "ELONGATED"
+      ],
+      "readable": true,
+      "note": "Soft dark reddish vertically oval/teardrop spot, narrower at its upper end and broader lower down. Central pigment is dark, surrounding edge fades; fine left/right differences are poorly resolved.",
+      "categoryAmbiguity": true
+    },
+    "ISIC_0290539": {
+      "reviewId": "T11",
+      "admissibleLabels": [],
+      "readable": false,
+      "note": "Small central orange-brown area behind many hairs. Complete outline and internal pigment distribution are not reliably separable from the crossing hairs.",
+      "categoryAmbiguity": false
+    },
+    "ISIC_0110461": {
+      "reviewId": "T12",
+      "admissibleLabels": [],
+      "readable": false,
+      "note": "Small brown central spot under dense dark hairs, with another mark above. The lesion boundary and pigment distribution are substantially obscured.",
+      "categoryAmbiguity": false
+    },
+    "ISIC_0293021": {
+      "reviewId": "T13",
+      "admissibleLabels": [
+        "ELONGATED"
+      ],
+      "readable": true,
+      "note": "Dark diagonal oval with a narrower lower-left end and broader upper-right portion; a darker central region is visible. Moderately elongated and slightly uneven, not clearly composed of separate lobes.",
+      "categoryAmbiguity": false
+    },
+    "ISIC_0215795": {
+      "reviewId": "T14",
+      "admissibleLabels": [],
+      "readable": false,
+      "note": "Brown vertically extended central mark overlies or is crossed by strong vertical skin creases. Creases and low contrast make it hard to recover the true contour and color distribution.",
+      "categoryAmbiguity": false
+    },
+    "ISIC_0251086": {
+      "reviewId": "T15",
+      "admissibleLabels": [],
+      "readable": false,
+      "note": "Very faint small central tan/gray mark among bright skin dots. The exact target perimeter is difficult to identify; apparent vertical extent may partly reflect background texture.",
+      "categoryAmbiguity": false
+    },
+    "ISIC_0266256": {
+      "reviewId": "T16",
+      "admissibleLabels": [
+        "OVAL"
+      ],
+      "readable": true,
+      "note": "Reddish oval patch wider horizontally/diagonally than vertically, with an irregular soft perimeter and visibly mottled color. Its right portion is somewhat narrower; no sharply defined notch is evident.",
+      "categoryAmbiguity": false
+    },
+    "ISIC_0301199": {
+      "reviewId": "T17",
+      "admissibleLabels": [
+        "ROUND"
+      ],
+      "readable": true,
+      "note": "Small compact roughly rounded tan-brown patch with uneven notched/scalloped local edge and some pigment mottling. It is not strongly elongated; the soft image limits detailed side comparisons.",
+      "categoryAmbiguity": false
+    },
+    "ISIC_0124837": {
+      "reviewId": "T18",
+      "admissibleLabels": [
+        "ELONGATED"
+      ],
+      "readable": true,
+      "note": "Dark diagonally horizontal irregular spot with a lighter central slit/line and unequal connected dark portions. Elongation and uneven pigment are visible; the slit may include surface structure.",
+      "categoryAmbiguity": false
+    },
+    "ISIC_0110707": {
+      "reviewId": "T19",
+      "admissibleLabels": [],
+      "readable": false,
+      "note": "Tiny dark central patch amid strong diagonal skin lines, with an irregular tiny contour. Resolution and texture limit pigment comparison and exact outline; no confident long thin lesion is resolved.",
+      "categoryAmbiguity": false
+    },
+    "ISIC_0206688": {
+      "reviewId": "T20",
+      "admissibleLabels": [
+        "OVAL"
+      ],
+      "readable": true,
+      "note": "Faint compact vertical pink-brown patch with soft approximately rounded/oval contour and fairly even central color. The boundary is indistinct; no clearly separated lobes or dramatic elongation is visible.",
+      "categoryAmbiguity": false
+    },
+    "ISIC_0109936": {
+      "reviewId": "T21",
+      "admissibleLabels": [],
+      "readable": false,
+      "note": "Small brown area crossed by several hairs on strongly textured skin. A complete contour and spatial pigment comparison are unreliable; hairs should not be included in the lesion shape.",
+      "categoryAmbiguity": false
+    },
+    "ISIC_0111820": {
+      "reviewId": "T22",
+      "admissibleLabels": [],
+      "readable": false,
+      "note": "Very blurred, low-contrast brown diagonal/vertical smudge beneath a black padded top region. Shape and pigment distribution cannot be assessed confidently.",
+      "categoryAmbiguity": false
+    },
+    "ISIC_0167043": {
+      "reviewId": "T23",
+      "admissibleLabels": [],
+      "readable": false,
+      "note": "Several faint marks on horizontally lined skin, including red areas above and at lower right. The central target boundary is ambiguous, so confident contour, color or elongation claims are unreliable.",
+      "categoryAmbiguity": false
+    },
+    "ISIC_0206951": {
+      "reviewId": "T24",
+      "admissibleLabels": [
+        "ROUND"
+      ],
+      "readable": true,
+      "note": "Small compact rounded pink-purple spot in the upper image region, with a black padded lower band. The spot itself is fully visible but soft-edged; it does not look strongly elongated. Pigment appears darker centrally.",
+      "categoryAmbiguity": false
+    }
+  }
+}

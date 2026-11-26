@@ -1,0 +1,196 @@
+{
+  "preparedAt": "2026-11-18T11:55:50.635Z",
+  "chrome": "158.0.8127.37",
+  "specificationSha256": "5710d440f3ac13dbfdb0875c5968fb3ffa9237ae7401c9e6b0099acaae6f075e",
+  "images": [
+    {
+      "file": "g1-hand-light.jpg",
+      "sourceSha256": "e9ff1dd40ef63e32c1b2dc653870db13d4d96e7b6c6e97ef4358c306483bdcd8",
+      "rect": [
+        1080,
+        770,
+        250,
+        230
+      ],
+      "cropped": {
+        "type": "ImageBitmap",
+        "width": 250,
+        "height": 230,
+        "cropRect": [
+          1080,
+          770,
+          250,
+          230
+        ],
+        "originalWidth": 2400,
+        "originalHeight": 1792,
+        "rgbaSha256": "4cdf86770b423a53e3e27cccd4545f9ce69dfc527e97895299b8a0b9030cbec3",
+        "exactSourcePixelMatch": true
+      },
+      "preview": "crops/g1-hand-light.png",
+      "pngSha256": "776c029135df5c27fa15c406c93a54a2a016586a0a2f1a8ff1cff1c0e9b60eba"
+    },
+    {
+      "file": "g2-forearm-brown.jpg",
+      "sourceSha256": "9d935dd4728e82c41d534cbec2e851fbcae21e4adc80b351f04195e6b3055f3b",
+      "rect": [
+        1020,
+        760,
+        300,
+        220
+      ],
+      "cropped": {
+        "type": "ImageBitmap",
+        "width": 300,
+        "height": 220,
+        "cropRect": [
+          1020,
+          760,
+          300,
+          220
+        ],
+        "originalWidth": 2400,
+        "originalHeight": 1792,
+        "rgbaSha256": "70d504abf785b8c821d0715f07d1838818d7967d15478ce15ed5951448ed6b7a",
+        "exactSourcePixelMatch": true
+      },
+      "preview": "crops/g2-forearm-brown.png",
+      "pngSha256": "7d9d7eb5d4b9a66391c313ea6d5187f316f9a6470ac9b1e37896f96bf180358d"
+    },
+    {
+      "file": "g3-shoulder-dark.jpg",
+      "sourceSha256": "a0583ff06450c038098cf2fcf8ec22cf69d4428c28d70429f29ca5699c152756",
+      "rect": [
+        1020,
+        770,
+        260,
+        230
+      ],
+      "cropped": {
+        "type": "ImageBitmap",
+        "width": 260,
+        "height": 230,
+        "cropRect": [
+          1020,
+          770,
+          260,
+          230
+        ],
+        "originalWidth": 2400,
+        "originalHeight": 1792,
+        "rgbaSha256": "cb6751df51c96319118d5bb21a2676f54bee6c43f012be72ef2f17838791771a",
+        "exactSourcePixelMatch": true
+      },
+      "preview": "crops/g3-shoulder-dark.png",
+      "pngSha256": "b9e8475de235ec1845ce050f5dd236b5432f599107b000f2cad553869f0d3610"
+    },
+    {
+      "file": "g4-calf-freckled.jpg",
+      "sourceSha256": "00e211047c108806127040a76093c1e6cfc847c5960b077ade8c7eedd511b51d",
+      "rect": [
+        1090,
+        740,
+        240,
+        225
+      ],
+      "cropped": {
+        "type": "ImageBitmap",
+        "width": 240,
+        "height": 225,
+        "cropRect": [
+          1090,
+          740,
+          240,
+          225
+        ],
+        "originalWidth": 2400,
+        "originalHeight": 1792,
+        "rgbaSha256": "aecd7d64d08adf916101db42a514b711b1764120d3eb2e215692ee51e6de35c8",
+        "exactSourcePixelMatch": true
+      },
+      "preview": "crops/g4-calf-freckled.png",
+      "pngSha256": "5487dd7c7f42fce102d702daf681bcd7595900ed50185bb034bec90caf906aa6"
+    },
+    {
+      "file": "g5-forearm-olive-angled.jpg",
+      "sourceSha256": "92527415c4b115f91ec0240a8c07546a2b1d27e12c60cf133515b5e8480e371c",
+      "rect": [
+        940,
+        695,
+        440,
+        350
+      ],
+      "cropped": {
+        "type": "ImageBitmap",
+        "width": 440,
+        "height": 350,
+        "cropRect": [
+          940,
+          695,
+          440,
+          350
+        ],
+        "originalWidth": 2400,
+        "originalHeight": 1792,
+        "rgbaSha256": "60ea4cc516c0f01d85b5a6411cc0b3d9954e154d42aa2a07f5a7c6a28917e07f",
+        "exactSourcePixelMatch": true
+      },
+      "preview": "crops/g5-forearm-olive-angled.png",
+      "pngSha256": "c94ac976472c7b04502daaf9077b8aed73a9109aeb06f593a73e890d865577f6"
+    },
+    {
+      "file": "g6-back-sticker.jpg",
+      "sourceSha256": "1f1328d1f75b07cc47da311747f9d2ccb7033902d383f5babf635e892dca9bdb",
+      "rect": [
+        1030,
+        700,
+        330,
+        290
+      ],
+      "cropped": {
+        "type": "ImageBitmap",
+        "width": 330,
+        "height": 290,
+        "cropRect": [
+          1030,
+          700,
+          330,
+          290
+        ],
+        "originalWidth": 2400,
+        "originalHeight": 1792,
+        "rgbaSha256": "53f62adc24b7f70f9e6abd3da3ae4691103c0367d9afcdac1fcc80b8f7329140",
+        "exactSourcePixelMatch": true
+      },
+      "preview": "crops/g6-back-sticker.png",
+      "pngSha256": "04438aeafb8a688320376eeb9d965411639ecc86c98d3349a71f2b8d4bf804cd"
+    },
+    {
+      "file": "g7-hand-dark-small.jpg",
+      "sourceSha256": "9641d391d52d71d0ec4b942536dec7fd8210807e100196963e98ef6083629f10",
+      "rect": [
+        1115,
+        750,
+        180,
+        200
+      ],
+      "cropped": {
+        "type": "ImageBitmap",
+        "width": 180,
+        "height": 200,
+        "cropRect": [
+          1115,
+          750,
+          180,
+          200
+        ],
+        "originalWidth": 2400,
+        "originalHeight": 1792,
+        "rgbaSha256": "72da77a2ca9c5fe40aa253a03d377e226ba8360d25af062048674fbb4e4ba354",
+        "exactSourcePixelMatch": true
+      },
+      "preview": "crops/g7-hand-dark-small.png",
+      "pngSha256": "1f95cbb88d90fc4b5a68be0d660edbde4b11d13e85869ce7f0487cb77f1c1e7a"
+    }
+  ]
+}

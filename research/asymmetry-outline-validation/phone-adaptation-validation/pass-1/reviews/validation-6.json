@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "c0bb404579efc2ea3e2770aae3cacab339f4d5715b432b519381a1a2317510d7",
+  "raw": "V061\tcannot_assess\tMarker outline circles a faint, low-contrast spot; the actual spot edge is not reliably visible\nV062\tdifferent\tRounded dome with one side bulging and a darker, bumpier lower-left; the two sides look unlike\nV063\tsimilar\tRoughly round, centered crusted spot with comparable sides, though hair crosses the border\nV064\tcannot_assess\tOnly a small blood streak is visible, with no clear single spot outline\nV065\tcannot_assess\tPale, low-contrast area with an indistinct edge\nV066\tcannot_assess\tFaint pink ring and tiny marks; no reliably defined single outline\nV067\tdifferent\tIrregular reddish patch with an uneven outline and a lopsided shape; hair overlaps the edge\nV068\tcannot_assess\tGray-blue patch with an unclear border, partly covered by hair\nV069\tcannot_assess\tFaint, low-contrast area among mottled skin; no clear outline\nV070\tcannot_assess\tSeveral separate marks and scattered spots, so no single center spot is visible\nV071\tsimilar\tRoughly round reddish-purple spot with comparable sides, though the edge is soft\nV072\tdifferent\tElongated yellow, bean-like shape with a curved, uneven outline; the sides differ, and the image is blurry",
+  "decisions": [
+    {
+      "handle": "V061",
+      "answer": "cannot_assess",
+      "reason": "Marker outline circles a faint, low-contrast spot; the actual spot edge is not reliably visible"
+    },
+    {
+      "handle": "V062",
+      "answer": "different",
+      "reason": "Rounded dome with one side bulging and a darker, bumpier lower-left; the two sides look unlike"
+    },
+    {
+      "handle": "V063",
+      "answer": "similar",
+      "reason": "Roughly round, centered crusted spot with comparable sides, though hair crosses the border"
+    },
+    {
+      "handle": "V064",
+      "answer": "cannot_assess",
+      "reason": "Only a small blood streak is visible, with no clear single spot outline"
+    },
+    {
+      "handle": "V065",
+      "answer": "cannot_assess",
+      "reason": "Pale, low-contrast area with an indistinct edge"
+    },
+    {
+      "handle": "V066",
+      "answer": "cannot_assess",
+      "reason": "Faint pink ring and tiny marks; no reliably defined single outline"
+    },
+    {
+      "handle": "V067",
+      "answer": "different",
+      "reason": "Irregular reddish patch with an uneven outline and a lopsided shape; hair overlaps the edge"
+    },
+    {
+      "handle": "V068",
+      "answer": "cannot_assess",
+      "reason": "Gray-blue patch with an unclear border, partly covered by hair"
+    },
+    {
+      "handle": "V069",
+      "answer": "cannot_assess",
+      "reason": "Faint, low-contrast area among mottled skin; no clear outline"
+    },
+    {
+      "handle": "V070",
+      "answer": "cannot_assess",
+      "reason": "Several separate marks and scattered spots, so no single center spot is visible"
+    },
+    {
+      "handle": "V071",
+      "answer": "similar",
+      "reason": "Roughly round reddish-purple spot with comparable sides, though the edge is soft"
+    },
+    {
+      "handle": "V072",
+      "answer": "different",
+      "reason": "Elongated yellow, bean-like shape with a curved, uneven outline; the sides differ, and the image is blurry"
+    }
+  ]
+}

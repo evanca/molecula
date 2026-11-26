@@ -1,0 +1,35 @@
+{
+  "name": "molecula-website",
+  "private": true,
+  "description": "Molecula desktop Chrome application",
+  "dependencies": {
+    "@fontsource/figtree": "5.3.0",
+    "firebase": "13.3.0",
+    "libheif-js": "1.23.5",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@types/node": "26.6.6",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "typescript": "7.0.2",
+    "vite": "8.3.8",
+    "vitest": "5.1.0"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=24.12.0"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "lint": "tsc --noEmit",
+    "test": "vitest run tests/unit",
+    "test:browser": "playwright test",
+    "test:live": "node tests/live-on-device.mjs",
+    "test:live:check": "node tests/live-check.mjs",
+    "test:live:worry": "node tests/live-worry.mjs"
+  }
+}

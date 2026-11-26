@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "c2080cfd3150720d19f53bf411e8dbe17650433f6cb5592406942f82469cb296",
+  "raw": "V097\tdifferent\tBlocky outline with a lobed edge and a notch at the upper right; the two sides do not match.\nV098\tsimilar\tSmall, roughly round outline with a clear edge; the sides match across both axes.\nV099\tcannot_assess\tThe edge is soft and blurred, and the dark outline fades into the surrounding skin.\nV100\tdifferent\tRound main body with a distinct protrusion on the right only.\nV101\tsimilar\tRoughly round, even outline; the surrounding pen ring is not part of the spot.\nV102\tcannot_assess\tRaised area in heavy shadow with low-contrast edges; no reliable outline.\nV103\tdifferent\tRagged, patchy edge that extends further on the upper left than elsewhere.\nV104\tcannot_assess\tSmall orange patch sits beside a bright glare area, so the true outline is unclear.\nV105\tsimilar\tSmall, compact, roundish outline with matching sides.\nV106\tcannot_assess\tThe image is blurred and the edges are soft, so the outline cannot be judged reliably.\nV107\tcannot_assess\tFaint, low-contrast edge that blends into the surrounding skin.\nV108\tsimilar\tFairly clear oval outline with matching sides, despite the surface texture.",
+  "decisions": [
+    {
+      "handle": "V097",
+      "answer": "different",
+      "reason": "Blocky outline with a lobed edge and a notch at the upper right; the two sides do not match."
+    },
+    {
+      "handle": "V098",
+      "answer": "similar",
+      "reason": "Small, roughly round outline with a clear edge; the sides match across both axes."
+    },
+    {
+      "handle": "V099",
+      "answer": "cannot_assess",
+      "reason": "The edge is soft and blurred, and the dark outline fades into the surrounding skin."
+    },
+    {
+      "handle": "V100",
+      "answer": "different",
+      "reason": "Round main body with a distinct protrusion on the right only."
+    },
+    {
+      "handle": "V101",
+      "answer": "similar",
+      "reason": "Roughly round, even outline; the surrounding pen ring is not part of the spot."
+    },
+    {
+      "handle": "V102",
+      "answer": "cannot_assess",
+      "reason": "Raised area in heavy shadow with low-contrast edges; no reliable outline."
+    },
+    {
+      "handle": "V103",
+      "answer": "different",
+      "reason": "Ragged, patchy edge that extends further on the upper left than elsewhere."
+    },
+    {
+      "handle": "V104",
+      "answer": "cannot_assess",
+      "reason": "Small orange patch sits beside a bright glare area, so the true outline is unclear."
+    },
+    {
+      "handle": "V105",
+      "answer": "similar",
+      "reason": "Small, compact, roundish outline with matching sides."
+    },
+    {
+      "handle": "V106",
+      "answer": "cannot_assess",
+      "reason": "The image is blurred and the edges are soft, so the outline cannot be judged reliably."
+    },
+    {
+      "handle": "V107",
+      "answer": "cannot_assess",
+      "reason": "Faint, low-contrast edge that blends into the surrounding skin."
+    },
+    {
+      "handle": "V108",
+      "answer": "similar",
+      "reason": "Fairly clear oval outline with matching sides, despite the surface texture."
+    }
+  ]
+}

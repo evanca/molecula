@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "fd2c526f879b9c5c06c73669559cc576effba3481e7cc015f8f6702231a713db",
+  "raw": "V109\tsimilar\tCompact dark oval with a smooth outline; both sides mirror each other.\nV110\tcannot_assess\tDiffuse red-brown area with no distinct single spot outline.\nV111\tcannot_assess\tHairs cross the spot and its edges, so the outline can't be judged reliably.\nV112\tcannot_assess\tOnly a hand-drawn marker outline is clear; the spot's own edge is not distinguishable.\nV113\tcannot_assess\tRed area with a fragmented, unclear edge and a marker stroke over it.\nV114\tcannot_assess\tFaint, low-contrast purplish patch with no defined border.\nV115\tcannot_assess\tNo distinct single spot is visible.\nV116\tdifferent\tLobed, notched outline with a protruding upper-left part; the two sides clearly differ.\nV117\tcannot_assess\tDark patch sits within blurry red surroundings, so the edge is not reliably visible.\nV118\tcannot_assess\tOnly a marker-drawn ring is clear, and hairs cover the area; the spot's edge is not visible.\nV119\tcannot_assess\tA round dark spot, a larger irregular patch and a second spot are all present, so the intended single spot is unclear.\nV120\tcannot_assess\tNo defined spot; shiny droplets and texture obscure any outline.",
+  "decisions": [
+    {
+      "handle": "V109",
+      "answer": "similar",
+      "reason": "Compact dark oval with a smooth outline; both sides mirror each other."
+    },
+    {
+      "handle": "V110",
+      "answer": "cannot_assess",
+      "reason": "Diffuse red-brown area with no distinct single spot outline."
+    },
+    {
+      "handle": "V111",
+      "answer": "cannot_assess",
+      "reason": "Hairs cross the spot and its edges, so the outline can't be judged reliably."
+    },
+    {
+      "handle": "V112",
+      "answer": "cannot_assess",
+      "reason": "Only a hand-drawn marker outline is clear; the spot's own edge is not distinguishable."
+    },
+    {
+      "handle": "V113",
+      "answer": "cannot_assess",
+      "reason": "Red area with a fragmented, unclear edge and a marker stroke over it."
+    },
+    {
+      "handle": "V114",
+      "answer": "cannot_assess",
+      "reason": "Faint, low-contrast purplish patch with no defined border."
+    },
+    {
+      "handle": "V115",
+      "answer": "cannot_assess",
+      "reason": "No distinct single spot is visible."
+    },
+    {
+      "handle": "V116",
+      "answer": "different",
+      "reason": "Lobed, notched outline with a protruding upper-left part; the two sides clearly differ."
+    },
+    {
+      "handle": "V117",
+      "answer": "cannot_assess",
+      "reason": "Dark patch sits within blurry red surroundings, so the edge is not reliably visible."
+    },
+    {
+      "handle": "V118",
+      "answer": "cannot_assess",
+      "reason": "Only a marker-drawn ring is clear, and hairs cover the area; the spot's edge is not visible."
+    },
+    {
+      "handle": "V119",
+      "answer": "cannot_assess",
+      "reason": "A round dark spot, a larger irregular patch and a second spot are all present, so the intended single spot is unclear."
+    },
+    {
+      "handle": "V120",
+      "answer": "cannot_assess",
+      "reason": "No defined spot; shiny droplets and texture obscure any outline."
+    }
+  ]
+}

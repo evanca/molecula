@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "65d70ffacee76f662d8730a6b4ca2a2e72b9085cd803e63abd5d4d70914b0e8f",
+  "raw": "V109\tcannot_assess\thair overlaps the spot and obscures the outline\nV110\tcannot_assess\tdark hair surrounds and overlaps the lumpy spot edge, so the outline is unclear\nV111\tdifferent\tirregular, lumpy outline with clearly unequal sides\nV112\tcannot_assess\tblurry, low contrast, and the edges blend into the dark surroundings\nV113\tdifferent\tirregular, notched outline with uneven sides\nV114\tcannot_assess\tlow contrast and a faded edge, plus a pale patch on one side, so the outline is unclear\nV115\tcannot_assess\thair and redness obscure the faint, blurred edge\nV116\tsimilar\tcompact oval with matching sides, though the edge is slightly fuzzy\nV117\tsimilar\tsmooth oval with matching sides along both axes\nV118\tdifferent\ttapered, uneven outline with a fading edge on one side\nV119\tsimilar\telongated, smooth oval with matching sides\nV120\tsimilar\trounded outline with matching sides; a thin hair at the bottom edge does not obscure it",
+  "decisions": [
+    {
+      "handle": "V109",
+      "answer": "cannot_assess",
+      "reason": "hair overlaps the spot and obscures the outline"
+    },
+    {
+      "handle": "V110",
+      "answer": "cannot_assess",
+      "reason": "dark hair surrounds and overlaps the lumpy spot edge, so the outline is unclear"
+    },
+    {
+      "handle": "V111",
+      "answer": "different",
+      "reason": "irregular, lumpy outline with clearly unequal sides"
+    },
+    {
+      "handle": "V112",
+      "answer": "cannot_assess",
+      "reason": "blurry, low contrast, and the edges blend into the dark surroundings"
+    },
+    {
+      "handle": "V113",
+      "answer": "different",
+      "reason": "irregular, notched outline with uneven sides"
+    },
+    {
+      "handle": "V114",
+      "answer": "cannot_assess",
+      "reason": "low contrast and a faded edge, plus a pale patch on one side, so the outline is unclear"
+    },
+    {
+      "handle": "V115",
+      "answer": "cannot_assess",
+      "reason": "hair and redness obscure the faint, blurred edge"
+    },
+    {
+      "handle": "V116",
+      "answer": "similar",
+      "reason": "compact oval with matching sides, though the edge is slightly fuzzy"
+    },
+    {
+      "handle": "V117",
+      "answer": "similar",
+      "reason": "smooth oval with matching sides along both axes"
+    },
+    {
+      "handle": "V118",
+      "answer": "different",
+      "reason": "tapered, uneven outline with a fading edge on one side"
+    },
+    {
+      "handle": "V119",
+      "answer": "similar",
+      "reason": "elongated, smooth oval with matching sides"
+    },
+    {
+      "handle": "V120",
+      "answer": "similar",
+      "reason": "rounded outline with matching sides; a thin hair at the bottom edge does not obscure it"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "95fc13da85c6e294a40a7f19585441811128668d93c5f0eef6cc142735f2b512",
+  "raw": "V037\tsimilar\tSmooth, compact oval with an even edge on both sides\nV038\tcannot_assess\tSmall spot with a crust and a dark opening, and no clear single outline\nV039\tcannot_assess\tScaly, mottled area with dark patches and hair, and the edges blend into the surrounding skin\nV040\tcannot_assess\tOnly a tiny red dot on pink skin, with no distinct outline\nV041\tdifferent\tLobulated, bumpy outline with uneven projections on different sides\nV042\tsimilar\tRound, evenly bordered dark spot with only a small bump on its edge\nV043\tcannot_assess\tFaint pink patch with low contrast and a blurred edge\nV044\tcannot_assess\tPale, low-contrast area with no defined border\nV045\tcannot_assess\tHair and a pen-mark ring obscure the outline\nV046\tcannot_assess\tDiffuse pink area with blurred borders and no distinct single outline\nV047\tsimilar\tWhitish patch with a roughly oval outline and fairly even sides\nV048\tdifferent\tDark spot with a lobed extension on one side and uneven edges, partly crossed by hair",
+  "decisions": [
+    {
+      "handle": "V037",
+      "answer": "similar",
+      "reason": "Smooth, compact oval with an even edge on both sides"
+    },
+    {
+      "handle": "V038",
+      "answer": "cannot_assess",
+      "reason": "Small spot with a crust and a dark opening, and no clear single outline"
+    },
+    {
+      "handle": "V039",
+      "answer": "cannot_assess",
+      "reason": "Scaly, mottled area with dark patches and hair, and the edges blend into the surrounding skin"
+    },
+    {
+      "handle": "V040",
+      "answer": "cannot_assess",
+      "reason": "Only a tiny red dot on pink skin, with no distinct outline"
+    },
+    {
+      "handle": "V041",
+      "answer": "different",
+      "reason": "Lobulated, bumpy outline with uneven projections on different sides"
+    },
+    {
+      "handle": "V042",
+      "answer": "similar",
+      "reason": "Round, evenly bordered dark spot with only a small bump on its edge"
+    },
+    {
+      "handle": "V043",
+      "answer": "cannot_assess",
+      "reason": "Faint pink patch with low contrast and a blurred edge"
+    },
+    {
+      "handle": "V044",
+      "answer": "cannot_assess",
+      "reason": "Pale, low-contrast area with no defined border"
+    },
+    {
+      "handle": "V045",
+      "answer": "cannot_assess",
+      "reason": "Hair and a pen-mark ring obscure the outline"
+    },
+    {
+      "handle": "V046",
+      "answer": "cannot_assess",
+      "reason": "Diffuse pink area with blurred borders and no distinct single outline"
+    },
+    {
+      "handle": "V047",
+      "answer": "similar",
+      "reason": "Whitish patch with a roughly oval outline and fairly even sides"
+    },
+    {
+      "handle": "V048",
+      "answer": "different",
+      "reason": "Dark spot with a lobed extension on one side and uneven edges, partly crossed by hair"
+    }
+  ]
+}

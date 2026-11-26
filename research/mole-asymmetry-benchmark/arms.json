@@ -1,0 +1,205 @@
+{
+  "issue": 59,
+  "shapeTraining": "Full-image archive CNN and MobileNetV3 Small features; ridge head fit on all agreed development originals and the predefined framing variants.",
+  "shapeWeights": {
+    "direct-archive.pt": "7313ec11afa06a9582b12f7c7c2a3c85e122a903f3a2303a02f75e065155a8ec",
+    "mobilenet_v3_small-047dcff4.pth": "047dcff4addef86ea5bc2eff13c9614dc11f47ab1160d0a71a25e7db994f4e1f"
+  },
+  "shapeHeadSha256": "3ef442ddd06f5d7c6033a87bf330cb5c8e6d63a22cb1363f3e27998df9747661",
+  "shapeSourceHashes": {
+    "learn_archive.py": "b163ee774c8f0c60e6319e32b25406348fa70fa6c64b48758bf7dd9318aff24c",
+    "learn_transfer_backbone.py": "2a8af0c43eb7eab5cf414547f90de0caa22dd51a493e5305cbbd77a0813bf4b4",
+    "adapt_phone_heads.py": "14dad639eca1a9eb206dc98e017dc289839aec3c017271fb09d3b9477c08b3de",
+    "evaluate_full_frame_stability.py": "c85a25122c47f3339a2fd8455993767ff0a57f9568907f3db76dd042a139e44e",
+    "train_joint_labels.py": "c7fe78b67dd730d4c042974042165c89b0b6c7a5386eda557a4503a87b5ae1ab"
+  },
+  "shapeTrainingHashes": {
+    "phone": "4db029cd9891c5493aeef59ad9f218bfc32b0b1a02814b281ca5754d3f4327bf",
+    "direct-phone": "14a2ec510f97e669a455048210c48da2c8e380b78dd833cc1becf0a0ce3229f3",
+    "phone-adaptation-validation": "e9ff4dd2bb6e1a74d8dd81ce7c47849b5317aed48727c5f6c59f538ba541d4f8"
+  },
+  "builtinComponents": {
+    "gemma4": "gemma4_component 2026.11.3.1140",
+    "v3Nano": "nano_v3_gpu_component 2025.8.8.1141"
+  },
+  "builtinOptions": {
+    "expectedInputs": [
+      {
+        "type": "text",
+        "languages": [
+          "en"
+        ]
+      },
+      {
+        "type": "image"
+      }
+    ],
+    "expectedOutputs": [
+      {
+        "type": "text",
+        "languages": [
+          "en"
+        ]
+      }
+    ]
+  },
+  "builtinTemplates": {
+    "gemma4": {
+      "arm": 3,
+      "parts": [
+        {
+          "image": "{image}"
+        },
+        {
+          "text": "Look at the visible spot only. Describe asymmetry (A). Choose one of: Sides appear similar; Sides appear different; Cannot assess from this image. If detail is missing, use the cannot-assess option. Give uncertainty. Do not diagnose or infer risk."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "A"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "A": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "Sides appear similar",
+                  "Sides appear different",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "v3Nano": {
+      "arm": 1,
+      "parts": [
+        {
+          "text": "Look at the visible spot only. Describe asymmetry (A), edge (B) and shades (C). Choose the permitted descriptions. If detail is missing, use the cannot-assess option. Give uncertainty for each. Do not diagnose or infer risk."
+        },
+        {
+          "image": "{image}"
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "A",
+          "B",
+          "C"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "A": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "Sides appear similar",
+                  "Sides appear different",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          },
+          "B": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "Edge appears even",
+                  "Edge appears uneven",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          },
+          "C": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "One visible shade",
+                  "Several visible shades",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "builtinSourceSha256": "37592ee96c38ea9b4131eff302e298cf83f3bf63b5114c94c9140d0a766b48df",
+  "bundleSha256": "eae485bc1682f44f67c6b4d9e5792e93d5b22c31b40180b084ace5a22ffc5496",
+  "runnerSha256": "6bd85d611bb8bae283f120e371a684778235db8fe17a9f01074cef824c41e205",
+  "scoreSha256": "b9054cbf09bb68fe44f0454bd25e6aae8047883937e94413ed427a1bda353a16",
+  "reviewPromptSha256": "da4e28d79ab2da9133bfea08a9c3b30624319d447c7d2f0795192fb406b791b4",
+  "comparison": {
+    "minimumPerClass": 8,
+    "balancedAccuracy": 0.7,
+    "mustBeatMajorityCorrect": true,
+    "abstentionsCountAsMisses": true
+  }
+}

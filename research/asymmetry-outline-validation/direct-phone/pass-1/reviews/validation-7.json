@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "743ed94e7656f7d5de4a22a1c1a85349b75c69a59bdee84017378b108faf2fcf",
+  "raw": "V073\tcannot_assess\thair, blue marks, and several pale patches; no single clear spot outline\nV074\tcannot_assess\tvery faint, low-contrast outline\nV075\tcannot_assess\tdiffuse red textured area with no distinct single outline\nV076\tsimilar\troughly round raised spot with even outline on both axes\nV077\tdifferent\tirregular red patch with a side lobe extending to the upper right; sides unequal\nV078\tcannot_assess\tfaint, low-contrast patch with indistinct borders\nV079\tdifferent\tdark spot with uneven outline and scattered dark specks on the right side\nV080\tcannot_assess\tmultiple faint pink areas, no single clear outline\nV081\tsimilar\tcompact dark oval with fairly matching sides along its long and short axes\nV082\tsimilar\troughly round crusted center with even outline; pen marks surround it\nV083\tsimilar\tround central spot with an even pink halo\nV084\tcannot_assess\thair covers the area and contrast is low; outline not visible",
+  "decisions": [
+    {
+      "handle": "V073",
+      "answer": "cannot_assess",
+      "reason": "hair, blue marks, and several pale patches; no single clear spot outline"
+    },
+    {
+      "handle": "V074",
+      "answer": "cannot_assess",
+      "reason": "very faint, low-contrast outline"
+    },
+    {
+      "handle": "V075",
+      "answer": "cannot_assess",
+      "reason": "diffuse red textured area with no distinct single outline"
+    },
+    {
+      "handle": "V076",
+      "answer": "similar",
+      "reason": "roughly round raised spot with even outline on both axes"
+    },
+    {
+      "handle": "V077",
+      "answer": "different",
+      "reason": "irregular red patch with a side lobe extending to the upper right; sides unequal"
+    },
+    {
+      "handle": "V078",
+      "answer": "cannot_assess",
+      "reason": "faint, low-contrast patch with indistinct borders"
+    },
+    {
+      "handle": "V079",
+      "answer": "different",
+      "reason": "dark spot with uneven outline and scattered dark specks on the right side"
+    },
+    {
+      "handle": "V080",
+      "answer": "cannot_assess",
+      "reason": "multiple faint pink areas, no single clear outline"
+    },
+    {
+      "handle": "V081",
+      "answer": "similar",
+      "reason": "compact dark oval with fairly matching sides along its long and short axes"
+    },
+    {
+      "handle": "V082",
+      "answer": "similar",
+      "reason": "roughly round crusted center with even outline; pen marks surround it"
+    },
+    {
+      "handle": "V083",
+      "answer": "similar",
+      "reason": "round central spot with an even pink halo"
+    },
+    {
+      "handle": "V084",
+      "answer": "cannot_assess",
+      "reason": "hair covers the area and contrast is low; outline not visible"
+    }
+  ]
+}

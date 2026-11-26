@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "3aa60924283453afff832223c47123f4b66e147a40070da34ab5b8e6349b97ca",
+  "raw": "V049\tsimilar\tCompact oval with a fairly even outline on both sides.\nV050\tcannot_assess\tPen ring surrounds a tiny, faint center and no clear outline is visible.\nV051\tcannot_assess\tDiffuse redness on the nose with no single defined spot.\nV052\tsimilar\tBrown oval with soft edges that look roughly mirrored along both axes.\nV053\tcannot_assess\tDiffuse pink patch with hair and low contrast, so the edge is unclear.\nV054\tcannot_assess\tVery small faint center obscured by hair, with no clear border.\nV055\tcannot_assess\tFaint ink ring and low contrast, so the spot's own outline is not clear.\nV056\tcannot_assess\tDiffuse red area with hair crossing it and no defined edge.\nV057\tcannot_assess\tFaint pinkish area with low contrast and an indistinct border.\nV058\tcannot_assess\tHair and ink marks cover the spot, so the outline is not reliably visible.\nV059\tdifferent\tIrregular crusted outline with uneven projections and multiple dark foci, so the sides clearly differ.\nV060\tcannot_assess\tPale, low-contrast patch with no clear edge.",
+  "decisions": [
+    {
+      "handle": "V049",
+      "answer": "similar",
+      "reason": "Compact oval with a fairly even outline on both sides."
+    },
+    {
+      "handle": "V050",
+      "answer": "cannot_assess",
+      "reason": "Pen ring surrounds a tiny, faint center and no clear outline is visible."
+    },
+    {
+      "handle": "V051",
+      "answer": "cannot_assess",
+      "reason": "Diffuse redness on the nose with no single defined spot."
+    },
+    {
+      "handle": "V052",
+      "answer": "similar",
+      "reason": "Brown oval with soft edges that look roughly mirrored along both axes."
+    },
+    {
+      "handle": "V053",
+      "answer": "cannot_assess",
+      "reason": "Diffuse pink patch with hair and low contrast, so the edge is unclear."
+    },
+    {
+      "handle": "V054",
+      "answer": "cannot_assess",
+      "reason": "Very small faint center obscured by hair, with no clear border."
+    },
+    {
+      "handle": "V055",
+      "answer": "cannot_assess",
+      "reason": "Faint ink ring and low contrast, so the spot's own outline is not clear."
+    },
+    {
+      "handle": "V056",
+      "answer": "cannot_assess",
+      "reason": "Diffuse red area with hair crossing it and no defined edge."
+    },
+    {
+      "handle": "V057",
+      "answer": "cannot_assess",
+      "reason": "Faint pinkish area with low contrast and an indistinct border."
+    },
+    {
+      "handle": "V058",
+      "answer": "cannot_assess",
+      "reason": "Hair and ink marks cover the spot, so the outline is not reliably visible."
+    },
+    {
+      "handle": "V059",
+      "answer": "different",
+      "reason": "Irregular crusted outline with uneven projections and multiple dark foci, so the sides clearly differ."
+    },
+    {
+      "handle": "V060",
+      "answer": "cannot_assess",
+      "reason": "Pale, low-contrast patch with no clear edge."
+    }
+  ]
+}

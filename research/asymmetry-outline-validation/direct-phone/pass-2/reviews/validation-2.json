@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "45436ba50ba9e20e35cf8915b537fac37b78b750461098ac8fcd29fa87068df4",
+  "raw": "V013\tdifferent\tLobulated outline with a bulge at the lower right that has no counterpart on the upper left.\nV014\tcannot_assess\tGray scaly patch with faint edges against wrinkled skin; the outline is not reliably visible.\nV015\tcannot_assess\tPurple ink marking hides the actual spot edge.\nV016\tcannot_assess\tSeveral small spots and no single clear center spot.\nV017\tcannot_assess\tDiffuse pinkish patch with hair and glare, so no distinct outline.\nV018\tcannot_assess\tNo clearly visible single spot, only low-contrast faint redness.\nV019\tdifferent\tDark scalloped outline with uneven lobes and notches, so the two sides do not match.\nV020\tcannot_assess\tSmall crusty area with ill-defined, low-contrast borders.\nV021\tsimilar\tCompact tilted oval with comparable sides across both axes despite the bumpy surface.\nV022\tcannot_assess\tDiffuse redness with no distinct spot outline.\nV023\tsimilar\tRoughly round, evenly bordered shape with matching sides.\nV024\tcannot_assess\tHair crosses the spot and obscures the outline.",
+  "decisions": [
+    {
+      "handle": "V013",
+      "answer": "different",
+      "reason": "Lobulated outline with a bulge at the lower right that has no counterpart on the upper left."
+    },
+    {
+      "handle": "V014",
+      "answer": "cannot_assess",
+      "reason": "Gray scaly patch with faint edges against wrinkled skin; the outline is not reliably visible."
+    },
+    {
+      "handle": "V015",
+      "answer": "cannot_assess",
+      "reason": "Purple ink marking hides the actual spot edge."
+    },
+    {
+      "handle": "V016",
+      "answer": "cannot_assess",
+      "reason": "Several small spots and no single clear center spot."
+    },
+    {
+      "handle": "V017",
+      "answer": "cannot_assess",
+      "reason": "Diffuse pinkish patch with hair and glare, so no distinct outline."
+    },
+    {
+      "handle": "V018",
+      "answer": "cannot_assess",
+      "reason": "No clearly visible single spot, only low-contrast faint redness."
+    },
+    {
+      "handle": "V019",
+      "answer": "different",
+      "reason": "Dark scalloped outline with uneven lobes and notches, so the two sides do not match."
+    },
+    {
+      "handle": "V020",
+      "answer": "cannot_assess",
+      "reason": "Small crusty area with ill-defined, low-contrast borders."
+    },
+    {
+      "handle": "V021",
+      "answer": "similar",
+      "reason": "Compact tilted oval with comparable sides across both axes despite the bumpy surface."
+    },
+    {
+      "handle": "V022",
+      "answer": "cannot_assess",
+      "reason": "Diffuse redness with no distinct spot outline."
+    },
+    {
+      "handle": "V023",
+      "answer": "similar",
+      "reason": "Roughly round, evenly bordered shape with matching sides."
+    },
+    {
+      "handle": "V024",
+      "answer": "cannot_assess",
+      "reason": "Hair crosses the spot and obscures the outline."
+    }
+  ]
+}

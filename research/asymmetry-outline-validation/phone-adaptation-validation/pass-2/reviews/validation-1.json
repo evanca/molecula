@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "10fb18ec6f86bcfbcb0862391153b239c4797ba7e5377f50a7a583e1c5e35bc3",
+  "raw": "V001\tcannot_assess\tNo single distinct spot; hair and diffuse texture obscure any outline\nV002\tcannot_assess\tFaint, diffuse pinkish-purple area with indistinct borders and low contrast\nV003\tcannot_assess\tLow-contrast reddish patch with unclear edges\nV004\tcannot_assess\tFaint pink area with a dark line mark; outline unclear and no single defined spot\nV005\tdifferent\tIrregular reddish lesion with uneven outline and a crusted, notched side\nV006\tdifferent\tPale patch with an irregular, angular outline; sides differ\nV007\tsimilar\tRoughly round, pen-circled spot with comparable sides on both axes\nV008\tcannot_assess\tNo distinct single spot visible on the nose\nV009\tsimilar\tDark, compact oval with a smooth outline and matching sides on both axes\nV010\tcannot_assess\tHair overlies the area and edges are indistinct\nV011\tcannot_assess\tHair and diffuse patchy texture prevent a clear outline\nV012\tdifferent\tUneven outline with a protruding lobe on one side; the two sides differ",
+  "decisions": [
+    {
+      "handle": "V001",
+      "answer": "cannot_assess",
+      "reason": "No single distinct spot; hair and diffuse texture obscure any outline"
+    },
+    {
+      "handle": "V002",
+      "answer": "cannot_assess",
+      "reason": "Faint, diffuse pinkish-purple area with indistinct borders and low contrast"
+    },
+    {
+      "handle": "V003",
+      "answer": "cannot_assess",
+      "reason": "Low-contrast reddish patch with unclear edges"
+    },
+    {
+      "handle": "V004",
+      "answer": "cannot_assess",
+      "reason": "Faint pink area with a dark line mark; outline unclear and no single defined spot"
+    },
+    {
+      "handle": "V005",
+      "answer": "different",
+      "reason": "Irregular reddish lesion with uneven outline and a crusted, notched side"
+    },
+    {
+      "handle": "V006",
+      "answer": "different",
+      "reason": "Pale patch with an irregular, angular outline; sides differ"
+    },
+    {
+      "handle": "V007",
+      "answer": "similar",
+      "reason": "Roughly round, pen-circled spot with comparable sides on both axes"
+    },
+    {
+      "handle": "V008",
+      "answer": "cannot_assess",
+      "reason": "No distinct single spot visible on the nose"
+    },
+    {
+      "handle": "V009",
+      "answer": "similar",
+      "reason": "Dark, compact oval with a smooth outline and matching sides on both axes"
+    },
+    {
+      "handle": "V010",
+      "answer": "cannot_assess",
+      "reason": "Hair overlies the area and edges are indistinct"
+    },
+    {
+      "handle": "V011",
+      "answer": "cannot_assess",
+      "reason": "Hair and diffuse patchy texture prevent a clear outline"
+    },
+    {
+      "handle": "V012",
+      "answer": "different",
+      "reason": "Uneven outline with a protruding lobe on one side; the two sides differ"
+    }
+  ]
+}

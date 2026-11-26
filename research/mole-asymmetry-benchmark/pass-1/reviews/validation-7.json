@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "90863c97332e3398b5cf2479a26c7aaabdcad5b90093ea463c20d580bf99aee1",
+  "raw": "V073\tcannot_assess\tHairs cross the spot and its edge is partly obscured, so the outline is unreliable\nV074\tsimilar\tRound, even outline with matching sides on both axes\nV075\tdifferent\tIrregular outline with a bulge on one side and a narrower, tapered other side\nV076\tdifferent\tRounded top with a pointed lower edge, so the two sides do not match\nV077\tsimilar\tCompact oval with matching sides along both axes\nV078\tcannot_assess\tDense hair and faint low-contrast edge prevent a clear outline\nV079\tcannot_assess\tRaised bumpy lesion with hairs and shadowing, so the outline is not reliably clear\nV080\tcannot_assess\tFaded, diffuse edge with a drawn marker ring around it, so the outline is not reliably clear\nV081\tcannot_assess\tFaint low-contrast bump with nearby hair and a skin fold, so the outline is not clear\nV082\tdifferent\tIrregular, notched outline with uneven sides\nV083\tcannot_assess\tTwo adjacent spots, so there is no single reliably visible spot\nV084\tsimilar\tSmooth oval with matching sides across both axes",
+  "decisions": [
+    {
+      "handle": "V073",
+      "answer": "cannot_assess",
+      "reason": "Hairs cross the spot and its edge is partly obscured, so the outline is unreliable"
+    },
+    {
+      "handle": "V074",
+      "answer": "similar",
+      "reason": "Round, even outline with matching sides on both axes"
+    },
+    {
+      "handle": "V075",
+      "answer": "different",
+      "reason": "Irregular outline with a bulge on one side and a narrower, tapered other side"
+    },
+    {
+      "handle": "V076",
+      "answer": "different",
+      "reason": "Rounded top with a pointed lower edge, so the two sides do not match"
+    },
+    {
+      "handle": "V077",
+      "answer": "similar",
+      "reason": "Compact oval with matching sides along both axes"
+    },
+    {
+      "handle": "V078",
+      "answer": "cannot_assess",
+      "reason": "Dense hair and faint low-contrast edge prevent a clear outline"
+    },
+    {
+      "handle": "V079",
+      "answer": "cannot_assess",
+      "reason": "Raised bumpy lesion with hairs and shadowing, so the outline is not reliably clear"
+    },
+    {
+      "handle": "V080",
+      "answer": "cannot_assess",
+      "reason": "Faded, diffuse edge with a drawn marker ring around it, so the outline is not reliably clear"
+    },
+    {
+      "handle": "V081",
+      "answer": "cannot_assess",
+      "reason": "Faint low-contrast bump with nearby hair and a skin fold, so the outline is not clear"
+    },
+    {
+      "handle": "V082",
+      "answer": "different",
+      "reason": "Irregular, notched outline with uneven sides"
+    },
+    {
+      "handle": "V083",
+      "answer": "cannot_assess",
+      "reason": "Two adjacent spots, so there is no single reliably visible spot"
+    },
+    {
+      "handle": "V084",
+      "answer": "similar",
+      "reason": "Smooth oval with matching sides across both axes"
+    }
+  ]
+}

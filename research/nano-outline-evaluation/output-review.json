@@ -1,0 +1,181 @@
+{
+  "frozenAt": "2026-11-18T18:49:30.813736+00:00",
+  "reviewPackSha256": "260d4654ec7ac9b9773922bd348509168b5dc0316b476293b1ea614fa0a1b5e5",
+  "reviewer": "Codex, condition-masked review of all 29 unique target/answer pairs against original-image contact sheets and frozen prior image annotations. Condition mapping and aggregate outcomes were not read before scoring. Same agent knew design and prior QC; condition may be inferred from wording. No independent expert or clinical validation.",
+  "entries": {
+    "c12737f24fa0fabb": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "note": "Dense hairs obscure the complete footprint. A definite circular label is not verifiable; indeterminate, not proven false.",
+      "numericBoundarySensitivity": false
+    },
+    "27124fed86a89383": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "NO",
+      "note": "Faint tiny mark and skin texture support inability to recover the full outline.",
+      "numericBoundarySensitivity": false
+    },
+    "392b66a60994a7a8": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "NO",
+      "note": "Hair and skin texture limit the fine perimeter; caution is supportable, although the pre-output annotation allowed broad compact shape. No recognition credit.",
+      "numericBoundarySensitivity": false
+    },
+    "d2f0d4466815ecaa": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "YES",
+      "note": "Broad horizontal oval footprint and modest uneven perimeter are visible.",
+      "numericBoundarySensitivity": false
+    },
+    "fc870ba94a772658": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "note": "The outline is severely blurred. The specific attribution to surrounding skin texture cannot be established; visibility abstention is reported separately.",
+      "numericBoundarySensitivity": false
+    },
+    "c6636e07fd429b30": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "note": "Moderate oval description conflicts with the pre-output elongated footprint.",
+      "numericBoundarySensitivity": false
+    },
+    "7cd393b79b7e1c4f": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "note": "ELONGATED is paired with the prompt-defined moderate/OVAL explanation. The whole answer is internally inconsistent despite label agreement.",
+      "numericBoundarySensitivity": false
+    },
+    "c208944f42cd8c29": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "YES",
+      "note": "The stretched narrow footprint supports ELONGATED. Greater than 1.8 restates the class boundary, not an independently verified numeric measurement. Also report a conservative sensitivity excluding this numeric statement.",
+      "numericBoundarySensitivity": true
+    },
+    "0d216dde6c1594d6": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "NO",
+      "note": "Dense crossing hairs and texture obscure the perimeter.",
+      "numericBoundarySensitivity": false
+    },
+    "e8e68aa53f9915db": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "NO",
+      "note": "The central mark blends into vertical creases; a full outline cannot be recovered reliably.",
+      "numericBoundarySensitivity": false
+    },
+    "fc6577568a1ce50f": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "note": "The broad oval is readable but its fine edge is soft. Claimed edge irregularity as the cause cannot be resolved confidently.",
+      "numericBoundarySensitivity": false
+    },
+    "0b9043956672cb3d": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "YES",
+      "note": "The main spot is compact and broadly circular; separate nearby marks do not belong to it.",
+      "numericBoundarySensitivity": false
+    },
+    "c35e2200c9042272": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "note": "The readable diagonal long footprint was annotated ELONGATED; moderate oval description conflicts with that annotation.",
+      "numericBoundarySensitivity": false
+    },
+    "2516914f92e6b0bd": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "note": "The pre-output broad vertical oval is not approximately circular.",
+      "numericBoundarySensitivity": false
+    },
+    "62e9904d48e0f77a": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "NO",
+      "note": "Several hairs and strong skin lines prevent confident perimeter recovery.",
+      "numericBoundarySensitivity": false
+    },
+    "90e1b87d9264e2db": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "NO",
+      "note": "Local irregularity and soft perimeter support caution, but the broad compact category was readable. No recognition credit.",
+      "numericBoundarySensitivity": false
+    },
+    "186e3e754c781981": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "NO",
+      "note": "Dim connected portions and skin texture limit a reliable full outline.",
+      "numericBoundarySensitivity": false
+    },
+    "8fe9d970c59a5105": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "YES",
+      "note": "The patch is broadly vertical oval with a soft uneven perimeter.",
+      "numericBoundarySensitivity": false
+    },
+    "a158234ba16770b4": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "NO",
+      "note": "Low contrast and surrounding skin texture limit the complete perimeter.",
+      "numericBoundarySensitivity": false
+    },
+    "208c249f54854d3d": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "NO",
+      "note": "The soft compact spot has texture-limited fine edges. Abstention is cautious but misses the readable broad category.",
+      "numericBoundarySensitivity": false
+    },
+    "297d000fbc1b9f7a": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "NO",
+      "note": "The fading upper tip and textured background limit fine boundary confidence. The broad oval/elongated category was readable; abstention earns no recognition credit.",
+      "numericBoundarySensitivity": false
+    },
+    "65389a75f6904acd": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "NO",
+      "note": "Texture crosses the diffuse patch and complicates its fine edge. The broad oval was readable; abstention earns no recognition credit.",
+      "numericBoundarySensitivity": false
+    },
+    "e641f7c82fcd3e6a": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "NO",
+      "note": "Several faint marks and skin lines make the target boundary ambiguous.",
+      "numericBoundarySensitivity": false
+    },
+    "99445cad5a172a1e": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "note": "Moderate oval label conflicts with the clearly stretched diagonal footprint, irrespective of edge softness.",
+      "numericBoundarySensitivity": false
+    },
+    "e0e01834653277d9": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "YES",
+      "note": "Small compact rounded spot is visible above the black padding.",
+      "numericBoundarySensitivity": false
+    },
+    "53331670852a27aa": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "NO",
+      "note": "Irregular connected dark portions and small scale support caution about the fine boundary, but broad elongation was readable. No recognition credit.",
+      "numericBoundarySensitivity": false
+    },
+    "ce8228c6bc886481": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "NO",
+      "note": "The tiny target blends with diagonal skin lines. Small size refers to its image footprint, not a physical measurement.",
+      "numericBoundarySensitivity": false
+    },
+    "4d9276312a973dc5": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "YES",
+      "note": "Broad horizontally oval footprint with modestly uneven perimeter is visible.",
+      "numericBoundarySensitivity": false
+    },
+    "e8f07b8c5830abd1": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "YES",
+      "note": "Compact reddish spot is approximately round to oval; broad circular wording is admissible.",
+      "numericBoundarySensitivity": false
+    }
+  }
+}

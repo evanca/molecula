@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "2dc641df20784567efb47055b802ed619a6dbc287d34e8ade979c550355c2433",
+  "raw": "V073\tcannot_assess\tBlurred, with a diffuse edge that blends into the surrounding skin.\nV074\tcannot_assess\tVery faint, low contrast, and crossed by hairs, so no clear outline.\nV075\tsimilar\tLong tilted oval with both sides closely matching.\nV076\tsimilar\tRound raised spot with a smooth, even outline.\nV077\tdifferent\tNotched, lobed edge with uneven sides.\nV078\tcannot_assess\tSoft, blurry edges with low contrast, and a pen mark nearby.\nV079\tsimilar\tRound and evenly outlined.\nV080\tsimilar\tRound dome with an even outline, despite hairs around it.\nV081\tsimilar\tRoughly round outline, with both sides matching.\nV082\tsimilar\tSmooth oval; the pen circle around it is not part of the spot.\nV083\tcannot_assess\tSmall, glossy, with a pale and an orange part, so the edge is unclear.\nV084\tdifferent\tRagged, uneven edge, with one side extending further than the other.",
+  "decisions": [
+    {
+      "handle": "V073",
+      "answer": "cannot_assess",
+      "reason": "Blurred, with a diffuse edge that blends into the surrounding skin."
+    },
+    {
+      "handle": "V074",
+      "answer": "cannot_assess",
+      "reason": "Very faint, low contrast, and crossed by hairs, so no clear outline."
+    },
+    {
+      "handle": "V075",
+      "answer": "similar",
+      "reason": "Long tilted oval with both sides closely matching."
+    },
+    {
+      "handle": "V076",
+      "answer": "similar",
+      "reason": "Round raised spot with a smooth, even outline."
+    },
+    {
+      "handle": "V077",
+      "answer": "different",
+      "reason": "Notched, lobed edge with uneven sides."
+    },
+    {
+      "handle": "V078",
+      "answer": "cannot_assess",
+      "reason": "Soft, blurry edges with low contrast, and a pen mark nearby."
+    },
+    {
+      "handle": "V079",
+      "answer": "similar",
+      "reason": "Round and evenly outlined."
+    },
+    {
+      "handle": "V080",
+      "answer": "similar",
+      "reason": "Round dome with an even outline, despite hairs around it."
+    },
+    {
+      "handle": "V081",
+      "answer": "similar",
+      "reason": "Roughly round outline, with both sides matching."
+    },
+    {
+      "handle": "V082",
+      "answer": "similar",
+      "reason": "Smooth oval; the pen circle around it is not part of the spot."
+    },
+    {
+      "handle": "V083",
+      "answer": "cannot_assess",
+      "reason": "Small, glossy, with a pale and an orange part, so the edge is unclear."
+    },
+    {
+      "handle": "V084",
+      "answer": "different",
+      "reason": "Ragged, uneven edge, with one side extending further than the other."
+    }
+  ]
+}

@@ -1,0 +1,1344 @@
+{
+  "responsesSha256": "a2cf77dd4171304a05f62738861658e485dc96617189389fc23e89b95d49c6fb",
+  "groundingReviewSha256": "1fe767c510c7d4f0bfae9f341bf721aeda32aea72609f9d3428c83a5419432dd",
+  "testQueries": 24,
+  "referenceImages": 4838,
+  "excludedCompanions": 138,
+  "sessions": 144,
+  "conditions": {
+    "none": {
+      "sessions": 72,
+      "identicalAnswerGroups": 24,
+      "strictThreeLineFormatSessions": 72,
+      "softwareBandAgreementSessions": {
+        "BORDER_ASYMMETRY": 33,
+        "COLOR_ASYMMETRY": 12,
+        "ELONGATION": 15
+      },
+      "softwareBandAgreementDistinctEquivalent": {
+        "BORDER_ASYMMETRY": 11.0,
+        "COLOR_ASYMMETRY": 4.0,
+        "ELONGATION": 5.0
+      },
+      "levelCountsSessions": {
+        "BORDER_ASYMMETRY": {
+          "LOW": 72,
+          "MEDIUM": 0,
+          "HIGH": 0,
+          "UNCERTAIN": 0,
+          "MISSING": 0
+        },
+        "COLOR_ASYMMETRY": {
+          "LOW": 33,
+          "MEDIUM": 9,
+          "HIGH": 0,
+          "UNCERTAIN": 30,
+          "MISSING": 0
+        },
+        "ELONGATION": {
+          "LOW": 69,
+          "MEDIUM": 3,
+          "HIGH": 0,
+          "UNCERTAIN": 0,
+          "MISSING": 0
+        }
+      },
+      "featureJudgmentsPerCondition": 216,
+      "answeredFeatureJudgments": 186,
+      "answeredOnlyAgreement": 0.3225806451612903,
+      "groundingSessions": {
+        "SUPPORTED": 48,
+        "UNSUPPORTED": 42,
+        "INDETERMINATE": 126
+      },
+      "groundingDistinctEquivalent": {
+        "SUPPORTED": 16.0,
+        "UNSUPPORTED": 14.0,
+        "INDETERMINATE": 42.0
+      },
+      "medianSessionMs": 3878.0,
+      "medianPromptMs": 3847.5,
+      "durationRangeMs": [
+        3201,
+        6949
+      ],
+      "medianContextUnits": 635.0,
+      "contextRange": [
+        635,
+        635
+      ]
+    },
+    "retrieved": {
+      "sessions": 72,
+      "identicalAnswerGroups": 24,
+      "strictThreeLineFormatSessions": 51,
+      "softwareBandAgreementSessions": {
+        "BORDER_ASYMMETRY": 30,
+        "COLOR_ASYMMETRY": 39,
+        "ELONGATION": 21
+      },
+      "softwareBandAgreementDistinctEquivalent": {
+        "BORDER_ASYMMETRY": 10.0,
+        "COLOR_ASYMMETRY": 13.0,
+        "ELONGATION": 7.0
+      },
+      "levelCountsSessions": {
+        "BORDER_ASYMMETRY": {
+          "LOW": 24,
+          "MEDIUM": 33,
+          "HIGH": 15,
+          "UNCERTAIN": 0,
+          "MISSING": 0
+        },
+        "COLOR_ASYMMETRY": {
+          "LOW": 12,
+          "MEDIUM": 39,
+          "HIGH": 21,
+          "UNCERTAIN": 0,
+          "MISSING": 0
+        },
+        "ELONGATION": {
+          "LOW": 57,
+          "MEDIUM": 9,
+          "HIGH": 6,
+          "UNCERTAIN": 0,
+          "MISSING": 0
+        }
+      },
+      "featureJudgmentsPerCondition": 216,
+      "answeredFeatureJudgments": 216,
+      "answeredOnlyAgreement": 0.4166666666666667,
+      "groundingSessions": {
+        "SUPPORTED": 63,
+        "UNSUPPORTED": 27,
+        "INDETERMINATE": 126
+      },
+      "groundingDistinctEquivalent": {
+        "SUPPORTED": 21.0,
+        "UNSUPPORTED": 9.0,
+        "INDETERMINATE": 42.0
+      },
+      "medianSessionMs": 9872.0,
+      "medianPromptMs": 9752.5,
+      "durationRangeMs": [
+        8147,
+        14164
+      ],
+      "medianContextUnits": 2583.5,
+      "contextRange": [
+        2544,
+        2613
+      ]
+    }
+  },
+  "paired": {
+    "supported": {
+      "meanChangePerQuery": 0.20833333333333334,
+      "pairedBootstrap95CI": [
+        -0.125,
+        0.5416666666666666
+      ],
+      "increased": 7,
+      "decreased": 4,
+      "unchanged": 13
+    },
+    "unsupported": {
+      "meanChangePerQuery": -0.20833333333333334,
+      "pairedBootstrap95CI": [
+        -0.4583333333333333,
+        0.0
+      ],
+      "increased": 1,
+      "decreased": 5,
+      "unchanged": 18
+    },
+    "bandAgreement": {
+      "meanChangePerQuery": 0.4166666666666667,
+      "pairedBootstrap95CI": [
+        0.041666666666666664,
+        0.7916666666666666
+      ],
+      "increased": 11,
+      "decreased": 4,
+      "unchanged": 9
+    }
+  },
+  "byQuery": [
+    {
+      "id": "ISIC_0076308",
+      "conditions": {
+        "none": {
+          "supported": 0.0,
+          "unsupported": 0.0,
+          "bandAgreement": 0.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "LOW"
+            }
+          ]
+        },
+        "retrieved": {
+          "supported": 0.0,
+          "unsupported": 0.0,
+          "bandAgreement": 0.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "LOW"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ISIC_0128157",
+      "conditions": {
+        "none": {
+          "supported": 1.0,
+          "unsupported": 1.0,
+          "bandAgreement": 0.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "LOW"
+            }
+          ]
+        },
+        "retrieved": {
+          "supported": 2.0,
+          "unsupported": 0.0,
+          "bandAgreement": 1.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "MEDIUM",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "MEDIUM",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "MEDIUM",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ISIC_0151213",
+      "conditions": {
+        "none": {
+          "supported": 2.0,
+          "unsupported": 0.0,
+          "bandAgreement": 1.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "UNCERTAIN",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "UNCERTAIN",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "UNCERTAIN",
+              "ELONGATION": "LOW"
+            }
+          ]
+        },
+        "retrieved": {
+          "supported": 2.0,
+          "unsupported": 0.0,
+          "bandAgreement": 2.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ISIC_0223542",
+      "conditions": {
+        "none": {
+          "supported": 0.0,
+          "unsupported": 0.0,
+          "bandAgreement": 1.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "UNCERTAIN",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "UNCERTAIN",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "UNCERTAIN",
+              "ELONGATION": "LOW"
+            }
+          ]
+        },
+        "retrieved": {
+          "supported": 0.0,
+          "unsupported": 0.0,
+          "bandAgreement": 0.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "MEDIUM",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "MEDIUM",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "MEDIUM",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ISIC_0136183",
+      "conditions": {
+        "none": {
+          "supported": 1.0,
+          "unsupported": 1.0,
+          "bandAgreement": 1.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "LOW"
+            }
+          ]
+        },
+        "retrieved": {
+          "supported": 1.0,
+          "unsupported": 1.0,
+          "bandAgreement": 2.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ISIC_0269099",
+      "conditions": {
+        "none": {
+          "supported": 1.0,
+          "unsupported": 1.0,
+          "bandAgreement": 2.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            }
+          ]
+        },
+        "retrieved": {
+          "supported": 1.0,
+          "unsupported": 1.0,
+          "bandAgreement": 1.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "MEDIUM",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "MEDIUM",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "MEDIUM",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ISIC_0111929",
+      "conditions": {
+        "none": {
+          "supported": 1.0,
+          "unsupported": 1.0,
+          "bandAgreement": 2.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            }
+          ]
+        },
+        "retrieved": {
+          "supported": 1.0,
+          "unsupported": 1.0,
+          "bandAgreement": 2.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ISIC_0151457",
+      "conditions": {
+        "none": {
+          "supported": 1.0,
+          "unsupported": 0.0,
+          "bandAgreement": 1.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "UNCERTAIN",
+              "ELONGATION": "MEDIUM"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "UNCERTAIN",
+              "ELONGATION": "MEDIUM"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "UNCERTAIN",
+              "ELONGATION": "MEDIUM"
+            }
+          ]
+        },
+        "retrieved": {
+          "supported": 3.0,
+          "unsupported": 0.0,
+          "bandAgreement": 1.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "MEDIUM",
+              "COLOR_ASYMMETRY": "HIGH",
+              "ELONGATION": "MEDIUM"
+            },
+            {
+              "BORDER_ASYMMETRY": "MEDIUM",
+              "COLOR_ASYMMETRY": "HIGH",
+              "ELONGATION": "MEDIUM"
+            },
+            {
+              "BORDER_ASYMMETRY": "MEDIUM",
+              "COLOR_ASYMMETRY": "HIGH",
+              "ELONGATION": "MEDIUM"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ISIC_0153871",
+      "conditions": {
+        "none": {
+          "supported": 1.0,
+          "unsupported": 1.0,
+          "bandAgreement": 0.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            }
+          ]
+        },
+        "retrieved": {
+          "supported": 0.0,
+          "unsupported": 1.0,
+          "bandAgreement": 0.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "MEDIUM",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "MEDIUM",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "MEDIUM",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ISIC_0174246",
+      "conditions": {
+        "none": {
+          "supported": 1.0,
+          "unsupported": 1.0,
+          "bandAgreement": 1.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "LOW"
+            }
+          ]
+        },
+        "retrieved": {
+          "supported": 2.0,
+          "unsupported": 1.0,
+          "bandAgreement": 0.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "MEDIUM",
+              "COLOR_ASYMMETRY": "HIGH",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "MEDIUM",
+              "COLOR_ASYMMETRY": "HIGH",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "MEDIUM",
+              "COLOR_ASYMMETRY": "HIGH",
+              "ELONGATION": "LOW"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ISIC_0290539",
+      "conditions": {
+        "none": {
+          "supported": 0.0,
+          "unsupported": 0.0,
+          "bandAgreement": 1.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "UNCERTAIN",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "UNCERTAIN",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "UNCERTAIN",
+              "ELONGATION": "LOW"
+            }
+          ]
+        },
+        "retrieved": {
+          "supported": 0.0,
+          "unsupported": 0.0,
+          "bandAgreement": 1.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "MEDIUM",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "MEDIUM"
+            },
+            {
+              "BORDER_ASYMMETRY": "MEDIUM",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "MEDIUM"
+            },
+            {
+              "BORDER_ASYMMETRY": "MEDIUM",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "MEDIUM"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ISIC_0110461",
+      "conditions": {
+        "none": {
+          "supported": 0.0,
+          "unsupported": 0.0,
+          "bandAgreement": 1.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "LOW"
+            }
+          ]
+        },
+        "retrieved": {
+          "supported": 0.0,
+          "unsupported": 0.0,
+          "bandAgreement": 1.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "HIGH",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "HIGH",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "HIGH",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ISIC_0293021",
+      "conditions": {
+        "none": {
+          "supported": 0.0,
+          "unsupported": 2.0,
+          "bandAgreement": 1.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "UNCERTAIN",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "UNCERTAIN",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "UNCERTAIN",
+              "ELONGATION": "LOW"
+            }
+          ]
+        },
+        "retrieved": {
+          "supported": 1.0,
+          "unsupported": 1.0,
+          "bandAgreement": 2.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "HIGH",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "HIGH",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "HIGH",
+              "ELONGATION": "LOW"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ISIC_0215795",
+      "conditions": {
+        "none": {
+          "supported": 0.0,
+          "unsupported": 0.0,
+          "bandAgreement": 0.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "UNCERTAIN",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "UNCERTAIN",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "UNCERTAIN",
+              "ELONGATION": "LOW"
+            }
+          ]
+        },
+        "retrieved": {
+          "supported": 0.0,
+          "unsupported": 0.0,
+          "bandAgreement": 0.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "HIGH",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "HIGH",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "HIGH",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ISIC_0251086",
+      "conditions": {
+        "none": {
+          "supported": 1.0,
+          "unsupported": 0.0,
+          "bandAgreement": 0.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "UNCERTAIN",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "UNCERTAIN",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "UNCERTAIN",
+              "ELONGATION": "LOW"
+            }
+          ]
+        },
+        "retrieved": {
+          "supported": 0.0,
+          "unsupported": 0.0,
+          "bandAgreement": 2.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "HIGH",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "HIGH"
+            },
+            {
+              "BORDER_ASYMMETRY": "HIGH",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "HIGH"
+            },
+            {
+              "BORDER_ASYMMETRY": "HIGH",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "HIGH"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ISIC_0266256",
+      "conditions": {
+        "none": {
+          "supported": 0.0,
+          "unsupported": 2.0,
+          "bandAgreement": 1.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "LOW"
+            }
+          ]
+        },
+        "retrieved": {
+          "supported": 2.0,
+          "unsupported": 0.0,
+          "bandAgreement": 1.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "MEDIUM",
+              "COLOR_ASYMMETRY": "HIGH",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "MEDIUM",
+              "COLOR_ASYMMETRY": "HIGH",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "MEDIUM",
+              "COLOR_ASYMMETRY": "HIGH",
+              "ELONGATION": "LOW"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ISIC_0301199",
+      "conditions": {
+        "none": {
+          "supported": 1.0,
+          "unsupported": 1.0,
+          "bandAgreement": 1.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "LOW"
+            }
+          ]
+        },
+        "retrieved": {
+          "supported": 2.0,
+          "unsupported": 0.0,
+          "bandAgreement": 2.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "HIGH",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "HIGH",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "HIGH",
+              "ELONGATION": "LOW"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ISIC_0124837",
+      "conditions": {
+        "none": {
+          "supported": 0.0,
+          "unsupported": 3.0,
+          "bandAgreement": 1.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "UNCERTAIN",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "UNCERTAIN",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "UNCERTAIN",
+              "ELONGATION": "LOW"
+            }
+          ]
+        },
+        "retrieved": {
+          "supported": 1.0,
+          "unsupported": 2.0,
+          "bandAgreement": 2.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "HIGH",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "HIGH",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "HIGH",
+              "ELONGATION": "LOW"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ISIC_0110707",
+      "conditions": {
+        "none": {
+          "supported": 0.0,
+          "unsupported": 0.0,
+          "bandAgreement": 0.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "LOW"
+            }
+          ]
+        },
+        "retrieved": {
+          "supported": 0.0,
+          "unsupported": 0.0,
+          "bandAgreement": 2.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "MEDIUM",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "MEDIUM",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "MEDIUM",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ISIC_0206688",
+      "conditions": {
+        "none": {
+          "supported": 2.0,
+          "unsupported": 0.0,
+          "bandAgreement": 2.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "UNCERTAIN",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "UNCERTAIN",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "UNCERTAIN",
+              "ELONGATION": "LOW"
+            }
+          ]
+        },
+        "retrieved": {
+          "supported": 1.0,
+          "unsupported": 0.0,
+          "bandAgreement": 2.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "MEDIUM",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "MEDIUM",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "MEDIUM",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ISIC_0109936",
+      "conditions": {
+        "none": {
+          "supported": 0.0,
+          "unsupported": 0.0,
+          "bandAgreement": 1.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "LOW"
+            }
+          ]
+        },
+        "retrieved": {
+          "supported": 0.0,
+          "unsupported": 0.0,
+          "bandAgreement": 0.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "MEDIUM",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "MEDIUM",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "MEDIUM",
+              "COLOR_ASYMMETRY": "MEDIUM",
+              "ELONGATION": "LOW"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ISIC_0111820",
+      "conditions": {
+        "none": {
+          "supported": 0.0,
+          "unsupported": 0.0,
+          "bandAgreement": 1.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "LOW"
+            }
+          ]
+        },
+        "retrieved": {
+          "supported": 0.0,
+          "unsupported": 0.0,
+          "bandAgreement": 2.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "HIGH",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "HIGH"
+            },
+            {
+              "BORDER_ASYMMETRY": "HIGH",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "HIGH"
+            },
+            {
+              "BORDER_ASYMMETRY": "HIGH",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "HIGH"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ISIC_0167043",
+      "conditions": {
+        "none": {
+          "supported": 0.0,
+          "unsupported": 0.0,
+          "bandAgreement": 0.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "UNCERTAIN",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "UNCERTAIN",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "UNCERTAIN",
+              "ELONGATION": "LOW"
+            }
+          ]
+        },
+        "retrieved": {
+          "supported": 0.0,
+          "unsupported": 0.0,
+          "bandAgreement": 2.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "HIGH",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "MEDIUM"
+            },
+            {
+              "BORDER_ASYMMETRY": "HIGH",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "MEDIUM"
+            },
+            {
+              "BORDER_ASYMMETRY": "HIGH",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "MEDIUM"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ISIC_0206951",
+      "conditions": {
+        "none": {
+          "supported": 3.0,
+          "unsupported": 0.0,
+          "bandAgreement": 1.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "LOW",
+              "ELONGATION": "LOW"
+            }
+          ]
+        },
+        "retrieved": {
+          "supported": 2.0,
+          "unsupported": 1.0,
+          "bandAgreement": 2.0,
+          "levels": [
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "HIGH",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "HIGH",
+              "ELONGATION": "LOW"
+            },
+            {
+              "BORDER_ASYMMETRY": "LOW",
+              "COLOR_ASYMMETRY": "HIGH",
+              "ELONGATION": "LOW"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

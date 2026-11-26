@@ -1,0 +1,712 @@
+{
+  "encoder": "torchvision ResNet18 IMAGENET1K_V1; final classifier removed; 512-dimensional global-average-pooled features; L2-normalized",
+  "weightsURL": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+  "weightsSha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+  "versions": {
+    "torch": "2.15.0",
+    "torchvision": "0.29.2",
+    "numpy": "2.4.6",
+    "Pillow": "13.0.0"
+  },
+  "device": "CPU; eval mode; no training or augmentation",
+  "preprocessing": "ImageClassification(\n    crop_size=[224]\n    resize_size=[256]\n    mean=[0.485, 0.456, 0.406]\n    std=[0.229, 0.224, 0.225]\n    interpolation=InterpolationMode.BILINEAR\n)",
+  "metric": "Cosine similarity; exhaustive matrix multiplication; descending similarity then ISIC ID; top 2; no label balancing or metadata filters",
+  "sampleSha256": "ad3789880ed3c3bb251b19b26189e0234b6918b611137c84bf0af49704789b13",
+  "embeddingsSha256": "8aa9c207845a8ae680cd1b5fe3b2edd5a30734583775430bfca6846a04c2e7ff",
+  "embeddingRowIds": [
+    "ISIC_0140368",
+    "ISIC_0119586",
+    "ISIC_0131646",
+    "ISIC_0149523",
+    "ISIC_0096600",
+    "ISIC_0124060",
+    "ISIC_0156681",
+    "ISIC_0130756",
+    "ISIC_0143180",
+    "ISIC_0119565",
+    "ISIC_0137536",
+    "ISIC_0153561",
+    "ISIC_0140130",
+    "ISIC_0087766",
+    "ISIC_0145420",
+    "ISIC_0106572",
+    "ISIC_0158391",
+    "ISIC_0093209",
+    "ISIC_0142276",
+    "ISIC_0104197",
+    "ISIC_0140654",
+    "ISIC_0076412",
+    "ISIC_0124388",
+    "ISIC_0097714",
+    "ISIC_0130602",
+    "ISIC_0120130",
+    "ISIC_0135849",
+    "ISIC_0121302",
+    "ISIC_0097106",
+    "ISIC_0101729"
+  ],
+  "rankings": [
+    {
+      "queryId": "ISIC_0140368",
+      "encoderMs": 46.333708000020124,
+      "searchMs": 0.4002089999630698,
+      "ranking": [
+        {
+          "referenceId": "ISIC_0130602",
+          "cosine": 0.881528377532959
+        },
+        {
+          "referenceId": "ISIC_0140130",
+          "cosine": 0.8523063659667969
+        },
+        {
+          "referenceId": "ISIC_0124060",
+          "cosine": 0.8266721963882446
+        },
+        {
+          "referenceId": "ISIC_0137536",
+          "cosine": 0.8216950297355652
+        },
+        {
+          "referenceId": "ISIC_0145420",
+          "cosine": 0.8154106140136719
+        },
+        {
+          "referenceId": "ISIC_0104197",
+          "cosine": 0.8149908185005188
+        },
+        {
+          "referenceId": "ISIC_0096600",
+          "cosine": 0.8130072355270386
+        },
+        {
+          "referenceId": "ISIC_0142276",
+          "cosine": 0.8091892004013062
+        },
+        {
+          "referenceId": "ISIC_0076412",
+          "cosine": 0.8004364967346191
+        },
+        {
+          "referenceId": "ISIC_0097106",
+          "cosine": 0.7834402322769165
+        },
+        {
+          "referenceId": "ISIC_0130756",
+          "cosine": 0.778802752494812
+        },
+        {
+          "referenceId": "ISIC_0097714",
+          "cosine": 0.7751667499542236
+        },
+        {
+          "referenceId": "ISIC_0156681",
+          "cosine": 0.7723122835159302
+        },
+        {
+          "referenceId": "ISIC_0124388",
+          "cosine": 0.7714825868606567
+        },
+        {
+          "referenceId": "ISIC_0153561",
+          "cosine": 0.7698731422424316
+        },
+        {
+          "referenceId": "ISIC_0120130",
+          "cosine": 0.7564399242401123
+        },
+        {
+          "referenceId": "ISIC_0143180",
+          "cosine": 0.7558569312095642
+        },
+        {
+          "referenceId": "ISIC_0149523",
+          "cosine": 0.7469003200531006
+        },
+        {
+          "referenceId": "ISIC_0119565",
+          "cosine": 0.7191653251647949
+        },
+        {
+          "referenceId": "ISIC_0101729",
+          "cosine": 0.6774223446846008
+        },
+        {
+          "referenceId": "ISIC_0140654",
+          "cosine": 0.5523754358291626
+        },
+        {
+          "referenceId": "ISIC_0135849",
+          "cosine": 0.5288625955581665
+        },
+        {
+          "referenceId": "ISIC_0121302",
+          "cosine": 0.5096096992492676
+        }
+      ]
+    },
+    {
+      "queryId": "ISIC_0119586",
+      "encoderMs": 24.50791699993715,
+      "searchMs": 0.019541000028766575,
+      "ranking": [
+        {
+          "referenceId": "ISIC_0120130",
+          "cosine": 0.8378084301948547
+        },
+        {
+          "referenceId": "ISIC_0076412",
+          "cosine": 0.8349414467811584
+        },
+        {
+          "referenceId": "ISIC_0142276",
+          "cosine": 0.8256580233573914
+        },
+        {
+          "referenceId": "ISIC_0137536",
+          "cosine": 0.825281023979187
+        },
+        {
+          "referenceId": "ISIC_0097714",
+          "cosine": 0.8167598843574524
+        },
+        {
+          "referenceId": "ISIC_0143180",
+          "cosine": 0.8074237108230591
+        },
+        {
+          "referenceId": "ISIC_0097106",
+          "cosine": 0.7862769961357117
+        },
+        {
+          "referenceId": "ISIC_0124388",
+          "cosine": 0.7616205811500549
+        },
+        {
+          "referenceId": "ISIC_0119565",
+          "cosine": 0.7577145099639893
+        },
+        {
+          "referenceId": "ISIC_0104197",
+          "cosine": 0.7524644136428833
+        },
+        {
+          "referenceId": "ISIC_0130602",
+          "cosine": 0.7481985092163086
+        },
+        {
+          "referenceId": "ISIC_0130756",
+          "cosine": 0.7415309548377991
+        },
+        {
+          "referenceId": "ISIC_0140130",
+          "cosine": 0.7362200021743774
+        },
+        {
+          "referenceId": "ISIC_0145420",
+          "cosine": 0.7327463626861572
+        },
+        {
+          "referenceId": "ISIC_0096600",
+          "cosine": 0.714643120765686
+        },
+        {
+          "referenceId": "ISIC_0124060",
+          "cosine": 0.7140020132064819
+        },
+        {
+          "referenceId": "ISIC_0101729",
+          "cosine": 0.7047427296638489
+        },
+        {
+          "referenceId": "ISIC_0121302",
+          "cosine": 0.6942493915557861
+        },
+        {
+          "referenceId": "ISIC_0156681",
+          "cosine": 0.6907122135162354
+        },
+        {
+          "referenceId": "ISIC_0140654",
+          "cosine": 0.6890333890914917
+        },
+        {
+          "referenceId": "ISIC_0153561",
+          "cosine": 0.6657636165618896
+        },
+        {
+          "referenceId": "ISIC_0135849",
+          "cosine": 0.6655250191688538
+        },
+        {
+          "referenceId": "ISIC_0149523",
+          "cosine": 0.6438891291618347
+        }
+      ]
+    },
+    {
+      "queryId": "ISIC_0131646",
+      "encoderMs": 23.97591699991608,
+      "searchMs": 0.011125000128231477,
+      "ranking": [
+        {
+          "referenceId": "ISIC_0130602",
+          "cosine": 0.950366735458374
+        },
+        {
+          "referenceId": "ISIC_0096600",
+          "cosine": 0.9396895170211792
+        },
+        {
+          "referenceId": "ISIC_0124060",
+          "cosine": 0.9205409288406372
+        },
+        {
+          "referenceId": "ISIC_0140130",
+          "cosine": 0.8958244919776917
+        },
+        {
+          "referenceId": "ISIC_0145420",
+          "cosine": 0.8834788799285889
+        },
+        {
+          "referenceId": "ISIC_0156681",
+          "cosine": 0.8751582503318787
+        },
+        {
+          "referenceId": "ISIC_0153561",
+          "cosine": 0.8491632342338562
+        },
+        {
+          "referenceId": "ISIC_0130756",
+          "cosine": 0.8436528444290161
+        },
+        {
+          "referenceId": "ISIC_0142276",
+          "cosine": 0.8409309983253479
+        },
+        {
+          "referenceId": "ISIC_0076412",
+          "cosine": 0.8112699389457703
+        },
+        {
+          "referenceId": "ISIC_0097714",
+          "cosine": 0.8097288012504578
+        },
+        {
+          "referenceId": "ISIC_0143180",
+          "cosine": 0.7959944605827332
+        },
+        {
+          "referenceId": "ISIC_0137536",
+          "cosine": 0.7918036580085754
+        },
+        {
+          "referenceId": "ISIC_0124388",
+          "cosine": 0.777096152305603
+        },
+        {
+          "referenceId": "ISIC_0120130",
+          "cosine": 0.7711584568023682
+        },
+        {
+          "referenceId": "ISIC_0104197",
+          "cosine": 0.7558425664901733
+        },
+        {
+          "referenceId": "ISIC_0119565",
+          "cosine": 0.7380048632621765
+        },
+        {
+          "referenceId": "ISIC_0149523",
+          "cosine": 0.7231780290603638
+        },
+        {
+          "referenceId": "ISIC_0097106",
+          "cosine": 0.7049099802970886
+        },
+        {
+          "referenceId": "ISIC_0101729",
+          "cosine": 0.6907769441604614
+        },
+        {
+          "referenceId": "ISIC_0140654",
+          "cosine": 0.48293811082839966
+        },
+        {
+          "referenceId": "ISIC_0135849",
+          "cosine": 0.4536871016025543
+        },
+        {
+          "referenceId": "ISIC_0121302",
+          "cosine": 0.42805901169776917
+        }
+      ]
+    },
+    {
+      "queryId": "ISIC_0106572",
+      "encoderMs": 23.44349999998485,
+      "searchMs": 0.021791999870401924,
+      "ranking": [
+        {
+          "referenceId": "ISIC_0130602",
+          "cosine": 0.9114466905593872
+        },
+        {
+          "referenceId": "ISIC_0124060",
+          "cosine": 0.8959348201751709
+        },
+        {
+          "referenceId": "ISIC_0140130",
+          "cosine": 0.8884321451187134
+        },
+        {
+          "referenceId": "ISIC_0130756",
+          "cosine": 0.8826785087585449
+        },
+        {
+          "referenceId": "ISIC_0096600",
+          "cosine": 0.8754024505615234
+        },
+        {
+          "referenceId": "ISIC_0137536",
+          "cosine": 0.870293378829956
+        },
+        {
+          "referenceId": "ISIC_0076412",
+          "cosine": 0.8702162504196167
+        },
+        {
+          "referenceId": "ISIC_0124388",
+          "cosine": 0.8697409629821777
+        },
+        {
+          "referenceId": "ISIC_0156681",
+          "cosine": 0.8630411624908447
+        },
+        {
+          "referenceId": "ISIC_0145420",
+          "cosine": 0.8579891920089722
+        },
+        {
+          "referenceId": "ISIC_0120130",
+          "cosine": 0.8480566740036011
+        },
+        {
+          "referenceId": "ISIC_0153561",
+          "cosine": 0.8450407385826111
+        },
+        {
+          "referenceId": "ISIC_0142276",
+          "cosine": 0.8433592319488525
+        },
+        {
+          "referenceId": "ISIC_0097106",
+          "cosine": 0.8339625597000122
+        },
+        {
+          "referenceId": "ISIC_0097714",
+          "cosine": 0.8249821662902832
+        },
+        {
+          "referenceId": "ISIC_0101729",
+          "cosine": 0.8158509135246277
+        },
+        {
+          "referenceId": "ISIC_0119565",
+          "cosine": 0.8087033033370972
+        },
+        {
+          "referenceId": "ISIC_0104197",
+          "cosine": 0.7851963043212891
+        },
+        {
+          "referenceId": "ISIC_0149523",
+          "cosine": 0.7770633101463318
+        },
+        {
+          "referenceId": "ISIC_0143180",
+          "cosine": 0.7759594917297363
+        },
+        {
+          "referenceId": "ISIC_0140654",
+          "cosine": 0.5577363967895508
+        },
+        {
+          "referenceId": "ISIC_0135849",
+          "cosine": 0.5451773405075073
+        },
+        {
+          "referenceId": "ISIC_0121302",
+          "cosine": 0.5404192209243774
+        }
+      ]
+    },
+    {
+      "queryId": "ISIC_0158391",
+      "encoderMs": 23.516083000004073,
+      "searchMs": 0.010083000006488874,
+      "ranking": [
+        {
+          "referenceId": "ISIC_0096600",
+          "cosine": 0.9248311519622803
+        },
+        {
+          "referenceId": "ISIC_0130756",
+          "cosine": 0.922125518321991
+        },
+        {
+          "referenceId": "ISIC_0130602",
+          "cosine": 0.9198005199432373
+        },
+        {
+          "referenceId": "ISIC_0097714",
+          "cosine": 0.8973910808563232
+        },
+        {
+          "referenceId": "ISIC_0140130",
+          "cosine": 0.8966898918151855
+        },
+        {
+          "referenceId": "ISIC_0142276",
+          "cosine": 0.8942838907241821
+        },
+        {
+          "referenceId": "ISIC_0145420",
+          "cosine": 0.8802261352539062
+        },
+        {
+          "referenceId": "ISIC_0076412",
+          "cosine": 0.8779016137123108
+        },
+        {
+          "referenceId": "ISIC_0156681",
+          "cosine": 0.8740410804748535
+        },
+        {
+          "referenceId": "ISIC_0124388",
+          "cosine": 0.87274169921875
+        },
+        {
+          "referenceId": "ISIC_0124060",
+          "cosine": 0.8692954778671265
+        },
+        {
+          "referenceId": "ISIC_0137536",
+          "cosine": 0.8412454724311829
+        },
+        {
+          "referenceId": "ISIC_0120130",
+          "cosine": 0.8190473318099976
+        },
+        {
+          "referenceId": "ISIC_0143180",
+          "cosine": 0.8017017245292664
+        },
+        {
+          "referenceId": "ISIC_0119565",
+          "cosine": 0.7916416525840759
+        },
+        {
+          "referenceId": "ISIC_0153561",
+          "cosine": 0.7818108797073364
+        },
+        {
+          "referenceId": "ISIC_0101729",
+          "cosine": 0.7529728412628174
+        },
+        {
+          "referenceId": "ISIC_0097106",
+          "cosine": 0.7469392418861389
+        },
+        {
+          "referenceId": "ISIC_0104197",
+          "cosine": 0.7334601879119873
+        },
+        {
+          "referenceId": "ISIC_0149523",
+          "cosine": 0.6561703085899353
+        },
+        {
+          "referenceId": "ISIC_0140654",
+          "cosine": 0.533263087272644
+        },
+        {
+          "referenceId": "ISIC_0135849",
+          "cosine": 0.5119682550430298
+        },
+        {
+          "referenceId": "ISIC_0121302",
+          "cosine": 0.5039661526679993
+        }
+      ]
+    },
+    {
+      "queryId": "ISIC_0093209",
+      "encoderMs": 22.103957999888735,
+      "searchMs": 0.009625000075175194,
+      "ranking": [
+        {
+          "referenceId": "ISIC_0120130",
+          "cosine": 0.8460809588432312
+        },
+        {
+          "referenceId": "ISIC_0097106",
+          "cosine": 0.8355512022972107
+        },
+        {
+          "referenceId": "ISIC_0142276",
+          "cosine": 0.8045541048049927
+        },
+        {
+          "referenceId": "ISIC_0137536",
+          "cosine": 0.795377790927887
+        },
+        {
+          "referenceId": "ISIC_0143180",
+          "cosine": 0.794795036315918
+        },
+        {
+          "referenceId": "ISIC_0130602",
+          "cosine": 0.7905591726303101
+        },
+        {
+          "referenceId": "ISIC_0076412",
+          "cosine": 0.7897595763206482
+        },
+        {
+          "referenceId": "ISIC_0145420",
+          "cosine": 0.7843015193939209
+        },
+        {
+          "referenceId": "ISIC_0096600",
+          "cosine": 0.7789216041564941
+        },
+        {
+          "referenceId": "ISIC_0124060",
+          "cosine": 0.7679369449615479
+        },
+        {
+          "referenceId": "ISIC_0130756",
+          "cosine": 0.762306272983551
+        },
+        {
+          "referenceId": "ISIC_0124388",
+          "cosine": 0.7620282769203186
+        },
+        {
+          "referenceId": "ISIC_0104197",
+          "cosine": 0.7568259239196777
+        },
+        {
+          "referenceId": "ISIC_0097714",
+          "cosine": 0.7557722330093384
+        },
+        {
+          "referenceId": "ISIC_0119565",
+          "cosine": 0.7538371682167053
+        },
+        {
+          "referenceId": "ISIC_0140130",
+          "cosine": 0.7504057288169861
+        },
+        {
+          "referenceId": "ISIC_0156681",
+          "cosine": 0.7380279302597046
+        },
+        {
+          "referenceId": "ISIC_0101729",
+          "cosine": 0.7328551411628723
+        },
+        {
+          "referenceId": "ISIC_0153561",
+          "cosine": 0.7262681722640991
+        },
+        {
+          "referenceId": "ISIC_0149523",
+          "cosine": 0.7201107740402222
+        },
+        {
+          "referenceId": "ISIC_0140654",
+          "cosine": 0.7005141377449036
+        },
+        {
+          "referenceId": "ISIC_0135849",
+          "cosine": 0.6618012189865112
+        },
+        {
+          "referenceId": "ISIC_0121302",
+          "cosine": 0.6406933665275574
+        }
+      ]
+    }
+  ],
+  "duplicateScreen": {
+    "byteUnique": true,
+    "patientsUnique": true,
+    "method": "All pair SHA256; DCT pHash Hamming <=6 or encoder cosine >=0.995 flagged; visual review of full contact sheet also required.",
+    "flaggedPairs": [],
+    "closestPairs": [
+      {
+        "a": "ISIC_0131646",
+        "b": "ISIC_0130602",
+        "pHashHamming": 28,
+        "cosine": 0.9503668546676636
+      },
+      {
+        "a": "ISIC_0131646",
+        "b": "ISIC_0096600",
+        "pHashHamming": 22,
+        "cosine": 0.9396893978118896
+      },
+      {
+        "a": "ISIC_0096600",
+        "b": "ISIC_0130602",
+        "pHashHamming": 20,
+        "cosine": 0.929844081401825
+      },
+      {
+        "a": "ISIC_0124060",
+        "b": "ISIC_0130602",
+        "pHashHamming": 22,
+        "cosine": 0.9257695078849792
+      },
+      {
+        "a": "ISIC_0096600",
+        "b": "ISIC_0158391",
+        "pHashHamming": 28,
+        "cosine": 0.9248311519622803
+      },
+      {
+        "a": "ISIC_0130756",
+        "b": "ISIC_0158391",
+        "pHashHamming": 26,
+        "cosine": 0.922125518321991
+      },
+      {
+        "a": "ISIC_0076412",
+        "b": "ISIC_0097714",
+        "pHashHamming": 32,
+        "cosine": 0.9212454557418823
+      },
+      {
+        "a": "ISIC_0131646",
+        "b": "ISIC_0124060",
+        "pHashHamming": 24,
+        "cosine": 0.9205409288406372
+      },
+      {
+        "a": "ISIC_0140654",
+        "b": "ISIC_0135849",
+        "pHashHamming": 20,
+        "cosine": 0.9202125072479248
+      },
+      {
+        "a": "ISIC_0158391",
+        "b": "ISIC_0130602",
+        "pHashHamming": 32,
+        "cosine": 0.9198005795478821
+      }
+    ]
+  }
+}

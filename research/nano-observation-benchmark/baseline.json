@@ -1,0 +1,95 @@
+{
+  "asymmetry": {
+    "scorable": true,
+    "counts": {
+      "yes": 21,
+      "no": 27
+    },
+    "arms": {
+      "0": {
+        "majority": "no",
+        "scorable": 48,
+        "correct": 27,
+        "accuracy": 0.5625,
+        "balancedAccuracy": 0.5,
+        "coverage": 1.0,
+        "intervals95": {
+          "accuracy": [
+            0.5625,
+            0.5625
+          ],
+          "balancedAccuracy": [
+            0.5,
+            0.5
+          ],
+          "coverage": [
+            1.0,
+            1.0
+          ]
+        }
+      }
+    }
+  },
+  "border": {
+    "scorable": true,
+    "counts": {
+      "no": 16,
+      "yes": 16
+    },
+    "arms": {
+      "0": {
+        "majority": "no",
+        "scorable": 32,
+        "correct": 16,
+        "accuracy": 0.5,
+        "balancedAccuracy": 0.5,
+        "coverage": 1.0,
+        "intervals95": {
+          "accuracy": [
+            0.5,
+            0.5
+          ],
+          "balancedAccuracy": [
+            0.5,
+            0.5
+          ],
+          "coverage": [
+            1.0,
+            1.0
+          ]
+        }
+      }
+    }
+  },
+  "color": {
+    "scorable": true,
+    "counts": {
+      "no": 34,
+      "yes": 29
+    },
+    "arms": {
+      "0": {
+        "majority": "no",
+        "scorable": 63,
+        "correct": 34,
+        "accuracy": 0.5396825396825397,
+        "balancedAccuracy": 0.5,
+        "coverage": 1.0,
+        "intervals95": {
+          "accuracy": [
+            0.5396825396825397,
+            0.5396825396825397
+          ],
+          "balancedAccuracy": [
+            0.5,
+            0.5
+          ],
+          "coverage": [
+            1.0,
+            1.0
+          ]
+        }
+      }
+    }
+  }
+}

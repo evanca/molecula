@@ -1,0 +1,267 @@
+{
+  "responsesSha256": "9225e5bd99eaf46dd861e3031afe0a1c19eba25e2023c3373cf6444c221a6bcd",
+  "sessionCount": 54,
+  "testImageCount": 6,
+  "conditions": {
+    "none": {
+      "sessions": 18,
+      "labels": {
+        "SYMMETRIC": 3,
+        "ASYMMETRIC": 15,
+        "UNCERTAIN": 0
+      },
+      "identicalAnswersAcrossThreeRuns": 6,
+      "proxyAgreementSessions": 12,
+      "informalReviewAgreementSessions": 9,
+      "strictTwoLineFormat": 15,
+      "medianSessionMs": 2187.5,
+      "sessionMsRange": [
+        2008,
+        22752
+      ],
+      "medianPromptMs": 2167.0,
+      "medianInputUsage": 533.0,
+      "inputUsageRange": [
+        533,
+        533
+      ],
+      "contextWindow": 9216
+    },
+    "fixed": {
+      "sessions": 18,
+      "labels": {
+        "SYMMETRIC": 9,
+        "ASYMMETRIC": 9,
+        "UNCERTAIN": 0
+      },
+      "identicalAnswersAcrossThreeRuns": 6,
+      "proxyAgreementSessions": 12,
+      "informalReviewAgreementSessions": 6,
+      "strictTwoLineFormat": 18,
+      "medianSessionMs": 4083.0,
+      "sessionMsRange": [
+        3877,
+        5086
+      ],
+      "medianPromptMs": 4015.5,
+      "medianInputUsage": 1284.0,
+      "inputUsageRange": [
+        1284,
+        1284
+      ],
+      "contextWindow": 9216
+    },
+    "retrieved": {
+      "sessions": 18,
+      "labels": {
+        "SYMMETRIC": 0,
+        "ASYMMETRIC": 6,
+        "UNCERTAIN": 12
+      },
+      "identicalAnswersAcrossThreeRuns": 6,
+      "proxyAgreementSessions": 3,
+      "informalReviewAgreementSessions": 3,
+      "strictTwoLineFormat": 9,
+      "medianSessionMs": 4408.0,
+      "sessionMsRange": [
+        3883,
+        5581
+      ],
+      "medianPromptMs": 4359.5,
+      "medianInputUsage": 1311.0,
+      "inputUsageRange": [
+        1304,
+        1319
+      ],
+      "contextWindow": 9216
+    }
+  },
+  "byQuery": [
+    {
+      "id": "ISIC_0140368",
+      "proxy": "low",
+      "informalReview": "UNCERTAIN",
+      "conditions": {
+        "none": {
+          "labels": [
+            "ASYMMETRIC",
+            "ASYMMETRIC",
+            "ASYMMETRIC"
+          ],
+          "uniqueAnswers": 1
+        },
+        "fixed": {
+          "labels": [
+            "SYMMETRIC",
+            "SYMMETRIC",
+            "SYMMETRIC"
+          ],
+          "uniqueAnswers": 1
+        },
+        "retrieved": {
+          "labels": [
+            "UNCERTAIN",
+            "UNCERTAIN",
+            "UNCERTAIN"
+          ],
+          "uniqueAnswers": 1
+        }
+      }
+    },
+    {
+      "id": "ISIC_0119586",
+      "proxy": "low",
+      "informalReview": "UNCERTAIN",
+      "conditions": {
+        "none": {
+          "labels": [
+            "ASYMMETRIC",
+            "ASYMMETRIC",
+            "ASYMMETRIC"
+          ],
+          "uniqueAnswers": 1
+        },
+        "fixed": {
+          "labels": [
+            "ASYMMETRIC",
+            "ASYMMETRIC",
+            "ASYMMETRIC"
+          ],
+          "uniqueAnswers": 1
+        },
+        "retrieved": {
+          "labels": [
+            "ASYMMETRIC",
+            "ASYMMETRIC",
+            "ASYMMETRIC"
+          ],
+          "uniqueAnswers": 1
+        }
+      }
+    },
+    {
+      "id": "ISIC_0131646",
+      "proxy": "low",
+      "informalReview": "SYMMETRIC",
+      "conditions": {
+        "none": {
+          "labels": [
+            "SYMMETRIC",
+            "SYMMETRIC",
+            "SYMMETRIC"
+          ],
+          "uniqueAnswers": 1
+        },
+        "fixed": {
+          "labels": [
+            "SYMMETRIC",
+            "SYMMETRIC",
+            "SYMMETRIC"
+          ],
+          "uniqueAnswers": 1
+        },
+        "retrieved": {
+          "labels": [
+            "UNCERTAIN",
+            "UNCERTAIN",
+            "UNCERTAIN"
+          ],
+          "uniqueAnswers": 1
+        }
+      }
+    },
+    {
+      "id": "ISIC_0106572",
+      "proxy": "high",
+      "informalReview": "ASYMMETRIC",
+      "conditions": {
+        "none": {
+          "labels": [
+            "ASYMMETRIC",
+            "ASYMMETRIC",
+            "ASYMMETRIC"
+          ],
+          "uniqueAnswers": 1
+        },
+        "fixed": {
+          "labels": [
+            "ASYMMETRIC",
+            "ASYMMETRIC",
+            "ASYMMETRIC"
+          ],
+          "uniqueAnswers": 1
+        },
+        "retrieved": {
+          "labels": [
+            "UNCERTAIN",
+            "UNCERTAIN",
+            "UNCERTAIN"
+          ],
+          "uniqueAnswers": 1
+        }
+      }
+    },
+    {
+      "id": "ISIC_0158391",
+      "proxy": "high",
+      "informalReview": "ASYMMETRIC",
+      "conditions": {
+        "none": {
+          "labels": [
+            "ASYMMETRIC",
+            "ASYMMETRIC",
+            "ASYMMETRIC"
+          ],
+          "uniqueAnswers": 1
+        },
+        "fixed": {
+          "labels": [
+            "SYMMETRIC",
+            "SYMMETRIC",
+            "SYMMETRIC"
+          ],
+          "uniqueAnswers": 1
+        },
+        "retrieved": {
+          "labels": [
+            "UNCERTAIN",
+            "UNCERTAIN",
+            "UNCERTAIN"
+          ],
+          "uniqueAnswers": 1
+        }
+      }
+    },
+    {
+      "id": "ISIC_0093209",
+      "proxy": "high",
+      "informalReview": "UNCERTAIN",
+      "conditions": {
+        "none": {
+          "labels": [
+            "ASYMMETRIC",
+            "ASYMMETRIC",
+            "ASYMMETRIC"
+          ],
+          "uniqueAnswers": 1
+        },
+        "fixed": {
+          "labels": [
+            "ASYMMETRIC",
+            "ASYMMETRIC",
+            "ASYMMETRIC"
+          ],
+          "uniqueAnswers": 1
+        },
+        "retrieved": {
+          "labels": [
+            "ASYMMETRIC",
+            "ASYMMETRIC",
+            "ASYMMETRIC"
+          ],
+          "uniqueAnswers": 1
+        }
+      }
+    }
+  ]
+}

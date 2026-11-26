@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "acd0acaa6bf3af7be55ffa91fc58cf966ec9971b87147bfb7f4f382aa710ee6f",
+  "raw": "V037\tsimilar\tElongated narrow oval with both sides mirroring along long and short axes; small separate spot at left is not the center spot\nV038\tcannot_assess\tHair crosses the area and the grayish outline is indistinct against surrounding skin\nV039\tcannot_assess\tHair overlies the spot and the edges are obscured\nV040\tsimilar\tRound, evenly bordered dome with matching sides on both axes\nV041\tcannot_assess\tHair crosses the lesion and the outline is blurred against the surrounding skin\nV042\tsimilar\tCompact roundish dark spot with comparable sides on both axes, though the edge is slightly bumpy\nV043\tsimilar\tOval tilted spot with matching sides along both axes; adjacent purple ink mark is separate\nV044\tsimilar\tRounded polygonal shape with roughly matching sides, low contrast but the outline is visible\nV045\tcannot_assess\tBlurred, with hair and fibers across the spot, so the edge is unclear\nV046\tcannot_assess\tVery low contrast and fuzzy edges with no reliably visible outline\nV047\tdifferent\tElongated shape with a bulbous right end and tapering left side, so the two sides along the long axis clearly differ\nV048\tcannot_assess\tMultiple separate scattered patches rather than a single spot",
+  "decisions": [
+    {
+      "handle": "V037",
+      "answer": "similar",
+      "reason": "Elongated narrow oval with both sides mirroring along long and short axes; small separate spot at left is not the center spot"
+    },
+    {
+      "handle": "V038",
+      "answer": "cannot_assess",
+      "reason": "Hair crosses the area and the grayish outline is indistinct against surrounding skin"
+    },
+    {
+      "handle": "V039",
+      "answer": "cannot_assess",
+      "reason": "Hair overlies the spot and the edges are obscured"
+    },
+    {
+      "handle": "V040",
+      "answer": "similar",
+      "reason": "Round, evenly bordered dome with matching sides on both axes"
+    },
+    {
+      "handle": "V041",
+      "answer": "cannot_assess",
+      "reason": "Hair crosses the lesion and the outline is blurred against the surrounding skin"
+    },
+    {
+      "handle": "V042",
+      "answer": "similar",
+      "reason": "Compact roundish dark spot with comparable sides on both axes, though the edge is slightly bumpy"
+    },
+    {
+      "handle": "V043",
+      "answer": "similar",
+      "reason": "Oval tilted spot with matching sides along both axes; adjacent purple ink mark is separate"
+    },
+    {
+      "handle": "V044",
+      "answer": "similar",
+      "reason": "Rounded polygonal shape with roughly matching sides, low contrast but the outline is visible"
+    },
+    {
+      "handle": "V045",
+      "answer": "cannot_assess",
+      "reason": "Blurred, with hair and fibers across the spot, so the edge is unclear"
+    },
+    {
+      "handle": "V046",
+      "answer": "cannot_assess",
+      "reason": "Very low contrast and fuzzy edges with no reliably visible outline"
+    },
+    {
+      "handle": "V047",
+      "answer": "different",
+      "reason": "Elongated shape with a bulbous right end and tapering left side, so the two sides along the long axis clearly differ"
+    },
+    {
+      "handle": "V048",
+      "answer": "cannot_assess",
+      "reason": "Multiple separate scattered patches rather than a single spot"
+    }
+  ]
+}

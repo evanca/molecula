@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "f8bb0c20f6684e0e48e5c6b5121906efda5eec95a744d01ad59b841eb44adc27",
+  "raw": "V001\tsimilar\tRound-to-slightly-oval outline with matching sides, clear edges\nV002\tsimilar\tOval shape with comparable sides despite hair and marker ring; outline fairly clear\nV003\tcannot_assess\tSpot is tiny within a white halo, too small to judge outline\nV004\tsimilar\tRounded oval with matching sides, clear border\nV005\tdifferent\tIrregular outline with uneven projections on left and right sides\nV006\tcannot_assess\tHair and skin texture obscure the outline of a small raised spot\nV007\tcannot_assess\tHair across the spot and low contrast hide the edges\nV008\tcannot_assess\tDense hair and low contrast, no clearly visible single spot\nV009\tdifferent\tVery irregular, notched outline with uneven sides on both axes\nV010\tdifferent\tFlattened left side and uneven edges with dark lower patch; sides not matching\nV011\tsimilar\tSmall compact oval with matching sides, clear edge\nV012\tsimilar\tRoundish oval with comparable sides, edge fairly clear",
+  "decisions": [
+    {
+      "handle": "V001",
+      "answer": "similar",
+      "reason": "Round-to-slightly-oval outline with matching sides, clear edges"
+    },
+    {
+      "handle": "V002",
+      "answer": "similar",
+      "reason": "Oval shape with comparable sides despite hair and marker ring; outline fairly clear"
+    },
+    {
+      "handle": "V003",
+      "answer": "cannot_assess",
+      "reason": "Spot is tiny within a white halo, too small to judge outline"
+    },
+    {
+      "handle": "V004",
+      "answer": "similar",
+      "reason": "Rounded oval with matching sides, clear border"
+    },
+    {
+      "handle": "V005",
+      "answer": "different",
+      "reason": "Irregular outline with uneven projections on left and right sides"
+    },
+    {
+      "handle": "V006",
+      "answer": "cannot_assess",
+      "reason": "Hair and skin texture obscure the outline of a small raised spot"
+    },
+    {
+      "handle": "V007",
+      "answer": "cannot_assess",
+      "reason": "Hair across the spot and low contrast hide the edges"
+    },
+    {
+      "handle": "V008",
+      "answer": "cannot_assess",
+      "reason": "Dense hair and low contrast, no clearly visible single spot"
+    },
+    {
+      "handle": "V009",
+      "answer": "different",
+      "reason": "Very irregular, notched outline with uneven sides on both axes"
+    },
+    {
+      "handle": "V010",
+      "answer": "different",
+      "reason": "Flattened left side and uneven edges with dark lower patch; sides not matching"
+    },
+    {
+      "handle": "V011",
+      "answer": "similar",
+      "reason": "Small compact oval with matching sides, clear edge"
+    },
+    {
+      "handle": "V012",
+      "answer": "similar",
+      "reason": "Roundish oval with comparable sides, edge fairly clear"
+    }
+  ]
+}

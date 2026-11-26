@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "01d18134e29924ed794faacc9aa7a66247aadf20c05a7ac0c9ad8878f81ab2b6",
+  "raw": "V109\tcannot_assess\tVery faint, pale patch with low contrast; no clear outline.\nV110\tsimilar\tCompact round dome with an even, well-defined edge.\nV111\tdifferent\tBumpy, uneven outline with a protrusion toward the upper right.\nV112\tsimilar\tRoughly round brown area with a central dark spot and an even halo.\nV113\tsimilar\tCompact dark shape with matching sides on both axes.\nV114\tdifferent\tIrregular brownish-purple shape that extends further on one side, with an uneven edge.\nV115\tsimilar\tTilted oval with matching sides, despite a rough surface texture.\nV116\tdifferent\tRound body with a reddish extension at the lower edge that has no counterpart on the opposite side.\nV117\tcannot_assess\tPale, low-contrast patch with hair over it; no reliable outline.\nV118\tdifferent\tElongated dark-brown shape with an uneven extension toward the lower left.\nV119\tcannot_assess\tFaint brown area overlapped by skin creases and ink; outline is unclear.\nV120\tsimilar\tSoft but roughly round brown area with comparable sides.",
+  "decisions": [
+    {
+      "handle": "V109",
+      "answer": "cannot_assess",
+      "reason": "Very faint, pale patch with low contrast; no clear outline."
+    },
+    {
+      "handle": "V110",
+      "answer": "similar",
+      "reason": "Compact round dome with an even, well-defined edge."
+    },
+    {
+      "handle": "V111",
+      "answer": "different",
+      "reason": "Bumpy, uneven outline with a protrusion toward the upper right."
+    },
+    {
+      "handle": "V112",
+      "answer": "similar",
+      "reason": "Roughly round brown area with a central dark spot and an even halo."
+    },
+    {
+      "handle": "V113",
+      "answer": "similar",
+      "reason": "Compact dark shape with matching sides on both axes."
+    },
+    {
+      "handle": "V114",
+      "answer": "different",
+      "reason": "Irregular brownish-purple shape that extends further on one side, with an uneven edge."
+    },
+    {
+      "handle": "V115",
+      "answer": "similar",
+      "reason": "Tilted oval with matching sides, despite a rough surface texture."
+    },
+    {
+      "handle": "V116",
+      "answer": "different",
+      "reason": "Round body with a reddish extension at the lower edge that has no counterpart on the opposite side."
+    },
+    {
+      "handle": "V117",
+      "answer": "cannot_assess",
+      "reason": "Pale, low-contrast patch with hair over it; no reliable outline."
+    },
+    {
+      "handle": "V118",
+      "answer": "different",
+      "reason": "Elongated dark-brown shape with an uneven extension toward the lower left."
+    },
+    {
+      "handle": "V119",
+      "answer": "cannot_assess",
+      "reason": "Faint brown area overlapped by skin creases and ink; outline is unclear."
+    },
+    {
+      "handle": "V120",
+      "answer": "similar",
+      "reason": "Soft but roughly round brown area with comparable sides."
+    }
+  ]
+}

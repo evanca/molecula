@@ -1,0 +1,1578 @@
+{
+  "metadataSha256": "14d145235cedb022548257acb0d84dcd949e2c916f65d2baa7c38ed5339e9527",
+  "baselineSha256": "b019212417fed50073d9108394d256e300eae59549c233ac4ae830e9f54a3278",
+  "repeatPhotosSha256": "31981ff6e7d9247addc42c260624a26bef5f6165a5c0c2abc74db72a82b09dd4",
+  "pairSelection": "One other image of the same patient and lesion, selected by deterministic image-ID hash.",
+  "agreement": {
+    "original": 61,
+    "augmented": 54
+  },
+  "pairs": [
+    {
+      "id": "PAT_1536_1819_562.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "repeat": "PAT_1536_1819_91.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "yes"
+        ],
+        "augmented": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1575_2516_618.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "repeat": "PAT_1575_2516_23.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "yes"
+        ],
+        "augmented": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_313_669_935.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "repeat": "PAT_313_669_908.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "yes"
+        ],
+        "augmented": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_191_294_419.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "repeat": "PAT_191_294_629.png",
+      "predictions": {
+        "original": [
+          "no",
+          "no"
+        ],
+        "augmented": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_375_763_732.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "repeat": "PAT_375_763_980.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "yes"
+        ],
+        "augmented": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1407_1402_734.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "repeat": "PAT_1407_1402_500.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "no"
+        ],
+        "augmented": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1754_3308_783.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "repeat": "PAT_1754_3308_390.png",
+      "predictions": {
+        "original": [
+          "no",
+          "yes"
+        ],
+        "augmented": [
+          "no",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_406_1542_754.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "repeat": "PAT_406_1542_301.png",
+      "predictions": {
+        "original": [
+          "no",
+          "no"
+        ],
+        "augmented": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_719_1361_234.png",
+      "cohort": "phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 1,
+      "repeat": "PAT_719_1361_160.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "yes"
+        ],
+        "augmented": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_185_285_97.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "repeat": "PAT_185_285_862.png",
+      "predictions": {
+        "original": [
+          "no",
+          "no"
+        ],
+        "augmented": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1707_3148_237.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "repeat": "PAT_1707_3148_835.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "yes"
+        ],
+        "augmented": [
+          "no",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_63_1075_498.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "repeat": "PAT_63_1075_331.png",
+      "predictions": {
+        "original": [
+          "no",
+          "no"
+        ],
+        "augmented": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_202_307_424.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "repeat": "PAT_202_307_927.png",
+      "predictions": {
+        "original": [
+          "no",
+          "no"
+        ],
+        "augmented": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_691_1311_2.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "repeat": "PAT_691_1311_890.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "yes"
+        ],
+        "augmented": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1402_1376_160.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "repeat": "PAT_1402_1376_507.png",
+      "predictions": {
+        "original": [
+          "no",
+          "yes"
+        ],
+        "augmented": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_413_819_550.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "repeat": "PAT_413_819_268.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "no"
+        ],
+        "augmented": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_423_839_717.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "repeat": "PAT_423_839_596.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "no"
+        ],
+        "augmented": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_267_1061_152.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "repeat": "PAT_267_1061_324.png",
+      "predictions": {
+        "original": [
+          "no",
+          "yes"
+        ],
+        "augmented": [
+          "no",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_271_418_14.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 4,
+      "repeat": "PAT_271_418_92.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "no"
+        ],
+        "augmented": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_167_258_711.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 0,
+      "repeat": "PAT_167_258_479.png",
+      "predictions": {
+        "original": [
+          "no",
+          "yes"
+        ],
+        "augmented": [
+          "no",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_211_319_777.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "repeat": "PAT_211_319_810.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "no"
+        ],
+        "augmented": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_814_1532_545.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "repeat": "PAT_814_1532_265.png",
+      "predictions": {
+        "original": [
+          "no",
+          "no"
+        ],
+        "augmented": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_721_1365_819.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "repeat": "PAT_721_1365_142.png",
+      "predictions": {
+        "original": [
+          "no",
+          "no"
+        ],
+        "augmented": [
+          "no",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1350_1230_878.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 0,
+      "repeat": "PAT_1350_1230_925.png",
+      "predictions": {
+        "original": [
+          "no",
+          "no"
+        ],
+        "augmented": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_337_706_254.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "repeat": "PAT_337_706_598.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "yes"
+        ],
+        "augmented": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1029_135_983.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "repeat": "PAT_1029_135_239.png",
+      "predictions": {
+        "original": [
+          "no",
+          "yes"
+        ],
+        "augmented": [
+          "no",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_996_6_367.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "repeat": "PAT_996_6_886.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "yes"
+        ],
+        "augmented": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_106_158_249.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "repeat": "PAT_106_158_270.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "yes"
+        ],
+        "augmented": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_115_1138_870.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 0,
+      "repeat": "PAT_115_1138_970.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "yes"
+        ],
+        "augmented": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_237_363_858.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "repeat": "PAT_237_363_344.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "no"
+        ],
+        "augmented": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_677_1349_541.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "repeat": "PAT_677_1349_851.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "yes"
+        ],
+        "augmented": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_747_1408_742.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "repeat": "PAT_747_1408_427.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "yes"
+        ],
+        "augmented": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_380_773_362.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "repeat": "PAT_380_773_542.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "yes"
+        ],
+        "augmented": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_537_1014_961.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "repeat": "PAT_537_1014_452.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "yes"
+        ],
+        "augmented": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_87_133_159.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "repeat": "PAT_87_133_391.png",
+      "predictions": {
+        "original": [
+          "no",
+          "yes"
+        ],
+        "augmented": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_354_1814_619.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 4,
+      "repeat": "PAT_354_1814_726.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "yes"
+        ],
+        "augmented": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_682_1292_978.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "repeat": "PAT_682_1292_642.png",
+      "predictions": {
+        "original": [
+          "no",
+          "no"
+        ],
+        "augmented": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_372_760_267.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 3,
+      "repeat": "PAT_372_760_355.png",
+      "predictions": {
+        "original": [
+          "no",
+          "no"
+        ],
+        "augmented": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1404_1393_540.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "repeat": "PAT_1404_1393_369.png",
+      "predictions": {
+        "original": [
+          "no",
+          "no"
+        ],
+        "augmented": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_864_1645_626.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "repeat": "PAT_864_1645_639.png",
+      "predictions": {
+        "original": [
+          "no",
+          "no"
+        ],
+        "augmented": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_778_1471_835.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "repeat": "PAT_778_1471_911.png",
+      "predictions": {
+        "original": [
+          "no",
+          "yes"
+        ],
+        "augmented": [
+          "no",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_867_1650_825.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "repeat": "PAT_867_1650_901.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "no"
+        ],
+        "augmented": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1026_124_206.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "repeat": "PAT_1026_124_346.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "yes"
+        ],
+        "augmented": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_943_1793_256.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 1,
+      "repeat": "PAT_943_1793_787.png",
+      "predictions": {
+        "original": [
+          "no",
+          "yes"
+        ],
+        "augmented": [
+          "no",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_388_1590_518.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "repeat": "PAT_388_1590_328.png",
+      "predictions": {
+        "original": [
+          "no",
+          "no"
+        ],
+        "augmented": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_726_1371_397.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "repeat": "PAT_726_1371_543.png",
+      "predictions": {
+        "original": [
+          "no",
+          "no"
+        ],
+        "augmented": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_987_1859_859.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "repeat": "PAT_987_1859_724.png",
+      "predictions": {
+        "original": [
+          "no",
+          "yes"
+        ],
+        "augmented": [
+          "no",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_75_113_647.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 1,
+      "repeat": "PAT_75_113_165.png",
+      "predictions": {
+        "original": [
+          "no",
+          "yes"
+        ],
+        "augmented": [
+          "no",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_262_402_14.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 3,
+      "repeat": "PAT_262_402_265.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "yes"
+        ],
+        "augmented": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_58_91_143.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 1,
+      "repeat": "PAT_58_91_845.png",
+      "predictions": {
+        "original": [
+          "no",
+          "yes"
+        ],
+        "augmented": [
+          "no",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_359_741_966.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "repeat": "PAT_359_741_973.png",
+      "predictions": {
+        "original": [
+          "no",
+          "yes"
+        ],
+        "augmented": [
+          "no",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_698_1150_881.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 0,
+      "repeat": "PAT_698_1150_510.png",
+      "predictions": {
+        "original": [
+          "no",
+          "no"
+        ],
+        "augmented": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1326_1156_139.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 4,
+      "repeat": "PAT_1326_1156_783.png",
+      "predictions": {
+        "original": [
+          "no",
+          "no"
+        ],
+        "augmented": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_316_674_318.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "repeat": "PAT_316_674_924.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "yes"
+        ],
+        "augmented": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1393_1355_316.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "repeat": "PAT_1393_1355_270.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "yes"
+        ],
+        "augmented": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_514_967_300.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "repeat": "PAT_514_967_908.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "no"
+        ],
+        "augmented": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_737_1394_308.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "repeat": "PAT_737_1394_936.png",
+      "predictions": {
+        "original": [
+          "no",
+          "no"
+        ],
+        "augmented": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_392_792_712.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "repeat": "PAT_392_792_22.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "yes"
+        ],
+        "augmented": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_823_1558_67.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 4,
+      "repeat": "PAT_823_1558_870.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "yes"
+        ],
+        "augmented": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1439_1522_320.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "repeat": "PAT_1439_1522_211.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "yes"
+        ],
+        "augmented": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_131_197_974.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 2,
+      "repeat": "PAT_131_197_260.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "yes"
+        ],
+        "augmented": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1591_2648_723.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 2,
+      "repeat": "PAT_1591_2648_855.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "yes"
+        ],
+        "augmented": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1306_1086_124.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "repeat": "PAT_1306_1086_762.png",
+      "predictions": {
+        "original": [
+          "no",
+          "no"
+        ],
+        "augmented": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_229_349_256.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "repeat": "PAT_229_349_141.png",
+      "predictions": {
+        "original": [
+          "no",
+          "no"
+        ],
+        "augmented": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1094_381_446.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "repeat": "PAT_1094_381_355.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "yes"
+        ],
+        "augmented": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_890_1693_904.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "repeat": "PAT_890_1693_454.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "yes"
+        ],
+        "augmented": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_330_695_296.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "repeat": "PAT_330_695_90.png",
+      "predictions": {
+        "original": [
+          "no",
+          "no"
+        ],
+        "augmented": [
+          "no",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_856_1626_630.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 0,
+      "repeat": "PAT_856_1626_523.png",
+      "predictions": {
+        "original": [
+          "no",
+          "yes"
+        ],
+        "augmented": [
+          "no",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_349_724_133.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 1,
+      "repeat": "PAT_349_724_750.png",
+      "predictions": {
+        "original": [
+          "no",
+          "no"
+        ],
+        "augmented": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1277_964_77.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "repeat": "PAT_1277_964_152.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "no"
+        ],
+        "augmented": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_168_262_74.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "repeat": "PAT_168_262_292.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "yes"
+        ],
+        "augmented": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_255_388_77.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "repeat": "PAT_255_388_231.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "yes"
+        ],
+        "augmented": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_490_933_352.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 3,
+      "repeat": "PAT_490_933_17.png",
+      "predictions": {
+        "original": [
+          "no",
+          "no"
+        ],
+        "augmented": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_73_111_435.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 0,
+      "repeat": "PAT_73_111_609.png",
+      "predictions": {
+        "original": [
+          "no",
+          "no"
+        ],
+        "augmented": [
+          "no",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_492_937_958.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 0,
+      "repeat": "PAT_492_937_43.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "yes"
+        ],
+        "augmented": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1403_1392_848.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "repeat": "PAT_1403_1392_407.png",
+      "predictions": {
+        "original": [
+          "no",
+          "no"
+        ],
+        "augmented": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1653_2916_994.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "repeat": "PAT_1653_2916_346.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "yes"
+        ],
+        "augmented": [
+          "no",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_570_1084_637.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "repeat": "PAT_570_1084_939.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "yes"
+        ],
+        "augmented": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_473_911_610.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "repeat": "PAT_473_911_630.png",
+      "predictions": {
+        "original": [
+          "no",
+          "yes"
+        ],
+        "augmented": [
+          "no",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_609_1159_932.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "repeat": "PAT_609_1159_942.png",
+      "predictions": {
+        "original": [
+          "no",
+          "yes"
+        ],
+        "augmented": [
+          "no",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1721_3219_130.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 4,
+      "repeat": "PAT_1721_3219_737.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "yes"
+        ],
+        "augmented": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_579_1099_837.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "repeat": "PAT_579_1099_551.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "yes"
+        ],
+        "augmented": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1978_4004_82.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 3,
+      "repeat": "PAT_1978_4004_304.png",
+      "predictions": {
+        "original": [
+          "no",
+          "no"
+        ],
+        "augmented": [
+          "no",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_370_2558_573.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "repeat": "PAT_370_2558_175.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "yes"
+        ],
+        "augmented": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_656_1246_489.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 0,
+      "repeat": "PAT_656_1246_483.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "no"
+        ],
+        "augmented": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "id": "PAT_1031_148_66.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "repeat": "PAT_1031_148_292.png",
+      "predictions": {
+        "original": [
+          "yes",
+          "yes"
+        ],
+        "augmented": [
+          "yes",
+          "yes"
+        ]
+      }
+    },
+    {
+      "id": "PAT_2011_4140_787.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "repeat": "PAT_2011_4140_988.png",
+      "predictions": {
+        "original": [
+          "no",
+          "yes"
+        ],
+        "augmented": [
+          "no",
+          "no"
+        ]
+      }
+    }
+  ]
+}

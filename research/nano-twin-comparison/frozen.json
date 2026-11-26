@@ -1,0 +1,14 @@
+{
+  "archiveKeySha256": "f46b665ae9ab6de9e2734200bc72340163d5db07392adbb3588a1c8b0f409e39",
+  "files": {
+    "archive-asymmetry-plan.json": "fbebe55d107133e926ba0598daf63027e8eebd06ae628ed2bbf30ce3ef9edbc8",
+    "archive-border-plan.json": "d54425c9c4fd5ca8374fd6df10986b921a56dfa2b51bd793481e10c1fab5039d",
+    "archive-color-plan.json": "708edcafebebe323ee57482ce3852472ce94e8f2d94f8b7ce10dc9a98bb9ab0b",
+    "synthetic-plan.json": "0c757017796bb4e39305e21f5287e56235d5cbbfc3b4c2d6f0ba69a3d656a7fd",
+    "prepare.py": "4ba5977f3121e413984a1b10ede19c00ee4a862eb63f133c3e8c6e0a2307893e",
+    "synthetic.py": "470a61898ccc48d860e60f1cff58e5537037ab70656285bba864061b3bfb509e",
+    "twins.py": "1df38c21e61eab8026c180b2d76bd5e0a0b02c234ce8d764fe41da567c1de81b",
+    "score.py": "5270e42854a166c3d9f0bc0c843ce6e76d6f74372a0db550183558f85cbbe25c",
+    "execute.py": "4062c444dbed07c9083e24b7ead4c2ddd5f08d099527c1af0ae64b6decbe14a3"
+  }
+}

@@ -1,0 +1,1328 @@
+{
+  "createdAt": "2026-11-18T18:41:58.891275+00:00",
+  "developmentOnly": true,
+  "reservedPixelsOpened": 0,
+  "versions": {
+    "python": "3.11.6",
+    "numpy": "2.4.6",
+    "pillow": "13.0.0"
+  },
+  "implementationHashes": {
+    "evaluation-plan.md": "b126abef150325468612d88dd00d4946afee6aca2a6ca0b3251e57934e9766ad",
+    "parameters.json": "aaae17514e7d53e0607f76b6f6e03c42e261640ebf7817fd99d3abc10be56f79",
+    "silhouette.py": "1dc01faa3f2ea3d2b483157b1ea8781f285a39ad0c388e0e76e18c2ca70319e5",
+    "prepare.py": "1ec662eff2a3282ac04b09d4dc3cca3585f20ef3aa6a035301f8037e27747ce7",
+    "../nano-feature-retrieval-evaluation/shape_features.py": "742ce894cba12de5fcbe2f78041ebd12b2ad67a1bc1bf584765d3d523c209bfa"
+  },
+  "splitSha256": "fe43212dc63a939ee60d6ce368ec44d6ea3b0098b1f82e5e0f3d9df4131e315f",
+  "images": {
+    "ISIC_0076308": {
+      "algorithm": "green-plane-outline-v1",
+      "peakContrast": 24.104187646695372,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.9084476650973776,
+          "areaFraction": 0.13056,
+          "pixels": 2040,
+          "bbox": [
+            10,
+            35,
+            98,
+            106
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.269334461910171,
+          "areaFraction": 0.076864,
+          "pixels": 1201,
+          "bbox": [
+            46,
+            42,
+            95,
+            93
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.5733683616839111,
+          "areaFraction": 0.05344,
+          "pixels": 835,
+          "bbox": [
+            48,
+            45,
+            79,
+            88
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "unstable axis ratio",
+        "unstable area"
+      ],
+      "sourceFile": "research/nano-isic-5000-evaluation/images/ISIC_0076308.jpg",
+      "sourceSha256": "13a971e964fa93d5b373a946767400d44dea799bc071c993643169cdd4cbc37d",
+      "width": 125,
+      "height": 125,
+      "sourceRGBSha256": "b903d6032e262ae98f1e4b79774f34177c57d3bae7630b6de417c656be1c04ba",
+      "maskFile": "masks/ISIC_0076308.png",
+      "maskSha256": "5b348b310393cd2d490aea5507c2d0fa5287ed4e3eda0b41c8aacf2d84831d28",
+      "binaryMaskSha256": "24e3ddc948cc017ddb62d9bdb8830b71e2a6a63c745ae09faa2fe2221371e2a3",
+      "maskPixels": 1201
+    },
+    "ISIC_0128157": {
+      "algorithm": "green-plane-outline-v1",
+      "peakContrast": 43.47742549384526,
+      "thresholdMeasurements": [
+        {
+          "ratio": 2.418779852342367,
+          "areaFraction": 0.12342053138446828,
+          "pixels": 1807,
+          "bbox": [
+            0,
+            32,
+            101,
+            90
+          ],
+          "touchesEdge": true
+        },
+        {
+          "ratio": 2.009568002678053,
+          "areaFraction": 0.08667440748582747,
+          "pixels": 1269,
+          "bbox": [
+            27,
+            45,
+            97,
+            85
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.6178291755588454,
+          "areaFraction": 0.06816474284543406,
+          "pixels": 998,
+          "bbox": [
+            37,
+            45,
+            91,
+            82
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "unstable axis ratio",
+        "boundary touches frame"
+      ],
+      "sourceFile": "research/nano-isic-5000-evaluation/images/ISIC_0128157.jpg",
+      "sourceSha256": "3e7e99070c5217a5c23e970f860d71ed37c69fe7de038af0d2f69539c72f4691",
+      "width": 121,
+      "height": 121,
+      "sourceRGBSha256": "ff65a038a7c724ae935a42eb625acf8d4c16a3ab4c658b0637d52def9caf6933",
+      "maskFile": "masks/ISIC_0128157.png",
+      "maskSha256": "58ad1f0785993251e2616236e52fb4909a97a30a0dab4b4d8d69f408bbb96059",
+      "binaryMaskSha256": "0a85e2f2b6d782ec61cc7d2842776db4810dc375621218b61a6ef472b6e96957",
+      "maskPixels": 1269
+    },
+    "ISIC_0151213": {
+      "algorithm": "green-plane-outline-v1",
+      "peakContrast": 49.64294851340332,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.2961864671474461,
+          "areaFraction": 0.0886106900092914,
+          "pixels": 1812,
+          "bbox": [
+            40,
+            40,
+            104,
+            92
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.3234233381622713,
+          "areaFraction": 0.06547997457088366,
+          "pixels": 1339,
+          "bbox": [
+            47,
+            49,
+            99,
+            89
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.5548161043406175,
+          "areaFraction": 0.04767959313413859,
+          "pixels": 975,
+          "bbox": [
+            49,
+            55,
+            97,
+            86
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "automaticUsable": true,
+      "automaticRejectReasons": [],
+      "sourceFile": "research/nano-isic-5000-evaluation/images/ISIC_0151213.jpg",
+      "sourceSha256": "8d72eae8af574a8e6eb194839b885c89a7c9b4e80b721961bf6d540c19fff137",
+      "width": 143,
+      "height": 143,
+      "sourceRGBSha256": "c15cbba8cac22252214534e2767a8fa55162be0a4f5cff097dd55262b78bf2b2",
+      "maskFile": "masks/ISIC_0151213.png",
+      "maskSha256": "50a46e4ba105302ba3289f9875b36b014469a149c0541443a109e5ee6043a1ab",
+      "binaryMaskSha256": "575a8d28010ea8a5516439af8da6163b1b19397ffe77c301075cd8cd749344f0",
+      "maskPixels": 1339
+    },
+    "ISIC_0223542": {
+      "algorithm": "green-plane-outline-v1",
+      "peakContrast": 38.121884825892785,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.6315977849901047,
+          "areaFraction": 0.06938605619146722,
+          "pixels": 1667,
+          "bbox": [
+            17,
+            38,
+            95,
+            103
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.2793831399699154,
+          "areaFraction": 0.046951092611862644,
+          "pixels": 1128,
+          "bbox": [
+            24,
+            39,
+            94,
+            91
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.7133865875063405,
+          "areaFraction": 0.022892819979188347,
+          "pixels": 550,
+          "bbox": [
+            59,
+            66,
+            94,
+            90
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "unstable axis ratio",
+        "unstable area"
+      ],
+      "sourceFile": "research/nano-isic-5000-evaluation/images/ISIC_0223542.jpg",
+      "sourceSha256": "11513a6474d1d35505ef010ddfd4d70eec69dfcf14b8b6a4e86b34211f8dbc17",
+      "width": 155,
+      "height": 155,
+      "sourceRGBSha256": "7064b7ab4d3defb09e53e1070f281df07c7f8be96137ab7c73f290042674717a",
+      "maskFile": "masks/ISIC_0223542.png",
+      "maskSha256": "dd3de1ad84d46d83187d0c6443e2da04d45d6f5382f2a082ec3e7e836e5b7e2b",
+      "binaryMaskSha256": "c5b5094538a39b35742acc801ea0a8fd506dd5b79e00c70611347bd96bfc997e",
+      "maskPixels": 1128
+    },
+    "ISIC_0136183": {
+      "algorithm": "green-plane-outline-v1",
+      "peakContrast": 19.310553273706965,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.195007649627116,
+          "areaFraction": 0.02049040366095212,
+          "pixels": 300,
+          "bbox": [
+            50,
+            49,
+            70,
+            71
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.111176342017156,
+          "areaFraction": 0.019534184823441023,
+          "pixels": 286,
+          "bbox": [
+            50,
+            50,
+            70,
+            71
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.181299500237483,
+          "areaFraction": 0.016870432347517245,
+          "pixels": 247,
+          "bbox": [
+            50,
+            51,
+            69,
+            70
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "automaticUsable": true,
+      "automaticRejectReasons": [],
+      "sourceFile": "research/nano-isic-5000-evaluation/images/ISIC_0136183.jpg",
+      "sourceSha256": "2d5563f60f257147a605614c1dbaf8249e080f8e5337002ec337b5ac7c24c992",
+      "width": 121,
+      "height": 121,
+      "sourceRGBSha256": "6b664f7474dac5a8fb2c3f237eb8d49708d85a34c596e58e8c8061191dbdb81e",
+      "maskFile": "masks/ISIC_0136183.png",
+      "maskSha256": "76745adc98ec7e79296981f217a843887c44f60f4d9fae6c4456c4e325d2349d",
+      "binaryMaskSha256": "d6022fb2e6c2099f9b8474ddb6dee229879105f42f8b4fd2bc67e6522220553a",
+      "maskPixels": 286
+    },
+    "ISIC_0269099": {
+      "algorithm": "green-plane-outline-v1",
+      "peakContrast": 60.87155258044413,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.028584952528995,
+          "areaFraction": 0.44292888585777174,
+          "pixels": 7144,
+          "bbox": [
+            13,
+            11,
+            127,
+            127
+          ],
+          "touchesEdge": true
+        },
+        {
+          "ratio": 1.013128437130102,
+          "areaFraction": 0.3311426622853246,
+          "pixels": 5341,
+          "bbox": [
+            14,
+            12,
+            115,
+            114
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.1742104016503148,
+          "areaFraction": 0.24279248558497116,
+          "pixels": 3916,
+          "bbox": [
+            16,
+            30,
+            101,
+            108
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "boundary touches frame"
+      ],
+      "sourceFile": "research/nano-isic-5000-evaluation/images/ISIC_0269099.jpg",
+      "sourceSha256": "70a5b7ce9c62095361297e1d03bef68ce247363df96f33f9e44391632f387ecf",
+      "width": 127,
+      "height": 127,
+      "sourceRGBSha256": "2cde5308fd64211da6aea801f37e76a83ae7b6b0e34cdec9e67ca36a25ac2a57",
+      "maskFile": "masks/ISIC_0269099.png",
+      "maskSha256": "352963d8c00b3b1a357814cd832725051839e59349191c49f7b838de7477f2ea",
+      "binaryMaskSha256": "a5d79a26f3181254d4deb0141471b0cb3bc2ea5e3c6e60955326f17a30d18ab6",
+      "maskPixels": 5341
+    },
+    "ISIC_0111929": {
+      "algorithm": "green-plane-outline-v1",
+      "peakContrast": 25.235832117810887,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.1623757652202682,
+          "areaFraction": 0.10299488677867057,
+          "pixels": 1269,
+          "bbox": [
+            33,
+            37,
+            87,
+            83
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.7573651198805014,
+          "areaFraction": 0.07345183020858696,
+          "pixels": 905,
+          "bbox": [
+            37,
+            38,
+            86,
+            75
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.7416619295870939,
+          "areaFraction": 0.059248437626816,
+          "pixels": 730,
+          "bbox": [
+            40,
+            39,
+            85,
+            75
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "unstable axis ratio"
+      ],
+      "sourceFile": "research/nano-isic-5000-evaluation/images/ISIC_0111929.jpg",
+      "sourceSha256": "e0e4e611c5a06e467820c49f4d5655fa18e3fe6cf917bfece9d70e9d819cb163",
+      "width": 111,
+      "height": 111,
+      "sourceRGBSha256": "49ed79d89f4de980959ce2e36e3d2194186bcf6527b43d886c3ec8206da91142",
+      "maskFile": "masks/ISIC_0111929.png",
+      "maskSha256": "34109dbef250247835e022a173f2e6e99d6761ca20e8fd22095c4d817268c707",
+      "binaryMaskSha256": "3e6b9ace3716b60677c6bbcee6cd4fb98da4ab7d789b06eb080332883bab2366",
+      "maskPixels": 905
+    },
+    "ISIC_0151457": {
+      "algorithm": "green-plane-outline-v1",
+      "peakContrast": 79.30406243711118,
+      "thresholdMeasurements": [
+        {
+          "ratio": 2.1614990123168014,
+          "areaFraction": 0.08457105754403052,
+          "pixels": 1042,
+          "bbox": [
+            38,
+            27,
+            71,
+            81
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 2.1787837890948136,
+          "areaFraction": 0.07020534047561075,
+          "pixels": 865,
+          "bbox": [
+            39,
+            29,
+            70,
+            79
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 2.1423026240447176,
+          "areaFraction": 0.059978897816735655,
+          "pixels": 739,
+          "bbox": [
+            40,
+            31,
+            69,
+            77
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "automaticUsable": true,
+      "automaticRejectReasons": [],
+      "sourceFile": "research/nano-isic-5000-evaluation/images/ISIC_0151457.jpg",
+      "sourceSha256": "3104ccbddd693e7d43b585ff5c58351335dadb4bde5cbeaabe03688944109e69",
+      "width": 111,
+      "height": 111,
+      "sourceRGBSha256": "b71e65c711cbe2b61bf802d55a4f8e4f6583522841825b109e569e3ab12cf9b3",
+      "maskFile": "masks/ISIC_0151457.png",
+      "maskSha256": "f49062d2493302b64ad18deb790b46920762a9fda9c68e61ef86327e497c2f70",
+      "binaryMaskSha256": "46c955af78931ea5ac1edd3f45029fffd5819c69f286ae356ae2809b884a9b77",
+      "maskPixels": 865
+    },
+    "ISIC_0153871": {
+      "algorithm": "green-plane-outline-v1",
+      "peakContrast": 25.167641806803665,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.3766923449082322,
+          "areaFraction": 0.3395240449120825,
+          "pixels": 4808,
+          "bbox": [
+            0,
+            8,
+            115,
+            100
+          ],
+          "touchesEdge": true
+        },
+        {
+          "ratio": 1.292528320980956,
+          "areaFraction": 0.2725090036014406,
+          "pixels": 3859,
+          "bbox": [
+            5,
+            13,
+            104,
+            98
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.317006441994625,
+          "areaFraction": 0.1819080573405833,
+          "pixels": 2576,
+          "bbox": [
+            27,
+            22,
+            84,
+            97
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "boundary touches frame"
+      ],
+      "sourceFile": "research/nano-isic-5000-evaluation/images/ISIC_0153871.jpg",
+      "sourceSha256": "581f9a444ec62c4c8f778d52154a552a190367df1deb813d9b8fb7f6fc1b6d5f",
+      "width": 119,
+      "height": 119,
+      "sourceRGBSha256": "de680f907c87cada9fc37b097b61f041417cc281beb467d72155ecf2e39f3a57",
+      "maskFile": "masks/ISIC_0153871.png",
+      "maskSha256": "35af3ba09a1d15daa5ae574209911c4cde07671f90e3fa62aaa07708daf90989",
+      "binaryMaskSha256": "d6c6b1a2da7639506a03bba416429924f8c95e6005ed4772df46cfadae8565b6",
+      "maskPixels": 3859
+    },
+    "ISIC_0174246": {
+      "algorithm": "green-plane-outline-v1",
+      "peakContrast": 47.28920004922652,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.2492540336798768,
+          "areaFraction": 0.05631912628997177,
+          "pixels": 1217,
+          "bbox": [
+            56,
+            52,
+            93,
+            96
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.1769696339451292,
+          "areaFraction": 0.04266740709889398,
+          "pixels": 922,
+          "bbox": [
+            58,
+            56,
+            90,
+            94
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.241422717065927,
+          "areaFraction": 0.03475403766948956,
+          "pixels": 751,
+          "bbox": [
+            60,
+            57,
+            88,
+            92
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "automaticUsable": true,
+      "automaticRejectReasons": [],
+      "sourceFile": "research/nano-isic-5000-evaluation/images/ISIC_0174246.jpg",
+      "sourceSha256": "405da08f813d5a064cacae56446ee53823400bddd6b45223d31eaaf3e9325dc7",
+      "width": 147,
+      "height": 147,
+      "sourceRGBSha256": "dfcf4a036bbeb2d30b08209389453116da829767dbc27168f05d393e9a12eeb5",
+      "maskFile": "masks/ISIC_0174246.png",
+      "maskSha256": "f4699a479dce22de52c5f4769092d6a1f0b6918ed28f185ce67c1ae7975f2139",
+      "binaryMaskSha256": "4034db98d9a9499f947db56e69f095cd24ea25c41ce38c93739d8743fece1a2d",
+      "maskPixels": 922
+    },
+    "ISIC_0290539": {
+      "algorithm": "green-plane-outline-v1",
+      "peakContrast": 21.67165561953311,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.3181163132145721,
+          "areaFraction": 0.18962118386701476,
+          "pixels": 3559,
+          "bbox": [
+            0,
+            0,
+            99,
+            123
+          ],
+          "touchesEdge": true
+        },
+        {
+          "ratio": 1.1369706523609502,
+          "areaFraction": 0.06361553625659332,
+          "pixels": 1194,
+          "bbox": [
+            45,
+            56,
+            98,
+            107
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 2.4553400362486397,
+          "areaFraction": 0.05626298684000213,
+          "pixels": 1056,
+          "bbox": [
+            0,
+            26,
+            70,
+            115
+          ],
+          "touchesEdge": true
+        }
+      ],
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "unstable axis ratio",
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "sourceFile": "research/nano-isic-5000-evaluation/images/ISIC_0290539.jpg",
+      "sourceSha256": "f06112ec5d32a8c3b5fb4de2eb53db194c7ad507cf55cbdf44bd50244bbe5cd7",
+      "width": 137,
+      "height": 137,
+      "sourceRGBSha256": "2dd454ce18f109aff605a8cc8543a61bc6083c910e4647d2ccb78dee88659b87",
+      "maskFile": "masks/ISIC_0290539.png",
+      "maskSha256": "4362bf65f2d2c4f4f3db6a1581176e2271a96c040c4838d9a842e160644e2b7f",
+      "binaryMaskSha256": "2f656a8d8669049b248e6f77e9ab6f9d1a604cdf8f7fb239b40cf95a6ec7e90e",
+      "maskPixels": 1194
+    },
+    "ISIC_0110461": {
+      "algorithm": "green-plane-outline-v1",
+      "peakContrast": 32.59427110825939,
+      "thresholdMeasurements": [
+        {
+          "ratio": 2.2878619527192474,
+          "areaFraction": 0.08504972981439424,
+          "pixels": 1086,
+          "bbox": [
+            11,
+            68,
+            97,
+            113
+          ],
+          "touchesEdge": true
+        },
+        {
+          "ratio": 2.2058441595665177,
+          "areaFraction": 0.06280836400657844,
+          "pixels": 802,
+          "bbox": [
+            37,
+            69,
+            91,
+            113
+          ],
+          "touchesEdge": true
+        },
+        {
+          "ratio": 1.8529466743940577,
+          "areaFraction": 0.03391025139008536,
+          "pixels": 433,
+          "bbox": [
+            38,
+            70,
+            70,
+            92
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "sourceFile": "research/nano-isic-5000-evaluation/images/ISIC_0110461.jpg",
+      "sourceSha256": "2c32d39612621e808cd237083c179c00d59aca2a558bff024f19aa1dd834798b",
+      "width": 113,
+      "height": 113,
+      "sourceRGBSha256": "799c28223cbf5d70d6d95d9aa6ad7031a9d6c55945c478f6513830b06693c288",
+      "maskFile": "masks/ISIC_0110461.png",
+      "maskSha256": "4022666e9005631b57beabddca98d73bfdb878dca9a249fa6f4ca0c2895ae9a6",
+      "binaryMaskSha256": "ee153f7217f64814f824785fe0579bf3bc2afbb082e7c9c6afa22950df4872a7",
+      "maskPixels": 802
+    },
+    "ISIC_0293021": {
+      "algorithm": "green-plane-outline-v1",
+      "peakContrast": 64.3779271257505,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.8336678889400215,
+          "areaFraction": 0.04225233566198131,
+          "pixels": 502,
+          "bbox": [
+            40,
+            41,
+            70,
+            68
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.8549758821755193,
+          "areaFraction": 0.03669724770642202,
+          "pixels": 436,
+          "bbox": [
+            40,
+            42,
+            68,
+            67
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.9296157235681082,
+          "areaFraction": 0.03206800774345594,
+          "pixels": 381,
+          "bbox": [
+            41,
+            42,
+            66,
+            66
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "automaticUsable": true,
+      "automaticRejectReasons": [],
+      "sourceFile": "research/nano-isic-5000-evaluation/images/ISIC_0293021.jpg",
+      "sourceSha256": "a086944a54d6c4a61f71c035bfb4a0b877fa502462142218665efb83b833cf86",
+      "width": 109,
+      "height": 109,
+      "sourceRGBSha256": "4f4de03a1ebd1edfef6658a5b2a584fcbbd58df9c42cd46269a5588bca2cb9ba",
+      "maskFile": "masks/ISIC_0293021.png",
+      "maskSha256": "7979c6684c607174ac5122b4fa7ac6f0f2addb50fe55934710f95f535449accf",
+      "binaryMaskSha256": "8d112ef6b177a60156f01eb30b4c7db7cd4aaa225c85b86c13d62ce86755d315",
+      "maskPixels": 436
+    },
+    "ISIC_0215795": {
+      "algorithm": "green-plane-outline-v1",
+      "peakContrast": 36.0365138339192,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.269175494521083,
+          "areaFraction": 0.12717779316958816,
+          "pixels": 2387,
+          "bbox": [
+            42,
+            16,
+            106,
+            97
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.2910029939341696,
+          "areaFraction": 0.10575949704299643,
+          "pixels": 1985,
+          "bbox": [
+            45,
+            23,
+            103,
+            92
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.2397297240291685,
+          "areaFraction": 0.08061164686451062,
+          "pixels": 1513,
+          "bbox": [
+            48,
+            39,
+            91,
+            91
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "automaticUsable": true,
+      "automaticRejectReasons": [],
+      "sourceFile": "research/nano-isic-5000-evaluation/images/ISIC_0215795.jpg",
+      "sourceSha256": "d7d95a032b56d3ae1080c53fbb81f617caab231986864f6e329376591f8a43a7",
+      "width": 137,
+      "height": 137,
+      "sourceRGBSha256": "78a23428a4d94edc5881341593949ab7d333aa66a722acb43ac41ce7dcac5d20",
+      "maskFile": "masks/ISIC_0215795.png",
+      "maskSha256": "c292e5ec6ce624f6387316f3f5ed9311c1124ba5a9e5f9712c2c9bf411e6e6ca",
+      "binaryMaskSha256": "faaa9dba0b30d63eb37b2ad73491fb985d56897bfb56a7e6e9981b3e567df45c",
+      "maskPixels": 1985
+    },
+    "ISIC_0251086": {
+      "algorithm": "green-plane-outline-v1",
+      "peakContrast": 3.3448232704573364,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.5930704653778212,
+          "areaFraction": 0.001890359168241966,
+          "pixels": 25,
+          "bbox": [
+            55,
+            55,
+            63,
+            60
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.5930704653778212,
+          "areaFraction": 0.001890359168241966,
+          "pixels": 25,
+          "bbox": [
+            55,
+            55,
+            63,
+            60
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.5930704653778212,
+          "areaFraction": 0.001890359168241966,
+          "pixels": 25,
+          "bbox": [
+            55,
+            55,
+            63,
+            60
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "weak contrast",
+        "implausible area"
+      ],
+      "sourceFile": "research/nano-isic-5000-evaluation/images/ISIC_0251086.jpg",
+      "sourceSha256": "8bcee31628cd377428317a0956dec4290bbc896efd9feacdc7dcf65b91419468",
+      "width": 115,
+      "height": 115,
+      "sourceRGBSha256": "d7d3bf5a9f7321ad72c386929250adf8307f840235d5354ffe4c139a8c0d0e03",
+      "maskFile": "masks/ISIC_0251086.png",
+      "maskSha256": "02781233c476f687a880a739dcf97d23b444d90df27f1d5bda0ad4a88465e629",
+      "binaryMaskSha256": "1d6a03eb9da329ef85189752a46f4397e0c400b657b51cb63c0866bb0c8af44a",
+      "maskPixels": 25
+    },
+    "ISIC_0266256": {
+      "algorithm": "green-plane-outline-v1",
+      "peakContrast": 80.47261679996896,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.4855040418823378,
+          "areaFraction": 0.06916151099039283,
+          "pixels": 1375,
+          "bbox": [
+            46,
+            52,
+            97,
+            88
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.522821970141101,
+          "areaFraction": 0.06076153111010513,
+          "pixels": 1208,
+          "bbox": [
+            48,
+            53,
+            96,
+            87
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.5409724682564754,
+          "areaFraction": 0.05457471958150999,
+          "pixels": 1085,
+          "bbox": [
+            49,
+            53,
+            95,
+            86
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "automaticUsable": true,
+      "automaticRejectReasons": [],
+      "sourceFile": "research/nano-isic-5000-evaluation/images/ISIC_0266256.jpg",
+      "sourceSha256": "718faf24e91eb14633b157c8938c6faa60ed2f82805f30a3ff8a1242669d8f65",
+      "width": 141,
+      "height": 141,
+      "sourceRGBSha256": "1f5d36cdc382691302e9eff12a442cbf0a6ba548db3b0d689af4cc6bf21413b1",
+      "maskFile": "masks/ISIC_0266256.png",
+      "maskSha256": "06a3591fd3f330d1a853ff7c470c7f9c9b465d83729d5b97f2515b9c823c9bbc",
+      "binaryMaskSha256": "d9f51cf8395c86a442dbba41e69b3a8bdfa3ef52e9de6c89b8c365afe27f7c6e",
+      "maskPixels": 1208
+    },
+    "ISIC_0301199": {
+      "algorithm": "green-plane-outline-v1",
+      "peakContrast": 28.723516624045313,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.216577394117687,
+          "areaFraction": 0.03705103969754253,
+          "pixels": 490,
+          "bbox": [
+            42,
+            46,
+            71,
+            70
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.2464638341176366,
+          "areaFraction": 0.03122873345935728,
+          "pixels": 413,
+          "bbox": [
+            43,
+            47,
+            71,
+            69
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.2182475131673491,
+          "areaFraction": 0.027372400756143667,
+          "pixels": 362,
+          "bbox": [
+            45,
+            48,
+            70,
+            68
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "automaticUsable": true,
+      "automaticRejectReasons": [],
+      "sourceFile": "research/nano-isic-5000-evaluation/images/ISIC_0301199.jpg",
+      "sourceSha256": "2ae6ccdb9467514cf82abbde10015ea1cd2a4c1efd7da204aa72fdeb796b8290",
+      "width": 115,
+      "height": 115,
+      "sourceRGBSha256": "2ce73ab61c39ad987e7884e8c1796be682fcce97a1afd6c70804b8c3b76fbf84",
+      "maskFile": "masks/ISIC_0301199.png",
+      "maskSha256": "182515a469dfa5afe51eef85c781cf06fdf9ea691c14eaf57529711bd761685d",
+      "binaryMaskSha256": "22751d5d022fcef53ca396ebebf4d466526f992daf6c27afccb61aba9e653caf",
+      "maskPixels": 413
+    },
+    "ISIC_0124837": {
+      "algorithm": "green-plane-outline-v1",
+      "peakContrast": 59.701923987062926,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.9282023056406288,
+          "areaFraction": 0.037940379403794036,
+          "pixels": 574,
+          "bbox": [
+            45,
+            49,
+            82,
+            74
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.8691379506711152,
+          "areaFraction": 0.030537378544517154,
+          "pixels": 462,
+          "bbox": [
+            46,
+            49,
+            77,
+            73
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.7485864172785235,
+          "areaFraction": 0.025976601229426927,
+          "pixels": 393,
+          "bbox": [
+            48,
+            50,
+            76,
+            72
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "automaticUsable": true,
+      "automaticRejectReasons": [],
+      "sourceFile": "research/nano-isic-5000-evaluation/images/ISIC_0124837.jpg",
+      "sourceSha256": "e7bff81e1873eeeafa2a2971df0ceeaf9760d95761f53a957e1149f763855935",
+      "width": 123,
+      "height": 123,
+      "sourceRGBSha256": "626d06eb9541f113b7dea15165fef2ffa820f0b173b2dddedbad5447f8b64a2b",
+      "maskFile": "masks/ISIC_0124837.png",
+      "maskSha256": "a9fde4cbd1c003c3a34f1afacfd55c35ed1c483520cdc9d44c06678eca09b222",
+      "binaryMaskSha256": "345791cc425224ebc42bcc61d2b9ec28a7d9d48fd673dbfe2525c575df7c1271",
+      "maskPixels": 462
+    },
+    "ISIC_0110707": {
+      "algorithm": "green-plane-outline-v1",
+      "peakContrast": 28.521612113637257,
+      "thresholdMeasurements": [
+        {
+          "ratio": 3.036129818991296,
+          "areaFraction": 0.062002743484224965,
+          "pixels": 1130,
+          "bbox": [
+            14,
+            53,
+            117,
+            90
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 2.2054054872581275,
+          "areaFraction": 0.04290809327846365,
+          "pixels": 782,
+          "bbox": [
+            15,
+            55,
+            81,
+            85
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.3228590841814138,
+          "areaFraction": 0.023703703703703703,
+          "pixels": 432,
+          "bbox": [
+            52,
+            56,
+            80,
+            79
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "unstable axis ratio",
+        "unstable area"
+      ],
+      "sourceFile": "research/nano-isic-5000-evaluation/images/ISIC_0110707.jpg",
+      "sourceSha256": "2175c7b27900d18f8aa85f7b2fc2870bd49e4dbd6751fb3a36011f1c28d59e55",
+      "width": 135,
+      "height": 135,
+      "sourceRGBSha256": "29b76c851e8321e4763afea4efc0a928906c8cfaa0726f2390041578974b5532",
+      "maskFile": "masks/ISIC_0110707.png",
+      "maskSha256": "2310ce6e4d09dea8adf1f0ce9c4f8e2689009784da75df088a533e2b459a2d78",
+      "binaryMaskSha256": "b98ef2d983d141edcf71b9f12059a8b69452a6ecbf2d3b80d4198df32673022a",
+      "maskPixels": 782
+    },
+    "ISIC_0206688": {
+      "algorithm": "green-plane-outline-v1",
+      "peakContrast": 40.6791540093647,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.3126716422394895,
+          "areaFraction": 0.05475907044148853,
+          "pixels": 1058,
+          "bbox": [
+            52,
+            51,
+            98,
+            88
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.074844126017721,
+          "areaFraction": 0.04435588220071425,
+          "pixels": 857,
+          "bbox": [
+            53,
+            52,
+            88,
+            86
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.0770339400778943,
+          "areaFraction": 0.03886962372548005,
+          "pixels": 751,
+          "bbox": [
+            54,
+            53,
+            85,
+            86
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "automaticUsable": true,
+      "automaticRejectReasons": [],
+      "sourceFile": "research/nano-isic-5000-evaluation/images/ISIC_0206688.jpg",
+      "sourceSha256": "9b23c22161bf5e42e89b265c399020584980f2e429161bc2ccee5cfaba5db451",
+      "width": 139,
+      "height": 139,
+      "sourceRGBSha256": "be3092b375934a7db5484cb6b8f2c15fee60e51b26b549e5f2f54a408ee21984",
+      "maskFile": "masks/ISIC_0206688.png",
+      "maskSha256": "9a8512c3708d2d3187725e146fe7de25f3054b33c211871846151641fac46abe",
+      "binaryMaskSha256": "46f82f491d2e70f062291ee5e5ddaa9adc137082cfb6b0993d4affc3863fad02",
+      "maskPixels": 857
+    },
+    "ISIC_0109936": {
+      "algorithm": "green-plane-outline-v1",
+      "peakContrast": 23.51851366812973,
+      "thresholdMeasurements": [
+        {
+          "ratio": 2.4937791999943366,
+          "areaFraction": 0.09079020170011569,
+          "pixels": 1805,
+          "bbox": [
+            48,
+            42,
+            141,
+            101
+          ],
+          "touchesEdge": true
+        },
+        {
+          "ratio": 2.4383826731943063,
+          "areaFraction": 0.0748956289925054,
+          "pixels": 1489,
+          "bbox": [
+            48,
+            43,
+            135,
+            95
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.9450450472789143,
+          "areaFraction": 0.05537950807303456,
+          "pixels": 1101,
+          "bbox": [
+            49,
+            44,
+            117,
+            92
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "unstable axis ratio",
+        "boundary touches frame"
+      ],
+      "sourceFile": "research/nano-isic-5000-evaluation/images/ISIC_0109936.jpg",
+      "sourceSha256": "9392e0b236fb50c73cb7c3485fc0978ea61292bab53ecebc635464a3e76e0b91",
+      "width": 141,
+      "height": 141,
+      "sourceRGBSha256": "6b5347f72ad995e034c2d016c3d73a0a8e6d2aa537e49b5850b9786e1d1c77e6",
+      "maskFile": "masks/ISIC_0109936.png",
+      "maskSha256": "e18bf46918921a989955ff44ec6b01aaf737908301f523400770ddbcc145fc31",
+      "binaryMaskSha256": "8bceeb1b15e49cbfef6782f844cdff14c8c4923daf74614b11679bee9790bded",
+      "maskPixels": 1489
+    },
+    "ISIC_0111820": {
+      "algorithm": "green-plane-outline-v1",
+      "peakContrast": 20.151772550283205,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.725635718965692,
+          "areaFraction": 0.09420228996948574,
+          "pixels": 3365,
+          "bbox": [
+            38,
+            39,
+            128,
+            124
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.8575435588733755,
+          "areaFraction": 0.08823941099073374,
+          "pixels": 3152,
+          "bbox": [
+            38,
+            40,
+            126,
+            123
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 2.4591283358802993,
+          "areaFraction": 0.07292628985750679,
+          "pixels": 2605,
+          "bbox": [
+            40,
+            40,
+            117,
+            122
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "unstable axis ratio"
+      ],
+      "sourceFile": "research/nano-isic-5000-evaluation/images/ISIC_0111820.jpg",
+      "sourceSha256": "b63c540780318f391390e76b82b7c56f76939d0841b4c2cea91f5a147bafdca3",
+      "width": 189,
+      "height": 189,
+      "sourceRGBSha256": "bafcb9d0f784fc7e90b4f9cbc2daa65748f60f2c9de2d3a72d19a44ea819de9c",
+      "maskFile": "masks/ISIC_0111820.png",
+      "maskSha256": "7b2672d3bdb55a89805391dcb99bd8ea12a51a83b6f5ba4679db38a6f9a1d4c9",
+      "binaryMaskSha256": "a677e84660aff33ec323bf60db8a85024bb29ffdebadaa51fa5492090adc0dfa",
+      "maskPixels": 3152
+    },
+    "ISIC_0167043": {
+      "algorithm": "green-plane-outline-v1",
+      "peakContrast": 10.937290519543112,
+      "thresholdMeasurements": [
+        {
+          "ratio": 2.4313262692928657,
+          "areaFraction": 0.062002743484224965,
+          "pixels": 1130,
+          "bbox": [
+            0,
+            6,
+            71,
+            56
+          ],
+          "touchesEdge": true
+        },
+        {
+          "ratio": 2.4313262692928657,
+          "areaFraction": 0.062002743484224965,
+          "pixels": 1130,
+          "bbox": [
+            0,
+            6,
+            71,
+            56
+          ],
+          "touchesEdge": true
+        },
+        {
+          "ratio": 2.4313262692928657,
+          "areaFraction": 0.062002743484224965,
+          "pixels": 1130,
+          "bbox": [
+            0,
+            6,
+            71,
+            56
+          ],
+          "touchesEdge": true
+        }
+      ],
+      "automaticUsable": false,
+      "automaticRejectReasons": [
+        "weak contrast",
+        "boundary touches frame"
+      ],
+      "sourceFile": "research/nano-isic-5000-evaluation/images/ISIC_0167043.jpg",
+      "sourceSha256": "676e3688d8168e596c6b9b6589f4803f57b80eecdf14fd9783772146a2231dec",
+      "width": 135,
+      "height": 135,
+      "sourceRGBSha256": "e1d40a3b7ef16c1bc7ccd6564627b5361573cd70d59c903fd2f507e0adc4f948",
+      "maskFile": "masks/ISIC_0167043.png",
+      "maskSha256": "b59aa6a63e55dfe844af0eb9a3cf55f8e35eee5a0a70194d78d3b250b653e652",
+      "binaryMaskSha256": "3dcfeae118eb2c66cd060a3e59ed991c3ed2e62dd5a4183f2a90a38a331edab8",
+      "maskPixels": 1130
+    },
+    "ISIC_0206951": {
+      "algorithm": "green-plane-outline-v1",
+      "peakContrast": 50.83602192663101,
+      "thresholdMeasurements": [
+        {
+          "ratio": 1.287350856487915,
+          "areaFraction": 0.020080595587733077,
+          "pixels": 294,
+          "bbox": [
+            50,
+            51,
+            71,
+            69
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.3082342944969332,
+          "areaFraction": 0.01796325387610136,
+          "pixels": 263,
+          "bbox": [
+            50,
+            52,
+            71,
+            68
+          ],
+          "touchesEdge": false
+        },
+        {
+          "ratio": 1.3054770727700107,
+          "areaFraction": 0.01564100812786012,
+          "pixels": 229,
+          "bbox": [
+            50,
+            52,
+            70,
+            68
+          ],
+          "touchesEdge": false
+        }
+      ],
+      "automaticUsable": true,
+      "automaticRejectReasons": [],
+      "sourceFile": "research/nano-isic-5000-evaluation/images/ISIC_0206951.jpg",
+      "sourceSha256": "823a797225d65fba59c585fd43ec568e6ddffa996c48e0f2bfc70c30f23b8e5c",
+      "width": 121,
+      "height": 121,
+      "sourceRGBSha256": "d539069539e81ae6d5797abffbb12ed52eead62f820210d448cf01b4bc0ccc3b",
+      "maskFile": "masks/ISIC_0206951.png",
+      "maskSha256": "20e04e1587ca9b260e986b4de7ffe6b4f6f08beec4d7aef63472dddfbddec4cd",
+      "binaryMaskSha256": "2b8f96dfc482560dbb2d79ecffe0cacabe203997ac5bd3c9be508809bc77fc78",
+      "maskPixels": 263
+    }
+  }
+}

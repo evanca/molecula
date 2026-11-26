@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "cd67ff892bda67e8717ba20ee7b09bf99c47c816e23c373370b90a972d4b1e4f",
+  "raw": "V037\tcannot_assess\tDiffuse mottled pigment with no single distinct spot\nV038\tcannot_assess\tNo single spot stands out; the patches are scattered and faint\nV039\tcannot_assess\tLow-contrast skin with no clear central spot\nV040\tcannot_assess\tSeveral separate crusted patches, so no single outline\nV041\tcannot_assess\tHair and a marker stroke cover a diffuse pale patch with no clear edge\nV042\tcannot_assess\tBlurry, faint brownish area with low contrast and an unclear outline\nV043\tdifferent\tOpen C-shaped pink patch with an uneven, broken outline\nV044\tdifferent\tElongated dark spot with jagged edges and an uneven halo, so the two sides differ\nV045\tcannot_assess\tDark mottled field with no reliably visible single spot\nV046\tsimilar\tRoughly round, crusted spot with a fairly even rim all around\nV047\tsimilar\tCompact, round dark spot with a fairly even outline all around\nV048\tsimilar\tRound-to-oval red spot with a fairly even outline all around",
+  "decisions": [
+    {
+      "handle": "V037",
+      "answer": "cannot_assess",
+      "reason": "Diffuse mottled pigment with no single distinct spot"
+    },
+    {
+      "handle": "V038",
+      "answer": "cannot_assess",
+      "reason": "No single spot stands out; the patches are scattered and faint"
+    },
+    {
+      "handle": "V039",
+      "answer": "cannot_assess",
+      "reason": "Low-contrast skin with no clear central spot"
+    },
+    {
+      "handle": "V040",
+      "answer": "cannot_assess",
+      "reason": "Several separate crusted patches, so no single outline"
+    },
+    {
+      "handle": "V041",
+      "answer": "cannot_assess",
+      "reason": "Hair and a marker stroke cover a diffuse pale patch with no clear edge"
+    },
+    {
+      "handle": "V042",
+      "answer": "cannot_assess",
+      "reason": "Blurry, faint brownish area with low contrast and an unclear outline"
+    },
+    {
+      "handle": "V043",
+      "answer": "different",
+      "reason": "Open C-shaped pink patch with an uneven, broken outline"
+    },
+    {
+      "handle": "V044",
+      "answer": "different",
+      "reason": "Elongated dark spot with jagged edges and an uneven halo, so the two sides differ"
+    },
+    {
+      "handle": "V045",
+      "answer": "cannot_assess",
+      "reason": "Dark mottled field with no reliably visible single spot"
+    },
+    {
+      "handle": "V046",
+      "answer": "similar",
+      "reason": "Roughly round, crusted spot with a fairly even rim all around"
+    },
+    {
+      "handle": "V047",
+      "answer": "similar",
+      "reason": "Compact, round dark spot with a fairly even outline all around"
+    },
+    {
+      "handle": "V048",
+      "answer": "similar",
+      "reason": "Round-to-oval red spot with a fairly even outline all around"
+    }
+  ]
+}

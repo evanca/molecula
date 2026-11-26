@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "21aa50aa780fc7ae233bbebe19244f9c7c714bf0cd47d0282dc3e3e36efd9162",
+  "raw": "V001\tdifferent\tDome-shaped lesion with a bright scaly patch on one side only; the two sides differ in color and texture\nV002\tsimilar\tRoughly round outline with a central crust; both sides look alike\nV003\tdifferent\tIrregular, blotchy brown outline with uneven extensions on one side\nV004\tsimilar\tRound, fairly even pink spot with a central crust\nV005\tdifferent\tScaly white patch with a red spot at one edge, so the sides differ\nV006\tcannot_assess\tSmall spot partly covered by the ink ring and low contrast, so the outline is unclear\nV007\tsimilar\tLarge tilted oval with a fairly even outline on both sides\nV008\tdifferent\tBrown patch with uneven outline and darker lower-left portion versus a pinker upper-right edge\nV009\tdifferent\tTwo separate spots with irregular, uneven edges, so there is no single spot\nV010\tsimilar\tRound reddish spot with a central crust, though hair is nearby; the outline looks even\nV011\tdifferent\tIrregular, patchy pink area with uneven borders\nV012\tcannot_assess\tHair and a faint ink outline obscure the spot, so the outline is unclear",
+  "decisions": [
+    {
+      "handle": "V001",
+      "answer": "different",
+      "reason": "Dome-shaped lesion with a bright scaly patch on one side only; the two sides differ in color and texture"
+    },
+    {
+      "handle": "V002",
+      "answer": "similar",
+      "reason": "Roughly round outline with a central crust; both sides look alike"
+    },
+    {
+      "handle": "V003",
+      "answer": "different",
+      "reason": "Irregular, blotchy brown outline with uneven extensions on one side"
+    },
+    {
+      "handle": "V004",
+      "answer": "similar",
+      "reason": "Round, fairly even pink spot with a central crust"
+    },
+    {
+      "handle": "V005",
+      "answer": "different",
+      "reason": "Scaly white patch with a red spot at one edge, so the sides differ"
+    },
+    {
+      "handle": "V006",
+      "answer": "cannot_assess",
+      "reason": "Small spot partly covered by the ink ring and low contrast, so the outline is unclear"
+    },
+    {
+      "handle": "V007",
+      "answer": "similar",
+      "reason": "Large tilted oval with a fairly even outline on both sides"
+    },
+    {
+      "handle": "V008",
+      "answer": "different",
+      "reason": "Brown patch with uneven outline and darker lower-left portion versus a pinker upper-right edge"
+    },
+    {
+      "handle": "V009",
+      "answer": "different",
+      "reason": "Two separate spots with irregular, uneven edges, so there is no single spot"
+    },
+    {
+      "handle": "V010",
+      "answer": "similar",
+      "reason": "Round reddish spot with a central crust, though hair is nearby; the outline looks even"
+    },
+    {
+      "handle": "V011",
+      "answer": "different",
+      "reason": "Irregular, patchy pink area with uneven borders"
+    },
+    {
+      "handle": "V012",
+      "answer": "cannot_assess",
+      "reason": "Hair and a faint ink outline obscure the spot, so the outline is unclear"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "preparedEvidenceSha256": "16ea765f52d3d22f5d444a0d77d310bce80d18549a83f20b8ba288cedf91a476",
+  "originalResolutionEvidenceSha256": "aabf27e627da5952da39c2adb89244e926e85c4d11a3fe265e8a244268b8e1d4",
+  "photos": 31,
+  "differentNativeInputs": 9,
+  "changedAnswers": 6,
+  "changedWithSameNativeInput": 5,
+  "changedOnAgreed": 5,
+  "scores": {
+    "prepared": {
+      "scorable": 21,
+      "correct": 16,
+      "accuracy": 0.7619047619047619,
+      "balancedAccuracy": 0.759090909090909,
+      "coverage": 1.0,
+      "intervals95": {
+        "accuracy": [
+          0.5714285714285714,
+          0.9047619047619048
+        ],
+        "balancedAccuracy": [
+          0.5636363636363637,
+          0.9090909090909092
+        ],
+        "coverage": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "original": {
+      "scorable": 21,
+      "correct": 17,
+      "accuracy": 0.8095238095238095,
+      "balancedAccuracy": 0.8045454545454545,
+      "coverage": 1.0,
+      "intervals95": {
+        "accuracy": [
+          0.6190476190476191,
+          0.9523809523809523
+        ],
+        "balancedAccuracy": [
+          0.6227272727272727,
+          0.95
+        ],
+        "coverage": [
+          1.0,
+          1.0
+        ]
+      }
+    }
+  }
+}

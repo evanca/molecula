@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "d148589ac6e1a58fad168424b753eff42266a800837f05038572681382c83cf5",
+  "raw": "V049\tcannot_assess\tfaint, low-contrast patch partly covered by hair\nV050\tsimilar\ttilted oval/hexagonal dark shape with matching sides on both axes\nV051\tcannot_assess\tspot is within an ear fold with crust and shadow, so no clear single outline\nV052\tcannot_assess\ttiny faint spot with hair over it and low contrast\nV053\tcannot_assess\tfaint pale bump with broken marker lines, so the edge is unclear\nV054\tcannot_assess\tsmall scaly spot with hair and marker ink crossing it, edge unclear\nV055\tsimilar\tsmooth, slightly tilted rounded oval with matching sides\nV056\tcannot_assess\tfaint pinkish spot with hair strands and low contrast\nV057\tcannot_assess\tvery faint, blurred patch with no distinct edge\nV058\tsimilar\troughly round raised area with a similar outline on both axes\nV059\tcannot_assess\tlow-contrast patch with hair and an indistinct edge\nV060\tdifferent\tlobed, irregular outline with uneven sides on both axes",
+  "decisions": [
+    {
+      "handle": "V049",
+      "answer": "cannot_assess",
+      "reason": "faint, low-contrast patch partly covered by hair"
+    },
+    {
+      "handle": "V050",
+      "answer": "similar",
+      "reason": "tilted oval/hexagonal dark shape with matching sides on both axes"
+    },
+    {
+      "handle": "V051",
+      "answer": "cannot_assess",
+      "reason": "spot is within an ear fold with crust and shadow, so no clear single outline"
+    },
+    {
+      "handle": "V052",
+      "answer": "cannot_assess",
+      "reason": "tiny faint spot with hair over it and low contrast"
+    },
+    {
+      "handle": "V053",
+      "answer": "cannot_assess",
+      "reason": "faint pale bump with broken marker lines, so the edge is unclear"
+    },
+    {
+      "handle": "V054",
+      "answer": "cannot_assess",
+      "reason": "small scaly spot with hair and marker ink crossing it, edge unclear"
+    },
+    {
+      "handle": "V055",
+      "answer": "similar",
+      "reason": "smooth, slightly tilted rounded oval with matching sides"
+    },
+    {
+      "handle": "V056",
+      "answer": "cannot_assess",
+      "reason": "faint pinkish spot with hair strands and low contrast"
+    },
+    {
+      "handle": "V057",
+      "answer": "cannot_assess",
+      "reason": "very faint, blurred patch with no distinct edge"
+    },
+    {
+      "handle": "V058",
+      "answer": "similar",
+      "reason": "roughly round raised area with a similar outline on both axes"
+    },
+    {
+      "handle": "V059",
+      "answer": "cannot_assess",
+      "reason": "low-contrast patch with hair and an indistinct edge"
+    },
+    {
+      "handle": "V060",
+      "answer": "different",
+      "reason": "lobed, irregular outline with uneven sides on both axes"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "15dd1fbbc9dfa1083fbf1173215f7759e82b699ca614dda15b87d9f66f80ba6c",
+  "raw": "V013\tdifferent\tsmall irregular, ragged spot with jagged, uneven outline and notched edges\nV014\tcannot_assess\tno reliably visible single spot; low contrast with skin folds and faint patches\nV015\tsimilar\tcompact oval-ish patch with fairly even outline on both sides\nV016\tcannot_assess\thair overlies the area and two faint patches make a single spot unclear\nV017\tsimilar\tlarge tilted oval with smooth, balanced outline on both sides\nV018\tdifferent\tblocky patch with a pointed lower edge and uneven sides across axes\nV019\tsimilar\tsmall tilted oval with smooth, balanced outline despite thin hairs nearby\nV020\tcannot_assess\tlow contrast and surrounding speckles obscure a clear single outline",
+  "decisions": [
+    {
+      "handle": "V013",
+      "answer": "different",
+      "reason": "small irregular, ragged spot with jagged, uneven outline and notched edges"
+    },
+    {
+      "handle": "V014",
+      "answer": "cannot_assess",
+      "reason": "no reliably visible single spot; low contrast with skin folds and faint patches"
+    },
+    {
+      "handle": "V015",
+      "answer": "similar",
+      "reason": "compact oval-ish patch with fairly even outline on both sides"
+    },
+    {
+      "handle": "V016",
+      "answer": "cannot_assess",
+      "reason": "hair overlies the area and two faint patches make a single spot unclear"
+    },
+    {
+      "handle": "V017",
+      "answer": "similar",
+      "reason": "large tilted oval with smooth, balanced outline on both sides"
+    },
+    {
+      "handle": "V018",
+      "answer": "different",
+      "reason": "blocky patch with a pointed lower edge and uneven sides across axes"
+    },
+    {
+      "handle": "V019",
+      "answer": "similar",
+      "reason": "small tilted oval with smooth, balanced outline despite thin hairs nearby"
+    },
+    {
+      "handle": "V020",
+      "answer": "cannot_assess",
+      "reason": "low contrast and surrounding speckles obscure a clear single outline"
+    }
+  ]
+}

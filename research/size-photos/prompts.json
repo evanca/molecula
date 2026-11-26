@@ -1,0 +1,72 @@
+[
+ {
+  "id": "g1-hand-light",
+  "askedMm": 4,
+  "site": "the back of a hand",
+  "skin": "light skin with fine hairs",
+  "mole": "round, evenly brown mole",
+  "ruler": "clear plastic ruler with black markings",
+  "light": "soft daylight from a window",
+  "view": "about 8 cm of the ruler visible"
+ },
+ {
+  "id": "g2-forearm-brown",
+  "askedMm": 6,
+  "site": "the inner forearm",
+  "skin": "medium-brown skin",
+  "mole": "slightly oval, dark-brown mole",
+  "ruler": "white plastic ruler with black markings",
+  "light": "even indoor light",
+  "view": "about 8 cm of the ruler visible"
+ },
+ {
+  "id": "g3-shoulder-dark",
+  "askedMm": 5,
+  "site": "the upper back near the shoulder",
+  "skin": "deep brown skin",
+  "mole": "round, very dark brown-black, slightly raised mole",
+  "ruler": "yellow flexible tailor's tape measure with millimetre marks",
+  "light": "warm indoor lamp light",
+  "view": "about 8 cm of the tape visible"
+ },
+ {
+  "id": "g4-calf-freckled",
+  "askedMm": 3,
+  "site": "the calf",
+  "skin": "pale freckled skin",
+  "mole": "small round light-brown mole among faint freckles",
+  "ruler": "stainless steel ruler with engraved millimetre marks",
+  "light": "phone flash causing a little glare on the steel",
+  "view": "about 7 cm of the ruler visible"
+ },
+ {
+  "id": "g5-forearm-olive-angled",
+  "askedMm": 8,
+  "site": "the outer forearm",
+  "skin": "olive skin",
+  "mole": "mole with two shades of brown and a slightly uneven edge",
+  "ruler": "clear plastic ruler with black markings",
+  "light": "daylight; the photo is taken at a slight angle, about 20 degrees from straight on, so the far end of the ruler looks a little smaller",
+  "view": "about 9 cm of the ruler visible"
+ },
+ {
+  "id": "g6-back-sticker",
+  "askedMm": 7,
+  "site": "the lower back",
+  "skin": "very pale skin",
+  "mole": "round medium-brown mole",
+  "ruler": "white paper adhesive measuring strip of the kind used in clinics, printed with a millimetre scale, stuck to the skin",
+  "light": "cool daylight",
+  "view": "about 8 cm of the strip visible"
+ },
+ {
+  "id": "g7-hand-dark-small",
+  "askedMm": 2,
+  "site": "the back of a hand",
+  "skin": "dark brown skin",
+  "mole": "tiny dark mole",
+  "ruler": "transparent plastic ruler with white markings",
+  "light": "dim evening light with slight phone-camera noise and slightly soft focus",
+  "view": "about 8 cm of the ruler visible"
+ }
+]

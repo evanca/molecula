@@ -1,0 +1,61 @@
+{
+  "retrievedAt": "2026-11-18T18:03:03.138452+00:00",
+  "sources": [
+    {
+      "file": "2023-gemini-report.pdf",
+      "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_1_report.pdf",
+      "resolvedURL": "https://storage.googleapis.com/deepmind-media/gemini/gemini_1_report.pdf",
+      "sha256": "e2ed7c48914289faf666fcbb1de0fcde5d4ec9ae30fe8f28ae8c1f672b9e7765",
+      "bytes": 27110234
+    },
+    {
+      "file": "2025-12-20-doubledipper.pdf",
+      "url": "https://aclanthology.org/2025.findings-ijcnlp.42.pdf",
+      "resolvedURL": "https://aclanthology.org/2025.findings-ijcnlp.42.pdf",
+      "sha256": "92f80d77f454781f83451cc7d06b18358005eb7bf5274096abc259868668f059",
+      "bytes": 1162116
+    },
+    {
+      "file": "2024-12-24-cag.pdf",
+      "url": "https://arxiv.org/pdf/2412.18708",
+      "resolvedURL": "https://arxiv.org/pdf/2412.18708",
+      "sha256": "75517df470e276d514ecd20a9d096fac699b17e50bbaf01a0c3644ff69fb2e6a",
+      "bytes": 3133947
+    },
+    {
+      "file": "kakao.html",
+      "url": "https://developer.android.com/blog/posts/kakao-mobility-uses-gemini-nano-on-device-to-reduce-costs-and-boost-call-conversion-by-45",
+      "resolvedURL": "https://developer.android.com/blog/posts/kakao-mobility-uses-gemini-nano-on-device-to-reduce-costs-and-boost-call-conversion-by-45",
+      "sha256": "47cf720e4f4f8891e6c9c1d1be1692a8cb5993edab25eb95f9af403e6638440b",
+      "bytes": 372374
+    },
+    {
+      "file": "embeddings-android.html",
+      "url": "https://developers.google.com/ml-kit/genai/embedding/android",
+      "resolvedURL": "https://developers.google.com/ml-kit/genai/embedding/android",
+      "sha256": "869c176b102bc17d67c251d573e16674e2b84670cffc1dab06b87858833819db",
+      "bytes": 155763
+    },
+    {
+      "file": "release-notes.html",
+      "url": "https://developers.google.com/ml-kit/release-notes",
+      "resolvedURL": "https://developers.google.com/ml-kit/release-notes",
+      "sha256": "8d22fe4fc7dd82853a556b6d6fb13bec0794217c79c382806440d8c3409ba472",
+      "bytes": 339056
+    },
+    {
+      "file": "universal-embedder.html",
+      "url": "https://developers.google.com/edge/mediapipe/solutions/retrieval/universal_embedder",
+      "resolvedURL": "https://developers.google.com/edge/mediapipe/solutions/retrieval/universal_embedder",
+      "sha256": "89131c2590d89947ed60cce751026ddc5c68e20e1c5f785f566a69ae1d54a7bf",
+      "bytes": 299601
+    },
+    {
+      "file": "embeddinggemma2-blog.html",
+      "url": "https://developers.googleblog.com/google-ai-edge-with-embeddinggemma-2/",
+      "resolvedURL": "https://developers.googleblog.com/google-ai-edge-with-embeddinggemma-2/",
+      "sha256": "50b21527db3288d22c4a007ad78d7bac6155134655e122e5de916eeb81bc0372",
+      "bytes": 55599
+    }
+  ]
+}

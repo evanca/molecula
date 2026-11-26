@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "93a2760674a83a8d0016e2a3c6ffebff16b06114a1d8940d7a8ceb93e610bad0",
+  "raw": "V001\tcannot_assess\tPale, faint patch with indistinct borders and hair, so the outline is not reliably visible\nV002\tsimilar\tRoughly round crusted center with a matching outline on both sides\nV003\tcannot_assess\tTwo separate ink-circled spots, so there is no single center spot\nV004\tdifferent\tIrregular outline with dark clusters concentrated at the upper left and a pale extension to the lower right\nV005\tcannot_assess\tDiffuse redness on the nose with no distinct single outline\nV006\tcannot_assess\tHair crosses the area and the contrast is low, so the border is unclear\nV007\tsimilar\tSmall, roughly round spot with an even ring around a central crust\nV008\tsimilar\tTilted oval with a fairly even outline on both sides\nV009\tsimilar\tSmall, roughly round-to-oval brown spot with matching sides inside the ink ring\nV010\tcannot_assess\tVery faint, low-contrast area with a marker line over it, so no clear outline\nV011\tsimilar\tSmooth dark oval with matching sides along both axes\nV012\tcannot_assess\tWhitish crust with soft, blended borders, so the outline is unclear",
+  "decisions": [
+    {
+      "handle": "V001",
+      "answer": "cannot_assess",
+      "reason": "Pale, faint patch with indistinct borders and hair, so the outline is not reliably visible"
+    },
+    {
+      "handle": "V002",
+      "answer": "similar",
+      "reason": "Roughly round crusted center with a matching outline on both sides"
+    },
+    {
+      "handle": "V003",
+      "answer": "cannot_assess",
+      "reason": "Two separate ink-circled spots, so there is no single center spot"
+    },
+    {
+      "handle": "V004",
+      "answer": "different",
+      "reason": "Irregular outline with dark clusters concentrated at the upper left and a pale extension to the lower right"
+    },
+    {
+      "handle": "V005",
+      "answer": "cannot_assess",
+      "reason": "Diffuse redness on the nose with no distinct single outline"
+    },
+    {
+      "handle": "V006",
+      "answer": "cannot_assess",
+      "reason": "Hair crosses the area and the contrast is low, so the border is unclear"
+    },
+    {
+      "handle": "V007",
+      "answer": "similar",
+      "reason": "Small, roughly round spot with an even ring around a central crust"
+    },
+    {
+      "handle": "V008",
+      "answer": "similar",
+      "reason": "Tilted oval with a fairly even outline on both sides"
+    },
+    {
+      "handle": "V009",
+      "answer": "similar",
+      "reason": "Small, roughly round-to-oval brown spot with matching sides inside the ink ring"
+    },
+    {
+      "handle": "V010",
+      "answer": "cannot_assess",
+      "reason": "Very faint, low-contrast area with a marker line over it, so no clear outline"
+    },
+    {
+      "handle": "V011",
+      "answer": "similar",
+      "reason": "Smooth dark oval with matching sides along both axes"
+    },
+    {
+      "handle": "V012",
+      "answer": "cannot_assess",
+      "reason": "Whitish crust with soft, blended borders, so the outline is unclear"
+    }
+  ]
+}

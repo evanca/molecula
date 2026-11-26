@@ -1,0 +1,561 @@
+{
+  "summary": {
+    "total": 24,
+    "mobileSamAccepted": 1,
+    "historicalAccepted": 8,
+    "humanUsable": 20,
+    "failures": 0,
+    "medianVsHuman": {
+      "mobileSam": {
+        "iou": 0.042513391161108645,
+        "boundaryF1": 0.0
+      },
+      "automatic": {
+        "iou": 0.5935612124046583,
+        "boundaryF1": 0.414440203562341
+      }
+    }
+  },
+  "cases": [
+    {
+      "case": 1,
+      "imageId": "ISIC_0076308",
+      "tapReview": "ambiguous, diffuse faint patches around the center",
+      "mobileSamAccepted": false,
+      "mobileSamReview": "The outline follows the full image frame and includes surrounding skin.",
+      "historicalAccepted": false,
+      "historicalReview": "Faint perimeter is not recoverable; proposal includes neighboring texture.",
+      "humanUsable": true,
+      "mobileSamVsAutomatic": {
+        "iou": 0.076864,
+        "boundaryF1": 0.0
+      },
+      "vsHuman": {
+        "automatic": {
+          "iou": 0.49144981412639405,
+          "boundaryF1": 0.2396114409066379
+        },
+        "mobileSam": {
+          "iou": 0.05152,
+          "boundaryF1": 0.0
+        }
+      }
+    },
+    {
+      "case": 2,
+      "imageId": "ISIC_0128157",
+      "tapReview": "tap appears to hit the intended central spot",
+      "mobileSamAccepted": false,
+      "mobileSamReview": "The outline follows the full image frame and includes surrounding skin.",
+      "historicalAccepted": false,
+      "historicalReview": "Hair contributes the long right extension.",
+      "humanUsable": true,
+      "mobileSamVsAutomatic": {
+        "iou": 0.08667440748582747,
+        "boundaryF1": 0.0
+      },
+      "vsHuman": {
+        "automatic": {
+          "iou": 0.6795827123695977,
+          "boundaryF1": 0.4925373134328358
+        },
+        "mobileSam": {
+          "iou": 0.06727682535345947,
+          "boundaryF1": 0.0
+        }
+      }
+    },
+    {
+      "case": 3,
+      "imageId": "ISIC_0151213",
+      "tapReview": "tap appears to hit the intended central spot",
+      "mobileSamAccepted": false,
+      "mobileSamReview": "The outline follows the full image frame and includes surrounding skin.",
+      "historicalAccepted": true,
+      "historicalReview": "Broad whole compact footprint retained; local boundary approximate.",
+      "humanUsable": true,
+      "mobileSamVsAutomatic": {
+        "iou": 0.06547997457088366,
+        "boundaryF1": 0.0
+      },
+      "vsHuman": {
+        "automatic": {
+          "iou": 0.5954645208485735,
+          "boundaryF1": 0.395098814229249
+        },
+        "mobileSam": {
+          "iou": 0.04117560760917404,
+          "boundaryF1": 0.0
+        }
+      }
+    },
+    {
+      "case": 4,
+      "imageId": "ISIC_0223542",
+      "tapReview": "tap appears to hit the intended central spot",
+      "mobileSamAccepted": false,
+      "mobileSamReview": "The outline follows the full image frame and includes surrounding skin.",
+      "historicalAccepted": false,
+      "historicalReview": "Diagonal hair is merged into the spot.",
+      "humanUsable": true,
+      "mobileSamVsAutomatic": {
+        "iou": 0.046951092611862644,
+        "boundaryF1": 0.0
+      },
+      "vsHuman": {
+        "automatic": {
+          "iou": 0.38132635253054104,
+          "boundaryF1": 0.2916912197996464
+        },
+        "mobileSam": {
+          "iou": 0.01893860561914672,
+          "boundaryF1": 0.0
+        }
+      }
+    },
+    {
+      "case": 5,
+      "imageId": "ISIC_0136183",
+      "tapReview": "tap appears to hit the intended central spot",
+      "mobileSamAccepted": false,
+      "mobileSamReview": "The outline follows the full image frame and includes surrounding skin.",
+      "historicalAccepted": true,
+      "historicalReview": "Main compact spot retained, separate marks excluded.",
+      "humanUsable": true,
+      "mobileSamVsAutomatic": {
+        "iou": 0.019534184823441023,
+        "boundaryF1": 0.0
+      },
+      "vsHuman": {
+        "automatic": {
+          "iou": 0.5853658536585366,
+          "boundaryF1": 0.6551332955190018
+        },
+        "mobileSam": {
+          "iou": 0.011542927395669695,
+          "boundaryF1": 0.0
+        }
+      }
+    },
+    {
+      "case": 6,
+      "imageId": "ISIC_0269099",
+      "tapReview": "tap appears to hit the intended central spot",
+      "mobileSamAccepted": false,
+      "mobileSamReview": "The outline follows the full image frame and includes surrounding skin.",
+      "historicalAccepted": false,
+      "historicalReview": "Upper hair branches merge into the diffuse patch.",
+      "humanUsable": true,
+      "mobileSamVsAutomatic": {
+        "iou": 0.3311426622853246,
+        "boundaryF1": 0.0
+      },
+      "vsHuman": {
+        "automatic": {
+          "iou": 0.6341287057122198,
+          "boundaryF1": 0.09602194787379975
+        },
+        "mobileSam": {
+          "iou": 0.22933845867691735,
+          "boundaryF1": 0.0
+        }
+      }
+    },
+    {
+      "case": 7,
+      "imageId": "ISIC_0111929",
+      "tapReview": "tap appears to hit the intended central spot",
+      "mobileSamAccepted": false,
+      "mobileSamReview": "The outline follows the full image frame and includes surrounding skin.",
+      "historicalAccepted": false,
+      "historicalReview": "Ambiguous dim connected marks; full boundary not reliably identified.",
+      "humanUsable": true,
+      "mobileSamVsAutomatic": {
+        "iou": 0.07345183020858696,
+        "boundaryF1": 0.0
+      },
+      "vsHuman": {
+        "automatic": {
+          "iou": 0.46048632218844987,
+          "boundaryF1": 0.4122137404580153
+        },
+        "mobileSam": {
+          "iou": 0.08254200146092038,
+          "boundaryF1": 0.0
+        }
+      }
+    },
+    {
+      "case": 8,
+      "imageId": "ISIC_0151457",
+      "tapReview": "tap appears to hit the intended central spot",
+      "mobileSamAccepted": true,
+      "mobileSamReview": "Retains most of the elongated footprint and excludes the nearby small spot.",
+      "historicalAccepted": true,
+      "historicalReview": "Broad full long footprint retained; separate lower marks excluded.",
+      "humanUsable": true,
+      "mobileSamVsAutomatic": {
+        "iou": 0.8435072142064373,
+        "boundaryF1": 0.8531100226470741
+      },
+      "vsHuman": {
+        "automatic": {
+          "iou": 0.8015640273704789,
+          "boundaryF1": 0.7534883720930233
+        },
+        "mobileSam": {
+          "iou": 0.7829145728643216,
+          "boundaryF1": 0.5940119760479043
+        }
+      }
+    },
+    {
+      "case": 9,
+      "imageId": "ISIC_0153871",
+      "tapReview": "ambiguous, surrounding texture obscures the footprint",
+      "mobileSamAccepted": false,
+      "mobileSamReview": "The outline follows the full image frame and includes surrounding skin.",
+      "historicalAccepted": false,
+      "historicalReview": "Texture branches merged into diffuse patch.",
+      "humanUsable": false,
+      "mobileSamVsAutomatic": {
+        "iou": 0.2725090036014406,
+        "boundaryF1": 0.0
+      },
+      "vsHuman": null
+    },
+    {
+      "case": 10,
+      "imageId": "ISIC_0174246",
+      "tapReview": "tap appears to hit the intended central spot",
+      "mobileSamAccepted": false,
+      "mobileSamReview": "The outline follows the full image frame and includes surrounding skin.",
+      "historicalAccepted": false,
+      "historicalReview": "Upper fading taper omitted; mask emphasizes the darker core.",
+      "humanUsable": true,
+      "mobileSamVsAutomatic": {
+        "iou": 0.04266740709889398,
+        "boundaryF1": 0.0
+      },
+      "vsHuman": {
+        "automatic": {
+          "iou": 0.5658747300215983,
+          "boundaryF1": 0.4059717846870292
+        },
+        "mobileSam": {
+          "iou": 0.024434263501318894,
+          "boundaryF1": 0.0
+        }
+      }
+    },
+    {
+      "case": 11,
+      "imageId": "ISIC_0290539",
+      "tapReview": "tap appears to hit the intended central spot",
+      "mobileSamAccepted": false,
+      "mobileSamReview": "The outline follows the full image frame and includes surrounding skin.",
+      "historicalAccepted": false,
+      "historicalReview": "Crossing hair and patch are not separable in the proposal.",
+      "humanUsable": true,
+      "mobileSamVsAutomatic": {
+        "iou": 0.06361553625659332,
+        "boundaryF1": 0.0
+      },
+      "vsHuman": {
+        "automatic": {
+          "iou": 0.22783761391880697,
+          "boundaryF1": 0.15972314654598696
+        },
+        "mobileSam": {
+          "iou": 0.015344450956364218,
+          "boundaryF1": 0.0
+        }
+      }
+    },
+    {
+      "case": 12,
+      "imageId": "ISIC_0110461",
+      "tapReview": "ambiguous, heavy hair and a darker area below the tap",
+      "mobileSamAccepted": false,
+      "mobileSamReview": "The outline follows the full image frame and includes surrounding skin.",
+      "historicalAccepted": false,
+      "historicalReview": "Hair included and true perimeter obscured.",
+      "humanUsable": true,
+      "mobileSamVsAutomatic": {
+        "iou": 0.06280836400657844,
+        "boundaryF1": 0.02188782489740082
+      },
+      "vsHuman": {
+        "automatic": {
+          "iou": 0.27293404094010615,
+          "boundaryF1": 0.24194143247031052
+        },
+        "mobileSam": {
+          "iou": 0.0686819641318819,
+          "boundaryF1": 0.0
+        }
+      }
+    },
+    {
+      "case": 13,
+      "imageId": "ISIC_0293021",
+      "tapReview": "tap appears to hit the intended central spot",
+      "mobileSamAccepted": false,
+      "mobileSamReview": "The outline follows the full image frame and includes surrounding skin.",
+      "historicalAccepted": true,
+      "historicalReview": "Whole diagonal footprint retained.",
+      "humanUsable": true,
+      "mobileSamVsAutomatic": {
+        "iou": 0.03669724770642202,
+        "boundaryF1": 0.0
+      },
+      "vsHuman": {
+        "automatic": {
+          "iou": 0.857429718875502,
+          "boundaryF1": 0.9459750955976076
+        },
+        "mobileSam": {
+          "iou": 0.041158151670734784,
+          "boundaryF1": 0.0
+        }
+      }
+    },
+    {
+      "case": 14,
+      "imageId": "ISIC_0215795",
+      "tapReview": "tap appears to hit the intended central spot",
+      "mobileSamAccepted": false,
+      "mobileSamReview": "The outline follows the full image frame and includes surrounding skin.",
+      "historicalAccepted": false,
+      "historicalReview": "Right vertical skin crease merged into central mark.",
+      "humanUsable": true,
+      "mobileSamVsAutomatic": {
+        "iou": 0.10575949704299643,
+        "boundaryF1": 0.0
+      },
+      "vsHuman": {
+        "automatic": {
+          "iou": 0.591657903960743,
+          "boundaryF1": 0.24675324675324672
+        },
+        "mobileSam": {
+          "iou": 0.13618200223773244,
+          "boundaryF1": 0.0
+        }
+      }
+    },
+    {
+      "case": 15,
+      "imageId": "ISIC_0251086",
+      "tapReview": "ambiguous, central contrast is weak among bright texture",
+      "mobileSamAccepted": false,
+      "mobileSamReview": "The outline follows the full image frame and includes surrounding skin.",
+      "historicalAccepted": false,
+      "historicalReview": "Tiny weak-contrast fragment does not establish the target perimeter.",
+      "humanUsable": false,
+      "mobileSamVsAutomatic": {
+        "iou": 0.001890359168241966,
+        "boundaryF1": 0.0
+      },
+      "vsHuman": null
+    },
+    {
+      "case": 16,
+      "imageId": "ISIC_0266256",
+      "tapReview": "tap appears to hit the intended central spot",
+      "mobileSamAccepted": false,
+      "mobileSamReview": "The outline follows the full image frame and includes surrounding skin.",
+      "historicalAccepted": true,
+      "historicalReview": "Broad entire horizontal oval retained.",
+      "humanUsable": true,
+      "mobileSamVsAutomatic": {
+        "iou": 0.06076153111010513,
+        "boundaryF1": 0.0
+      },
+      "vsHuman": {
+        "automatic": {
+          "iou": 0.8042876901798064,
+          "boundaryF1": 0.5812352055089306
+        },
+        "mobileSam": {
+          "iou": 0.07046929228912027,
+          "boundaryF1": 0.0
+        }
+      }
+    },
+    {
+      "case": 17,
+      "imageId": "ISIC_0301199",
+      "tapReview": "tap appears to hit the intended central spot",
+      "mobileSamAccepted": false,
+      "mobileSamReview": "The outline follows the full image frame and includes surrounding skin.",
+      "historicalAccepted": true,
+      "historicalReview": "Whole compact footprint retained with approximate soft perimeter.",
+      "humanUsable": true,
+      "mobileSamVsAutomatic": {
+        "iou": 0.03122873345935728,
+        "boundaryF1": 0.0
+      },
+      "vsHuman": {
+        "automatic": {
+          "iou": 0.8243243243243243,
+          "boundaryF1": 0.8901927912824812
+        },
+        "mobileSam": {
+          "iou": 0.03001890359168242,
+          "boundaryF1": 0.0
+        }
+      }
+    },
+    {
+      "case": 18,
+      "imageId": "ISIC_0124837",
+      "tapReview": "tap appears to hit the intended central spot",
+      "mobileSamAccepted": false,
+      "mobileSamReview": "The outline follows the full image frame and includes surrounding skin.",
+      "historicalAccepted": true,
+      "historicalReview": "Main diagonal footprint retained; enclosed slit filled by declared rule.",
+      "humanUsable": true,
+      "mobileSamVsAutomatic": {
+        "iou": 0.030537378544517154,
+        "boundaryF1": 0.0
+      },
+      "vsHuman": {
+        "automatic": {
+          "iou": 0.7939508506616257,
+          "boundaryF1": 0.8643612255868125
+        },
+        "mobileSam": {
+          "iou": 0.032189834093462884,
+          "boundaryF1": 0.0
+        }
+      }
+    },
+    {
+      "case": 19,
+      "imageId": "ISIC_0110707",
+      "tapReview": "tap appears to hit the intended central spot",
+      "mobileSamAccepted": false,
+      "mobileSamReview": "The outline follows the full image frame and includes surrounding skin.",
+      "historicalAccepted": false,
+      "historicalReview": "Long skin crease included to left of the spot.",
+      "humanUsable": true,
+      "mobileSamVsAutomatic": {
+        "iou": 0.04290809327846365,
+        "boundaryF1": 0.0
+      },
+      "vsHuman": {
+        "automatic": {
+          "iou": 0.48243114909781576,
+          "boundaryF1": 0.41927409261576976
+        },
+        "mobileSam": {
+          "iou": 0.042743484224965704,
+          "boundaryF1": 0.0
+        }
+      }
+    },
+    {
+      "case": 20,
+      "imageId": "ISIC_0206688",
+      "tapReview": "tap appears to hit the intended central spot",
+      "mobileSamAccepted": false,
+      "mobileSamReview": "The outline follows the full image frame and includes surrounding skin.",
+      "historicalAccepted": false,
+      "historicalReview": "Diffuse upper extension omitted; mask mostly follows darker rounded core.",
+      "humanUsable": true,
+      "mobileSamVsAutomatic": {
+        "iou": 0.04435588220071425,
+        "boundaryF1": 0.0
+      },
+      "vsHuman": {
+        "automatic": {
+          "iou": 0.8277227722772277,
+          "boundaryF1": 0.7777777777777778
+        },
+        "mobileSam": {
+          "iou": 0.05118782671704363,
+          "boundaryF1": 0.0
+        }
+      }
+    },
+    {
+      "case": 21,
+      "imageId": "ISIC_0109936",
+      "tapReview": "tap appears to hit the intended central spot",
+      "mobileSamAccepted": false,
+      "mobileSamReview": "The outline follows the full image frame and includes surrounding skin.",
+      "historicalAccepted": false,
+      "historicalReview": "Hair contributes right-hand extension and obscures boundary.",
+      "humanUsable": true,
+      "mobileSamVsAutomatic": {
+        "iou": 0.0748956289925054,
+        "boundaryF1": 0.0
+      },
+      "vsHuman": {
+        "automatic": {
+          "iou": 0.4217687074829932,
+          "boundaryF1": 0.30632213746555376
+        },
+        "mobileSam": {
+          "iou": 0.040742417383431415,
+          "boundaryF1": 0.0
+        }
+      }
+    },
+    {
+      "case": 22,
+      "imageId": "ISIC_0111820",
+      "tapReview": "ambiguous, heavy blur",
+      "mobileSamAccepted": false,
+      "mobileSamReview": "The outline selects nearly all of the visible skin, following the black padding boundary.",
+      "historicalAccepted": false,
+      "historicalReview": "Blurred ambiguous patch; proposal connects toward padded upper region.",
+      "humanUsable": false,
+      "mobileSamVsAutomatic": {
+        "iou": 0.10900539493705906,
+        "boundaryF1": 0.0
+      },
+      "vsHuman": null
+    },
+    {
+      "case": 23,
+      "imageId": "ISIC_0167043",
+      "tapReview": "ambiguous, a separate brighter spot appears below and to the right",
+      "mobileSamAccepted": false,
+      "mobileSamReview": "The outline follows the full image frame and includes surrounding skin.",
+      "historicalAccepted": false,
+      "historicalReview": "Wrong connected skin structures; target itself ambiguous.",
+      "humanUsable": false,
+      "mobileSamVsAutomatic": {
+        "iou": 0.062002743484224965,
+        "boundaryF1": 0.039735099337748346
+      },
+      "vsHuman": null
+    },
+    {
+      "case": 24,
+      "imageId": "ISIC_0206951",
+      "tapReview": "tap appears to hit the intended central spot",
+      "mobileSamAccepted": false,
+      "mobileSamReview": "The outline selects the full skin strip above the black padding.",
+      "historicalAccepted": true,
+      "historicalReview": "Full small compact spot retained above padding.",
+      "humanUsable": true,
+      "mobileSamVsAutomatic": {
+        "iou": 0.02527388045358447,
+        "boundaryF1": 0.0
+      },
+      "vsHuman": {
+        "automatic": {
+          "iou": 0.5977272727272728,
+          "boundaryF1": 0.4166666666666667
+        },
+        "mobileSam": {
+          "iou": 0.042283298097251586,
+          "boundaryF1": 0.0
+        }
+      }
+    }
+  ]
+}

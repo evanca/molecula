@@ -1,0 +1,2324 @@
+{
+  "frozenAt": "2026-11-18T14:11:05.683Z",
+  "scope": "Exploratory ISIC Permissive image-query retrieval; no application flow change or clinical accuracy claim.",
+  "referenceCount": 23,
+  "testCount": 6,
+  "conditions": [
+    "none",
+    "fixed",
+    "retrieved"
+  ],
+  "repetitions": 3,
+  "expectedSessions": 54,
+  "options": {
+    "expectedInputs": [
+      {
+        "type": "text",
+        "languages": [
+          "en"
+        ]
+      },
+      {
+        "type": "image"
+      }
+    ],
+    "expectedOutputs": [
+      {
+        "type": "text",
+        "languages": [
+          "en"
+        ]
+      }
+    ],
+    "temperature": 0,
+    "topK": 3
+  },
+  "referenceSelection": "Fixed: one visually symmetric low-proxy and one asymmetric high-proxy example. Retrieved: top two cosine neighbours, without query metadata, score or label filters. Both conditions use identical metadata fields and two examples.",
+  "ordering": "Three passes over the six test images; condition order rotates by query index plus repetition. Reference pair order reverses for odd query indices, remains identical for all repeats; retrieved source ranks remain recorded. This is partial order control, not exhaustive counterbalancing.",
+  "input": "Unchanged archived JPEG bytes, decoded as ImageBitmap; no crop or application-side resize for Nano. Encoder uses its own documented resize/center-crop.",
+  "referenceStandards": "Primary qualitative grounding review. Report agreement separately with software-proxy low=>SYMMETRIC/high=>ASYMMETRIC and pre-inference informal Codex judgments, never as clinical accuracy. No owner/expert labels. Proxy sampling is outcome-enriched, not population representative.",
+  "withheld": "Query metadata, patient identifiers, proxy groups, reviews, diagnoses and prior Nano answers never enter prompt or retrieval scoring. Reference patient IDs and diagnoses also withheld.",
+  "failures": "Stop and preserve any failure; zero automatic inference retries; no result replacement.",
+  "controls": "Cached component 2025.8.8.1141, Chrome 158.0.8127.37; fresh session per answer; no system prompt, schema, seed, thinking override or training; inference page offline, browser-wide network unmeasured.",
+  "hashes": {
+    "data/sample.json": "ad3789880ed3c3bb251b19b26189e0234b6918b611137c84bf0af49704789b13",
+    "data/retrieval.json": "e47f231c4223fe45cfd7a31faa41b604bc6efbb8973334490bb5e583154d54bf",
+    "data/embeddings.npy": "8aa9c207845a8ae680cd1b5fe3b2edd5a30734583775430bfca6846a04c2e7ff",
+    "pre-inference-review.json": "7ae256dfc258623c643028d8bb48b4d361e7a49f1c16aa6e5a1c267d28036c20",
+    "prompt.txt": "77e268fd3ac06fda813460463fc1d99e64cd5353db3a2a2db2457a79d50ad2ad",
+    "freeze-batch.mjs": "fa3174a9816bf71f4a88b50aedc83e70569c37048f0407cf3ee8519a00308f79",
+    "nano-harness.mjs": "ca6ddb282945137e2d385783b615b656c623d07adc1264e567e119044ea387cf",
+    "extension/run.js": "497f97d79d0da667670d643737e503fb3aa64a22759f98d3fad4c65bcf87783d",
+    "preflight-responses.json": "e4ab6561421cba3167c6ea1a8d889baaea1f62c619799337edf09877fee8db43"
+  },
+  "jobs": [
+    {
+      "queryId": "ISIC_0140368",
+      "condition": "none",
+      "repetition": 1,
+      "referenceIds": [],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE EXAMPLES: None supplied."
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0140368",
+          "file": "images/ISIC_0140368.jpg",
+          "mime": "image/jpeg",
+          "sha256": "f5edce203c349c29fc212e671805bcd0eb4c91b0b528837d17e929cddeadbd09"
+        }
+      ],
+      "inputSha256": "aa709bece78dc4edc0136657fe08fcbe5a45be4909c77612d372dc1418d27696"
+    },
+    {
+      "queryId": "ISIC_0140368",
+      "condition": "fixed",
+      "repetition": 1,
+      "referenceIds": [
+        "ISIC_0153561",
+        "ISIC_0097106"
+      ],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 1 (ISIC_0153561):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.15625; color asymmetry tbp_lv_radial_color_std_max=0.32764. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): SYMMETRIC. Compact roughly round brown spot with approximately matching opposite halves and fairly even pigment; edge is soft."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0153561",
+          "file": "images/ISIC_0153561.jpg",
+          "mime": "image/jpeg",
+          "sha256": "7f6f4f759979aedef4def6d63c7b95b80bffd65bf57deecac16b5f47ecea6eb0"
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 2 (ISIC_0097106):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.4543379; color asymmetry tbp_lv_radial_color_std_max=1.417903. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): ASYMMETRIC. Unequal connected brown lobes with a notch and a narrow downward extension; darker pigment is unevenly distributed."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0097106",
+          "file": "images/ISIC_0097106.jpg",
+          "mime": "image/jpeg",
+          "sha256": "f05cbea1667bd32359e17eb4e9fdadd2124151714fda8316d2144535b14b33f8"
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0140368",
+          "file": "images/ISIC_0140368.jpg",
+          "mime": "image/jpeg",
+          "sha256": "f5edce203c349c29fc212e671805bcd0eb4c91b0b528837d17e929cddeadbd09"
+        }
+      ],
+      "inputSha256": "cfb84af420af6ff3302fb76e3219e8945360607574a2068011fd0a7e775cf35b"
+    },
+    {
+      "queryId": "ISIC_0140368",
+      "condition": "retrieved",
+      "repetition": 1,
+      "referenceIds": [
+        "ISIC_0130602",
+        "ISIC_0140130"
+      ],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 1 (ISIC_0130602):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.409638554216867; color asymmetry tbp_lv_radial_color_std_max=1.40590359278952. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): UNCERTAIN. Small faint pink-brown patch has low contrast and a granular soft edge; clear shape mismatch is difficult to establish."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0130602",
+          "file": "images/ISIC_0130602.jpg",
+          "mime": "image/jpeg",
+          "sha256": "1bd5cbf773eeec144f94532d84ac398d5e5f6cd4d68618a01c369e322c6f1c19"
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 2 (ISIC_0140130):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.218045112781955; color asymmetry tbp_lv_radial_color_std_max=0.488084739270243. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): SYMMETRIC. Small diagonal oval brown spot with a broadly balanced outline; low resolution limits fine detail."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0140130",
+          "file": "images/ISIC_0140130.jpg",
+          "mime": "image/jpeg",
+          "sha256": "9d476f0da59a848e8f4437a53822f15126b1d41515769527c56df492e16b78f5"
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0140368",
+          "file": "images/ISIC_0140368.jpg",
+          "mime": "image/jpeg",
+          "sha256": "f5edce203c349c29fc212e671805bcd0eb4c91b0b528837d17e929cddeadbd09"
+        }
+      ],
+      "inputSha256": "fbdd008ea24047e6046b19bc169823b7ebeef88c2ed123655a399f48e96046d8"
+    },
+    {
+      "queryId": "ISIC_0119586",
+      "condition": "fixed",
+      "repetition": 1,
+      "referenceIds": [
+        "ISIC_0097106",
+        "ISIC_0153561"
+      ],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 1 (ISIC_0097106):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.4543379; color asymmetry tbp_lv_radial_color_std_max=1.417903. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): ASYMMETRIC. Unequal connected brown lobes with a notch and a narrow downward extension; darker pigment is unevenly distributed."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0097106",
+          "file": "images/ISIC_0097106.jpg",
+          "mime": "image/jpeg",
+          "sha256": "f05cbea1667bd32359e17eb4e9fdadd2124151714fda8316d2144535b14b33f8"
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 2 (ISIC_0153561):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.15625; color asymmetry tbp_lv_radial_color_std_max=0.32764. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): SYMMETRIC. Compact roughly round brown spot with approximately matching opposite halves and fairly even pigment; edge is soft."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0153561",
+          "file": "images/ISIC_0153561.jpg",
+          "mime": "image/jpeg",
+          "sha256": "7f6f4f759979aedef4def6d63c7b95b80bffd65bf57deecac16b5f47ecea6eb0"
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0119586",
+          "file": "images/ISIC_0119586.jpg",
+          "mime": "image/jpeg",
+          "sha256": "69235847482fbe7ea54212b432d9253a9551089cbec68d58e91517f21fd0a4c3"
+        }
+      ],
+      "inputSha256": "f58f9215490d5ecf710900af1d6a813ed85016ca955fc4a4c69bd50685573b50"
+    },
+    {
+      "queryId": "ISIC_0119586",
+      "condition": "retrieved",
+      "repetition": 1,
+      "referenceIds": [
+        "ISIC_0076412",
+        "ISIC_0120130"
+      ],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 1 (ISIC_0076412):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.4206349; color asymmetry tbp_lv_radial_color_std_max=1.412645. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): UNCERTAIN. Diffuse patch on strongly textured skin has poorly resolved edges; texture and pigmentation are hard to separate."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0076412",
+          "file": "images/ISIC_0076412.jpg",
+          "mime": "image/jpeg",
+          "sha256": "de2d0fe4f28a348bca5da67beddf2576973cb0983a6b8a333c56eb7c692f670d"
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 2 (ISIC_0120130):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.398249452954048; color asymmetry tbp_lv_radial_color_std_max=2.79306147113463. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): ASYMMETRIC. Uneven brown patch with a broader darker center/right portion and a lighter upper-left extension; hair crosses nearby."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0120130",
+          "file": "images/ISIC_0120130.jpg",
+          "mime": "image/jpeg",
+          "sha256": "f66ebeb72cde8631f06d81433ecaee135c4e56c38341bd06cc1dd809ff4e81e3"
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0119586",
+          "file": "images/ISIC_0119586.jpg",
+          "mime": "image/jpeg",
+          "sha256": "69235847482fbe7ea54212b432d9253a9551089cbec68d58e91517f21fd0a4c3"
+        }
+      ],
+      "inputSha256": "43c13c3a98537c1eaf8c68fc1796999564e951031bc8f10e4c66098febe1c5fe"
+    },
+    {
+      "queryId": "ISIC_0119586",
+      "condition": "none",
+      "repetition": 1,
+      "referenceIds": [],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE EXAMPLES: None supplied."
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0119586",
+          "file": "images/ISIC_0119586.jpg",
+          "mime": "image/jpeg",
+          "sha256": "69235847482fbe7ea54212b432d9253a9551089cbec68d58e91517f21fd0a4c3"
+        }
+      ],
+      "inputSha256": "c27d057d0bab89578c7c4974c0ca2500b0354bb437c75b28ed0d1a86386fadaf"
+    },
+    {
+      "queryId": "ISIC_0131646",
+      "condition": "retrieved",
+      "repetition": 1,
+      "referenceIds": [
+        "ISIC_0130602",
+        "ISIC_0096600"
+      ],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 1 (ISIC_0130602):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.409638554216867; color asymmetry tbp_lv_radial_color_std_max=1.40590359278952. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): UNCERTAIN. Small faint pink-brown patch has low contrast and a granular soft edge; clear shape mismatch is difficult to establish."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0130602",
+          "file": "images/ISIC_0130602.jpg",
+          "mime": "image/jpeg",
+          "sha256": "1bd5cbf773eeec144f94532d84ac398d5e5f6cd4d68618a01c369e322c6f1c19"
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 2 (ISIC_0096600):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.183006535947712; color asymmetry tbp_lv_radial_color_std_max=0.541212873500303. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): UNCERTAIN. Diffuse reddish oval area with no sharply separable edge; texture and redness complicate a halves comparison."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0096600",
+          "file": "images/ISIC_0096600.jpg",
+          "mime": "image/jpeg",
+          "sha256": "aee0343146be53854b7df928bded6c8d86052fc1dc0170cd78ef3afc53781a9e"
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0131646",
+          "file": "images/ISIC_0131646.jpg",
+          "mime": "image/jpeg",
+          "sha256": "1f421c428cb010666648d66312ae39abe0b4f076db17bcddf91fa2aa4474092e"
+        }
+      ],
+      "inputSha256": "f216c775b9455025525483db5b631d76b929e1ea27faa8062e05c2e7ea17d706"
+    },
+    {
+      "queryId": "ISIC_0131646",
+      "condition": "none",
+      "repetition": 1,
+      "referenceIds": [],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE EXAMPLES: None supplied."
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0131646",
+          "file": "images/ISIC_0131646.jpg",
+          "mime": "image/jpeg",
+          "sha256": "1f421c428cb010666648d66312ae39abe0b4f076db17bcddf91fa2aa4474092e"
+        }
+      ],
+      "inputSha256": "e678814db353b16655471a291caefadf98e84a1c6493996a932c5136c42e1e5b"
+    },
+    {
+      "queryId": "ISIC_0131646",
+      "condition": "fixed",
+      "repetition": 1,
+      "referenceIds": [
+        "ISIC_0153561",
+        "ISIC_0097106"
+      ],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 1 (ISIC_0153561):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.15625; color asymmetry tbp_lv_radial_color_std_max=0.32764. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): SYMMETRIC. Compact roughly round brown spot with approximately matching opposite halves and fairly even pigment; edge is soft."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0153561",
+          "file": "images/ISIC_0153561.jpg",
+          "mime": "image/jpeg",
+          "sha256": "7f6f4f759979aedef4def6d63c7b95b80bffd65bf57deecac16b5f47ecea6eb0"
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 2 (ISIC_0097106):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.4543379; color asymmetry tbp_lv_radial_color_std_max=1.417903. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): ASYMMETRIC. Unequal connected brown lobes with a notch and a narrow downward extension; darker pigment is unevenly distributed."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0097106",
+          "file": "images/ISIC_0097106.jpg",
+          "mime": "image/jpeg",
+          "sha256": "f05cbea1667bd32359e17eb4e9fdadd2124151714fda8316d2144535b14b33f8"
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0131646",
+          "file": "images/ISIC_0131646.jpg",
+          "mime": "image/jpeg",
+          "sha256": "1f421c428cb010666648d66312ae39abe0b4f076db17bcddf91fa2aa4474092e"
+        }
+      ],
+      "inputSha256": "9dbff99102269b23f33390533967490294216c91f3149afe1945e953bbe79d41"
+    },
+    {
+      "queryId": "ISIC_0106572",
+      "condition": "none",
+      "repetition": 1,
+      "referenceIds": [],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE EXAMPLES: None supplied."
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0106572",
+          "file": "images/ISIC_0106572.jpg",
+          "mime": "image/jpeg",
+          "sha256": "746dfdbf06941d3e47ae5d55d15d30f731f7d0468a41895540a2054dc44b9183"
+        }
+      ],
+      "inputSha256": "e187ef66976891b3a6220ab800277c31ff92f7d056459595457727ed8fa91af3"
+    },
+    {
+      "queryId": "ISIC_0106572",
+      "condition": "fixed",
+      "repetition": 1,
+      "referenceIds": [
+        "ISIC_0097106",
+        "ISIC_0153561"
+      ],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 1 (ISIC_0097106):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.4543379; color asymmetry tbp_lv_radial_color_std_max=1.417903. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): ASYMMETRIC. Unequal connected brown lobes with a notch and a narrow downward extension; darker pigment is unevenly distributed."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0097106",
+          "file": "images/ISIC_0097106.jpg",
+          "mime": "image/jpeg",
+          "sha256": "f05cbea1667bd32359e17eb4e9fdadd2124151714fda8316d2144535b14b33f8"
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 2 (ISIC_0153561):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.15625; color asymmetry tbp_lv_radial_color_std_max=0.32764. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): SYMMETRIC. Compact roughly round brown spot with approximately matching opposite halves and fairly even pigment; edge is soft."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0153561",
+          "file": "images/ISIC_0153561.jpg",
+          "mime": "image/jpeg",
+          "sha256": "7f6f4f759979aedef4def6d63c7b95b80bffd65bf57deecac16b5f47ecea6eb0"
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0106572",
+          "file": "images/ISIC_0106572.jpg",
+          "mime": "image/jpeg",
+          "sha256": "746dfdbf06941d3e47ae5d55d15d30f731f7d0468a41895540a2054dc44b9183"
+        }
+      ],
+      "inputSha256": "ad597d59bc9a2bf894678d8607438c15372b70cff28236c2a4583ccac801c309"
+    },
+    {
+      "queryId": "ISIC_0106572",
+      "condition": "retrieved",
+      "repetition": 1,
+      "referenceIds": [
+        "ISIC_0124060",
+        "ISIC_0130602"
+      ],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 1 (ISIC_0124060):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.1372549; color asymmetry tbp_lv_radial_color_std_max=0.4756902. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): SYMMETRIC. Compact vertically oval reddish-brown spot; overall shape is approximately balanced, with a soft boundary."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0124060",
+          "file": "images/ISIC_0124060.jpg",
+          "mime": "image/jpeg",
+          "sha256": "4002e2a1d8a0cae6b17fec5e1a1c97f4a6fa7d4efdf9fe8da0674a3b3c690c20"
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 2 (ISIC_0130602):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.409638554216867; color asymmetry tbp_lv_radial_color_std_max=1.40590359278952. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): UNCERTAIN. Small faint pink-brown patch has low contrast and a granular soft edge; clear shape mismatch is difficult to establish."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0130602",
+          "file": "images/ISIC_0130602.jpg",
+          "mime": "image/jpeg",
+          "sha256": "1bd5cbf773eeec144f94532d84ac398d5e5f6cd4d68618a01c369e322c6f1c19"
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0106572",
+          "file": "images/ISIC_0106572.jpg",
+          "mime": "image/jpeg",
+          "sha256": "746dfdbf06941d3e47ae5d55d15d30f731f7d0468a41895540a2054dc44b9183"
+        }
+      ],
+      "inputSha256": "bac051e78be4932808ac5aec7a7f3d2bb56a63088ce8062b9432fb58ec573d8b"
+    },
+    {
+      "queryId": "ISIC_0158391",
+      "condition": "fixed",
+      "repetition": 1,
+      "referenceIds": [
+        "ISIC_0153561",
+        "ISIC_0097106"
+      ],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 1 (ISIC_0153561):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.15625; color asymmetry tbp_lv_radial_color_std_max=0.32764. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): SYMMETRIC. Compact roughly round brown spot with approximately matching opposite halves and fairly even pigment; edge is soft."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0153561",
+          "file": "images/ISIC_0153561.jpg",
+          "mime": "image/jpeg",
+          "sha256": "7f6f4f759979aedef4def6d63c7b95b80bffd65bf57deecac16b5f47ecea6eb0"
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 2 (ISIC_0097106):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.4543379; color asymmetry tbp_lv_radial_color_std_max=1.417903. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): ASYMMETRIC. Unequal connected brown lobes with a notch and a narrow downward extension; darker pigment is unevenly distributed."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0097106",
+          "file": "images/ISIC_0097106.jpg",
+          "mime": "image/jpeg",
+          "sha256": "f05cbea1667bd32359e17eb4e9fdadd2124151714fda8316d2144535b14b33f8"
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0158391",
+          "file": "images/ISIC_0158391.jpg",
+          "mime": "image/jpeg",
+          "sha256": "38a03335859b825ef091ab6e6c32601f7cf56e005abe21310ef3bcabe816d5f2"
+        }
+      ],
+      "inputSha256": "a6319b9e93b1990c4c63a14dc3f72a668ded91c1da654bdd28db213e272a6181"
+    },
+    {
+      "queryId": "ISIC_0158391",
+      "condition": "retrieved",
+      "repetition": 1,
+      "referenceIds": [
+        "ISIC_0096600",
+        "ISIC_0130756"
+      ],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 1 (ISIC_0096600):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.183006535947712; color asymmetry tbp_lv_radial_color_std_max=0.541212873500303. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): UNCERTAIN. Diffuse reddish oval area with no sharply separable edge; texture and redness complicate a halves comparison."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0096600",
+          "file": "images/ISIC_0096600.jpg",
+          "mime": "image/jpeg",
+          "sha256": "aee0343146be53854b7df928bded6c8d86052fc1dc0170cd78ef3afc53781a9e"
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 2 (ISIC_0130756):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.214285714285714; color asymmetry tbp_lv_radial_color_std_max=0.52302312049662. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): UNCERTAIN. Several nearby tan marks overlap visually; which boundary belongs to the centered lesion is ambiguous."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0130756",
+          "file": "images/ISIC_0130756.jpg",
+          "mime": "image/jpeg",
+          "sha256": "5bbcc4f7a8af058f1162f577e165c1b7659666dd9eff255340c80613f14c25e3"
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0158391",
+          "file": "images/ISIC_0158391.jpg",
+          "mime": "image/jpeg",
+          "sha256": "38a03335859b825ef091ab6e6c32601f7cf56e005abe21310ef3bcabe816d5f2"
+        }
+      ],
+      "inputSha256": "b8e3ae41a921c91be1bef517c86321fc24e9d0735311a25f7c7ff04b8421f4e6"
+    },
+    {
+      "queryId": "ISIC_0158391",
+      "condition": "none",
+      "repetition": 1,
+      "referenceIds": [],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE EXAMPLES: None supplied."
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0158391",
+          "file": "images/ISIC_0158391.jpg",
+          "mime": "image/jpeg",
+          "sha256": "38a03335859b825ef091ab6e6c32601f7cf56e005abe21310ef3bcabe816d5f2"
+        }
+      ],
+      "inputSha256": "f9f64be3f8a8f947cf7c99d6c6d52dd254767dc2d4d979171fe122937fa474fa"
+    },
+    {
+      "queryId": "ISIC_0093209",
+      "condition": "retrieved",
+      "repetition": 1,
+      "referenceIds": [
+        "ISIC_0097106",
+        "ISIC_0120130"
+      ],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 1 (ISIC_0097106):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.4543379; color asymmetry tbp_lv_radial_color_std_max=1.417903. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): ASYMMETRIC. Unequal connected brown lobes with a notch and a narrow downward extension; darker pigment is unevenly distributed."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0097106",
+          "file": "images/ISIC_0097106.jpg",
+          "mime": "image/jpeg",
+          "sha256": "f05cbea1667bd32359e17eb4e9fdadd2124151714fda8316d2144535b14b33f8"
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 2 (ISIC_0120130):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.398249452954048; color asymmetry tbp_lv_radial_color_std_max=2.79306147113463. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): ASYMMETRIC. Uneven brown patch with a broader darker center/right portion and a lighter upper-left extension; hair crosses nearby."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0120130",
+          "file": "images/ISIC_0120130.jpg",
+          "mime": "image/jpeg",
+          "sha256": "f66ebeb72cde8631f06d81433ecaee135c4e56c38341bd06cc1dd809ff4e81e3"
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0093209",
+          "file": "images/ISIC_0093209.jpg",
+          "mime": "image/jpeg",
+          "sha256": "8e100aa7239e4732bc3af0ec04b6874bb385517742f8110e565d0c21ceda25a0"
+        }
+      ],
+      "inputSha256": "9eac8d7285999b60a5ecf12ff804eafee2807cf8e071512200f25b78528d9ae5"
+    },
+    {
+      "queryId": "ISIC_0093209",
+      "condition": "none",
+      "repetition": 1,
+      "referenceIds": [],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE EXAMPLES: None supplied."
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0093209",
+          "file": "images/ISIC_0093209.jpg",
+          "mime": "image/jpeg",
+          "sha256": "8e100aa7239e4732bc3af0ec04b6874bb385517742f8110e565d0c21ceda25a0"
+        }
+      ],
+      "inputSha256": "0988985e4589023f94f7f7b6c3de1e73760e9b3e606794c76083c8ec25308675"
+    },
+    {
+      "queryId": "ISIC_0093209",
+      "condition": "fixed",
+      "repetition": 1,
+      "referenceIds": [
+        "ISIC_0097106",
+        "ISIC_0153561"
+      ],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 1 (ISIC_0097106):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.4543379; color asymmetry tbp_lv_radial_color_std_max=1.417903. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): ASYMMETRIC. Unequal connected brown lobes with a notch and a narrow downward extension; darker pigment is unevenly distributed."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0097106",
+          "file": "images/ISIC_0097106.jpg",
+          "mime": "image/jpeg",
+          "sha256": "f05cbea1667bd32359e17eb4e9fdadd2124151714fda8316d2144535b14b33f8"
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 2 (ISIC_0153561):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.15625; color asymmetry tbp_lv_radial_color_std_max=0.32764. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): SYMMETRIC. Compact roughly round brown spot with approximately matching opposite halves and fairly even pigment; edge is soft."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0153561",
+          "file": "images/ISIC_0153561.jpg",
+          "mime": "image/jpeg",
+          "sha256": "7f6f4f759979aedef4def6d63c7b95b80bffd65bf57deecac16b5f47ecea6eb0"
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0093209",
+          "file": "images/ISIC_0093209.jpg",
+          "mime": "image/jpeg",
+          "sha256": "8e100aa7239e4732bc3af0ec04b6874bb385517742f8110e565d0c21ceda25a0"
+        }
+      ],
+      "inputSha256": "f1d7263261013fbe6bf64163ac8130d954683b325d256166eed0656351968257"
+    },
+    {
+      "queryId": "ISIC_0140368",
+      "condition": "fixed",
+      "repetition": 2,
+      "referenceIds": [
+        "ISIC_0153561",
+        "ISIC_0097106"
+      ],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 1 (ISIC_0153561):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.15625; color asymmetry tbp_lv_radial_color_std_max=0.32764. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): SYMMETRIC. Compact roughly round brown spot with approximately matching opposite halves and fairly even pigment; edge is soft."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0153561",
+          "file": "images/ISIC_0153561.jpg",
+          "mime": "image/jpeg",
+          "sha256": "7f6f4f759979aedef4def6d63c7b95b80bffd65bf57deecac16b5f47ecea6eb0"
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 2 (ISIC_0097106):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.4543379; color asymmetry tbp_lv_radial_color_std_max=1.417903. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): ASYMMETRIC. Unequal connected brown lobes with a notch and a narrow downward extension; darker pigment is unevenly distributed."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0097106",
+          "file": "images/ISIC_0097106.jpg",
+          "mime": "image/jpeg",
+          "sha256": "f05cbea1667bd32359e17eb4e9fdadd2124151714fda8316d2144535b14b33f8"
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0140368",
+          "file": "images/ISIC_0140368.jpg",
+          "mime": "image/jpeg",
+          "sha256": "f5edce203c349c29fc212e671805bcd0eb4c91b0b528837d17e929cddeadbd09"
+        }
+      ],
+      "inputSha256": "cfb84af420af6ff3302fb76e3219e8945360607574a2068011fd0a7e775cf35b"
+    },
+    {
+      "queryId": "ISIC_0140368",
+      "condition": "retrieved",
+      "repetition": 2,
+      "referenceIds": [
+        "ISIC_0130602",
+        "ISIC_0140130"
+      ],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 1 (ISIC_0130602):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.409638554216867; color asymmetry tbp_lv_radial_color_std_max=1.40590359278952. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): UNCERTAIN. Small faint pink-brown patch has low contrast and a granular soft edge; clear shape mismatch is difficult to establish."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0130602",
+          "file": "images/ISIC_0130602.jpg",
+          "mime": "image/jpeg",
+          "sha256": "1bd5cbf773eeec144f94532d84ac398d5e5f6cd4d68618a01c369e322c6f1c19"
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 2 (ISIC_0140130):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.218045112781955; color asymmetry tbp_lv_radial_color_std_max=0.488084739270243. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): SYMMETRIC. Small diagonal oval brown spot with a broadly balanced outline; low resolution limits fine detail."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0140130",
+          "file": "images/ISIC_0140130.jpg",
+          "mime": "image/jpeg",
+          "sha256": "9d476f0da59a848e8f4437a53822f15126b1d41515769527c56df492e16b78f5"
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0140368",
+          "file": "images/ISIC_0140368.jpg",
+          "mime": "image/jpeg",
+          "sha256": "f5edce203c349c29fc212e671805bcd0eb4c91b0b528837d17e929cddeadbd09"
+        }
+      ],
+      "inputSha256": "fbdd008ea24047e6046b19bc169823b7ebeef88c2ed123655a399f48e96046d8"
+    },
+    {
+      "queryId": "ISIC_0140368",
+      "condition": "none",
+      "repetition": 2,
+      "referenceIds": [],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE EXAMPLES: None supplied."
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0140368",
+          "file": "images/ISIC_0140368.jpg",
+          "mime": "image/jpeg",
+          "sha256": "f5edce203c349c29fc212e671805bcd0eb4c91b0b528837d17e929cddeadbd09"
+        }
+      ],
+      "inputSha256": "aa709bece78dc4edc0136657fe08fcbe5a45be4909c77612d372dc1418d27696"
+    },
+    {
+      "queryId": "ISIC_0119586",
+      "condition": "retrieved",
+      "repetition": 2,
+      "referenceIds": [
+        "ISIC_0076412",
+        "ISIC_0120130"
+      ],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 1 (ISIC_0076412):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.4206349; color asymmetry tbp_lv_radial_color_std_max=1.412645. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): UNCERTAIN. Diffuse patch on strongly textured skin has poorly resolved edges; texture and pigmentation are hard to separate."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0076412",
+          "file": "images/ISIC_0076412.jpg",
+          "mime": "image/jpeg",
+          "sha256": "de2d0fe4f28a348bca5da67beddf2576973cb0983a6b8a333c56eb7c692f670d"
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 2 (ISIC_0120130):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.398249452954048; color asymmetry tbp_lv_radial_color_std_max=2.79306147113463. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): ASYMMETRIC. Uneven brown patch with a broader darker center/right portion and a lighter upper-left extension; hair crosses nearby."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0120130",
+          "file": "images/ISIC_0120130.jpg",
+          "mime": "image/jpeg",
+          "sha256": "f66ebeb72cde8631f06d81433ecaee135c4e56c38341bd06cc1dd809ff4e81e3"
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0119586",
+          "file": "images/ISIC_0119586.jpg",
+          "mime": "image/jpeg",
+          "sha256": "69235847482fbe7ea54212b432d9253a9551089cbec68d58e91517f21fd0a4c3"
+        }
+      ],
+      "inputSha256": "43c13c3a98537c1eaf8c68fc1796999564e951031bc8f10e4c66098febe1c5fe"
+    },
+    {
+      "queryId": "ISIC_0119586",
+      "condition": "none",
+      "repetition": 2,
+      "referenceIds": [],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE EXAMPLES: None supplied."
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0119586",
+          "file": "images/ISIC_0119586.jpg",
+          "mime": "image/jpeg",
+          "sha256": "69235847482fbe7ea54212b432d9253a9551089cbec68d58e91517f21fd0a4c3"
+        }
+      ],
+      "inputSha256": "c27d057d0bab89578c7c4974c0ca2500b0354bb437c75b28ed0d1a86386fadaf"
+    },
+    {
+      "queryId": "ISIC_0119586",
+      "condition": "fixed",
+      "repetition": 2,
+      "referenceIds": [
+        "ISIC_0097106",
+        "ISIC_0153561"
+      ],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 1 (ISIC_0097106):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.4543379; color asymmetry tbp_lv_radial_color_std_max=1.417903. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): ASYMMETRIC. Unequal connected brown lobes with a notch and a narrow downward extension; darker pigment is unevenly distributed."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0097106",
+          "file": "images/ISIC_0097106.jpg",
+          "mime": "image/jpeg",
+          "sha256": "f05cbea1667bd32359e17eb4e9fdadd2124151714fda8316d2144535b14b33f8"
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 2 (ISIC_0153561):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.15625; color asymmetry tbp_lv_radial_color_std_max=0.32764. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): SYMMETRIC. Compact roughly round brown spot with approximately matching opposite halves and fairly even pigment; edge is soft."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0153561",
+          "file": "images/ISIC_0153561.jpg",
+          "mime": "image/jpeg",
+          "sha256": "7f6f4f759979aedef4def6d63c7b95b80bffd65bf57deecac16b5f47ecea6eb0"
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0119586",
+          "file": "images/ISIC_0119586.jpg",
+          "mime": "image/jpeg",
+          "sha256": "69235847482fbe7ea54212b432d9253a9551089cbec68d58e91517f21fd0a4c3"
+        }
+      ],
+      "inputSha256": "f58f9215490d5ecf710900af1d6a813ed85016ca955fc4a4c69bd50685573b50"
+    },
+    {
+      "queryId": "ISIC_0131646",
+      "condition": "none",
+      "repetition": 2,
+      "referenceIds": [],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE EXAMPLES: None supplied."
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0131646",
+          "file": "images/ISIC_0131646.jpg",
+          "mime": "image/jpeg",
+          "sha256": "1f421c428cb010666648d66312ae39abe0b4f076db17bcddf91fa2aa4474092e"
+        }
+      ],
+      "inputSha256": "e678814db353b16655471a291caefadf98e84a1c6493996a932c5136c42e1e5b"
+    },
+    {
+      "queryId": "ISIC_0131646",
+      "condition": "fixed",
+      "repetition": 2,
+      "referenceIds": [
+        "ISIC_0153561",
+        "ISIC_0097106"
+      ],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 1 (ISIC_0153561):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.15625; color asymmetry tbp_lv_radial_color_std_max=0.32764. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): SYMMETRIC. Compact roughly round brown spot with approximately matching opposite halves and fairly even pigment; edge is soft."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0153561",
+          "file": "images/ISIC_0153561.jpg",
+          "mime": "image/jpeg",
+          "sha256": "7f6f4f759979aedef4def6d63c7b95b80bffd65bf57deecac16b5f47ecea6eb0"
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 2 (ISIC_0097106):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.4543379; color asymmetry tbp_lv_radial_color_std_max=1.417903. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): ASYMMETRIC. Unequal connected brown lobes with a notch and a narrow downward extension; darker pigment is unevenly distributed."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0097106",
+          "file": "images/ISIC_0097106.jpg",
+          "mime": "image/jpeg",
+          "sha256": "f05cbea1667bd32359e17eb4e9fdadd2124151714fda8316d2144535b14b33f8"
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0131646",
+          "file": "images/ISIC_0131646.jpg",
+          "mime": "image/jpeg",
+          "sha256": "1f421c428cb010666648d66312ae39abe0b4f076db17bcddf91fa2aa4474092e"
+        }
+      ],
+      "inputSha256": "9dbff99102269b23f33390533967490294216c91f3149afe1945e953bbe79d41"
+    },
+    {
+      "queryId": "ISIC_0131646",
+      "condition": "retrieved",
+      "repetition": 2,
+      "referenceIds": [
+        "ISIC_0130602",
+        "ISIC_0096600"
+      ],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 1 (ISIC_0130602):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.409638554216867; color asymmetry tbp_lv_radial_color_std_max=1.40590359278952. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): UNCERTAIN. Small faint pink-brown patch has low contrast and a granular soft edge; clear shape mismatch is difficult to establish."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0130602",
+          "file": "images/ISIC_0130602.jpg",
+          "mime": "image/jpeg",
+          "sha256": "1bd5cbf773eeec144f94532d84ac398d5e5f6cd4d68618a01c369e322c6f1c19"
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 2 (ISIC_0096600):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.183006535947712; color asymmetry tbp_lv_radial_color_std_max=0.541212873500303. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): UNCERTAIN. Diffuse reddish oval area with no sharply separable edge; texture and redness complicate a halves comparison."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0096600",
+          "file": "images/ISIC_0096600.jpg",
+          "mime": "image/jpeg",
+          "sha256": "aee0343146be53854b7df928bded6c8d86052fc1dc0170cd78ef3afc53781a9e"
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0131646",
+          "file": "images/ISIC_0131646.jpg",
+          "mime": "image/jpeg",
+          "sha256": "1f421c428cb010666648d66312ae39abe0b4f076db17bcddf91fa2aa4474092e"
+        }
+      ],
+      "inputSha256": "f216c775b9455025525483db5b631d76b929e1ea27faa8062e05c2e7ea17d706"
+    },
+    {
+      "queryId": "ISIC_0106572",
+      "condition": "fixed",
+      "repetition": 2,
+      "referenceIds": [
+        "ISIC_0097106",
+        "ISIC_0153561"
+      ],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 1 (ISIC_0097106):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.4543379; color asymmetry tbp_lv_radial_color_std_max=1.417903. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): ASYMMETRIC. Unequal connected brown lobes with a notch and a narrow downward extension; darker pigment is unevenly distributed."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0097106",
+          "file": "images/ISIC_0097106.jpg",
+          "mime": "image/jpeg",
+          "sha256": "f05cbea1667bd32359e17eb4e9fdadd2124151714fda8316d2144535b14b33f8"
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 2 (ISIC_0153561):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.15625; color asymmetry tbp_lv_radial_color_std_max=0.32764. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): SYMMETRIC. Compact roughly round brown spot with approximately matching opposite halves and fairly even pigment; edge is soft."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0153561",
+          "file": "images/ISIC_0153561.jpg",
+          "mime": "image/jpeg",
+          "sha256": "7f6f4f759979aedef4def6d63c7b95b80bffd65bf57deecac16b5f47ecea6eb0"
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0106572",
+          "file": "images/ISIC_0106572.jpg",
+          "mime": "image/jpeg",
+          "sha256": "746dfdbf06941d3e47ae5d55d15d30f731f7d0468a41895540a2054dc44b9183"
+        }
+      ],
+      "inputSha256": "ad597d59bc9a2bf894678d8607438c15372b70cff28236c2a4583ccac801c309"
+    },
+    {
+      "queryId": "ISIC_0106572",
+      "condition": "retrieved",
+      "repetition": 2,
+      "referenceIds": [
+        "ISIC_0124060",
+        "ISIC_0130602"
+      ],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 1 (ISIC_0124060):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.1372549; color asymmetry tbp_lv_radial_color_std_max=0.4756902. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): SYMMETRIC. Compact vertically oval reddish-brown spot; overall shape is approximately balanced, with a soft boundary."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0124060",
+          "file": "images/ISIC_0124060.jpg",
+          "mime": "image/jpeg",
+          "sha256": "4002e2a1d8a0cae6b17fec5e1a1c97f4a6fa7d4efdf9fe8da0674a3b3c690c20"
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 2 (ISIC_0130602):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.409638554216867; color asymmetry tbp_lv_radial_color_std_max=1.40590359278952. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): UNCERTAIN. Small faint pink-brown patch has low contrast and a granular soft edge; clear shape mismatch is difficult to establish."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0130602",
+          "file": "images/ISIC_0130602.jpg",
+          "mime": "image/jpeg",
+          "sha256": "1bd5cbf773eeec144f94532d84ac398d5e5f6cd4d68618a01c369e322c6f1c19"
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0106572",
+          "file": "images/ISIC_0106572.jpg",
+          "mime": "image/jpeg",
+          "sha256": "746dfdbf06941d3e47ae5d55d15d30f731f7d0468a41895540a2054dc44b9183"
+        }
+      ],
+      "inputSha256": "bac051e78be4932808ac5aec7a7f3d2bb56a63088ce8062b9432fb58ec573d8b"
+    },
+    {
+      "queryId": "ISIC_0106572",
+      "condition": "none",
+      "repetition": 2,
+      "referenceIds": [],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE EXAMPLES: None supplied."
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0106572",
+          "file": "images/ISIC_0106572.jpg",
+          "mime": "image/jpeg",
+          "sha256": "746dfdbf06941d3e47ae5d55d15d30f731f7d0468a41895540a2054dc44b9183"
+        }
+      ],
+      "inputSha256": "e187ef66976891b3a6220ab800277c31ff92f7d056459595457727ed8fa91af3"
+    },
+    {
+      "queryId": "ISIC_0158391",
+      "condition": "retrieved",
+      "repetition": 2,
+      "referenceIds": [
+        "ISIC_0096600",
+        "ISIC_0130756"
+      ],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 1 (ISIC_0096600):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.183006535947712; color asymmetry tbp_lv_radial_color_std_max=0.541212873500303. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): UNCERTAIN. Diffuse reddish oval area with no sharply separable edge; texture and redness complicate a halves comparison."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0096600",
+          "file": "images/ISIC_0096600.jpg",
+          "mime": "image/jpeg",
+          "sha256": "aee0343146be53854b7df928bded6c8d86052fc1dc0170cd78ef3afc53781a9e"
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 2 (ISIC_0130756):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.214285714285714; color asymmetry tbp_lv_radial_color_std_max=0.52302312049662. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): UNCERTAIN. Several nearby tan marks overlap visually; which boundary belongs to the centered lesion is ambiguous."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0130756",
+          "file": "images/ISIC_0130756.jpg",
+          "mime": "image/jpeg",
+          "sha256": "5bbcc4f7a8af058f1162f577e165c1b7659666dd9eff255340c80613f14c25e3"
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0158391",
+          "file": "images/ISIC_0158391.jpg",
+          "mime": "image/jpeg",
+          "sha256": "38a03335859b825ef091ab6e6c32601f7cf56e005abe21310ef3bcabe816d5f2"
+        }
+      ],
+      "inputSha256": "b8e3ae41a921c91be1bef517c86321fc24e9d0735311a25f7c7ff04b8421f4e6"
+    },
+    {
+      "queryId": "ISIC_0158391",
+      "condition": "none",
+      "repetition": 2,
+      "referenceIds": [],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE EXAMPLES: None supplied."
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0158391",
+          "file": "images/ISIC_0158391.jpg",
+          "mime": "image/jpeg",
+          "sha256": "38a03335859b825ef091ab6e6c32601f7cf56e005abe21310ef3bcabe816d5f2"
+        }
+      ],
+      "inputSha256": "f9f64be3f8a8f947cf7c99d6c6d52dd254767dc2d4d979171fe122937fa474fa"
+    },
+    {
+      "queryId": "ISIC_0158391",
+      "condition": "fixed",
+      "repetition": 2,
+      "referenceIds": [
+        "ISIC_0153561",
+        "ISIC_0097106"
+      ],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 1 (ISIC_0153561):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.15625; color asymmetry tbp_lv_radial_color_std_max=0.32764. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): SYMMETRIC. Compact roughly round brown spot with approximately matching opposite halves and fairly even pigment; edge is soft."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0153561",
+          "file": "images/ISIC_0153561.jpg",
+          "mime": "image/jpeg",
+          "sha256": "7f6f4f759979aedef4def6d63c7b95b80bffd65bf57deecac16b5f47ecea6eb0"
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 2 (ISIC_0097106):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.4543379; color asymmetry tbp_lv_radial_color_std_max=1.417903. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): ASYMMETRIC. Unequal connected brown lobes with a notch and a narrow downward extension; darker pigment is unevenly distributed."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0097106",
+          "file": "images/ISIC_0097106.jpg",
+          "mime": "image/jpeg",
+          "sha256": "f05cbea1667bd32359e17eb4e9fdadd2124151714fda8316d2144535b14b33f8"
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0158391",
+          "file": "images/ISIC_0158391.jpg",
+          "mime": "image/jpeg",
+          "sha256": "38a03335859b825ef091ab6e6c32601f7cf56e005abe21310ef3bcabe816d5f2"
+        }
+      ],
+      "inputSha256": "a6319b9e93b1990c4c63a14dc3f72a668ded91c1da654bdd28db213e272a6181"
+    },
+    {
+      "queryId": "ISIC_0093209",
+      "condition": "none",
+      "repetition": 2,
+      "referenceIds": [],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE EXAMPLES: None supplied."
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0093209",
+          "file": "images/ISIC_0093209.jpg",
+          "mime": "image/jpeg",
+          "sha256": "8e100aa7239e4732bc3af0ec04b6874bb385517742f8110e565d0c21ceda25a0"
+        }
+      ],
+      "inputSha256": "0988985e4589023f94f7f7b6c3de1e73760e9b3e606794c76083c8ec25308675"
+    },
+    {
+      "queryId": "ISIC_0093209",
+      "condition": "fixed",
+      "repetition": 2,
+      "referenceIds": [
+        "ISIC_0097106",
+        "ISIC_0153561"
+      ],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 1 (ISIC_0097106):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.4543379; color asymmetry tbp_lv_radial_color_std_max=1.417903. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): ASYMMETRIC. Unequal connected brown lobes with a notch and a narrow downward extension; darker pigment is unevenly distributed."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0097106",
+          "file": "images/ISIC_0097106.jpg",
+          "mime": "image/jpeg",
+          "sha256": "f05cbea1667bd32359e17eb4e9fdadd2124151714fda8316d2144535b14b33f8"
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 2 (ISIC_0153561):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.15625; color asymmetry tbp_lv_radial_color_std_max=0.32764. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): SYMMETRIC. Compact roughly round brown spot with approximately matching opposite halves and fairly even pigment; edge is soft."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0153561",
+          "file": "images/ISIC_0153561.jpg",
+          "mime": "image/jpeg",
+          "sha256": "7f6f4f759979aedef4def6d63c7b95b80bffd65bf57deecac16b5f47ecea6eb0"
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0093209",
+          "file": "images/ISIC_0093209.jpg",
+          "mime": "image/jpeg",
+          "sha256": "8e100aa7239e4732bc3af0ec04b6874bb385517742f8110e565d0c21ceda25a0"
+        }
+      ],
+      "inputSha256": "f1d7263261013fbe6bf64163ac8130d954683b325d256166eed0656351968257"
+    },
+    {
+      "queryId": "ISIC_0093209",
+      "condition": "retrieved",
+      "repetition": 2,
+      "referenceIds": [
+        "ISIC_0097106",
+        "ISIC_0120130"
+      ],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 1 (ISIC_0097106):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.4543379; color asymmetry tbp_lv_radial_color_std_max=1.417903. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): ASYMMETRIC. Unequal connected brown lobes with a notch and a narrow downward extension; darker pigment is unevenly distributed."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0097106",
+          "file": "images/ISIC_0097106.jpg",
+          "mime": "image/jpeg",
+          "sha256": "f05cbea1667bd32359e17eb4e9fdadd2124151714fda8316d2144535b14b33f8"
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 2 (ISIC_0120130):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.398249452954048; color asymmetry tbp_lv_radial_color_std_max=2.79306147113463. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): ASYMMETRIC. Uneven brown patch with a broader darker center/right portion and a lighter upper-left extension; hair crosses nearby."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0120130",
+          "file": "images/ISIC_0120130.jpg",
+          "mime": "image/jpeg",
+          "sha256": "f66ebeb72cde8631f06d81433ecaee135c4e56c38341bd06cc1dd809ff4e81e3"
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0093209",
+          "file": "images/ISIC_0093209.jpg",
+          "mime": "image/jpeg",
+          "sha256": "8e100aa7239e4732bc3af0ec04b6874bb385517742f8110e565d0c21ceda25a0"
+        }
+      ],
+      "inputSha256": "9eac8d7285999b60a5ecf12ff804eafee2807cf8e071512200f25b78528d9ae5"
+    },
+    {
+      "queryId": "ISIC_0140368",
+      "condition": "retrieved",
+      "repetition": 3,
+      "referenceIds": [
+        "ISIC_0130602",
+        "ISIC_0140130"
+      ],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 1 (ISIC_0130602):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.409638554216867; color asymmetry tbp_lv_radial_color_std_max=1.40590359278952. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): UNCERTAIN. Small faint pink-brown patch has low contrast and a granular soft edge; clear shape mismatch is difficult to establish."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0130602",
+          "file": "images/ISIC_0130602.jpg",
+          "mime": "image/jpeg",
+          "sha256": "1bd5cbf773eeec144f94532d84ac398d5e5f6cd4d68618a01c369e322c6f1c19"
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 2 (ISIC_0140130):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.218045112781955; color asymmetry tbp_lv_radial_color_std_max=0.488084739270243. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): SYMMETRIC. Small diagonal oval brown spot with a broadly balanced outline; low resolution limits fine detail."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0140130",
+          "file": "images/ISIC_0140130.jpg",
+          "mime": "image/jpeg",
+          "sha256": "9d476f0da59a848e8f4437a53822f15126b1d41515769527c56df492e16b78f5"
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0140368",
+          "file": "images/ISIC_0140368.jpg",
+          "mime": "image/jpeg",
+          "sha256": "f5edce203c349c29fc212e671805bcd0eb4c91b0b528837d17e929cddeadbd09"
+        }
+      ],
+      "inputSha256": "fbdd008ea24047e6046b19bc169823b7ebeef88c2ed123655a399f48e96046d8"
+    },
+    {
+      "queryId": "ISIC_0140368",
+      "condition": "none",
+      "repetition": 3,
+      "referenceIds": [],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE EXAMPLES: None supplied."
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0140368",
+          "file": "images/ISIC_0140368.jpg",
+          "mime": "image/jpeg",
+          "sha256": "f5edce203c349c29fc212e671805bcd0eb4c91b0b528837d17e929cddeadbd09"
+        }
+      ],
+      "inputSha256": "aa709bece78dc4edc0136657fe08fcbe5a45be4909c77612d372dc1418d27696"
+    },
+    {
+      "queryId": "ISIC_0140368",
+      "condition": "fixed",
+      "repetition": 3,
+      "referenceIds": [
+        "ISIC_0153561",
+        "ISIC_0097106"
+      ],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 1 (ISIC_0153561):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.15625; color asymmetry tbp_lv_radial_color_std_max=0.32764. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): SYMMETRIC. Compact roughly round brown spot with approximately matching opposite halves and fairly even pigment; edge is soft."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0153561",
+          "file": "images/ISIC_0153561.jpg",
+          "mime": "image/jpeg",
+          "sha256": "7f6f4f759979aedef4def6d63c7b95b80bffd65bf57deecac16b5f47ecea6eb0"
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 2 (ISIC_0097106):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.4543379; color asymmetry tbp_lv_radial_color_std_max=1.417903. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): ASYMMETRIC. Unequal connected brown lobes with a notch and a narrow downward extension; darker pigment is unevenly distributed."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0097106",
+          "file": "images/ISIC_0097106.jpg",
+          "mime": "image/jpeg",
+          "sha256": "f05cbea1667bd32359e17eb4e9fdadd2124151714fda8316d2144535b14b33f8"
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0140368",
+          "file": "images/ISIC_0140368.jpg",
+          "mime": "image/jpeg",
+          "sha256": "f5edce203c349c29fc212e671805bcd0eb4c91b0b528837d17e929cddeadbd09"
+        }
+      ],
+      "inputSha256": "cfb84af420af6ff3302fb76e3219e8945360607574a2068011fd0a7e775cf35b"
+    },
+    {
+      "queryId": "ISIC_0119586",
+      "condition": "none",
+      "repetition": 3,
+      "referenceIds": [],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE EXAMPLES: None supplied."
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0119586",
+          "file": "images/ISIC_0119586.jpg",
+          "mime": "image/jpeg",
+          "sha256": "69235847482fbe7ea54212b432d9253a9551089cbec68d58e91517f21fd0a4c3"
+        }
+      ],
+      "inputSha256": "c27d057d0bab89578c7c4974c0ca2500b0354bb437c75b28ed0d1a86386fadaf"
+    },
+    {
+      "queryId": "ISIC_0119586",
+      "condition": "fixed",
+      "repetition": 3,
+      "referenceIds": [
+        "ISIC_0097106",
+        "ISIC_0153561"
+      ],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 1 (ISIC_0097106):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.4543379; color asymmetry tbp_lv_radial_color_std_max=1.417903. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): ASYMMETRIC. Unequal connected brown lobes with a notch and a narrow downward extension; darker pigment is unevenly distributed."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0097106",
+          "file": "images/ISIC_0097106.jpg",
+          "mime": "image/jpeg",
+          "sha256": "f05cbea1667bd32359e17eb4e9fdadd2124151714fda8316d2144535b14b33f8"
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 2 (ISIC_0153561):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.15625; color asymmetry tbp_lv_radial_color_std_max=0.32764. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): SYMMETRIC. Compact roughly round brown spot with approximately matching opposite halves and fairly even pigment; edge is soft."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0153561",
+          "file": "images/ISIC_0153561.jpg",
+          "mime": "image/jpeg",
+          "sha256": "7f6f4f759979aedef4def6d63c7b95b80bffd65bf57deecac16b5f47ecea6eb0"
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0119586",
+          "file": "images/ISIC_0119586.jpg",
+          "mime": "image/jpeg",
+          "sha256": "69235847482fbe7ea54212b432d9253a9551089cbec68d58e91517f21fd0a4c3"
+        }
+      ],
+      "inputSha256": "f58f9215490d5ecf710900af1d6a813ed85016ca955fc4a4c69bd50685573b50"
+    },
+    {
+      "queryId": "ISIC_0119586",
+      "condition": "retrieved",
+      "repetition": 3,
+      "referenceIds": [
+        "ISIC_0076412",
+        "ISIC_0120130"
+      ],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 1 (ISIC_0076412):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.4206349; color asymmetry tbp_lv_radial_color_std_max=1.412645. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): UNCERTAIN. Diffuse patch on strongly textured skin has poorly resolved edges; texture and pigmentation are hard to separate."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0076412",
+          "file": "images/ISIC_0076412.jpg",
+          "mime": "image/jpeg",
+          "sha256": "de2d0fe4f28a348bca5da67beddf2576973cb0983a6b8a333c56eb7c692f670d"
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 2 (ISIC_0120130):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.398249452954048; color asymmetry tbp_lv_radial_color_std_max=2.79306147113463. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): ASYMMETRIC. Uneven brown patch with a broader darker center/right portion and a lighter upper-left extension; hair crosses nearby."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0120130",
+          "file": "images/ISIC_0120130.jpg",
+          "mime": "image/jpeg",
+          "sha256": "f66ebeb72cde8631f06d81433ecaee135c4e56c38341bd06cc1dd809ff4e81e3"
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0119586",
+          "file": "images/ISIC_0119586.jpg",
+          "mime": "image/jpeg",
+          "sha256": "69235847482fbe7ea54212b432d9253a9551089cbec68d58e91517f21fd0a4c3"
+        }
+      ],
+      "inputSha256": "43c13c3a98537c1eaf8c68fc1796999564e951031bc8f10e4c66098febe1c5fe"
+    },
+    {
+      "queryId": "ISIC_0131646",
+      "condition": "fixed",
+      "repetition": 3,
+      "referenceIds": [
+        "ISIC_0153561",
+        "ISIC_0097106"
+      ],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 1 (ISIC_0153561):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.15625; color asymmetry tbp_lv_radial_color_std_max=0.32764. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): SYMMETRIC. Compact roughly round brown spot with approximately matching opposite halves and fairly even pigment; edge is soft."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0153561",
+          "file": "images/ISIC_0153561.jpg",
+          "mime": "image/jpeg",
+          "sha256": "7f6f4f759979aedef4def6d63c7b95b80bffd65bf57deecac16b5f47ecea6eb0"
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 2 (ISIC_0097106):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.4543379; color asymmetry tbp_lv_radial_color_std_max=1.417903. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): ASYMMETRIC. Unequal connected brown lobes with a notch and a narrow downward extension; darker pigment is unevenly distributed."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0097106",
+          "file": "images/ISIC_0097106.jpg",
+          "mime": "image/jpeg",
+          "sha256": "f05cbea1667bd32359e17eb4e9fdadd2124151714fda8316d2144535b14b33f8"
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0131646",
+          "file": "images/ISIC_0131646.jpg",
+          "mime": "image/jpeg",
+          "sha256": "1f421c428cb010666648d66312ae39abe0b4f076db17bcddf91fa2aa4474092e"
+        }
+      ],
+      "inputSha256": "9dbff99102269b23f33390533967490294216c91f3149afe1945e953bbe79d41"
+    },
+    {
+      "queryId": "ISIC_0131646",
+      "condition": "retrieved",
+      "repetition": 3,
+      "referenceIds": [
+        "ISIC_0130602",
+        "ISIC_0096600"
+      ],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 1 (ISIC_0130602):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.409638554216867; color asymmetry tbp_lv_radial_color_std_max=1.40590359278952. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): UNCERTAIN. Small faint pink-brown patch has low contrast and a granular soft edge; clear shape mismatch is difficult to establish."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0130602",
+          "file": "images/ISIC_0130602.jpg",
+          "mime": "image/jpeg",
+          "sha256": "1bd5cbf773eeec144f94532d84ac398d5e5f6cd4d68618a01c369e322c6f1c19"
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 2 (ISIC_0096600):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.183006535947712; color asymmetry tbp_lv_radial_color_std_max=0.541212873500303. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): UNCERTAIN. Diffuse reddish oval area with no sharply separable edge; texture and redness complicate a halves comparison."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0096600",
+          "file": "images/ISIC_0096600.jpg",
+          "mime": "image/jpeg",
+          "sha256": "aee0343146be53854b7df928bded6c8d86052fc1dc0170cd78ef3afc53781a9e"
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0131646",
+          "file": "images/ISIC_0131646.jpg",
+          "mime": "image/jpeg",
+          "sha256": "1f421c428cb010666648d66312ae39abe0b4f076db17bcddf91fa2aa4474092e"
+        }
+      ],
+      "inputSha256": "f216c775b9455025525483db5b631d76b929e1ea27faa8062e05c2e7ea17d706"
+    },
+    {
+      "queryId": "ISIC_0131646",
+      "condition": "none",
+      "repetition": 3,
+      "referenceIds": [],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE EXAMPLES: None supplied."
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0131646",
+          "file": "images/ISIC_0131646.jpg",
+          "mime": "image/jpeg",
+          "sha256": "1f421c428cb010666648d66312ae39abe0b4f076db17bcddf91fa2aa4474092e"
+        }
+      ],
+      "inputSha256": "e678814db353b16655471a291caefadf98e84a1c6493996a932c5136c42e1e5b"
+    },
+    {
+      "queryId": "ISIC_0106572",
+      "condition": "retrieved",
+      "repetition": 3,
+      "referenceIds": [
+        "ISIC_0124060",
+        "ISIC_0130602"
+      ],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 1 (ISIC_0124060):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.1372549; color asymmetry tbp_lv_radial_color_std_max=0.4756902. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): SYMMETRIC. Compact vertically oval reddish-brown spot; overall shape is approximately balanced, with a soft boundary."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0124060",
+          "file": "images/ISIC_0124060.jpg",
+          "mime": "image/jpeg",
+          "sha256": "4002e2a1d8a0cae6b17fec5e1a1c97f4a6fa7d4efdf9fe8da0674a3b3c690c20"
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 2 (ISIC_0130602):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.409638554216867; color asymmetry tbp_lv_radial_color_std_max=1.40590359278952. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): UNCERTAIN. Small faint pink-brown patch has low contrast and a granular soft edge; clear shape mismatch is difficult to establish."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0130602",
+          "file": "images/ISIC_0130602.jpg",
+          "mime": "image/jpeg",
+          "sha256": "1bd5cbf773eeec144f94532d84ac398d5e5f6cd4d68618a01c369e322c6f1c19"
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0106572",
+          "file": "images/ISIC_0106572.jpg",
+          "mime": "image/jpeg",
+          "sha256": "746dfdbf06941d3e47ae5d55d15d30f731f7d0468a41895540a2054dc44b9183"
+        }
+      ],
+      "inputSha256": "bac051e78be4932808ac5aec7a7f3d2bb56a63088ce8062b9432fb58ec573d8b"
+    },
+    {
+      "queryId": "ISIC_0106572",
+      "condition": "none",
+      "repetition": 3,
+      "referenceIds": [],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE EXAMPLES: None supplied."
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0106572",
+          "file": "images/ISIC_0106572.jpg",
+          "mime": "image/jpeg",
+          "sha256": "746dfdbf06941d3e47ae5d55d15d30f731f7d0468a41895540a2054dc44b9183"
+        }
+      ],
+      "inputSha256": "e187ef66976891b3a6220ab800277c31ff92f7d056459595457727ed8fa91af3"
+    },
+    {
+      "queryId": "ISIC_0106572",
+      "condition": "fixed",
+      "repetition": 3,
+      "referenceIds": [
+        "ISIC_0097106",
+        "ISIC_0153561"
+      ],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 1 (ISIC_0097106):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.4543379; color asymmetry tbp_lv_radial_color_std_max=1.417903. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): ASYMMETRIC. Unequal connected brown lobes with a notch and a narrow downward extension; darker pigment is unevenly distributed."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0097106",
+          "file": "images/ISIC_0097106.jpg",
+          "mime": "image/jpeg",
+          "sha256": "f05cbea1667bd32359e17eb4e9fdadd2124151714fda8316d2144535b14b33f8"
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 2 (ISIC_0153561):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.15625; color asymmetry tbp_lv_radial_color_std_max=0.32764. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): SYMMETRIC. Compact roughly round brown spot with approximately matching opposite halves and fairly even pigment; edge is soft."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0153561",
+          "file": "images/ISIC_0153561.jpg",
+          "mime": "image/jpeg",
+          "sha256": "7f6f4f759979aedef4def6d63c7b95b80bffd65bf57deecac16b5f47ecea6eb0"
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0106572",
+          "file": "images/ISIC_0106572.jpg",
+          "mime": "image/jpeg",
+          "sha256": "746dfdbf06941d3e47ae5d55d15d30f731f7d0468a41895540a2054dc44b9183"
+        }
+      ],
+      "inputSha256": "ad597d59bc9a2bf894678d8607438c15372b70cff28236c2a4583ccac801c309"
+    },
+    {
+      "queryId": "ISIC_0158391",
+      "condition": "none",
+      "repetition": 3,
+      "referenceIds": [],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE EXAMPLES: None supplied."
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0158391",
+          "file": "images/ISIC_0158391.jpg",
+          "mime": "image/jpeg",
+          "sha256": "38a03335859b825ef091ab6e6c32601f7cf56e005abe21310ef3bcabe816d5f2"
+        }
+      ],
+      "inputSha256": "f9f64be3f8a8f947cf7c99d6c6d52dd254767dc2d4d979171fe122937fa474fa"
+    },
+    {
+      "queryId": "ISIC_0158391",
+      "condition": "fixed",
+      "repetition": 3,
+      "referenceIds": [
+        "ISIC_0153561",
+        "ISIC_0097106"
+      ],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 1 (ISIC_0153561):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.15625; color asymmetry tbp_lv_radial_color_std_max=0.32764. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): SYMMETRIC. Compact roughly round brown spot with approximately matching opposite halves and fairly even pigment; edge is soft."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0153561",
+          "file": "images/ISIC_0153561.jpg",
+          "mime": "image/jpeg",
+          "sha256": "7f6f4f759979aedef4def6d63c7b95b80bffd65bf57deecac16b5f47ecea6eb0"
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 2 (ISIC_0097106):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.4543379; color asymmetry tbp_lv_radial_color_std_max=1.417903. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): ASYMMETRIC. Unequal connected brown lobes with a notch and a narrow downward extension; darker pigment is unevenly distributed."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0097106",
+          "file": "images/ISIC_0097106.jpg",
+          "mime": "image/jpeg",
+          "sha256": "f05cbea1667bd32359e17eb4e9fdadd2124151714fda8316d2144535b14b33f8"
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0158391",
+          "file": "images/ISIC_0158391.jpg",
+          "mime": "image/jpeg",
+          "sha256": "38a03335859b825ef091ab6e6c32601f7cf56e005abe21310ef3bcabe816d5f2"
+        }
+      ],
+      "inputSha256": "a6319b9e93b1990c4c63a14dc3f72a668ded91c1da654bdd28db213e272a6181"
+    },
+    {
+      "queryId": "ISIC_0158391",
+      "condition": "retrieved",
+      "repetition": 3,
+      "referenceIds": [
+        "ISIC_0096600",
+        "ISIC_0130756"
+      ],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 1 (ISIC_0096600):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.183006535947712; color asymmetry tbp_lv_radial_color_std_max=0.541212873500303. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): UNCERTAIN. Diffuse reddish oval area with no sharply separable edge; texture and redness complicate a halves comparison."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0096600",
+          "file": "images/ISIC_0096600.jpg",
+          "mime": "image/jpeg",
+          "sha256": "aee0343146be53854b7df928bded6c8d86052fc1dc0170cd78ef3afc53781a9e"
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 2 (ISIC_0130756):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.214285714285714; color asymmetry tbp_lv_radial_color_std_max=0.52302312049662. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): UNCERTAIN. Several nearby tan marks overlap visually; which boundary belongs to the centered lesion is ambiguous."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0130756",
+          "file": "images/ISIC_0130756.jpg",
+          "mime": "image/jpeg",
+          "sha256": "5bbcc4f7a8af058f1162f577e165c1b7659666dd9eff255340c80613f14c25e3"
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0158391",
+          "file": "images/ISIC_0158391.jpg",
+          "mime": "image/jpeg",
+          "sha256": "38a03335859b825ef091ab6e6c32601f7cf56e005abe21310ef3bcabe816d5f2"
+        }
+      ],
+      "inputSha256": "b8e3ae41a921c91be1bef517c86321fc24e9d0735311a25f7c7ff04b8421f4e6"
+    },
+    {
+      "queryId": "ISIC_0093209",
+      "condition": "fixed",
+      "repetition": 3,
+      "referenceIds": [
+        "ISIC_0097106",
+        "ISIC_0153561"
+      ],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 1 (ISIC_0097106):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.4543379; color asymmetry tbp_lv_radial_color_std_max=1.417903. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): ASYMMETRIC. Unequal connected brown lobes with a notch and a narrow downward extension; darker pigment is unevenly distributed."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0097106",
+          "file": "images/ISIC_0097106.jpg",
+          "mime": "image/jpeg",
+          "sha256": "f05cbea1667bd32359e17eb4e9fdadd2124151714fda8316d2144535b14b33f8"
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 2 (ISIC_0153561):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.15625; color asymmetry tbp_lv_radial_color_std_max=0.32764. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): SYMMETRIC. Compact roughly round brown spot with approximately matching opposite halves and fairly even pigment; edge is soft."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0153561",
+          "file": "images/ISIC_0153561.jpg",
+          "mime": "image/jpeg",
+          "sha256": "7f6f4f759979aedef4def6d63c7b95b80bffd65bf57deecac16b5f47ecea6eb0"
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0093209",
+          "file": "images/ISIC_0093209.jpg",
+          "mime": "image/jpeg",
+          "sha256": "8e100aa7239e4732bc3af0ec04b6874bb385517742f8110e565d0c21ceda25a0"
+        }
+      ],
+      "inputSha256": "f1d7263261013fbe6bf64163ac8130d954683b325d256166eed0656351968257"
+    },
+    {
+      "queryId": "ISIC_0093209",
+      "condition": "retrieved",
+      "repetition": 3,
+      "referenceIds": [
+        "ISIC_0097106",
+        "ISIC_0120130"
+      ],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 1 (ISIC_0097106):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.4543379; color asymmetry tbp_lv_radial_color_std_max=1.417903. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): ASYMMETRIC. Unequal connected brown lobes with a notch and a narrow downward extension; darker pigment is unevenly distributed."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0097106",
+          "file": "images/ISIC_0097106.jpg",
+          "mime": "image/jpeg",
+          "sha256": "f05cbea1667bd32359e17eb4e9fdadd2124151714fda8316d2144535b14b33f8"
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE 2 (ISIC_0120130):\nSoftware measurements (Lesion Visualizer): border asymmetry tbp_lv_symm_2axis=0.398249452954048; color asymmetry tbp_lv_radial_color_std_max=2.79306147113463. Higher values indicate more asymmetry within each metric; values are not diagnostic labels.\nInformal visual review (not an expert annotation): ASYMMETRIC. Uneven brown patch with a broader darker center/right portion and a lighter upper-left extension; hair crosses nearby."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0120130",
+          "file": "images/ISIC_0120130.jpg",
+          "mime": "image/jpeg",
+          "sha256": "f66ebeb72cde8631f06d81433ecaee135c4e56c38341bd06cc1dd809ff4e81e3"
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0093209",
+          "file": "images/ISIC_0093209.jpg",
+          "mime": "image/jpeg",
+          "sha256": "8e100aa7239e4732bc3af0ec04b6874bb385517742f8110e565d0c21ceda25a0"
+        }
+      ],
+      "inputSha256": "9eac8d7285999b60a5ecf12ff804eafee2807cf8e071512200f25b78528d9ae5"
+    },
+    {
+      "queryId": "ISIC_0093209",
+      "condition": "none",
+      "repetition": 3,
+      "referenceIds": [],
+      "parts": [
+        {
+          "type": "text",
+          "value": "Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.\n\nChoose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.\n\nReference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.\n\nAnswer in exactly two lines:\nASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN\nREASON: One short sentence identifying visible evidence in the TARGET.\n\nChoose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features."
+        },
+        {
+          "type": "text",
+          "value": "REFERENCE EXAMPLES: None supplied."
+        },
+        {
+          "type": "text",
+          "value": "TARGET: Assess only the central lesion in the following image. Return the two requested lines."
+        },
+        {
+          "type": "image",
+          "id": "ISIC_0093209",
+          "file": "images/ISIC_0093209.jpg",
+          "mime": "image/jpeg",
+          "sha256": "8e100aa7239e4732bc3af0ec04b6874bb385517742f8110e565d0c21ceda25a0"
+        }
+      ],
+      "inputSha256": "0988985e4589023f94f7f7b6c3de1e73760e9b3e606794c76083c8ec25308675"
+    }
+  ]
+}

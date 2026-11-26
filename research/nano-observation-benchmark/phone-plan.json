@@ -1,0 +1,2041 @@
+{
+  "targets": {
+    "asymmetry": [
+      {
+        "imageId": "PAT_296_640_206.png",
+        "answer": "no"
+      },
+      {
+        "imageId": "PAT_1418_1448_307.png",
+        "answer": "yes"
+      },
+      {
+        "imageId": "PAT_722_1377_120.png",
+        "answer": "yes"
+      },
+      {
+        "imageId": "PAT_112_168_360.png",
+        "answer": "yes"
+      }
+    ],
+    "border": [
+      {
+        "imageId": "PAT_296_640_206.png",
+        "answer": "no"
+      },
+      {
+        "imageId": "PAT_1418_1448_307.png",
+        "answer": "yes"
+      },
+      {
+        "imageId": "PAT_112_168_360.png",
+        "answer": "yes"
+      }
+    ],
+    "color": [
+      {
+        "imageId": "PAT_296_640_206.png",
+        "answer": "yes"
+      },
+      {
+        "imageId": "PAT_1418_1448_307.png",
+        "answer": "yes"
+      },
+      {
+        "imageId": "PAT_722_1377_120.png",
+        "answer": "yes"
+      },
+      {
+        "imageId": "PAT_112_168_360.png",
+        "answer": "yes"
+      }
+    ]
+  },
+  "anchors": {
+    "asymmetry": [
+      "ISIC_0262355",
+      "ISIC_0163177"
+    ],
+    "border": [
+      "ISIC_0121788",
+      "ISIC_0256189"
+    ],
+    "color": [
+      "ISIC_0296810",
+      "ISIC_0079802"
+    ]
+  },
+  "images": {
+    "ISIC_0079802": {
+      "file": "nano-isic-5000-evaluation/images/ISIC_0079802.jpg",
+      "sha256": "30c34fc0f15bca8c56f667daac6349b1a0b7f5649788e960f27d143745aa5108"
+    },
+    "ISIC_0121788": {
+      "file": "nano-isic-5000-evaluation/images/ISIC_0121788.jpg",
+      "sha256": "3a76bbc5e5b617a11aedab563ae0e63e3f3f238049b719e1b0508d9ff815d241"
+    },
+    "ISIC_0163177": {
+      "file": "nano-isic-5000-evaluation/images/ISIC_0163177.jpg",
+      "sha256": "01962ed7b115f8c657a8ddacc725542ab512ab640539aaf44c2735b5b2c1a909"
+    },
+    "ISIC_0256189": {
+      "file": "nano-isic-5000-evaluation/images/ISIC_0256189.jpg",
+      "sha256": "0479fee45da560d9deb56b7d248cb30eb2e5a4acfe7da04792a16d93a61fcea7"
+    },
+    "ISIC_0262355": {
+      "file": "nano-isic-5000-evaluation/images/ISIC_0262355.jpg",
+      "sha256": "8638e49d2b10a78b1759c346217b2acbe86b390e37005d5f7cac2d6cd5fa8122"
+    },
+    "ISIC_0296810": {
+      "file": "nano-isic-5000-evaluation/images/ISIC_0296810.jpg",
+      "sha256": "ed127fac8eea97c665a242783f8c4a627a4d5c7e799f1be60abf31f1ed0747d5"
+    },
+    "PAT_112_168_360.png": {
+      "file": "nano-observation-benchmark/phone-images/PAT_112_168_360.png",
+      "sha256": "7eb8f05582d8ff36f2de61a015701d8113bb8d7bf0abad965f87a92360d4c2ad"
+    },
+    "PAT_1418_1448_307.png": {
+      "file": "nano-observation-benchmark/phone-images/PAT_1418_1448_307.png",
+      "sha256": "2c44e2b0225ba6d138bc50eeb3a37e15be0f30d5c1e79aba249907f6c88c13b8"
+    },
+    "PAT_296_640_206.png": {
+      "file": "nano-observation-benchmark/phone-images/PAT_296_640_206.png",
+      "sha256": "b7c43175a870ce777ecce6abbdca2f6cbb2a4ee9c7412729a6254f73867cbd98"
+    },
+    "PAT_722_1377_120.png": {
+      "file": "nano-observation-benchmark/phone-images/PAT_722_1377_120.png",
+      "sha256": "aa3529780a040048e54bd4cceebaa36981f2b67414223fc177779897e813e123"
+    }
+  },
+  "options": {
+    "expectedInputs": [
+      {
+        "type": "text",
+        "languages": [
+          "en"
+        ]
+      },
+      {
+        "type": "image"
+      }
+    ],
+    "expectedOutputs": [
+      {
+        "type": "text",
+        "languages": [
+          "en"
+        ]
+      }
+    ]
+  },
+  "calls": [
+    {
+      "arm": 1,
+      "imageId": "PAT_112_168_360.png",
+      "parts": [
+        {
+          "text": "Look at the visible spot only. Describe asymmetry (A), edge (B) and shades (C). Choose the permitted descriptions. If detail is missing, use the cannot-assess option. Give uncertainty for each. Do not diagnose or infer risk."
+        },
+        {
+          "image": "PAT_112_168_360.png"
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "A",
+          "B",
+          "C"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "A": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "Sides appear similar",
+                  "Sides appear different",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          },
+          "B": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "Edge appears even",
+                  "Edge appears uneven",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          },
+          "C": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "One visible shade",
+                  "Several visible shades",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "arm": 2,
+      "imageId": "PAT_112_168_360.png",
+      "parts": [
+        {
+          "image": "PAT_112_168_360.png"
+        },
+        {
+          "text": "Look at the visible spot only. Describe asymmetry (A), edge (B) and shades (C). Choose the permitted descriptions. If detail is missing, use the cannot-assess option. Give uncertainty for each. Do not diagnose or infer risk."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "A",
+          "B",
+          "C"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "A": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "Sides appear similar",
+                  "Sides appear different",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          },
+          "B": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "Edge appears even",
+                  "Edge appears uneven",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          },
+          "C": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "One visible shade",
+                  "Several visible shades",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_1418_1448_307.png",
+      "parts": [
+        {
+          "text": "Look at the visible spot only. Describe asymmetry (A), edge (B) and shades (C). Choose the permitted descriptions. If detail is missing, use the cannot-assess option. Give uncertainty for each. Do not diagnose or infer risk."
+        },
+        {
+          "image": "PAT_1418_1448_307.png"
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "A",
+          "B",
+          "C"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "A": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "Sides appear similar",
+                  "Sides appear different",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          },
+          "B": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "Edge appears even",
+                  "Edge appears uneven",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          },
+          "C": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "One visible shade",
+                  "Several visible shades",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "arm": 2,
+      "imageId": "PAT_1418_1448_307.png",
+      "parts": [
+        {
+          "image": "PAT_1418_1448_307.png"
+        },
+        {
+          "text": "Look at the visible spot only. Describe asymmetry (A), edge (B) and shades (C). Choose the permitted descriptions. If detail is missing, use the cannot-assess option. Give uncertainty for each. Do not diagnose or infer risk."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "A",
+          "B",
+          "C"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "A": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "Sides appear similar",
+                  "Sides appear different",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          },
+          "B": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "Edge appears even",
+                  "Edge appears uneven",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          },
+          "C": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "One visible shade",
+                  "Several visible shades",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_296_640_206.png",
+      "parts": [
+        {
+          "text": "Look at the visible spot only. Describe asymmetry (A), edge (B) and shades (C). Choose the permitted descriptions. If detail is missing, use the cannot-assess option. Give uncertainty for each. Do not diagnose or infer risk."
+        },
+        {
+          "image": "PAT_296_640_206.png"
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "A",
+          "B",
+          "C"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "A": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "Sides appear similar",
+                  "Sides appear different",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          },
+          "B": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "Edge appears even",
+                  "Edge appears uneven",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          },
+          "C": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "One visible shade",
+                  "Several visible shades",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "arm": 2,
+      "imageId": "PAT_296_640_206.png",
+      "parts": [
+        {
+          "image": "PAT_296_640_206.png"
+        },
+        {
+          "text": "Look at the visible spot only. Describe asymmetry (A), edge (B) and shades (C). Choose the permitted descriptions. If detail is missing, use the cannot-assess option. Give uncertainty for each. Do not diagnose or infer risk."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "A",
+          "B",
+          "C"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "A": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "Sides appear similar",
+                  "Sides appear different",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          },
+          "B": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "Edge appears even",
+                  "Edge appears uneven",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          },
+          "C": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "One visible shade",
+                  "Several visible shades",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "PAT_722_1377_120.png",
+      "parts": [
+        {
+          "text": "Look at the visible spot only. Describe asymmetry (A), edge (B) and shades (C). Choose the permitted descriptions. If detail is missing, use the cannot-assess option. Give uncertainty for each. Do not diagnose or infer risk."
+        },
+        {
+          "image": "PAT_722_1377_120.png"
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "A",
+          "B",
+          "C"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "A": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "Sides appear similar",
+                  "Sides appear different",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          },
+          "B": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "Edge appears even",
+                  "Edge appears uneven",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          },
+          "C": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "One visible shade",
+                  "Several visible shades",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "arm": 2,
+      "imageId": "PAT_722_1377_120.png",
+      "parts": [
+        {
+          "image": "PAT_722_1377_120.png"
+        },
+        {
+          "text": "Look at the visible spot only. Describe asymmetry (A), edge (B) and shades (C). Choose the permitted descriptions. If detail is missing, use the cannot-assess option. Give uncertainty for each. Do not diagnose or infer risk."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "A",
+          "B",
+          "C"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "A": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "Sides appear similar",
+                  "Sides appear different",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          },
+          "B": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "Edge appears even",
+                  "Edge appears uneven",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          },
+          "C": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "One visible shade",
+                  "Several visible shades",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "arm": 3,
+      "imageId": "PAT_296_640_206.png",
+      "parts": [
+        {
+          "image": "PAT_296_640_206.png"
+        },
+        {
+          "text": "Look at the visible spot only. Describe asymmetry (A). Choose one of: Sides appear similar; Sides appear different; Cannot assess from this image. If detail is missing, use the cannot-assess option. Give uncertainty. Do not diagnose or infer risk."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "A"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "A": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "Sides appear similar",
+                  "Sides appear different",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "arm": 4,
+      "imageId": "PAT_296_640_206.png",
+      "parts": [
+        {
+          "image": "ISIC_0262355"
+        },
+        {
+          "image": "ISIC_0163177"
+        },
+        {
+          "image": "PAT_296_640_206.png"
+        },
+        {
+          "text": "The first two photos are labeled examples. The first is \"Sides appear similar\" and the second is \"Sides appear different\". Answer only for the third photo. Look at the visible spot only. Describe asymmetry (A). Choose one of: Sides appear similar; Sides appear different; Cannot assess from this image. If detail is missing, use the cannot-assess option. Give uncertainty. Do not diagnose or infer risk."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "A"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "A": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "Sides appear similar",
+                  "Sides appear different",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "arm": 3,
+      "imageId": "PAT_1418_1448_307.png",
+      "parts": [
+        {
+          "image": "PAT_1418_1448_307.png"
+        },
+        {
+          "text": "Look at the visible spot only. Describe asymmetry (A). Choose one of: Sides appear similar; Sides appear different; Cannot assess from this image. If detail is missing, use the cannot-assess option. Give uncertainty. Do not diagnose or infer risk."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "A"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "A": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "Sides appear similar",
+                  "Sides appear different",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "arm": 4,
+      "imageId": "PAT_1418_1448_307.png",
+      "parts": [
+        {
+          "image": "ISIC_0262355"
+        },
+        {
+          "image": "ISIC_0163177"
+        },
+        {
+          "image": "PAT_1418_1448_307.png"
+        },
+        {
+          "text": "The first two photos are labeled examples. The first is \"Sides appear similar\" and the second is \"Sides appear different\". Answer only for the third photo. Look at the visible spot only. Describe asymmetry (A). Choose one of: Sides appear similar; Sides appear different; Cannot assess from this image. If detail is missing, use the cannot-assess option. Give uncertainty. Do not diagnose or infer risk."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "A"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "A": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "Sides appear similar",
+                  "Sides appear different",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "arm": 3,
+      "imageId": "PAT_722_1377_120.png",
+      "parts": [
+        {
+          "image": "PAT_722_1377_120.png"
+        },
+        {
+          "text": "Look at the visible spot only. Describe asymmetry (A). Choose one of: Sides appear similar; Sides appear different; Cannot assess from this image. If detail is missing, use the cannot-assess option. Give uncertainty. Do not diagnose or infer risk."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "A"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "A": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "Sides appear similar",
+                  "Sides appear different",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "arm": 4,
+      "imageId": "PAT_722_1377_120.png",
+      "parts": [
+        {
+          "image": "ISIC_0262355"
+        },
+        {
+          "image": "ISIC_0163177"
+        },
+        {
+          "image": "PAT_722_1377_120.png"
+        },
+        {
+          "text": "The first two photos are labeled examples. The first is \"Sides appear similar\" and the second is \"Sides appear different\". Answer only for the third photo. Look at the visible spot only. Describe asymmetry (A). Choose one of: Sides appear similar; Sides appear different; Cannot assess from this image. If detail is missing, use the cannot-assess option. Give uncertainty. Do not diagnose or infer risk."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "A"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "A": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "Sides appear similar",
+                  "Sides appear different",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "arm": 3,
+      "imageId": "PAT_112_168_360.png",
+      "parts": [
+        {
+          "image": "PAT_112_168_360.png"
+        },
+        {
+          "text": "Look at the visible spot only. Describe asymmetry (A). Choose one of: Sides appear similar; Sides appear different; Cannot assess from this image. If detail is missing, use the cannot-assess option. Give uncertainty. Do not diagnose or infer risk."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "A"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "A": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "Sides appear similar",
+                  "Sides appear different",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "arm": 4,
+      "imageId": "PAT_112_168_360.png",
+      "parts": [
+        {
+          "image": "ISIC_0262355"
+        },
+        {
+          "image": "ISIC_0163177"
+        },
+        {
+          "image": "PAT_112_168_360.png"
+        },
+        {
+          "text": "The first two photos are labeled examples. The first is \"Sides appear similar\" and the second is \"Sides appear different\". Answer only for the third photo. Look at the visible spot only. Describe asymmetry (A). Choose one of: Sides appear similar; Sides appear different; Cannot assess from this image. If detail is missing, use the cannot-assess option. Give uncertainty. Do not diagnose or infer risk."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "A"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "A": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "Sides appear similar",
+                  "Sides appear different",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "arm": 3,
+      "imageId": "PAT_296_640_206.png",
+      "parts": [
+        {
+          "image": "PAT_296_640_206.png"
+        },
+        {
+          "text": "Look at the visible spot only. Describe edge (B). Choose one of: Edge appears even; Edge appears uneven; Cannot assess from this image. If detail is missing, use the cannot-assess option. Give uncertainty. Do not diagnose or infer risk."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "B"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "B": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "Edge appears even",
+                  "Edge appears uneven",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "arm": 4,
+      "imageId": "PAT_296_640_206.png",
+      "parts": [
+        {
+          "image": "ISIC_0121788"
+        },
+        {
+          "image": "ISIC_0256189"
+        },
+        {
+          "image": "PAT_296_640_206.png"
+        },
+        {
+          "text": "The first two photos are labeled examples. The first is \"Edge appears even\" and the second is \"Edge appears uneven\". Answer only for the third photo. Look at the visible spot only. Describe edge (B). Choose one of: Edge appears even; Edge appears uneven; Cannot assess from this image. If detail is missing, use the cannot-assess option. Give uncertainty. Do not diagnose or infer risk."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "B"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "B": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "Edge appears even",
+                  "Edge appears uneven",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "arm": 3,
+      "imageId": "PAT_1418_1448_307.png",
+      "parts": [
+        {
+          "image": "PAT_1418_1448_307.png"
+        },
+        {
+          "text": "Look at the visible spot only. Describe edge (B). Choose one of: Edge appears even; Edge appears uneven; Cannot assess from this image. If detail is missing, use the cannot-assess option. Give uncertainty. Do not diagnose or infer risk."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "B"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "B": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "Edge appears even",
+                  "Edge appears uneven",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "arm": 4,
+      "imageId": "PAT_1418_1448_307.png",
+      "parts": [
+        {
+          "image": "ISIC_0121788"
+        },
+        {
+          "image": "ISIC_0256189"
+        },
+        {
+          "image": "PAT_1418_1448_307.png"
+        },
+        {
+          "text": "The first two photos are labeled examples. The first is \"Edge appears even\" and the second is \"Edge appears uneven\". Answer only for the third photo. Look at the visible spot only. Describe edge (B). Choose one of: Edge appears even; Edge appears uneven; Cannot assess from this image. If detail is missing, use the cannot-assess option. Give uncertainty. Do not diagnose or infer risk."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "B"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "B": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "Edge appears even",
+                  "Edge appears uneven",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "arm": 3,
+      "imageId": "PAT_112_168_360.png",
+      "parts": [
+        {
+          "image": "PAT_112_168_360.png"
+        },
+        {
+          "text": "Look at the visible spot only. Describe edge (B). Choose one of: Edge appears even; Edge appears uneven; Cannot assess from this image. If detail is missing, use the cannot-assess option. Give uncertainty. Do not diagnose or infer risk."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "B"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "B": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "Edge appears even",
+                  "Edge appears uneven",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "arm": 4,
+      "imageId": "PAT_112_168_360.png",
+      "parts": [
+        {
+          "image": "ISIC_0121788"
+        },
+        {
+          "image": "ISIC_0256189"
+        },
+        {
+          "image": "PAT_112_168_360.png"
+        },
+        {
+          "text": "The first two photos are labeled examples. The first is \"Edge appears even\" and the second is \"Edge appears uneven\". Answer only for the third photo. Look at the visible spot only. Describe edge (B). Choose one of: Edge appears even; Edge appears uneven; Cannot assess from this image. If detail is missing, use the cannot-assess option. Give uncertainty. Do not diagnose or infer risk."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "B"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "B": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "Edge appears even",
+                  "Edge appears uneven",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "arm": 3,
+      "imageId": "PAT_296_640_206.png",
+      "parts": [
+        {
+          "image": "PAT_296_640_206.png"
+        },
+        {
+          "text": "Look at the visible spot only. Describe shades (C). Choose one of: One visible shade; Several visible shades; Cannot assess from this image. If detail is missing, use the cannot-assess option. Give uncertainty. Do not diagnose or infer risk."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "C"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "C": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "One visible shade",
+                  "Several visible shades",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "arm": 4,
+      "imageId": "PAT_296_640_206.png",
+      "parts": [
+        {
+          "image": "ISIC_0296810"
+        },
+        {
+          "image": "ISIC_0079802"
+        },
+        {
+          "image": "PAT_296_640_206.png"
+        },
+        {
+          "text": "The first two photos are labeled examples. The first is \"One visible shade\" and the second is \"Several visible shades\". Answer only for the third photo. Look at the visible spot only. Describe shades (C). Choose one of: One visible shade; Several visible shades; Cannot assess from this image. If detail is missing, use the cannot-assess option. Give uncertainty. Do not diagnose or infer risk."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "C"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "C": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "One visible shade",
+                  "Several visible shades",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "arm": 3,
+      "imageId": "PAT_1418_1448_307.png",
+      "parts": [
+        {
+          "image": "PAT_1418_1448_307.png"
+        },
+        {
+          "text": "Look at the visible spot only. Describe shades (C). Choose one of: One visible shade; Several visible shades; Cannot assess from this image. If detail is missing, use the cannot-assess option. Give uncertainty. Do not diagnose or infer risk."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "C"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "C": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "One visible shade",
+                  "Several visible shades",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "arm": 4,
+      "imageId": "PAT_1418_1448_307.png",
+      "parts": [
+        {
+          "image": "ISIC_0296810"
+        },
+        {
+          "image": "ISIC_0079802"
+        },
+        {
+          "image": "PAT_1418_1448_307.png"
+        },
+        {
+          "text": "The first two photos are labeled examples. The first is \"One visible shade\" and the second is \"Several visible shades\". Answer only for the third photo. Look at the visible spot only. Describe shades (C). Choose one of: One visible shade; Several visible shades; Cannot assess from this image. If detail is missing, use the cannot-assess option. Give uncertainty. Do not diagnose or infer risk."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "C"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "C": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "One visible shade",
+                  "Several visible shades",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "arm": 3,
+      "imageId": "PAT_722_1377_120.png",
+      "parts": [
+        {
+          "image": "PAT_722_1377_120.png"
+        },
+        {
+          "text": "Look at the visible spot only. Describe shades (C). Choose one of: One visible shade; Several visible shades; Cannot assess from this image. If detail is missing, use the cannot-assess option. Give uncertainty. Do not diagnose or infer risk."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "C"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "C": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "One visible shade",
+                  "Several visible shades",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "arm": 4,
+      "imageId": "PAT_722_1377_120.png",
+      "parts": [
+        {
+          "image": "ISIC_0296810"
+        },
+        {
+          "image": "ISIC_0079802"
+        },
+        {
+          "image": "PAT_722_1377_120.png"
+        },
+        {
+          "text": "The first two photos are labeled examples. The first is \"One visible shade\" and the second is \"Several visible shades\". Answer only for the third photo. Look at the visible spot only. Describe shades (C). Choose one of: One visible shade; Several visible shades; Cannot assess from this image. If detail is missing, use the cannot-assess option. Give uncertainty. Do not diagnose or infer risk."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "C"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "C": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "One visible shade",
+                  "Several visible shades",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "arm": 3,
+      "imageId": "PAT_112_168_360.png",
+      "parts": [
+        {
+          "image": "PAT_112_168_360.png"
+        },
+        {
+          "text": "Look at the visible spot only. Describe shades (C). Choose one of: One visible shade; Several visible shades; Cannot assess from this image. If detail is missing, use the cannot-assess option. Give uncertainty. Do not diagnose or infer risk."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "C"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "C": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "One visible shade",
+                  "Several visible shades",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "arm": 4,
+      "imageId": "PAT_112_168_360.png",
+      "parts": [
+        {
+          "image": "ISIC_0296810"
+        },
+        {
+          "image": "ISIC_0079802"
+        },
+        {
+          "image": "PAT_112_168_360.png"
+        },
+        {
+          "text": "The first two photos are labeled examples. The first is \"One visible shade\" and the second is \"Several visible shades\". Answer only for the third photo. Look at the visible spot only. Describe shades (C). Choose one of: One visible shade; Several visible shades; Cannot assess from this image. If detail is missing, use the cannot-assess option. Give uncertainty. Do not diagnose or infer risk."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "C"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "C": {
+            "type": "object",
+            "required": [
+              "description",
+              "uncertainty"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "description": {
+                "type": "string",
+                "enum": [
+                  "One visible shade",
+                  "Several visible shades",
+                  "Cannot assess from this image"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "enum": [
+                  "Appearance only",
+                  "Detail is limited",
+                  "Unable to assess"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

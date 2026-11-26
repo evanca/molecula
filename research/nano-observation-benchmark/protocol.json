@@ -1,0 +1,27 @@
+{
+  "issue": 57,
+  "shippedPrompt": "Look at the visible spot only. Describe asymmetry (A), edge (B) and shades (C). Choose the permitted descriptions. If detail is missing, use the cannot-assess option. Give uncertainty for each. Do not diagnose or infer risk.",
+  "singleQuestionPrompt": "Look at the visible spot only. Describe {name} ({field}). Choose one of: {options}. If detail is missing, use the cannot-assess option. Give uncertainty. Do not diagnose or infer risk.",
+  "anchorInstruction": "The first two photos are labeled examples. The first is \"{no}\" and the second is \"{yes}\". Answer only for the third photo. ",
+  "questions": {
+    "asymmetry": {"field": "A", "name": "asymmetry", "descriptions": ["Sides appear similar", "Sides appear different", "Cannot assess from this image"]},
+    "border": {"field": "B", "name": "edge", "descriptions": ["Edge appears even", "Edge appears uneven", "Cannot assess from this image"]},
+    "color": {"field": "C", "name": "shades", "descriptions": ["One visible shade", "Several visible shades", "Cannot assess from this image"]}
+  },
+  "uncertainties": ["Appearance only", "Detail is limited", "Unable to assess"],
+  "sampling": "unset",
+  "arms": {
+    "0": [],
+    "1": ["shipped text", "target"],
+    "2": ["target", "shipped text"],
+    "3": ["target", "single-question text"],
+    "4": ["no anchor", "yes anchor", "target", "single-question text with anchor labels"],
+    "5": []
+  },
+  "minimumPerAnswer": 8,
+  "gateBalancedAccuracy": 0.7,
+  "intervals": "95% percentile intervals from 10000 fixed-seed bootstrap draws stratified by answer, conditional on the benchmark class counts. The baseline answer is fixed from the key.",
+  "anchorRule": "Choose one confirmed photo per answer and question by SHA-256 of 57:anchor:<question>:<imageId>. Choose distinct image IDs across anchor slots and exclude every anchor image from all scored arms.",
+  "baselineTieBreak": "no",
+  "phone": "Report separately as exploratory. Two blind passes must agree on a scorable option."
+}

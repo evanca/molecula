@@ -1,0 +1,283 @@
+{
+  "responsesSha256": "7ff800bda773044ff8964ca7083720efa58e93c986ee0b32f3d46cf8505c8a34",
+  "promptControlResponsesSha256": "69203a098ab1e321ec7f3c3bd6963b535d6c4b9e0dc3257f9d497e5af4ffa889",
+  "sessions": 63,
+  "conditions": [
+    {
+      "condition": "context-crop",
+      "answerCounts": {
+        "ASYMMETRIC": 21
+      },
+      "photos": [
+        {
+          "file": "g1-hand-light.jpg",
+          "labels": [
+            "ASYMMETRIC",
+            "ASYMMETRIC",
+            "ASYMMETRIC"
+          ],
+          "identicalAnswers": true,
+          "identicalLabels": true
+        },
+        {
+          "file": "g2-forearm-brown.jpg",
+          "labels": [
+            "ASYMMETRIC",
+            "ASYMMETRIC",
+            "ASYMMETRIC"
+          ],
+          "identicalAnswers": true,
+          "identicalLabels": true
+        },
+        {
+          "file": "g3-shoulder-dark.jpg",
+          "labels": [
+            "ASYMMETRIC",
+            "ASYMMETRIC",
+            "ASYMMETRIC"
+          ],
+          "identicalAnswers": true,
+          "identicalLabels": true
+        },
+        {
+          "file": "g4-calf-freckled.jpg",
+          "labels": [
+            "ASYMMETRIC",
+            "ASYMMETRIC",
+            "ASYMMETRIC"
+          ],
+          "identicalAnswers": true,
+          "identicalLabels": true
+        },
+        {
+          "file": "g5-forearm-olive-angled.jpg",
+          "labels": [
+            "ASYMMETRIC",
+            "ASYMMETRIC",
+            "ASYMMETRIC"
+          ],
+          "identicalAnswers": true,
+          "identicalLabels": true
+        },
+        {
+          "file": "g6-back-sticker.jpg",
+          "labels": [
+            "ASYMMETRIC",
+            "ASYMMETRIC",
+            "ASYMMETRIC"
+          ],
+          "identicalAnswers": true,
+          "identicalLabels": true
+        },
+        {
+          "file": "g7-hand-dark-small.jpg",
+          "labels": [
+            "ASYMMETRIC",
+            "ASYMMETRIC",
+            "ASYMMETRIC"
+          ],
+          "identicalAnswers": true,
+          "identicalLabels": true
+        }
+      ],
+      "photosWithIdenticalAnswers": 7,
+      "photosWithIdenticalLabels": 7
+    },
+    {
+      "condition": "spot-crop",
+      "answerCounts": {
+        "ASYMMETRIC": 21
+      },
+      "photos": [
+        {
+          "file": "g1-hand-light.jpg",
+          "labels": [
+            "ASYMMETRIC",
+            "ASYMMETRIC",
+            "ASYMMETRIC"
+          ],
+          "identicalAnswers": true,
+          "identicalLabels": true
+        },
+        {
+          "file": "g2-forearm-brown.jpg",
+          "labels": [
+            "ASYMMETRIC",
+            "ASYMMETRIC",
+            "ASYMMETRIC"
+          ],
+          "identicalAnswers": true,
+          "identicalLabels": true
+        },
+        {
+          "file": "g3-shoulder-dark.jpg",
+          "labels": [
+            "ASYMMETRIC",
+            "ASYMMETRIC",
+            "ASYMMETRIC"
+          ],
+          "identicalAnswers": true,
+          "identicalLabels": true
+        },
+        {
+          "file": "g4-calf-freckled.jpg",
+          "labels": [
+            "ASYMMETRIC",
+            "ASYMMETRIC",
+            "ASYMMETRIC"
+          ],
+          "identicalAnswers": true,
+          "identicalLabels": true
+        },
+        {
+          "file": "g5-forearm-olive-angled.jpg",
+          "labels": [
+            "ASYMMETRIC",
+            "ASYMMETRIC",
+            "ASYMMETRIC"
+          ],
+          "identicalAnswers": true,
+          "identicalLabels": true
+        },
+        {
+          "file": "g6-back-sticker.jpg",
+          "labels": [
+            "ASYMMETRIC",
+            "ASYMMETRIC",
+            "ASYMMETRIC"
+          ],
+          "identicalAnswers": true,
+          "identicalLabels": true
+        },
+        {
+          "file": "g7-hand-dark-small.jpg",
+          "labels": [
+            "ASYMMETRIC",
+            "ASYMMETRIC",
+            "ASYMMETRIC"
+          ],
+          "identicalAnswers": true,
+          "identicalLabels": true
+        }
+      ],
+      "photosWithIdenticalAnswers": 7,
+      "photosWithIdenticalLabels": 7
+    },
+    {
+      "condition": "neutral-spot-crop",
+      "answerCounts": {
+        "SYMMETRIC": 6,
+        "ASYMMETRIC": 15
+      },
+      "photos": [
+        {
+          "file": "g1-hand-light.jpg",
+          "labels": [
+            "SYMMETRIC",
+            "SYMMETRIC",
+            "SYMMETRIC"
+          ],
+          "identicalAnswers": true,
+          "identicalLabels": true
+        },
+        {
+          "file": "g2-forearm-brown.jpg",
+          "labels": [
+            "ASYMMETRIC",
+            "ASYMMETRIC",
+            "ASYMMETRIC"
+          ],
+          "identicalAnswers": true,
+          "identicalLabels": true
+        },
+        {
+          "file": "g3-shoulder-dark.jpg",
+          "labels": [
+            "ASYMMETRIC",
+            "ASYMMETRIC",
+            "ASYMMETRIC"
+          ],
+          "identicalAnswers": true,
+          "identicalLabels": true
+        },
+        {
+          "file": "g4-calf-freckled.jpg",
+          "labels": [
+            "SYMMETRIC",
+            "SYMMETRIC",
+            "SYMMETRIC"
+          ],
+          "identicalAnswers": true,
+          "identicalLabels": true
+        },
+        {
+          "file": "g5-forearm-olive-angled.jpg",
+          "labels": [
+            "ASYMMETRIC",
+            "ASYMMETRIC",
+            "ASYMMETRIC"
+          ],
+          "identicalAnswers": true,
+          "identicalLabels": true
+        },
+        {
+          "file": "g6-back-sticker.jpg",
+          "labels": [
+            "ASYMMETRIC",
+            "ASYMMETRIC",
+            "ASYMMETRIC"
+          ],
+          "identicalAnswers": true,
+          "identicalLabels": true
+        },
+        {
+          "file": "g7-hand-dark-small.jpg",
+          "labels": [
+            "ASYMMETRIC",
+            "ASYMMETRIC",
+            "ASYMMETRIC"
+          ],
+          "identicalAnswers": true,
+          "identicalLabels": true
+        }
+      ],
+      "photosWithIdenticalAnswers": 7,
+      "photosWithIdenticalLabels": 7
+    }
+  ],
+  "cropLabelChanges": [],
+  "promptLabelChanges": [
+    {
+      "file": "g1-hand-light.jpg",
+      "firstPromptLabels": [
+        "ASYMMETRIC",
+        "ASYMMETRIC",
+        "ASYMMETRIC"
+      ],
+      "neutralPromptLabels": [
+        "SYMMETRIC",
+        "SYMMETRIC",
+        "SYMMETRIC"
+      ]
+    },
+    {
+      "file": "g4-calf-freckled.jpg",
+      "firstPromptLabels": [
+        "ASYMMETRIC",
+        "ASYMMETRIC",
+        "ASYMMETRIC"
+      ],
+      "neutralPromptLabels": [
+        "SYMMETRIC",
+        "SYMMETRIC",
+        "SYMMETRIC"
+      ]
+    }
+  ],
+  "formatDeviations": [],
+  "durationMs": {
+    "min": 2613,
+    "max": 20820,
+    "sum": 286359
+  }
+}

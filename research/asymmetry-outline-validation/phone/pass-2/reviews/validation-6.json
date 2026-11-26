@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "de92bbd9755129a3a8152f7d412fb92ae7d4b360916fd68e97b3ca66e3cdf23a",
+  "raw": "V061\tcannot_assess\tWhite hair covers the area and the outline is unclear\nV062\tcannot_assess\tHair and a marker ring hide any single spot outline\nV063\tcannot_assess\tHair and diffuse redness show no distinct single spot\nV064\tdifferent\tIrregular patchy outline with uneven sides\nV065\tsimilar\tCompact rounded oval with matching sides\nV066\tcannot_assess\tFaint pink area with indistinct edges\nV067\tdifferent\tUneven outline with ragged edges and an off-center crust\nV068\tdifferent\tTwo separate patches and irregular outlines rather than a single spot\nV069\tcannot_assess\tSeveral separate crusted areas and no single clear spot\nV070\tsimilar\tRounded oval with matching sides\nV071\tsimilar\tCompact oval with matching sides\nV072\tdifferent\tIrregular, uneven outline with differing sides",
+  "decisions": [
+    {
+      "handle": "V061",
+      "answer": "cannot_assess",
+      "reason": "White hair covers the area and the outline is unclear"
+    },
+    {
+      "handle": "V062",
+      "answer": "cannot_assess",
+      "reason": "Hair and a marker ring hide any single spot outline"
+    },
+    {
+      "handle": "V063",
+      "answer": "cannot_assess",
+      "reason": "Hair and diffuse redness show no distinct single spot"
+    },
+    {
+      "handle": "V064",
+      "answer": "different",
+      "reason": "Irregular patchy outline with uneven sides"
+    },
+    {
+      "handle": "V065",
+      "answer": "similar",
+      "reason": "Compact rounded oval with matching sides"
+    },
+    {
+      "handle": "V066",
+      "answer": "cannot_assess",
+      "reason": "Faint pink area with indistinct edges"
+    },
+    {
+      "handle": "V067",
+      "answer": "different",
+      "reason": "Uneven outline with ragged edges and an off-center crust"
+    },
+    {
+      "handle": "V068",
+      "answer": "different",
+      "reason": "Two separate patches and irregular outlines rather than a single spot"
+    },
+    {
+      "handle": "V069",
+      "answer": "cannot_assess",
+      "reason": "Several separate crusted areas and no single clear spot"
+    },
+    {
+      "handle": "V070",
+      "answer": "similar",
+      "reason": "Rounded oval with matching sides"
+    },
+    {
+      "handle": "V071",
+      "answer": "similar",
+      "reason": "Compact oval with matching sides"
+    },
+    {
+      "handle": "V072",
+      "answer": "different",
+      "reason": "Irregular, uneven outline with differing sides"
+    }
+  ]
+}

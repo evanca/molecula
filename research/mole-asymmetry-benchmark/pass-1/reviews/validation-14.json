@@ -1,0 +1,42 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "e49ee7eab346e31204c375f05bd5f39bcae79ff52a059904722add76a8bce783",
+  "raw": "V157\tsimilar\tSmall, compact oval with smooth edges and matching sides on both axes.\nV158\tdifferent\tSoft tan patch with an uneven edge: a bulge at the upper left and a smoother right side.\nV159\tdifferent\tTilted oval with a broad, rounded left end and a tapered right end, and a bulge along the upper left edge.\nV160\tsimilar\tRoughly round raised spot with a smooth outline and matching sides.\nV161\tcannot_assess\tEdges fade into the surrounding skin, and low contrast leaves the outline unclear.\nV162\tcannot_assess\tHairs cross the spot and the edges are blurred and low in contrast, so no reliable outline is visible.\nV163\tcannot_assess\tHairs cover the upper edge, so the full outline can't be judged reliably.",
+  "decisions": [
+    {
+      "handle": "V157",
+      "answer": "similar",
+      "reason": "Small, compact oval with smooth edges and matching sides on both axes."
+    },
+    {
+      "handle": "V158",
+      "answer": "different",
+      "reason": "Soft tan patch with an uneven edge: a bulge at the upper left and a smoother right side."
+    },
+    {
+      "handle": "V159",
+      "answer": "different",
+      "reason": "Tilted oval with a broad, rounded left end and a tapered right end, and a bulge along the upper left edge."
+    },
+    {
+      "handle": "V160",
+      "answer": "similar",
+      "reason": "Roughly round raised spot with a smooth outline and matching sides."
+    },
+    {
+      "handle": "V161",
+      "answer": "cannot_assess",
+      "reason": "Edges fade into the surrounding skin, and low contrast leaves the outline unclear."
+    },
+    {
+      "handle": "V162",
+      "answer": "cannot_assess",
+      "reason": "Hairs cross the spot and the edges are blurred and low in contrast, so no reliable outline is visible."
+    },
+    {
+      "handle": "V163",
+      "answer": "cannot_assess",
+      "reason": "Hairs cover the upper edge, so the full outline can't be judged reliably."
+    }
+  ]
+}

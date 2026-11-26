@@ -1,0 +1,818 @@
+{
+  "ca19eb5688c3": [
+    {
+      "condition": "none",
+      "repetition": 1,
+      "queryId": "ISIC_0076308"
+    },
+    {
+      "condition": "none",
+      "repetition": 2,
+      "queryId": "ISIC_0076308"
+    },
+    {
+      "condition": "none",
+      "repetition": 3,
+      "queryId": "ISIC_0076308"
+    }
+  ],
+  "28746ff05a60": [
+    {
+      "condition": "retrieved",
+      "repetition": 1,
+      "queryId": "ISIC_0076308"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 2,
+      "queryId": "ISIC_0076308"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 3,
+      "queryId": "ISIC_0076308"
+    }
+  ],
+  "cccc1dda0b32": [
+    {
+      "condition": "retrieved",
+      "repetition": 1,
+      "queryId": "ISIC_0128157"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 2,
+      "queryId": "ISIC_0128157"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 3,
+      "queryId": "ISIC_0128157"
+    }
+  ],
+  "d2e3149f7ff1": [
+    {
+      "condition": "none",
+      "repetition": 1,
+      "queryId": "ISIC_0128157"
+    },
+    {
+      "condition": "none",
+      "repetition": 2,
+      "queryId": "ISIC_0128157"
+    },
+    {
+      "condition": "none",
+      "repetition": 3,
+      "queryId": "ISIC_0128157"
+    }
+  ],
+  "adb78b9e3c4f": [
+    {
+      "condition": "none",
+      "repetition": 1,
+      "queryId": "ISIC_0151213"
+    },
+    {
+      "condition": "none",
+      "repetition": 2,
+      "queryId": "ISIC_0151213"
+    },
+    {
+      "condition": "none",
+      "repetition": 3,
+      "queryId": "ISIC_0151213"
+    }
+  ],
+  "848b4c0d5089": [
+    {
+      "condition": "retrieved",
+      "repetition": 1,
+      "queryId": "ISIC_0151213"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 2,
+      "queryId": "ISIC_0151213"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 3,
+      "queryId": "ISIC_0151213"
+    }
+  ],
+  "b604aed32367": [
+    {
+      "condition": "retrieved",
+      "repetition": 1,
+      "queryId": "ISIC_0223542"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 2,
+      "queryId": "ISIC_0223542"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 3,
+      "queryId": "ISIC_0223542"
+    }
+  ],
+  "e071e530c96f": [
+    {
+      "condition": "none",
+      "repetition": 1,
+      "queryId": "ISIC_0223542"
+    },
+    {
+      "condition": "none",
+      "repetition": 2,
+      "queryId": "ISIC_0223542"
+    },
+    {
+      "condition": "none",
+      "repetition": 3,
+      "queryId": "ISIC_0223542"
+    }
+  ],
+  "09f20a301df3": [
+    {
+      "condition": "none",
+      "repetition": 1,
+      "queryId": "ISIC_0136183"
+    },
+    {
+      "condition": "none",
+      "repetition": 2,
+      "queryId": "ISIC_0136183"
+    },
+    {
+      "condition": "none",
+      "repetition": 3,
+      "queryId": "ISIC_0136183"
+    }
+  ],
+  "a08eedeaf3a8": [
+    {
+      "condition": "retrieved",
+      "repetition": 1,
+      "queryId": "ISIC_0136183"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 2,
+      "queryId": "ISIC_0136183"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 3,
+      "queryId": "ISIC_0136183"
+    }
+  ],
+  "4316377be6e6": [
+    {
+      "condition": "retrieved",
+      "repetition": 1,
+      "queryId": "ISIC_0269099"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 2,
+      "queryId": "ISIC_0269099"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 3,
+      "queryId": "ISIC_0269099"
+    }
+  ],
+  "fd94ffaaf30c": [
+    {
+      "condition": "none",
+      "repetition": 1,
+      "queryId": "ISIC_0269099"
+    },
+    {
+      "condition": "none",
+      "repetition": 2,
+      "queryId": "ISIC_0269099"
+    },
+    {
+      "condition": "none",
+      "repetition": 3,
+      "queryId": "ISIC_0269099"
+    }
+  ],
+  "d6c37531c316": [
+    {
+      "condition": "none",
+      "repetition": 1,
+      "queryId": "ISIC_0111929"
+    },
+    {
+      "condition": "none",
+      "repetition": 2,
+      "queryId": "ISIC_0111929"
+    },
+    {
+      "condition": "none",
+      "repetition": 3,
+      "queryId": "ISIC_0111929"
+    }
+  ],
+  "0f4ca3ccc12e": [
+    {
+      "condition": "retrieved",
+      "repetition": 1,
+      "queryId": "ISIC_0111929"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 2,
+      "queryId": "ISIC_0111929"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 3,
+      "queryId": "ISIC_0111929"
+    }
+  ],
+  "e0e523c835ed": [
+    {
+      "condition": "retrieved",
+      "repetition": 1,
+      "queryId": "ISIC_0151457"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 2,
+      "queryId": "ISIC_0151457"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 3,
+      "queryId": "ISIC_0151457"
+    }
+  ],
+  "5b55716a7fa4": [
+    {
+      "condition": "none",
+      "repetition": 1,
+      "queryId": "ISIC_0151457"
+    },
+    {
+      "condition": "none",
+      "repetition": 2,
+      "queryId": "ISIC_0151457"
+    },
+    {
+      "condition": "none",
+      "repetition": 3,
+      "queryId": "ISIC_0151457"
+    }
+  ],
+  "2b892f8e6480": [
+    {
+      "condition": "none",
+      "repetition": 1,
+      "queryId": "ISIC_0153871"
+    },
+    {
+      "condition": "none",
+      "repetition": 2,
+      "queryId": "ISIC_0153871"
+    },
+    {
+      "condition": "none",
+      "repetition": 3,
+      "queryId": "ISIC_0153871"
+    }
+  ],
+  "c43efa5b63f2": [
+    {
+      "condition": "retrieved",
+      "repetition": 1,
+      "queryId": "ISIC_0153871"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 2,
+      "queryId": "ISIC_0153871"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 3,
+      "queryId": "ISIC_0153871"
+    }
+  ],
+  "fbf0bb32647f": [
+    {
+      "condition": "retrieved",
+      "repetition": 1,
+      "queryId": "ISIC_0174246"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 2,
+      "queryId": "ISIC_0174246"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 3,
+      "queryId": "ISIC_0174246"
+    }
+  ],
+  "e5126ce2fdb5": [
+    {
+      "condition": "none",
+      "repetition": 1,
+      "queryId": "ISIC_0174246"
+    },
+    {
+      "condition": "none",
+      "repetition": 2,
+      "queryId": "ISIC_0174246"
+    },
+    {
+      "condition": "none",
+      "repetition": 3,
+      "queryId": "ISIC_0174246"
+    }
+  ],
+  "df6832c09bea": [
+    {
+      "condition": "none",
+      "repetition": 1,
+      "queryId": "ISIC_0290539"
+    },
+    {
+      "condition": "none",
+      "repetition": 2,
+      "queryId": "ISIC_0290539"
+    },
+    {
+      "condition": "none",
+      "repetition": 3,
+      "queryId": "ISIC_0290539"
+    }
+  ],
+  "8f68e30a480f": [
+    {
+      "condition": "retrieved",
+      "repetition": 1,
+      "queryId": "ISIC_0290539"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 2,
+      "queryId": "ISIC_0290539"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 3,
+      "queryId": "ISIC_0290539"
+    }
+  ],
+  "4b0b49d4c3ec": [
+    {
+      "condition": "retrieved",
+      "repetition": 1,
+      "queryId": "ISIC_0110461"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 2,
+      "queryId": "ISIC_0110461"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 3,
+      "queryId": "ISIC_0110461"
+    }
+  ],
+  "eb751046c887": [
+    {
+      "condition": "none",
+      "repetition": 1,
+      "queryId": "ISIC_0110461"
+    },
+    {
+      "condition": "none",
+      "repetition": 2,
+      "queryId": "ISIC_0110461"
+    },
+    {
+      "condition": "none",
+      "repetition": 3,
+      "queryId": "ISIC_0110461"
+    }
+  ],
+  "cb6c2617c3eb": [
+    {
+      "condition": "none",
+      "repetition": 1,
+      "queryId": "ISIC_0293021"
+    },
+    {
+      "condition": "none",
+      "repetition": 2,
+      "queryId": "ISIC_0293021"
+    },
+    {
+      "condition": "none",
+      "repetition": 3,
+      "queryId": "ISIC_0293021"
+    }
+  ],
+  "4a590e4afe20": [
+    {
+      "condition": "retrieved",
+      "repetition": 1,
+      "queryId": "ISIC_0293021"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 2,
+      "queryId": "ISIC_0293021"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 3,
+      "queryId": "ISIC_0293021"
+    }
+  ],
+  "d829032eb9eb": [
+    {
+      "condition": "retrieved",
+      "repetition": 1,
+      "queryId": "ISIC_0215795"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 2,
+      "queryId": "ISIC_0215795"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 3,
+      "queryId": "ISIC_0215795"
+    }
+  ],
+  "b81e4b88cf4c": [
+    {
+      "condition": "none",
+      "repetition": 1,
+      "queryId": "ISIC_0215795"
+    },
+    {
+      "condition": "none",
+      "repetition": 2,
+      "queryId": "ISIC_0215795"
+    },
+    {
+      "condition": "none",
+      "repetition": 3,
+      "queryId": "ISIC_0215795"
+    }
+  ],
+  "595f4192be9f": [
+    {
+      "condition": "none",
+      "repetition": 1,
+      "queryId": "ISIC_0251086"
+    },
+    {
+      "condition": "none",
+      "repetition": 2,
+      "queryId": "ISIC_0251086"
+    },
+    {
+      "condition": "none",
+      "repetition": 3,
+      "queryId": "ISIC_0251086"
+    }
+  ],
+  "94054bd4a59c": [
+    {
+      "condition": "retrieved",
+      "repetition": 1,
+      "queryId": "ISIC_0251086"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 2,
+      "queryId": "ISIC_0251086"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 3,
+      "queryId": "ISIC_0251086"
+    }
+  ],
+  "6a673232ec55": [
+    {
+      "condition": "retrieved",
+      "repetition": 1,
+      "queryId": "ISIC_0266256"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 2,
+      "queryId": "ISIC_0266256"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 3,
+      "queryId": "ISIC_0266256"
+    }
+  ],
+  "8feda9b8d0c8": [
+    {
+      "condition": "none",
+      "repetition": 1,
+      "queryId": "ISIC_0266256"
+    },
+    {
+      "condition": "none",
+      "repetition": 2,
+      "queryId": "ISIC_0266256"
+    },
+    {
+      "condition": "none",
+      "repetition": 3,
+      "queryId": "ISIC_0266256"
+    }
+  ],
+  "320d549472ad": [
+    {
+      "condition": "none",
+      "repetition": 1,
+      "queryId": "ISIC_0301199"
+    },
+    {
+      "condition": "none",
+      "repetition": 2,
+      "queryId": "ISIC_0301199"
+    },
+    {
+      "condition": "none",
+      "repetition": 3,
+      "queryId": "ISIC_0301199"
+    }
+  ],
+  "89415a55a2d5": [
+    {
+      "condition": "retrieved",
+      "repetition": 1,
+      "queryId": "ISIC_0301199"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 2,
+      "queryId": "ISIC_0301199"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 3,
+      "queryId": "ISIC_0301199"
+    }
+  ],
+  "f5fc2cd5e777": [
+    {
+      "condition": "retrieved",
+      "repetition": 1,
+      "queryId": "ISIC_0124837"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 2,
+      "queryId": "ISIC_0124837"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 3,
+      "queryId": "ISIC_0124837"
+    }
+  ],
+  "4281096419b2": [
+    {
+      "condition": "none",
+      "repetition": 1,
+      "queryId": "ISIC_0124837"
+    },
+    {
+      "condition": "none",
+      "repetition": 2,
+      "queryId": "ISIC_0124837"
+    },
+    {
+      "condition": "none",
+      "repetition": 3,
+      "queryId": "ISIC_0124837"
+    }
+  ],
+  "f4436f1771e9": [
+    {
+      "condition": "none",
+      "repetition": 1,
+      "queryId": "ISIC_0110707"
+    },
+    {
+      "condition": "none",
+      "repetition": 2,
+      "queryId": "ISIC_0110707"
+    },
+    {
+      "condition": "none",
+      "repetition": 3,
+      "queryId": "ISIC_0110707"
+    }
+  ],
+  "854cb7aa02db": [
+    {
+      "condition": "retrieved",
+      "repetition": 1,
+      "queryId": "ISIC_0110707"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 2,
+      "queryId": "ISIC_0110707"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 3,
+      "queryId": "ISIC_0110707"
+    }
+  ],
+  "010acadfa598": [
+    {
+      "condition": "retrieved",
+      "repetition": 1,
+      "queryId": "ISIC_0206688"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 2,
+      "queryId": "ISIC_0206688"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 3,
+      "queryId": "ISIC_0206688"
+    }
+  ],
+  "81904e4b79d0": [
+    {
+      "condition": "none",
+      "repetition": 1,
+      "queryId": "ISIC_0206688"
+    },
+    {
+      "condition": "none",
+      "repetition": 2,
+      "queryId": "ISIC_0206688"
+    },
+    {
+      "condition": "none",
+      "repetition": 3,
+      "queryId": "ISIC_0206688"
+    }
+  ],
+  "8d07f50fdf5c": [
+    {
+      "condition": "none",
+      "repetition": 1,
+      "queryId": "ISIC_0109936"
+    },
+    {
+      "condition": "none",
+      "repetition": 2,
+      "queryId": "ISIC_0109936"
+    },
+    {
+      "condition": "none",
+      "repetition": 3,
+      "queryId": "ISIC_0109936"
+    }
+  ],
+  "2847fbaa205f": [
+    {
+      "condition": "retrieved",
+      "repetition": 1,
+      "queryId": "ISIC_0109936"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 2,
+      "queryId": "ISIC_0109936"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 3,
+      "queryId": "ISIC_0109936"
+    }
+  ],
+  "37664a888f89": [
+    {
+      "condition": "retrieved",
+      "repetition": 1,
+      "queryId": "ISIC_0111820"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 2,
+      "queryId": "ISIC_0111820"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 3,
+      "queryId": "ISIC_0111820"
+    }
+  ],
+  "77dcb81a977d": [
+    {
+      "condition": "none",
+      "repetition": 1,
+      "queryId": "ISIC_0111820"
+    },
+    {
+      "condition": "none",
+      "repetition": 2,
+      "queryId": "ISIC_0111820"
+    },
+    {
+      "condition": "none",
+      "repetition": 3,
+      "queryId": "ISIC_0111820"
+    }
+  ],
+  "ead06edd2715": [
+    {
+      "condition": "none",
+      "repetition": 1,
+      "queryId": "ISIC_0167043"
+    },
+    {
+      "condition": "none",
+      "repetition": 2,
+      "queryId": "ISIC_0167043"
+    },
+    {
+      "condition": "none",
+      "repetition": 3,
+      "queryId": "ISIC_0167043"
+    }
+  ],
+  "b5751a44b1d4": [
+    {
+      "condition": "retrieved",
+      "repetition": 1,
+      "queryId": "ISIC_0167043"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 2,
+      "queryId": "ISIC_0167043"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 3,
+      "queryId": "ISIC_0167043"
+    }
+  ],
+  "0d87d948b016": [
+    {
+      "condition": "retrieved",
+      "repetition": 1,
+      "queryId": "ISIC_0206951"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 2,
+      "queryId": "ISIC_0206951"
+    },
+    {
+      "condition": "retrieved",
+      "repetition": 3,
+      "queryId": "ISIC_0206951"
+    }
+  ],
+  "26a9fdb114ac": [
+    {
+      "condition": "none",
+      "repetition": 1,
+      "queryId": "ISIC_0206951"
+    },
+    {
+      "condition": "none",
+      "repetition": 2,
+      "queryId": "ISIC_0206951"
+    },
+    {
+      "condition": "none",
+      "repetition": 3,
+      "queryId": "ISIC_0206951"
+    }
+  ]
+}

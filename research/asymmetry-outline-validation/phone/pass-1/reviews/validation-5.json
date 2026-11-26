@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "e4594652c3b2deeaea99a8ae92ef23dd46166cb4dbf18511c920590c6c00ad28",
+  "raw": "V049\tdifferent\tElongated gray patch with a notched, uneven outline; the two sides differ\nV050\tsimilar\tRoughly round to oval spot with a smooth outline; the sides match\nV051\tcannot_assess\tNo single distinct spot; mottled pigment across the whole field\nV052\tcannot_assess\tNo clear spot; hair covers the field and contrast is low\nV053\tcannot_assess\tBlurred and low contrast; the edge cannot be traced\nV054\tcannot_assess\tTwo faint patches, with hair nearby; no single outline\nV055\tsimilar\tCompact, roughly round central lesion; the sides match\nV056\tdifferent\tIrregular dark patch with uneven, scalloped edges; the sides differ\nV057\tcannot_assess\tNo distinct spot visible\nV058\tcannot_assess\tFaint, low-contrast edges; the outline cannot be reliably traced\nV059\tsimilar\tSmall round central opening with a symmetric outline\nV060\tdifferent\tRagged, irregular central outline; the sides clearly differ",
+  "decisions": [
+    {
+      "handle": "V049",
+      "answer": "different",
+      "reason": "Elongated gray patch with a notched, uneven outline; the two sides differ"
+    },
+    {
+      "handle": "V050",
+      "answer": "similar",
+      "reason": "Roughly round to oval spot with a smooth outline; the sides match"
+    },
+    {
+      "handle": "V051",
+      "answer": "cannot_assess",
+      "reason": "No single distinct spot; mottled pigment across the whole field"
+    },
+    {
+      "handle": "V052",
+      "answer": "cannot_assess",
+      "reason": "No clear spot; hair covers the field and contrast is low"
+    },
+    {
+      "handle": "V053",
+      "answer": "cannot_assess",
+      "reason": "Blurred and low contrast; the edge cannot be traced"
+    },
+    {
+      "handle": "V054",
+      "answer": "cannot_assess",
+      "reason": "Two faint patches, with hair nearby; no single outline"
+    },
+    {
+      "handle": "V055",
+      "answer": "similar",
+      "reason": "Compact, roughly round central lesion; the sides match"
+    },
+    {
+      "handle": "V056",
+      "answer": "different",
+      "reason": "Irregular dark patch with uneven, scalloped edges; the sides differ"
+    },
+    {
+      "handle": "V057",
+      "answer": "cannot_assess",
+      "reason": "No distinct spot visible"
+    },
+    {
+      "handle": "V058",
+      "answer": "cannot_assess",
+      "reason": "Faint, low-contrast edges; the outline cannot be reliably traced"
+    },
+    {
+      "handle": "V059",
+      "answer": "similar",
+      "reason": "Small round central opening with a symmetric outline"
+    },
+    {
+      "handle": "V060",
+      "answer": "different",
+      "reason": "Ragged, irregular central outline; the sides clearly differ"
+    }
+  ]
+}

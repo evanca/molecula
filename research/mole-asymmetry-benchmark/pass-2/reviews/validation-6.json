@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "6b614e35f58533d6f037a2c0ca87a9c5d3e765ed1c11fc07e36f6d2feb259f88",
+  "raw": "V061\tcannot_assess\tSmall dark spot with a fuzzy, lighter brown surround; the outer edge is not reliably distinct\nV062\tsimilar\tRound dome with an evenly curved outline on both sides\nV063\tsimilar\tSmall, compact oval with matching sides on both axes\nV064\tdifferent\tOutline is uneven, with a broad lower-left bulge and a tapered upper end that don't mirror each other\nV065\tcannot_assess\tFaint tan patch with low contrast against the skin; the edge is unclear\nV066\tcannot_assess\tSkin-toned bump with low contrast, surrounded by beard hair, so the outline is not clear\nV067\tcannot_assess\tSeveral separate dark spots and no single clear center spot\nV068\tcannot_assess\tHairs cross the bump and obscure its outline\nV069\tcannot_assess\tMultiple separate lesions and no single clear center spot\nV070\tdifferent\tLobed edge with a notch on the lower left and a bulge on the right, so the sides don't match\nV071\tdifferent\tLarge, lumpy outline with very uneven sides\nV072\tcannot_assess\tFaint pink patch with low contrast inside the marker ring; the edge is unclear",
+  "decisions": [
+    {
+      "handle": "V061",
+      "answer": "cannot_assess",
+      "reason": "Small dark spot with a fuzzy, lighter brown surround; the outer edge is not reliably distinct"
+    },
+    {
+      "handle": "V062",
+      "answer": "similar",
+      "reason": "Round dome with an evenly curved outline on both sides"
+    },
+    {
+      "handle": "V063",
+      "answer": "similar",
+      "reason": "Small, compact oval with matching sides on both axes"
+    },
+    {
+      "handle": "V064",
+      "answer": "different",
+      "reason": "Outline is uneven, with a broad lower-left bulge and a tapered upper end that don't mirror each other"
+    },
+    {
+      "handle": "V065",
+      "answer": "cannot_assess",
+      "reason": "Faint tan patch with low contrast against the skin; the edge is unclear"
+    },
+    {
+      "handle": "V066",
+      "answer": "cannot_assess",
+      "reason": "Skin-toned bump with low contrast, surrounded by beard hair, so the outline is not clear"
+    },
+    {
+      "handle": "V067",
+      "answer": "cannot_assess",
+      "reason": "Several separate dark spots and no single clear center spot"
+    },
+    {
+      "handle": "V068",
+      "answer": "cannot_assess",
+      "reason": "Hairs cross the bump and obscure its outline"
+    },
+    {
+      "handle": "V069",
+      "answer": "cannot_assess",
+      "reason": "Multiple separate lesions and no single clear center spot"
+    },
+    {
+      "handle": "V070",
+      "answer": "different",
+      "reason": "Lobed edge with a notch on the lower left and a bulge on the right, so the sides don't match"
+    },
+    {
+      "handle": "V071",
+      "answer": "different",
+      "reason": "Large, lumpy outline with very uneven sides"
+    },
+    {
+      "handle": "V072",
+      "answer": "cannot_assess",
+      "reason": "Faint pink patch with low contrast inside the marker ring; the edge is unclear"
+    }
+  ]
+}

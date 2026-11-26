@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "a4d9b6ce463c28549ade7aa54678db41c3bd26594e9299e8e1aa3e416dd1892d",
+  "raw": "V085\tsimilar\tLong horizontal oval with scalloped edge; left and right halves mirror each other.\nV086\tsimilar\tCompact, roughly round dark spot with a smooth outline; the sides match.\nV087\tdifferent\tPigmented area is wider and fuller on the upper left and tapers on the right, so the sides do not match.\nV088\tcannot_assess\tFaint purplish patch with low contrast; no clear outline.\nV089\tcannot_assess\tDiffuse patch fading into the surrounding skin; the edge is not reliably visible.\nV090\tcannot_assess\tBlur softens the edge of the tilted elongated shape, so the outline is unclear.\nV091\tcannot_assess\tHairs cross the upper edge and hide part of the outline.\nV092\tdifferent\tLumpy outline with a bulge at the upper right; the sides do not match.\nV093\tdifferent\tSmall red spot with a lobulated edge, a notch and bulges at the upper left, and a smoother lower right.\nV094\tcannot_assess\tTwo separate spots are visible, so there is no single center spot.\nV095\tcannot_assess\tSoft, fuzzy purplish patch with blurred margins; no reliable outline.\nV096\tcannot_assess\tDense hair covers the area, so the spot's outline is not visible.",
+  "decisions": [
+    {
+      "handle": "V085",
+      "answer": "similar",
+      "reason": "Long horizontal oval with scalloped edge; left and right halves mirror each other."
+    },
+    {
+      "handle": "V086",
+      "answer": "similar",
+      "reason": "Compact, roughly round dark spot with a smooth outline; the sides match."
+    },
+    {
+      "handle": "V087",
+      "answer": "different",
+      "reason": "Pigmented area is wider and fuller on the upper left and tapers on the right, so the sides do not match."
+    },
+    {
+      "handle": "V088",
+      "answer": "cannot_assess",
+      "reason": "Faint purplish patch with low contrast; no clear outline."
+    },
+    {
+      "handle": "V089",
+      "answer": "cannot_assess",
+      "reason": "Diffuse patch fading into the surrounding skin; the edge is not reliably visible."
+    },
+    {
+      "handle": "V090",
+      "answer": "cannot_assess",
+      "reason": "Blur softens the edge of the tilted elongated shape, so the outline is unclear."
+    },
+    {
+      "handle": "V091",
+      "answer": "cannot_assess",
+      "reason": "Hairs cross the upper edge and hide part of the outline."
+    },
+    {
+      "handle": "V092",
+      "answer": "different",
+      "reason": "Lumpy outline with a bulge at the upper right; the sides do not match."
+    },
+    {
+      "handle": "V093",
+      "answer": "different",
+      "reason": "Small red spot with a lobulated edge, a notch and bulges at the upper left, and a smoother lower right."
+    },
+    {
+      "handle": "V094",
+      "answer": "cannot_assess",
+      "reason": "Two separate spots are visible, so there is no single center spot."
+    },
+    {
+      "handle": "V095",
+      "answer": "cannot_assess",
+      "reason": "Soft, fuzzy purplish patch with blurred margins; no reliable outline."
+    },
+    {
+      "handle": "V096",
+      "answer": "cannot_assess",
+      "reason": "Dense hair covers the area, so the spot's outline is not visible."
+    }
+  ]
+}

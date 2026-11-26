@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "47d4d7fe1ef42791d9966f40dd0c7c5e3e31a2eb1475284b107794d0e52cddd6",
+  "raw": "V025\tsimilar\tRaised oval nodule with a smooth, fairly even outline; the two sides mirror each other in shape.\nV026\tcannot_assess\tTextured, mottled skin with no single clearly outlined spot.\nV027\tsimilar\tRounded dome with a fairly even circular outline on both axes.\nV028\tcannot_assess\tOnly small dark specks on mottled skin, with no clear single outline.\nV029\tsimilar\tRound central spot with an even outline; the surrounding pen ring is not the spot itself.\nV030\tdifferent\tJagged, irregular red patch with uneven edges and projections on one side.\nV031\tdifferent\tDark patch with a lobed extension on the right and an uneven outline, unlike the left side.\nV032\tcannot_assess\tVery faint pink area with low contrast, so the outline can't be traced.\nV033\tcannot_assess\tHair covers the area and the scaly patch edge is unclear.\nV034\tcannot_assess\tDiffuse redness with no distinct single spot or defined outline.\nV035\tcannot_assess\tSeveral faint, blurry patches with no clear single outline.\nV036\tcannot_assess\tDiffuse reddish area with marker lines, and no reliably visible single outline.",
+  "decisions": [
+    {
+      "handle": "V025",
+      "answer": "similar",
+      "reason": "Raised oval nodule with a smooth, fairly even outline; the two sides mirror each other in shape."
+    },
+    {
+      "handle": "V026",
+      "answer": "cannot_assess",
+      "reason": "Textured, mottled skin with no single clearly outlined spot."
+    },
+    {
+      "handle": "V027",
+      "answer": "similar",
+      "reason": "Rounded dome with a fairly even circular outline on both axes."
+    },
+    {
+      "handle": "V028",
+      "answer": "cannot_assess",
+      "reason": "Only small dark specks on mottled skin, with no clear single outline."
+    },
+    {
+      "handle": "V029",
+      "answer": "similar",
+      "reason": "Round central spot with an even outline; the surrounding pen ring is not the spot itself."
+    },
+    {
+      "handle": "V030",
+      "answer": "different",
+      "reason": "Jagged, irregular red patch with uneven edges and projections on one side."
+    },
+    {
+      "handle": "V031",
+      "answer": "different",
+      "reason": "Dark patch with a lobed extension on the right and an uneven outline, unlike the left side."
+    },
+    {
+      "handle": "V032",
+      "answer": "cannot_assess",
+      "reason": "Very faint pink area with low contrast, so the outline can't be traced."
+    },
+    {
+      "handle": "V033",
+      "answer": "cannot_assess",
+      "reason": "Hair covers the area and the scaly patch edge is unclear."
+    },
+    {
+      "handle": "V034",
+      "answer": "cannot_assess",
+      "reason": "Diffuse redness with no distinct single spot or defined outline."
+    },
+    {
+      "handle": "V035",
+      "answer": "cannot_assess",
+      "reason": "Several faint, blurry patches with no clear single outline."
+    },
+    {
+      "handle": "V036",
+      "answer": "cannot_assess",
+      "reason": "Diffuse reddish area with marker lines, and no reliably visible single outline."
+    }
+  ]
+}

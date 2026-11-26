@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "b55530e392de52bf7ac672caacedbad67f9da01aed5fbee91b2dd2bff0463846",
+  "raw": "V145\tsimilar\tCompact rounded dark spot with a roughly even outline on both sides of each axis.\nV146\tcannot_assess\tA faint streak or hair-like line extends from the top and the edge is blurred, so the outline is not reliably clear.\nV147\tdifferent\tLeft side is flatter and the right side bulges out, so the outline is uneven across the axis.\nV148\tsimilar\tSmooth oval brown spot with matching sides; the pen ring is a separate marking.\nV149\tdifferent\tIrregular, patchy outline with notches and projections that differ from side to side.\nV150\tcannot_assess\tThe spot is very small in the frame and the outline is too tiny to judge reliably.\nV151\tcannot_assess\tBlurred edges and a greenish halo make the outline unclear.\nV152\tdifferent\tUneven shape with a pale raised top and a darker lower left edge, so the sides differ.\nV153\tcannot_assess\tHair and the ear region partly obscure the spot, so the outline cannot be reliably judged.\nV154\tdifferent\tElongated, ragged outline with a pointed lower left end and an irregular upper edge, so the sides differ.\nV155\tcannot_assess\tHairs cross the spot and obscure its outline.\nV156\tdifferent\tLarge irregular outline with lobes and projections that differ markedly across the axes.",
+  "decisions": [
+    {
+      "handle": "V145",
+      "answer": "similar",
+      "reason": "Compact rounded dark spot with a roughly even outline on both sides of each axis."
+    },
+    {
+      "handle": "V146",
+      "answer": "cannot_assess",
+      "reason": "A faint streak or hair-like line extends from the top and the edge is blurred, so the outline is not reliably clear."
+    },
+    {
+      "handle": "V147",
+      "answer": "different",
+      "reason": "Left side is flatter and the right side bulges out, so the outline is uneven across the axis."
+    },
+    {
+      "handle": "V148",
+      "answer": "similar",
+      "reason": "Smooth oval brown spot with matching sides; the pen ring is a separate marking."
+    },
+    {
+      "handle": "V149",
+      "answer": "different",
+      "reason": "Irregular, patchy outline with notches and projections that differ from side to side."
+    },
+    {
+      "handle": "V150",
+      "answer": "cannot_assess",
+      "reason": "The spot is very small in the frame and the outline is too tiny to judge reliably."
+    },
+    {
+      "handle": "V151",
+      "answer": "cannot_assess",
+      "reason": "Blurred edges and a greenish halo make the outline unclear."
+    },
+    {
+      "handle": "V152",
+      "answer": "different",
+      "reason": "Uneven shape with a pale raised top and a darker lower left edge, so the sides differ."
+    },
+    {
+      "handle": "V153",
+      "answer": "cannot_assess",
+      "reason": "Hair and the ear region partly obscure the spot, so the outline cannot be reliably judged."
+    },
+    {
+      "handle": "V154",
+      "answer": "different",
+      "reason": "Elongated, ragged outline with a pointed lower left end and an irregular upper edge, so the sides differ."
+    },
+    {
+      "handle": "V155",
+      "answer": "cannot_assess",
+      "reason": "Hairs cross the spot and obscure its outline."
+    },
+    {
+      "handle": "V156",
+      "answer": "different",
+      "reason": "Large irregular outline with lobes and projections that differ markedly across the axes."
+    }
+  ]
+}

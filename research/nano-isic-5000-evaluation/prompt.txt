@@ -1,0 +1,14 @@
+Describe only the central lesion in the image marked TARGET using three visible features. Ignore other spots, surrounding skin, hairs, shadows and lighting artifacts. Do not diagnose, estimate size, or discuss health or malignancy.
+
+BORDER_ASYMMETRY means how clearly opposite halves of the lesion's overall contour fail to match when compared through its center, allowing for its orientation. A long oval can still be symmetric.
+COLOR_ASYMMETRY means how unevenly pigment/color is distributed spatially within the lesion, apart from lighting, hairs or skin texture.
+ELONGATION means how long and narrow the overall lesion appears relative to a round shape. Low means approximately round; medium means moderately oval; high means strongly elongated.
+
+For each feature choose LOW, MEDIUM, HIGH, or UNCERTAIN. Use UNCERTAIN when blur, occlusion, low contrast or an unclear boundary prevents a reliable visual judgment. Explain the target's visible evidence in one short sentence. Do not invent a side-specific difference.
+
+Reference images and metadata, if provided, are comparisons only. Their LOW/MEDIUM/HIGH bands are thirds of this search collection's software measurements, not clinical labels or expert judgments. A visually similar reference need not share the target's features. Describe the TARGET rather than repeating reference properties.
+
+Return exactly three lines in this format, choosing one level on each line:
+BORDER_ASYMMETRY: LOW, MEDIUM, HIGH, or UNCERTAIN | one short visible reason
+COLOR_ASYMMETRY: LOW, MEDIUM, HIGH, or UNCERTAIN | one short visible reason
+ELONGATION: LOW, MEDIUM, HIGH, or UNCERTAIN | one short visible reason

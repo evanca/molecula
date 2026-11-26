@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "b512665320790d268ec1b20809e00afff7b3865fad0097ee3b52e8329441dc84",
+  "raw": "V109\tsimilar\tCompact oval spot with an even, smooth outline; both sides mirror closely\nV110\tcannot_assess\tCentral crusted spot is surrounded by marker ink, hair and an irregular pink area, so no clear single outline\nV111\tcannot_assess\tSmall crusted center is faint with diffuse redness and low contrast; edge is unclear\nV112\tdifferent\tDark spot has a small separate lighter bump attached on the lower left, making the two sides clearly unlike\nV113\tcannot_assess\tPale, low-contrast raised area with faint, blended edges; outline is not reliably defined\nV114\tcannot_assess\tSeveral dark and scaly areas with no single clear spot; texture and low contrast obscure the outline\nV115\tdifferent\tCrusted spot has a lobed, uneven outline with a notch at the lower edge and bulges on one side\nV116\tcannot_assess\tOnly a faint ink mark on washed-out skin; no visible spot\nV117\tcannot_assess\tCrusted center sits in a reddened area with hair and marker circle; the edge is unclear\nV118\tcannot_assess\tOnly a small ink mark is visible, with hair and low contrast; no clear spot\nV119\tcannot_assess\tMottled skin with tiny dark specks and an ink mark; no single defined spot\nV120\tcannot_assess\tFaint pinkish area with blurred, low-contrast edges; outline not discernible",
+  "decisions": [
+    {
+      "handle": "V109",
+      "answer": "similar",
+      "reason": "Compact oval spot with an even, smooth outline; both sides mirror closely"
+    },
+    {
+      "handle": "V110",
+      "answer": "cannot_assess",
+      "reason": "Central crusted spot is surrounded by marker ink, hair and an irregular pink area, so no clear single outline"
+    },
+    {
+      "handle": "V111",
+      "answer": "cannot_assess",
+      "reason": "Small crusted center is faint with diffuse redness and low contrast; edge is unclear"
+    },
+    {
+      "handle": "V112",
+      "answer": "different",
+      "reason": "Dark spot has a small separate lighter bump attached on the lower left, making the two sides clearly unlike"
+    },
+    {
+      "handle": "V113",
+      "answer": "cannot_assess",
+      "reason": "Pale, low-contrast raised area with faint, blended edges; outline is not reliably defined"
+    },
+    {
+      "handle": "V114",
+      "answer": "cannot_assess",
+      "reason": "Several dark and scaly areas with no single clear spot; texture and low contrast obscure the outline"
+    },
+    {
+      "handle": "V115",
+      "answer": "different",
+      "reason": "Crusted spot has a lobed, uneven outline with a notch at the lower edge and bulges on one side"
+    },
+    {
+      "handle": "V116",
+      "answer": "cannot_assess",
+      "reason": "Only a faint ink mark on washed-out skin; no visible spot"
+    },
+    {
+      "handle": "V117",
+      "answer": "cannot_assess",
+      "reason": "Crusted center sits in a reddened area with hair and marker circle; the edge is unclear"
+    },
+    {
+      "handle": "V118",
+      "answer": "cannot_assess",
+      "reason": "Only a small ink mark is visible, with hair and low contrast; no clear spot"
+    },
+    {
+      "handle": "V119",
+      "answer": "cannot_assess",
+      "reason": "Mottled skin with tiny dark specks and an ink mark; no single defined spot"
+    },
+    {
+      "handle": "V120",
+      "answer": "cannot_assess",
+      "reason": "Faint pinkish area with blurred, low-contrast edges; outline not discernible"
+    }
+  ]
+}

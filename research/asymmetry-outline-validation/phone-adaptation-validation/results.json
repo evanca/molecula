@@ -1,0 +1,1650 @@
+{
+  "protocolSha256": "b146fa2698fd294d5761f55d7b6d0dfb235aedb6d1ee9aaca16664e6c9bf1675",
+  "counts": {
+    "no": 16,
+    "yes": 15
+  },
+  "ungradableBoth": 62,
+  "results": {
+    "direct": {
+      "scores": {
+        "scorable": 31,
+        "correct": 15,
+        "accuracy": 0.4838709677419355,
+        "balancedAccuracy": 0.4895833333333333,
+        "coverage": 1.0,
+        "intervals95": {
+          "accuracy": [
+            0.3225806451612903,
+            0.6451612903225806
+          ],
+          "balancedAccuracy": [
+            0.32708333333333334,
+            0.6520833333333333
+          ],
+          "coverage": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "answeredOverall": 120,
+      "answeredUngradable": 62,
+      "passed": false
+    },
+    "forced": {
+      "scores": {
+        "scorable": 31,
+        "correct": 23,
+        "accuracy": 0.7419354838709677,
+        "balancedAccuracy": 0.7375,
+        "coverage": 1.0,
+        "intervals95": {
+          "accuracy": [
+            0.5806451612903226,
+            0.8709677419354839
+          ],
+          "balancedAccuracy": [
+            0.5770833333333334,
+            0.8708333333333333
+          ],
+          "coverage": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "answeredOverall": 120,
+      "answeredUngradable": 62,
+      "passed": true
+    },
+    "gated": {
+      "scores": {
+        "scorable": 31,
+        "correct": 14,
+        "accuracy": 0.45161290322580644,
+        "balancedAccuracy": 0.45,
+        "coverage": 0.6129032258064516,
+        "intervals95": {
+          "accuracy": [
+            0.2903225806451613,
+            0.6129032258064516
+          ],
+          "balancedAccuracy": [
+            0.28541666666666665,
+            0.6145833333333333
+          ],
+          "coverage": [
+            0.45161290322580644,
+            0.7741935483870968
+          ]
+        }
+      },
+      "answeredOverall": 49,
+      "answeredUngradable": 15,
+      "passed": false
+    }
+  },
+  "photos": [
+    {
+      "name": "PAT_136_203_436.png",
+      "review": [
+        "different",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_274_423_374.png",
+      "review": [
+        "similar",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_367_753_130.png",
+      "review": [
+        "different",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "no",
+        "forced": "yes",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_359_741_966.png",
+      "review": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "no",
+      "predictions": {
+        "direct": "no",
+        "forced": "no",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_945_1796_583.png",
+      "review": [
+        "different",
+        "similar"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_1513_1747_851.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_482_924_134.png",
+      "review": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "no",
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_1068_285_845.png",
+      "review": [
+        "different",
+        "different"
+      ],
+      "confirmed": "yes",
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "no"
+      }
+    },
+    {
+      "name": "PAT_698_1150_881.png",
+      "review": [
+        "different",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_955_1810_892.png",
+      "review": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "no",
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_455_885_115.png",
+      "review": [
+        "different",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_289_1399_481.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "yes"
+      }
+    },
+    {
+      "name": "PAT_1326_1156_139.png",
+      "review": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "no",
+      "predictions": {
+        "direct": "no",
+        "forced": "no",
+        "gated": "no"
+      }
+    },
+    {
+      "name": "PAT_227_347_19.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_217_1290_283.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "no",
+        "forced": "no",
+        "gated": "no"
+      }
+    },
+    {
+      "name": "PAT_1453_1565_529.png",
+      "review": [
+        "different",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "no"
+      }
+    },
+    {
+      "name": "PAT_1648_2902_292.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_316_674_318.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "yes"
+      }
+    },
+    {
+      "name": "PAT_983_1854_274.png",
+      "review": [
+        "different",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "no"
+      }
+    },
+    {
+      "name": "PAT_1393_1355_316.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_457_890_255.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_1014_85_22.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_2160_4814_243.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_514_967_300.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_1922_3848_451.png",
+      "review": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "no",
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "no"
+      }
+    },
+    {
+      "name": "PAT_1127_496_945.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_737_1394_308.png",
+      "review": [
+        "similar",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "no"
+      }
+    },
+    {
+      "name": "PAT_392_792_712.png",
+      "review": [
+        "different",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_620_1176_980.png",
+      "review": [
+        "similar",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_1631_2837_667.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_823_1558_67.png",
+      "review": [
+        "different",
+        "different"
+      ],
+      "confirmed": "yes",
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_1583_2607_628.png",
+      "review": [
+        "different",
+        "different"
+      ],
+      "confirmed": "yes",
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_921_1750_313.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_431_850_472.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "no",
+        "forced": "no",
+        "gated": "no"
+      }
+    },
+    {
+      "name": "PAT_1439_1522_320.png",
+      "review": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "no",
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_1799_3457_209.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_1619_2774_616.png",
+      "review": [
+        "cannot_assess",
+        "similar"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "yes"
+      }
+    },
+    {
+      "name": "PAT_131_197_974.png",
+      "review": [
+        "different",
+        "different"
+      ],
+      "confirmed": "yes",
+      "predictions": {
+        "direct": "no",
+        "forced": "yes",
+        "gated": "yes"
+      }
+    },
+    {
+      "name": "PAT_771_1490_334.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "no"
+      }
+    },
+    {
+      "name": "PAT_2144_4738_120.png",
+      "review": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "no",
+      "predictions": {
+        "direct": "no",
+        "forced": "no",
+        "gated": "no"
+      }
+    },
+    {
+      "name": "PAT_1019_110_194.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "no"
+      }
+    },
+    {
+      "name": "PAT_1712_3173_684.png",
+      "review": [
+        "cannot_assess",
+        "similar"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "no"
+      }
+    },
+    {
+      "name": "PAT_1907_3801_88.png",
+      "review": [
+        "similar",
+        "different"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "no",
+        "forced": "no",
+        "gated": "no"
+      }
+    },
+    {
+      "name": "PAT_307_659_85.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_561_1069_418.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "no",
+        "forced": "yes",
+        "gated": "yes"
+      }
+    },
+    {
+      "name": "PAT_1591_2648_723.png",
+      "review": [
+        "different",
+        "different"
+      ],
+      "confirmed": "yes",
+      "predictions": {
+        "direct": "no",
+        "forced": "yes",
+        "gated": "yes"
+      }
+    },
+    {
+      "name": "PAT_1955_3947_778.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_1306_1086_124.png",
+      "review": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "no",
+      "predictions": {
+        "direct": "no",
+        "forced": "no",
+        "gated": "no"
+      }
+    },
+    {
+      "name": "PAT_1033_153_301.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_757_4220_942.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_1148_542_708.png",
+      "review": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "no",
+      "predictions": {
+        "direct": "no",
+        "forced": "yes",
+        "gated": "yes"
+      }
+    },
+    {
+      "name": "PAT_229_349_256.png",
+      "review": [
+        "cannot_assess",
+        "different"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_800_1514_512.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_749_1414_770.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_970_1833_270.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_1094_381_446.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_1082_342_705.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "no"
+      }
+    },
+    {
+      "name": "PAT_258_397_198.png",
+      "review": [
+        "different",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "yes"
+      }
+    },
+    {
+      "name": "PAT_166_257_586.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_519_979_104.png",
+      "review": [
+        "different",
+        "different"
+      ],
+      "confirmed": "yes",
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_201_946_262.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_890_1693_904.png",
+      "review": [
+        "similar",
+        "different"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "yes"
+      }
+    },
+    {
+      "name": "PAT_1926_3871_371.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "no"
+      }
+    },
+    {
+      "name": "PAT_1433_1499_29.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_330_695_296.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_1814_3564_609.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "no"
+      }
+    },
+    {
+      "name": "PAT_856_1626_630.png",
+      "review": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "no",
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_838_1587_73.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_1057_242_297.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_328_692_681.png",
+      "review": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "no",
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "no"
+      }
+    },
+    {
+      "name": "PAT_741_1400_780.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "yes"
+      }
+    },
+    {
+      "name": "PAT_349_724_133.png",
+      "review": [
+        "different",
+        "different"
+      ],
+      "confirmed": "yes",
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_1429_1491_451.png",
+      "review": [
+        "cannot_assess",
+        "different"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "yes"
+      }
+    },
+    {
+      "name": "PAT_1614_2747_533.png",
+      "review": [
+        "different",
+        "similar"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "no"
+      }
+    },
+    {
+      "name": "PAT_219_336_376.png",
+      "review": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "no",
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "no"
+      }
+    },
+    {
+      "name": "PAT_493_1862_360.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_126_192_208.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_1277_964_77.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_168_262_74.png",
+      "review": [
+        "different",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "no",
+        "forced": "yes",
+        "gated": "yes"
+      }
+    },
+    {
+      "name": "PAT_255_388_77.png",
+      "review": [
+        "cannot_assess",
+        "different"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_638_3680_891.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_858_1631_427.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_42_58_13.png",
+      "review": [
+        "similar",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "yes"
+      }
+    },
+    {
+      "name": "PAT_490_933_352.png",
+      "review": [
+        "different",
+        "different"
+      ],
+      "confirmed": "yes",
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "no"
+      }
+    },
+    {
+      "name": "PAT_1061_254_813.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_2042_4301_636.png",
+      "review": [
+        "similar",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_1315_1110_317.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_930_1760_560.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_73_111_435.png",
+      "review": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "no",
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "no"
+      }
+    },
+    {
+      "name": "PAT_492_937_958.png",
+      "review": [
+        "different",
+        "different"
+      ],
+      "confirmed": "yes",
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "yes"
+      }
+    },
+    {
+      "name": "PAT_1171_615_468.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_1403_1392_848.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "no"
+      }
+    },
+    {
+      "name": "PAT_1221_766_430.png",
+      "review": [
+        "different",
+        "different"
+      ],
+      "confirmed": "yes",
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_1653_2916_994.png",
+      "review": [
+        "different",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_495_941_26.png",
+      "review": [
+        "different",
+        "different"
+      ],
+      "confirmed": "yes",
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "no"
+      }
+    },
+    {
+      "name": "PAT_570_1084_637.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_473_911_610.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_1526_1792_482.png",
+      "review": [
+        "cannot_assess",
+        "different"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "no"
+      }
+    },
+    {
+      "name": "PAT_609_1159_932.png",
+      "review": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "no",
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_1721_3219_130.png",
+      "review": [
+        "different",
+        "different"
+      ],
+      "confirmed": "yes",
+      "predictions": {
+        "direct": "no",
+        "forced": "yes",
+        "gated": "yes"
+      }
+    },
+    {
+      "name": "PAT_899_1702_32.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_1400_1372_276.png",
+      "review": [
+        "similar",
+        "different"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "no",
+        "forced": "no",
+        "gated": "no"
+      }
+    },
+    {
+      "name": "PAT_579_1099_837.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_1978_4004_82.png",
+      "review": [
+        "different",
+        "different"
+      ],
+      "confirmed": "yes",
+      "predictions": {
+        "direct": "no",
+        "forced": "no",
+        "gated": "no"
+      }
+    },
+    {
+      "name": "PAT_997_14_40.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_1689_3077_411.png",
+      "review": [
+        "different",
+        "different"
+      ],
+      "confirmed": "yes",
+      "predictions": {
+        "direct": "no",
+        "forced": "yes",
+        "gated": "yes"
+      }
+    },
+    {
+      "name": "PAT_384_782_292.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_86_131_107.png",
+      "review": [
+        "cannot_assess",
+        "similar"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "yes"
+      }
+    },
+    {
+      "name": "PAT_794_1507_723.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "yes"
+      }
+    },
+    {
+      "name": "PAT_370_2558_573.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_190_291_366.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "no"
+      }
+    },
+    {
+      "name": "PAT_92_141_551.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_656_1246_489.png",
+      "review": [
+        "different",
+        "different"
+      ],
+      "confirmed": "yes",
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "yes"
+      }
+    },
+    {
+      "name": "PAT_1569_2456_393.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_707_1327_245.png",
+      "review": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "no",
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_655_926_447.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_1031_148_66.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "yes",
+        "gated": "cannot assess"
+      }
+    },
+    {
+      "name": "PAT_2011_4140_787.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "no"
+      }
+    },
+    {
+      "name": "PAT_780_1473_791.png",
+      "review": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "no",
+      "predictions": {
+        "direct": "yes",
+        "forced": "no",
+        "gated": "no"
+      }
+    },
+    {
+      "name": "PAT_160_248_254.png",
+      "review": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "predictions": {
+        "direct": "no",
+        "forced": "yes",
+        "gated": "cannot assess"
+      }
+    }
+  ]
+}

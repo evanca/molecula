@@ -1,0 +1,9 @@
+Look only at the main brown or dark spot in this image. Do its opposite halves approximately match in overall shape and pigment distribution when divided through its center?
+
+Choose SYMMETRIC if they approximately match, ASYMMETRIC if there is a clear visible mismatch, or UNCERTAIN if the image does not allow a reliable comparison. Ignore surrounding marks and any ruler. Base your choice on visible features, allowing for lighting and surface texture.
+
+Answer in exactly two lines:
+ASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN
+REASON: One short sentence giving the visible evidence for your choice.
+
+Choose one label. Do not estimate size, diagnose, discuss health or risk, or infer features that are not visible.

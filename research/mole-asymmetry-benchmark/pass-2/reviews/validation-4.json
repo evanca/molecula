@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "9d6474f9a6459397462ec0bf0ae16510398cc8555b8d77056e897d515c2da5a4",
+  "raw": "V037\tdifferent\tRounded upper part with a reddish extension at the bottom, so the two halves do not match\nV038\tsimilar\tCompact, slightly tilted rounded shape with broadly matching sides\nV039\tdifferent\tSmall jagged, star-like outline with uneven notches and projections\nV040\tcannot_assess\tSoft, diffuse halo around a dark core, so the outline is not reliably defined\nV041\tsimilar\tTilted oval with a lumpy edge, but both sides are comparable along each axis\nV042\tsimilar\tRound, evenly bordered shape with matching sides\nV043\tcannot_assess\tNo distinct single spot, only a faint pink area with hairs and low contrast\nV044\tdifferent\tCrescent or ring-like shape with a gap and uneven distribution along the outline\nV045\tcannot_assess\tFaint bluish spot obscured by hair, with a marker line crossing the area\nV046\tsimilar\tOval body with matching sides; the thin strands at the top look like hair rather than outline\nV047\tcannot_assess\tVery low contrast, with hair across the spot, so no reliable outline is visible\nV048\tdifferent\tLower-left bulge and an uneven edge, while the upper right is narrower, so the sides do not match",
+  "decisions": [
+    {
+      "handle": "V037",
+      "answer": "different",
+      "reason": "Rounded upper part with a reddish extension at the bottom, so the two halves do not match"
+    },
+    {
+      "handle": "V038",
+      "answer": "similar",
+      "reason": "Compact, slightly tilted rounded shape with broadly matching sides"
+    },
+    {
+      "handle": "V039",
+      "answer": "different",
+      "reason": "Small jagged, star-like outline with uneven notches and projections"
+    },
+    {
+      "handle": "V040",
+      "answer": "cannot_assess",
+      "reason": "Soft, diffuse halo around a dark core, so the outline is not reliably defined"
+    },
+    {
+      "handle": "V041",
+      "answer": "similar",
+      "reason": "Tilted oval with a lumpy edge, but both sides are comparable along each axis"
+    },
+    {
+      "handle": "V042",
+      "answer": "similar",
+      "reason": "Round, evenly bordered shape with matching sides"
+    },
+    {
+      "handle": "V043",
+      "answer": "cannot_assess",
+      "reason": "No distinct single spot, only a faint pink area with hairs and low contrast"
+    },
+    {
+      "handle": "V044",
+      "answer": "different",
+      "reason": "Crescent or ring-like shape with a gap and uneven distribution along the outline"
+    },
+    {
+      "handle": "V045",
+      "answer": "cannot_assess",
+      "reason": "Faint bluish spot obscured by hair, with a marker line crossing the area"
+    },
+    {
+      "handle": "V046",
+      "answer": "similar",
+      "reason": "Oval body with matching sides; the thin strands at the top look like hair rather than outline"
+    },
+    {
+      "handle": "V047",
+      "answer": "cannot_assess",
+      "reason": "Very low contrast, with hair across the spot, so no reliable outline is visible"
+    },
+    {
+      "handle": "V048",
+      "answer": "different",
+      "reason": "Lower-left bulge and an uneven edge, while the upper right is narrower, so the sides do not match"
+    }
+  ]
+}

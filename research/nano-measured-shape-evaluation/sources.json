@@ -1,0 +1,35 @@
+{
+  "checkedAt": "2026-11-18T19:16:32.197578+00:00",
+  "sources": [
+    {
+      "url": "https://firebasehybridaihackathon.devpost.com/rules",
+      "classification": "current rules",
+      "searchTerms": [
+        "Nano 4",
+        "Firebase AI Logic",
+        "App Check"
+      ],
+      "claim": "Section 6 requires Nano 4 through Firebase AI Logic for Chrome/Android and App Check; debug tokens accepted.",
+      "publicationDate": null,
+      "status": "verified current text"
+    },
+    {
+      "url": "https://firebase.google.com/docs/ai-logic/hybrid/web/get-started",
+      "classification": "current docs",
+      "searchTerms": [
+        "ONLY_ON_DEVICE",
+        "text-only",
+        "text-and-image"
+      ],
+      "claim": "Single-turn text generation supports text-only and JPEG/PNG inputs; ONLY_ON_DEVICE throws if local model unavailable.",
+      "publicationDate": null,
+      "status": "verified current text"
+    },
+    {
+      "file": "responses.json",
+      "classification": "actual runtime",
+      "claim": "BaseModelSpec identifies v3Nano 2025.06.30.1229; no official mapping to Nano 4 established.",
+      "status": "Nano 4 unverified"
+    }
+  ]
+}

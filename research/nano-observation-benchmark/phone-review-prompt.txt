@@ -1,0 +1,15 @@
+System message
+
+Classify visible appearance in the supplied public images. Return the requested TSV.
+
+User message
+
+Independently review this shuffled contact sheet of 12 public research photos. Each tile
+has a handle. For each tile judge the visible spot only. For asymmetry use Y for Sides appear
+different, N for Sides appear similar. For border use Y for Edge appears uneven, N for Edge
+appears even. For color use Y for Several visible shades, N for One visible shade. Use U for
+Cannot assess from this image. Use U for a feature if masking, hair, glare, marks, blur or a lack
+of one distinct spot prevents assessment. Do not incorporate drawn ink, glare or hair into your
+answer. Do not give a diagnosis, size, risk estimate or care advice. Reply as plain TSV with one
+row per tile in row-major order, headed handle, asymmetry, border, color. Use exactly the
+handles printed in the sheet and only the codes Y, N or U in the result columns.

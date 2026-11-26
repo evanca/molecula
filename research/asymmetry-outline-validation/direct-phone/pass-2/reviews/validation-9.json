@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "fb18595be553ecffc5b9f69b410a4b3157b4e1213421ddc9fb44901e61c0d2fb",
+  "raw": "V097\tcannot_assess\tVery faint, low-contrast patch with no clear outline.\nV098\tdifferent\tThe marked outline is a lopsided teardrop or triangle shape, with clearly unequal sides.\nV099\tsimilar\tSmall, roughly round red center spot with even sides.\nV100\tcannot_assess\tThe outline is a faint dotted marking, partly hidden by hair, so the edge is unclear.\nV101\tsimilar\tRoughly round raised spot with even sides on both axes.\nV102\tcannot_assess\tSmall crusted area with ink marks and hair; the edge is not clearly visible.\nV103\tdifferent\tTwo lobes of unequal size give an uneven outline.\nV104\tcannot_assess\tThe inked ring is small, and the spot inside has low contrast against the mottled skin.\nV105\tcannot_assess\tOnly a faint pen circle on pale skin is visible, with no clear spot edge.\nV106\tcannot_assess\tMany separate small spots and no single central spot.\nV107\tdifferent\tThe dark body has a lighter bump on the right side, so the two sides differ in shape and color.\nV108\tcannot_assess\tSeveral scattered small spots and no single clear center spot.",
+  "decisions": [
+    {
+      "handle": "V097",
+      "answer": "cannot_assess",
+      "reason": "Very faint, low-contrast patch with no clear outline."
+    },
+    {
+      "handle": "V098",
+      "answer": "different",
+      "reason": "The marked outline is a lopsided teardrop or triangle shape, with clearly unequal sides."
+    },
+    {
+      "handle": "V099",
+      "answer": "similar",
+      "reason": "Small, roughly round red center spot with even sides."
+    },
+    {
+      "handle": "V100",
+      "answer": "cannot_assess",
+      "reason": "The outline is a faint dotted marking, partly hidden by hair, so the edge is unclear."
+    },
+    {
+      "handle": "V101",
+      "answer": "similar",
+      "reason": "Roughly round raised spot with even sides on both axes."
+    },
+    {
+      "handle": "V102",
+      "answer": "cannot_assess",
+      "reason": "Small crusted area with ink marks and hair; the edge is not clearly visible."
+    },
+    {
+      "handle": "V103",
+      "answer": "different",
+      "reason": "Two lobes of unequal size give an uneven outline."
+    },
+    {
+      "handle": "V104",
+      "answer": "cannot_assess",
+      "reason": "The inked ring is small, and the spot inside has low contrast against the mottled skin."
+    },
+    {
+      "handle": "V105",
+      "answer": "cannot_assess",
+      "reason": "Only a faint pen circle on pale skin is visible, with no clear spot edge."
+    },
+    {
+      "handle": "V106",
+      "answer": "cannot_assess",
+      "reason": "Many separate small spots and no single central spot."
+    },
+    {
+      "handle": "V107",
+      "answer": "different",
+      "reason": "The dark body has a lighter bump on the right side, so the two sides differ in shape and color."
+    },
+    {
+      "handle": "V108",
+      "answer": "cannot_assess",
+      "reason": "Several scattered small spots and no single clear center spot."
+    }
+  ]
+}

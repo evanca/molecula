@@ -1,0 +1,70 @@
+{
+  "source": "https://data.mendeley.com/datasets/zr7vgbcyr2/1",
+  "mirror": "https://huggingface.co/datasets/SalmaneExploring/pad-ufes-20/resolve/086dd94/all_images",
+  "doi": "10.17632/zr7vgbcyr2.1",
+  "license": "CC BY 4.0",
+  "selection": "first twelve distinct patients by SHA-256 of 57:phone:<filename>",
+  "metadataSha256": "14d145235cedb022548257acb0d84dcd949e2c916f65d2baa7c38ed5339e9527",
+  "photos": [
+    {
+      "imageId": "PAT_296_640_206.png",
+      "originalSha256": "ee57d95237891cc628e145da25df439785c43f5ad65456bc8dd493c1a0b5338d",
+      "preparedSha256": "b7c43175a870ce777ecce6abbdca2f6cbb2a4ee9c7412729a6254f73867cbd98"
+    },
+    {
+      "imageId": "PAT_703_1329_112.png",
+      "originalSha256": "11f529372bde4c7dccf0653af4ddba45e5855019c568f696242f8aefc5647129",
+      "preparedSha256": "fda86f4f6c3c436ff1ae45ebac5bdde6f4fb8ccdde6592dcf1aa4fc0d777e6a3"
+    },
+    {
+      "imageId": "PAT_1414_1433_570.png",
+      "originalSha256": "f996cd3e8aaaa4a25f63ac0867c1c275393e15fd6edb91796086aeff4475a85a",
+      "preparedSha256": "0806ddeef03d42915a2d90cfb6118e72bdd3e7faf846e6ad98bad496ba465fba"
+    },
+    {
+      "imageId": "PAT_1720_3208_130.png",
+      "originalSha256": "3fb7816122c4c7814577c1687bf69a7958c8d036d6714710243d6a234d089419",
+      "preparedSha256": "0586ee91ef479e7067414cd1466c798d62b918395086e012d030e18bcffd53cb"
+    },
+    {
+      "imageId": "PAT_468_4775_268.png",
+      "originalSha256": "384402eae837abf31d711aa88262800303c337b61736b5f978c0b0495c4f9bee",
+      "preparedSha256": "f4be27a0d412fb430c83c8d06e9115fb727646466c5a618e25e84798d23679b1"
+    },
+    {
+      "imageId": "PAT_973_1839_34.png",
+      "originalSha256": "795c299913af80863794206477770b526a3f26de9ca516a6db80ad263dd45d64",
+      "preparedSha256": "7e7f586aee3a8c46d5a2dc20048480c70d0b1ebaab1816e4688a77f94dbd28bb"
+    },
+    {
+      "imageId": "PAT_252_383_31.png",
+      "originalSha256": "88549d4fad5e99b77a139e42778a5139caa48be2b25288845ebae5be3dc52afd",
+      "preparedSha256": "cc37f8cde2bb7a567a4a30fb72d60b65329ef94a479fb01c41704e6cd051797d"
+    },
+    {
+      "imageId": "PAT_816_1544_933.png",
+      "originalSha256": "a6d4c08d9b32e14b05c0275969f593f41ab561388bb4561c8955a9faffe69359",
+      "preparedSha256": "1212f2f857711179d8f2ecb2fd6a2058988c19244e2278b9ebc4cb1b452d3d7f"
+    },
+    {
+      "imageId": "PAT_112_168_360.png",
+      "originalSha256": "910c71ac2f83cc98e35a93cb2313bcffc1baeb72a7e13b922de6347251c89ecf",
+      "preparedSha256": "7eb8f05582d8ff36f2de61a015701d8113bb8d7bf0abad965f87a92360d4c2ad"
+    },
+    {
+      "imageId": "PAT_1418_1448_307.png",
+      "originalSha256": "c40bc23249b347f243586e63ca7e8e21ff5c58cf43f50d19323d83abd4808355",
+      "preparedSha256": "2c44e2b0225ba6d138bc50eeb3a37e15be0f30d5c1e79aba249907f6c88c13b8"
+    },
+    {
+      "imageId": "PAT_815_1535_536.png",
+      "originalSha256": "11402439ef86a172e727ee95df7e9e169ec39a52c7e71f035c5eafc04bb9dabf",
+      "preparedSha256": "4ba597f53c7084a734f3a92d18acc3c86c317218cb5403e70536d02fc0fbb131"
+    },
+    {
+      "imageId": "PAT_722_1377_120.png",
+      "originalSha256": "a947385188bada5e89670524e9e6910fbb86960b51b682665b7b6e2668b860b7",
+      "preparedSha256": "aa3529780a040048e54bd4cceebaa36981f2b67414223fc177779897e813e123"
+    }
+  ]
+}

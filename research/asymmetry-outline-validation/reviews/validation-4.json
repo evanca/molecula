@@ -1,0 +1,52 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "577276e54bad937076de839fa045cb5621232bf3b78f2cf364f02f1e416f3536",
+  "raw": "V037\tsimilar\tSmall compact roundish brown spot with an even outline on both sides of its axes.\nV038\tcannot_assess\tPink patch has diffuse, low-contrast edges that blend into the surrounding skin, so no clear outline is visible.\nV039\tsimilar\tRound-to-oval dark spot with a fairly smooth outline and matching sides across both axes.\nV040\tdifferent\tThe outline is irregular, with a lumpy upper right side and a flatter, differently shaped lower left side.\nV041\tsimilar\tSmall tilted oval with matching sides along its long and short axes.\nV042\tcannot_assess\tReddish patches appear as several adjacent blotches with hair and other marks nearby, so there is no single clear spot outline.\nV043\tdifferent\tRounded pink body on the right with a narrow tail extending to the left, so the two sides along the long axis differ clearly.\nV044\tsimilar\tNarrow, elongated dark spot whose two sides match along both axes.\nV045\tdifferent\tA darker, thicker mass on the right and a fainter, tapering extension on the left give clearly different sides.",
+  "decisions": [
+    {
+      "handle": "V037",
+      "answer": "similar",
+      "reason": "Small compact roundish brown spot with an even outline on both sides of its axes."
+    },
+    {
+      "handle": "V038",
+      "answer": "cannot_assess",
+      "reason": "Pink patch has diffuse, low-contrast edges that blend into the surrounding skin, so no clear outline is visible."
+    },
+    {
+      "handle": "V039",
+      "answer": "similar",
+      "reason": "Round-to-oval dark spot with a fairly smooth outline and matching sides across both axes."
+    },
+    {
+      "handle": "V040",
+      "answer": "different",
+      "reason": "The outline is irregular, with a lumpy upper right side and a flatter, differently shaped lower left side."
+    },
+    {
+      "handle": "V041",
+      "answer": "similar",
+      "reason": "Small tilted oval with matching sides along its long and short axes."
+    },
+    {
+      "handle": "V042",
+      "answer": "cannot_assess",
+      "reason": "Reddish patches appear as several adjacent blotches with hair and other marks nearby, so there is no single clear spot outline."
+    },
+    {
+      "handle": "V043",
+      "answer": "different",
+      "reason": "Rounded pink body on the right with a narrow tail extending to the left, so the two sides along the long axis differ clearly."
+    },
+    {
+      "handle": "V044",
+      "answer": "similar",
+      "reason": "Narrow, elongated dark spot whose two sides match along both axes."
+    },
+    {
+      "handle": "V045",
+      "answer": "different",
+      "reason": "A darker, thicker mass on the right and a fainter, tapering extension on the left give clearly different sides."
+    }
+  ]
+}

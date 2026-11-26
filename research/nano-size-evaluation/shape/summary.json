@@ -1,0 +1,42 @@
+{
+  "responsesSha256": "1208000a118518fa22517f966797a9ef5ef936931e8debfc49ed53cb8bf2f5ec",
+  "sessions": 21,
+  "photos": [
+    {
+      "file": "g1-hand-light.jpg",
+      "uniqueExactAnswers": 1,
+      "allThreeIdentical": true
+    },
+    {
+      "file": "g2-forearm-brown.jpg",
+      "uniqueExactAnswers": 1,
+      "allThreeIdentical": true
+    },
+    {
+      "file": "g3-shoulder-dark.jpg",
+      "uniqueExactAnswers": 1,
+      "allThreeIdentical": true
+    },
+    {
+      "file": "g4-calf-freckled.jpg",
+      "uniqueExactAnswers": 1,
+      "allThreeIdentical": true
+    },
+    {
+      "file": "g5-forearm-olive-angled.jpg",
+      "uniqueExactAnswers": 1,
+      "allThreeIdentical": true
+    },
+    {
+      "file": "g6-back-sticker.jpg",
+      "uniqueExactAnswers": 1,
+      "allThreeIdentical": true
+    },
+    {
+      "file": "g7-hand-dark-small.jpg",
+      "uniqueExactAnswers": 1,
+      "allThreeIdentical": true
+    }
+  ],
+  "identicalPhotos": 7
+}

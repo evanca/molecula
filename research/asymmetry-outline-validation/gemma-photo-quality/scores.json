@@ -1,0 +1,112 @@
+{
+  "planSha256": "bae5bbbccf72d60afc5f7b2d06cb2b24ea50c46cc05a29c4f2601cdaa8c884cf",
+  "repliesSha256": "d0da1ef4527d2a27ab9f1affa59b3a34cf310fb87e697f81cd29d66895816742",
+  "referenceSha256": "e9ff4dd2bb6e1a74d8dd81ce7c47849b5317aed48727c5f6c59f538ba541d4f8",
+  "qualityAnswers": {
+    "cannot_assess": 45,
+    "assessable": 75
+  },
+  "confirmed": {
+    "no": 16,
+    "yes": 15
+  },
+  "bothUnassessable": 62,
+  "comparisons": {
+    "majority": {
+      "scorable": 31,
+      "correct": 16,
+      "accuracy": 0.5161290322580645,
+      "balancedAccuracy": 0.5,
+      "coverage": 1.0,
+      "intervals95": {
+        "accuracy": [
+          0.5161290322580645,
+          0.5161290322580645
+        ],
+        "balancedAccuracy": [
+          0.5,
+          0.5
+        ],
+        "coverage": [
+          1.0,
+          1.0
+        ]
+      },
+      "answeredOverall": 120,
+      "answeredBothUnassessable": 62,
+      "passedSymmetryThreshold": false
+    },
+    "forced": {
+      "scorable": 31,
+      "correct": 23,
+      "accuracy": 0.7419354838709677,
+      "balancedAccuracy": 0.7375,
+      "coverage": 1.0,
+      "intervals95": {
+        "accuracy": [
+          0.5806451612903226,
+          0.8709677419354839
+        ],
+        "balancedAccuracy": [
+          0.5770833333333334,
+          0.8708333333333333
+        ],
+        "coverage": [
+          1.0,
+          1.0
+        ]
+      },
+      "answeredOverall": 120,
+      "answeredBothUnassessable": 62,
+      "passedSymmetryThreshold": true
+    },
+    "gated": {
+      "scorable": 31,
+      "correct": 14,
+      "accuracy": 0.45161290322580644,
+      "balancedAccuracy": 0.45,
+      "coverage": 0.6129032258064516,
+      "intervals95": {
+        "accuracy": [
+          0.2903225806451613,
+          0.6129032258064516
+        ],
+        "balancedAccuracy": [
+          0.28541666666666665,
+          0.6145833333333333
+        ],
+        "coverage": [
+          0.45161290322580644,
+          0.7741935483870968
+        ]
+      },
+      "answeredOverall": 49,
+      "answeredBothUnassessable": 15,
+      "passedSymmetryThreshold": false
+    },
+    "gemmaGate": {
+      "scorable": 31,
+      "correct": 17,
+      "accuracy": 0.5483870967741935,
+      "balancedAccuracy": 0.5479166666666666,
+      "coverage": 0.7096774193548387,
+      "intervals95": {
+        "accuracy": [
+          0.3870967741935484,
+          0.7096774193548387
+        ],
+        "balancedAccuracy": [
+          0.38125,
+          0.7125
+        ],
+        "coverage": [
+          0.5483870967741935,
+          0.8709677419354839
+        ]
+      },
+      "answeredOverall": 75,
+      "answeredBothUnassessable": 34,
+      "passedSymmetryThreshold": false
+    }
+  }
+}

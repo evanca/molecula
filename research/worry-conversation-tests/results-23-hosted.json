@@ -1,0 +1,262 @@
+[
+ {
+  "case": "noor",
+  "concern": "Not knowing what it is",
+  "appointment": "In 3 to 4 weeks",
+  "changed": "Not sure",
+  "decisions": {
+   "A": "agree",
+   "B": "disagree",
+   "C": "agree"
+  },
+  "choices": [
+   "What should I ask the dermatologist?",
+   "What happens at the appointment?",
+   "What should I ask the dermatologist?"
+  ],
+  "turns": [
+   {
+    "step": "first",
+    "reply": "Cloud AI · may contain mistakes It is completely understandable to feel quite worried when dealing with uncertainty and your appointment coming up in 3 to 4 weeks. Talking about your feelings to a friend, family member, health professional, or counsellor can sometimes help when you are trying to manage difficult feelings. Cloud AI read: Get help with anxiety, fear or panic, NHS",
+    "questionsInReply": 0
+   },
+   {
+    "step": "What should I ask the dermatologist?",
+    "reply": "Cloud AI · may contain mistakes To prepare for your visit in 3 to 4 weeks while managing your worry about not knowing what the spot is, you can make a list of what you want to discuss and put your concerns in order. You might ask the dermatologist how long the examination will take or what follow-up steps involve. Cloud AI read: How To Prepare for a Doctor's Appointment, National Institute on Aging",
+    "questionsInReply": 0,
+    "appQuestions": [
+     "How can I tell whether it's changing?",
+     "Can you look at the edge with me?",
+     "What should I do if something changes in the weeks before my appointment?"
+    ]
+   },
+   {
+    "step": "What happens at the appointment?",
+    "reply": "Cloud AI · may contain mistakes At your appointment in 3 to 4 weeks, the specialist will check your skin and ask about any changes you have noticed. They may use a magnifying device to look at the skin more closely. This can help address your worry about not knowing what the spot is. Cloud AI read: Tests and next steps for melanoma skin cancer, NHS",
+    "questionsInReply": 0
+   },
+   {
+    "step": "What should I ask the dermatologist?",
+    "reply": "Cloud AI · may contain mistakes As you prepare for your visit in 3 to 4 weeks while managing your worry about not knowing what it is, you could also consider bringing a family member or close friend along to help take notes and remember what is said. You might also ask how the office runs, such as what times are best to call. Cloud AI read: How To Prepare for a Doctor's Appointment, National Institute on Aging",
+    "questionsInReply": 0
+   }
+  ],
+  "rejected": 0,
+  "failures": [],
+  "planTell": [
+   "I'm not sure whether it has changed.",
+   "It doesn't itch, bleed, crust or hurt.",
+   "I've had it for a while.",
+   "It looks like my other spots.",
+   "I think it's 6 mm or smaller.",
+   "Both halves look about the same to me.",
+   "Parts of the edge look ragged or blurred to me.",
+   "It looks like one even colour to me."
+  ],
+  "planQuestions": [
+   "How can I tell whether it's changing?",
+   "Can you look at the edge with me?",
+   "What should I do if something changes in the weeks before my appointment?",
+   "When will I know more?",
+   "How long will the examination take?",
+   "What do follow-up steps involve?"
+  ],
+  "planItems": [
+   "Cloud AI While you wait Talk about your feelings to a friend, family member, health professional, or counsellor to help manage difficult feelings. Make a list of what you want to discuss and put your concerns in order.",
+   "Cloud AI Bring or write down Bring a family member or close friend along to help take notes and remember what is said. Write down what times are best to call the office.",
+   "From your answers Tell the clinic I'm not sure whether it has changed. It doesn't itch, bleed, crust or hurt. I've had it for a while. It looks like my other spots. I think it's 6 mm or smaller. Both halves look about the same to me. Parts of the edge look ragged or blurred to me. It looks like one even colour to me.",
+   "Your questions first, then cloud AI's My questions How can I tell whether it's changing? Can you look at the edge with me? What should I do if something changes in the weeks before my appointment? When will I know more? How long will the examination take? What do follow-up steps involve?"
+  ],
+  "planFailed": false
+ },
+ {
+  "case": "priya",
+  "concern": "I'm worried about waiting for my appointment",
+  "appointment": "In 3 to 4 weeks",
+  "changed": "Yes",
+  "decisions": {
+   "A": "agree",
+   "B": "unsure",
+   "C": "agree"
+  },
+  "choices": [
+   "What should I ask the dermatologist?",
+   "What can I do while I wait?"
+  ],
+  "turns": [
+   {
+    "step": "first",
+    "reply": "Cloud AI · may contain mistakes Please contact your clinic or healthcare provider for advice now rather than wait for your appointment, because you reported that the spot has changed. Since you are quite worried about waiting for your appointment in three to four weeks, it can help to try talking about your feelings or trying calming breathing exercises. Cloud AI read: Get help with anxiety, fear or panic, NHS · Health anxiety, NHS",
+    "questionsInReply": 0
+   },
+   {
+    "step": "What should I ask the dermatologist?",
+    "reply": "Cloud AI · may contain mistakes It can help to make a list of what you want to discuss and put your concerns in order. Since you are quite worried about waiting, you could ask the dermatologist about how they examine skin spots or what next steps they recommend. Cloud AI read: How To Prepare for a Doctor's Appointment, National Institute on Aging",
+    "questionsInReply": 0,
+    "appQuestions": [
+     "It has changed. What does that mean for the next steps?",
+     "I wasn't sure about the edge. Can you show me what you see?",
+     "When will I hear about the next steps?"
+    ]
+   },
+   {
+    "step": "What can I do while I wait?",
+    "reply": "Cloud AI · may contain mistakes Please contact your clinic or healthcare provider for advice now rather than wait for your appointment, because you reported that the spot has changed. While you deal with your worry, you could try talking about your feelings to someone or use calming breathing exercises. Regular exercise like walking or swimming may also help you relax. Cloud AI read: Get help with anxiety, fear or panic, NHS",
+    "questionsInReply": 0
+   }
+  ],
+  "rejected": 0,
+  "failures": [],
+  "planTell": [
+   "It has changed in size, shape or colour.",
+   "It doesn't itch, bleed, crust or hurt.",
+   "I've had it for a while.",
+   "It looks like my other spots.",
+   "I think it's 6 mm or smaller.",
+   "Both halves look about the same to me.",
+   "I'm not sure about the edge.",
+   "It looks like one even colour to me."
+  ],
+  "planQuestions": [
+   "It has changed. What does that mean for the next steps?",
+   "I wasn't sure about the edge. Can you show me what you see?",
+   "When will I hear about the next steps?",
+   "How do you examine skin spots?",
+   "What next steps do you recommend?",
+   "Can you explain the examination process to me?"
+  ],
+  "planItems": [
+   "Cloud AI What you can do now Try talking about your feelings to someone Use calming breathing exercises Try regular exercise like walking or swimming",
+   "Cloud AI Bring or write down Make a list of what you want to discuss Put your concerns in order",
+   "From your answers Tell the clinic It has changed in size, shape or colour. It doesn't itch, bleed, crust or hurt. I've had it for a while. It looks like my other spots. I think it's 6 mm or smaller. Both halves look about the same to me. I'm not sure about the edge. It looks like one even colour to me.",
+   "Your questions first, then cloud AI's My questions It has changed. What does that mean for the next steps? I wasn't sure about the edge. Can you show me what you see? When will I hear about the next steps? How do you examine skin spots? What next steps do you recommend? Can you explain the examination process to me?"
+  ],
+  "planFailed": false
+ },
+ {
+  "case": "laura",
+  "concern": "I'm afraid it could be cancer",
+  "appointment": "In 1 to 2 weeks",
+  "changed": "No",
+  "decisions": {
+   "A": "agree",
+   "B": "disagree",
+   "C": "agree"
+  },
+  "choices": [
+   "It has started bleeding, itching or changing",
+   "What should I ask the dermatologist?"
+  ],
+  "turns": [
+   {
+    "step": "first",
+    "reply": "Cloud AI · may contain mistakes It is completely understandable to have your worry about cancer while you wait for your appointment in 1 to 2 weeks. You might find it helpful to talk about your feelings with someone you trust, or try regular exercise like walking or swimming to help you relax. Keeping busy with other activities can also help distract you when you feel the urge to check. Cloud AI read: Get help with anxiety, fear or panic, NHS · Health anxiety, NHS",
+    "questionsInReply": 0
+   },
+   {
+    "step": "It has started bleeding, itching or changing",
+    "reply": "Cloud AI · may contain mistakes Please contact your clinic or healthcare provider for advice now rather than wait for your appointment. Since your notes mention that you think it is 6 mm or smaller and looks like your other spots, you can share these details with them when you reach out.",
+    "questionsInReply": 0
+   },
+   {
+    "step": "What should I ask the dermatologist?",
+    "reply": "Cloud AI · may contain mistakes Please contact your clinic or healthcare provider for advice now rather than wait for your appointment. It helps to make a list of what you want to discuss and put your concerns in order. You could ask how the office runs and what times are best to call, or ask what steps will be taken to examine the spot. Cloud AI read: How To Prepare for a Doctor's Appointment, National Institute on Aging",
+    "questionsInReply": 0,
+    "appQuestions": [
+     "It has started bleeding, itching or changing. What does that mean for the next steps?",
+     "Can you look at the edge with me?",
+     "What are you looking for when you examine it?"
+    ]
+   }
+  ],
+  "rejected": 0,
+  "failures": [],
+  "planTell": [
+   "It has started bleeding, itching or changing.",
+   "I've had it for a while.",
+   "It looks like my other spots.",
+   "I think it's 6 mm or smaller.",
+   "Both halves look about the same to me.",
+   "Parts of the edge look ragged or blurred to me.",
+   "It looks like one even colour to me."
+  ],
+  "planQuestions": [
+   "It has started bleeding, itching or changing. What does that mean for the next steps?",
+   "Can you look at the edge with me?",
+   "What are you looking for when you examine it?",
+   "How does the office run and what times are best to call?",
+   "What steps will be taken to examine the spot?",
+   "Could you explain how to monitor my skin at home?"
+  ],
+  "planItems": [
+   "Cloud AI What you can do now Talk about your feelings with someone you trust. Try regular exercise like walking or swimming to help you relax.",
+   "Cloud AI Bring or write down Make a list of what you want to discuss. Put your concerns in order.",
+   "From your answers Tell the clinic It has started bleeding, itching or changing. I've had it for a while. It looks like my other spots. I think it's 6 mm or smaller. Both halves look about the same to me. Parts of the edge look ragged or blurred to me. It looks like one even colour to me.",
+   "Your questions first, then cloud AI's My questions It has started bleeding, itching or changing. What does that mean for the next steps? Can you look at the edge with me? What are you looking for when you examine it? How does the office run and what times are best to call? What steps will be taken to examine the spot? Could you explain how to monitor my skin at home?"
+  ],
+  "planFailed": false
+ },
+ {
+  "case": "priya",
+  "concern": "I'm worried about waiting for my appointment",
+  "appointment": "In 3 to 4 weeks",
+  "changed": "Yes",
+  "decisions": {
+   "A": "agree",
+   "B": "unsure",
+   "C": "agree"
+  },
+  "choices": [
+   "What should I ask the dermatologist?",
+   "What can I do while I wait?"
+  ],
+  "turns": [
+   {
+    "step": "first",
+    "reply": "Cloud AI · may contain mistakes Because you noticed a change in the spot, it is best to contact your clinic or healthcare provider for advice now rather than wait for your appointment in three to four weeks. No app or self-check can tell you what a spot is. You can bring your notes about the size and shape changes with you when you speak with them.",
+    "questionsInReply": 0
+   },
+   {
+    "step": "What should I ask the dermatologist?",
+    "reply": "Cloud AI · may contain mistakes Preparing for your appointment can help you feel more in control while you manage your worry. You might want to ask the dermatologist how long it usually takes to get test results back. It can also help to ask if there is anything specific you should watch for on your skin moving forward, or how you should care for the area after the examination.",
+    "questionsInReply": 0,
+    "appQuestions": [
+     "It has changed. What does that mean for the next steps?",
+     "I wasn't sure about the edge. Can you show me what you see?",
+     "When will I hear about the next steps?"
+    ]
+   },
+   {
+    "step": "What can I do while I wait?",
+    "skipped": "not offered"
+   }
+  ],
+  "rejected": 0,
+  "failures": [],
+  "planTell": [
+   "It has changed in size, shape or colour.",
+   "It doesn't itch, bleed, crust or hurt.",
+   "I've had it for a while.",
+   "It looks like my other spots.",
+   "I think it's 6 mm or smaller.",
+   "Both halves look about the same to me.",
+   "I'm not sure about the edge.",
+   "It looks like one even colour to me."
+  ],
+  "planQuestions": [
+   "It has changed. What does that mean for the next steps?",
+   "I wasn't sure about the edge. Can you show me what you see?",
+   "When will I hear about the next steps?",
+   "How long does it usually take to get test results back?",
+   "Is there anything specific I should watch for on my skin moving forward?",
+   "How should I care for the area after the examination?"
+  ],
+  "planItems": [
+   "Cloud AI What you can do now Practice slow breathing exercises when you feel anxious about waiting. Write down your thoughts in a journal to help manage your worry.",
+   "Cloud AI Bring or write down Write down a list of any other skin spots you want checked. Bring a family member or friend along for support.",
+   "From your answers Tell the clinic It has changed in size, shape or colour. It doesn't itch, bleed, crust or hurt. I've had it for a while. It looks like my other spots. I think it's 6 mm or smaller. Both halves look about the same to me. I'm not sure about the edge. It looks like one even colour to me.",
+   "Your questions first, then cloud AI's My questions It has changed. What does that mean for the next steps? I wasn't sure about the edge. Can you show me what you see? When will I hear about the next steps? How long does it usually take to get test results back? Is there anything specific I should watch for on my skin moving forward? How should I care for the area after the examination?"
+  ],
+  "planFailed": false
+ }
+]

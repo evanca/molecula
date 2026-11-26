@@ -1,0 +1,461 @@
+{
+  "responsesSha256": "f730cefdb1f2f906049a17b3f3333cb106dba9fb83f940b94dfe7cec695a63a3",
+  "entries": {
+    "03a148f52b9c": {
+      "targetId": "ISIC_0206951",
+      "answer": "SHAPE: ROUND | The central lesion appears to be approximately circular."
+    },
+    "0919401caf73": {
+      "targetId": "ISIC_0111820",
+      "answer": "SHAPE: ROUND | The central lesion appears to be approximately round."
+    },
+    "0a1ae241811f": {
+      "targetId": "ISIC_0151213",
+      "answer": "SHAPE: ROUND | The central lesion appears approximately circular."
+    },
+    "0abaf7d72318": {
+      "targetId": "ISIC_0167043",
+      "answer": "SHAPE: ROUND | The central lesion appears to be approximately round, with its outline clearly visible."
+    },
+    "0c0cd9053770": {
+      "targetId": "ISIC_0206951",
+      "answer": "SHAPE: ROUND | The central lesion is approximately circular, with a visible limit."
+    },
+    "0db48aec0d13": {
+      "targetId": "ISIC_0301199",
+      "answer": "SHAPE: ROUND | The central lesion appears to be approximately circular."
+    },
+    "0f410de9d70a": {
+      "targetId": "ISIC_0266256",
+      "answer": "SHAPE: OVAL | The lesion is moderately longer than wide with a somewhat irregular outline."
+    },
+    "102c6419bf8c": {
+      "targetId": "ISIC_0124837",
+      "answer": "SHAPE: ELONGATED | The lesion is elongated and narrow, with a visible length-to-width ratio greater than 1.8."
+    },
+    "15cc5accfa5e": {
+      "targetId": "ISIC_0110707",
+      "answer": "SHAPE: ROUND | The central lesion appears approximately circular with a visible limit."
+    },
+    "1622c6cbb8a2": {
+      "targetId": "ISIC_0151457",
+      "answer": "SHAPE: ELONGATED | The lesion is elongated and appears to be moderately longer than wide."
+    },
+    "1779c0f6ca13": {
+      "targetId": "ISIC_0151457",
+      "answer": "SHAPE: ELONGATED | The lesion is moderately longer than wide, with a visible elongated shape."
+    },
+    "1bf1ad96bc1e": {
+      "targetId": "ISIC_0128157",
+      "answer": "SHAPE: ROUND | The central lesion appears approximately circular with a visible outline."
+    },
+    "1c546c4350dc": {
+      "targetId": "ISIC_0109936",
+      "answer": "SHAPE: ROUND | The central lesion appears to be approximately circular."
+    },
+    "1d7df9e9a9a4": {
+      "targetId": "ISIC_0153871",
+      "answer": "SHAPE: UNCERTAIN | The central lesion's outline is indistinct and difficult to definitively categorize."
+    },
+    "1e804237d24c": {
+      "targetId": "ISIC_0290539",
+      "answer": "SHAPE: OVAL | The lesion appears moderately longer than wide, with a visible outline."
+    },
+    "205fba2d9593": {
+      "targetId": "ISIC_0293021",
+      "answer": "SHAPE: ELONGATED | The central lesion is moderately longer than wide, with a visible length-to-width ratio greater than 1.25."
+    },
+    "21dac297e541": {
+      "targetId": "ISIC_0301199",
+      "answer": "SHAPE: ROUND | The central lesion appears to be approximately round, with a slightly irregular outline."
+    },
+    "255618666645": {
+      "targetId": "ISIC_0215795",
+      "answer": "SHAPE: ROUND | The central lesion appears to be approximately circular."
+    },
+    "27b2a6bf0ed8": {
+      "targetId": "ISIC_0111929",
+      "answer": "SHAPE: ROUND | The central lesion appears round and is partially obscured by skin texture."
+    },
+    "286f54af4c07": {
+      "targetId": "ISIC_0301199",
+      "answer": "SHAPE: ROUND | The lesion appears to be approximately circular."
+    },
+    "311f551aa60c": {
+      "targetId": "ISIC_0076308",
+      "answer": "SHAPE: ROUND | The central lesion appears as a small, round spot with a slightly irregular border, visible against the skin."
+    },
+    "3128d6fd5642": {
+      "targetId": "ISIC_0167043",
+      "answer": "SHAPE: ROUND | The central lesion appears approximately circular."
+    },
+    "35d027397840": {
+      "targetId": "ISIC_0076308",
+      "answer": "SHAPE: ROUND | The central lesion appears approximately circular."
+    },
+    "3776574028a0": {
+      "targetId": "ISIC_0111929",
+      "answer": "SHAPE: ELONGATED | The central lesion is noticeably longer than it is wide."
+    },
+    "37aa385a2c82": {
+      "targetId": "ISIC_0206951",
+      "answer": "SHAPE: ROUND | The central lesion appears approximately circular."
+    },
+    "3aa5ec5cad6a": {
+      "targetId": "ISIC_0251086",
+      "answer": "SHAPE: ROUND | The central lesion appears round and is partially obscured by surrounding skin texture."
+    },
+    "3b9bfecba464": {
+      "targetId": "ISIC_0151457",
+      "answer": "SHAPE: ELONGATED | The lesion is moderately longer than wide, with a visible length-to-width ratio greater than 1.25."
+    },
+    "3cc5f504abba": {
+      "targetId": "ISIC_0301199",
+      "answer": "SHAPE: ROUND | The lesion appears round with a visible limit."
+    },
+    "3cca2b511bc4": {
+      "targetId": "ISIC_0111929",
+      "answer": "SHAPE: ROUND | The central lesion appears approximately circular."
+    },
+    "3dd8e706322f": {
+      "targetId": "ISIC_0290539",
+      "answer": "SHAPE: ROUND | The central lesion is approximately round, with a visible limit."
+    },
+    "41cde265bca5": {
+      "targetId": "ISIC_0266256",
+      "answer": "SHAPE: OVAL | The central lesion has a moderately longer width than length."
+    },
+    "42c1144b64ae": {
+      "targetId": "ISIC_0151213",
+      "answer": "SHAPE: ROUND | The central lesion is approximately round, with a visible limit."
+    },
+    "45df0ced93f8": {
+      "targetId": "ISIC_0290539",
+      "answer": "SHAPE: ROUND | The central lesion appears approximately circular."
+    },
+    "4778c369e228": {
+      "targetId": "ISIC_0151213",
+      "answer": "SHAPE: OVAL | The lesion appears moderately longer than wide with a somewhat irregular outline."
+    },
+    "47b76c5494aa": {
+      "targetId": "ISIC_0124837",
+      "answer": "SHAPE: ROUND | The lesion appears round with a visible limit."
+    },
+    "486ff6dab0d4": {
+      "targetId": "ISIC_0136183",
+      "answer": "SHAPE: ELONGATED | The lesion is elongated and narrow, with a visible length-to-width ratio greater than 1.8."
+    },
+    "4b0274e1eee0": {
+      "targetId": "ISIC_0167043",
+      "answer": "SHAPE: ROUND | The central lesion appears as a small, round spot with a slightly irregular border, visible against the skin texture."
+    },
+    "4b690cd5a9c4": {
+      "targetId": "ISIC_0128157",
+      "answer": "SHAPE: OVAL | The central lesion is moderately longer than wide."
+    },
+    "4c934e8d4d42": {
+      "targetId": "ISIC_0151457",
+      "answer": "SHAPE: ELONGATED | The central lesion is moderately longer than wide, with a visible length-to-width ratio of approximately 1.4."
+    },
+    "4e8aa6ef6c56": {
+      "targetId": "ISIC_0223542",
+      "answer": "SHAPE: ROUND | The central lesion appears approximately circular."
+    },
+    "4f20e2396306": {
+      "targetId": "ISIC_0215795",
+      "answer": "SHAPE: ROUND | The central lesion appears to be round, with a visible limit."
+    },
+    "51aa41e069c6": {
+      "targetId": "ISIC_0206688",
+      "answer": "SHAPE: ELONGATED | The lesion is moderately longer than wide, with a visible length-to-width ratio greater than 1.25."
+    },
+    "53243fcff072": {
+      "targetId": "ISIC_0223542",
+      "answer": "SHAPE: ELONGATED | The lesion is moderately longer than wide, with a visible length-to-width ratio greater than 1.25."
+    },
+    "58d869a3c7b6": {
+      "targetId": "ISIC_0174246",
+      "answer": "SHAPE: ROUND | The central lesion appears approximately equal in length and width."
+    },
+    "5dc091a96e0b": {
+      "targetId": "ISIC_0167043",
+      "answer": "SHAPE: ELONGATED | The lesion is moderately longer than wide, with a visible length-to-width ratio of approximately 1.3."
+    },
+    "5eb1f7365813": {
+      "targetId": "ISIC_0174246",
+      "answer": "SHAPE: OVAL | The lesion is moderately longer than wide, with a somewhat irregular outline."
+    },
+    "61483f8b8adc": {
+      "targetId": "ISIC_0111820",
+      "answer": "SHAPE: ROUND | The central lesion appears approximately circular."
+    },
+    "63a7822f4d97": {
+      "targetId": "ISIC_0269099",
+      "answer": "SHAPE: ELONGATED | The central lesion is elongated and appears to be partially obscured by surrounding skin texture."
+    },
+    "66167db9ce3e": {
+      "targetId": "ISIC_0110707",
+      "answer": "SHAPE: ELONGATED | The lesion is moderately longer than wide."
+    },
+    "671033eadbd7": {
+      "targetId": "ISIC_0128157",
+      "answer": "SHAPE: ELONGATED | The central lesion is moderately longer than wide."
+    },
+    "67ebea448e9b": {
+      "targetId": "ISIC_0223542",
+      "answer": "SHAPE: UNCERTAIN | The central lesion's outline is not clearly defined due to its small size and surrounding skin texture."
+    },
+    "684e688e0b65": {
+      "targetId": "ISIC_0111929",
+      "answer": "SHAPE: ROUND | The central lesion appears to be approximately circular."
+    },
+    "68637807416f": {
+      "targetId": "ISIC_0206688",
+      "answer": "SHAPE: ROUND | The central lesion appears approximately circular."
+    },
+    "694ce6714def": {
+      "targetId": "ISIC_0136183",
+      "answer": "SHAPE: ROUND | The central lesion appears approximately circular."
+    },
+    "6e89c7500daa": {
+      "targetId": "ISIC_0223542",
+      "answer": "SHAPE: ELONGATED | The lesion is elongated and narrow, with a visible length-to-width ratio greater than 1.8."
+    },
+    "714300d29705": {
+      "targetId": "ISIC_0206951",
+      "answer": "SHAPE: OVAL | The lesion appears moderately longer than wide, with a somewhat irregular outline."
+    },
+    "72fc55a7107b": {
+      "targetId": "ISIC_0293021",
+      "answer": "SHAPE: ELONGATED | The central lesion is moderately longer than wide, with a somewhat irregular outline."
+    },
+    "73691f6b668b": {
+      "targetId": "ISIC_0124837",
+      "answer": "SHAPE: OVAL | The central lesion is moderately longer than wide, with a somewhat irregular outline."
+    },
+    "741f33f593f3": {
+      "targetId": "ISIC_0109936",
+      "answer": "SHAPE: ROUND | The central lesion appears approximately circular."
+    },
+    "789acf8f2273": {
+      "targetId": "ISIC_0290539",
+      "answer": "SHAPE: ROUND | The central lesion appears to be approximately circular."
+    },
+    "79415c48519e": {
+      "targetId": "ISIC_0301199",
+      "answer": "SHAPE: ELONGATED | The lesion is elongated and appears to be oriented diagonally across the skin."
+    },
+    "7adf7aef3532": {
+      "targetId": "ISIC_0124837",
+      "answer": "SHAPE: ELONGATED | The central lesion is noticeably stretched and narrow."
+    },
+    "7d6ea5f6cb80": {
+      "targetId": "ISIC_0215795",
+      "answer": "SHAPE: ROUND | The central lesion appears approximately circular."
+    },
+    "7dcbfcb7965d": {
+      "targetId": "ISIC_0174246",
+      "answer": "SHAPE: ROUND | The central lesion appears to be approximately round, with a visible outline."
+    },
+    "81b5a690658e": {
+      "targetId": "ISIC_0269099",
+      "answer": "SHAPE: ROUND | The central lesion appears approximately circular."
+    },
+    "84823f5f66cf": {
+      "targetId": "ISIC_0153871",
+      "answer": "SHAPE: ROUND | The central lesion appears to be approximately circular."
+    },
+    "8526d8b03294": {
+      "targetId": "ISIC_0153871",
+      "answer": "SHAPE: OVAL | The lesion has a moderately longer width than length, with a somewhat irregular outline."
+    },
+    "8617603ac50a": {
+      "targetId": "ISIC_0215795",
+      "answer": "SHAPE: ROUND | The central lesion appears to be approximately round, with a visible outline."
+    },
+    "8ad8fcd8ef2f": {
+      "targetId": "ISIC_0251086",
+      "answer": "SHAPE: ROUND | The central lesion appears to be approximately circular."
+    },
+    "8b83aa48a30a": {
+      "targetId": "ISIC_0128157",
+      "answer": "SHAPE: ROUND | The central lesion is approximately round, with a visible limit."
+    },
+    "8c0fe753fa03": {
+      "targetId": "ISIC_0110461",
+      "answer": "SHAPE: ROUND | The lesion appears round and is partially obscured by skin texture."
+    },
+    "8e0202620373": {
+      "targetId": "ISIC_0290539",
+      "answer": "SHAPE: ROUND | The central lesion appears to be approximately round, with a visible outline."
+    },
+    "8f06f854fbb1": {
+      "targetId": "ISIC_0174246",
+      "answer": "SHAPE: ROUND | The central lesion appears to be approximately circular."
+    },
+    "939c9ce7f56d": {
+      "targetId": "ISIC_0223542",
+      "answer": "SHAPE: ROUND | The lesion appears to be round, with a visible limit."
+    },
+    "93e015ed20e0": {
+      "targetId": "ISIC_0109936",
+      "answer": "SHAPE: OVAL | The central lesion is moderately longer than wide, with a somewhat irregular outline."
+    },
+    "942c0974b04b": {
+      "targetId": "ISIC_0153871",
+      "answer": "SHAPE: ROUND | The central lesion appears to be round, with a somewhat irregular, slightly raised border."
+    },
+    "988959e77a0e": {
+      "targetId": "ISIC_0251086",
+      "answer": "SHAPE: UNCERTAIN | The central lesion's shape is not clearly defined due to the surrounding skin texture."
+    },
+    "9c16bde22ef4": {
+      "targetId": "ISIC_0151213",
+      "answer": "SHAPE: ROUND | The lesion appears approximately circular with a visible boundary."
+    },
+    "9fe8acb0afa6": {
+      "targetId": "ISIC_0111820",
+      "answer": "SHAPE: ROUND | The central lesion appears to be approximately circular."
+    },
+    "a10cb116a1bf": {
+      "targetId": "ISIC_0266256",
+      "answer": "SHAPE: ROUND | The central lesion is approximately round, with a slightly irregular, somewhat indistinct border."
+    },
+    "a30fa66393cb": {
+      "targetId": "ISIC_0251086",
+      "answer": "SHAPE: ROUND | The central lesion appears approximately circular."
+    },
+    "a571fc0c518a": {
+      "targetId": "ISIC_0206688",
+      "answer": "SHAPE: ROUND | The central lesion is approximately round, with a visible limit."
+    },
+    "a787134da307": {
+      "targetId": "ISIC_0110461",
+      "answer": "SHAPE: ROUND | The central lesion appears to be approximately circular."
+    },
+    "aa3873a508b3": {
+      "targetId": "ISIC_0269099",
+      "answer": "SHAPE: ROUND | The central lesion appears to be approximately round, with a visible outline."
+    },
+    "ae4be4008706": {
+      "targetId": "ISIC_0206951",
+      "answer": "SHAPE: ROUND | The central lesion appears as a small, round spot with a slightly irregular border."
+    },
+    "b0492736855a": {
+      "targetId": "ISIC_0111820",
+      "answer": "SHAPE: ROUND | The central lesion is approximately circular and appears to be a distinct, somewhat irregular spot."
+    },
+    "b1fe6f3a0e3d": {
+      "targetId": "ISIC_0110461",
+      "answer": "SHAPE: ELONGATED | The central lesion is moderately longer than wide."
+    },
+    "b34a3a773420": {
+      "targetId": "ISIC_0109936",
+      "answer": "SHAPE: ROUND | The central lesion appears round, with a visible limit."
+    },
+    "b4823c64513d": {
+      "targetId": "ISIC_0269099",
+      "answer": "SHAPE: OVAL | The lesion is moderately longer than wide, with a somewhat irregular outline."
+    },
+    "b992e3405f56": {
+      "targetId": "ISIC_0124837",
+      "answer": "SHAPE: ROUND | The central lesion appears approximately circular."
+    },
+    "ba647259f4d9": {
+      "targetId": "ISIC_0269099",
+      "answer": "SHAPE: ROUND | The central lesion is approximately circular, with a visible limit."
+    },
+    "bc7d32130eba": {
+      "targetId": "ISIC_0136183",
+      "answer": "SHAPE: ROUND | The central lesion appears to be approximately circular."
+    },
+    "be3f7744d229": {
+      "targetId": "ISIC_0293021",
+      "answer": "SHAPE: ELONGATED | The central lesion is elongated and appears to be partially obscured by skin texture."
+    },
+    "c166a070467b": {
+      "targetId": "ISIC_0206688",
+      "answer": "SHAPE: ROUND | The central lesion appears to be approximately circular."
+    },
+    "c1e5f366be1b": {
+      "targetId": "ISIC_0167043",
+      "answer": "SHAPE: ROUND | The central lesion appears to be approximately circular."
+    },
+    "c300dfccdaeb": {
+      "targetId": "ISIC_0293021",
+      "answer": "SHAPE: OVAL | The central lesion is moderately longer than wide."
+    },
+    "c806bff51dd9": {
+      "targetId": "ISIC_0151457",
+      "answer": "SHAPE: ELONGATED | The central lesion is noticeably longer than it is wide."
+    },
+    "ca6b921d11b4": {
+      "targetId": "ISIC_0110707",
+      "answer": "SHAPE: ROUND | The central lesion appears to be approximately circular."
+    },
+    "cdbb822020ef": {
+      "targetId": "ISIC_0266256",
+      "answer": "SHAPE: ROUND | The central lesion appears approximately circular with a slightly irregular border."
+    },
+    "ce6bd2670255": {
+      "targetId": "ISIC_0174246",
+      "answer": "SHAPE: ROUND | The central lesion is approximately round, with a visible limit."
+    },
+    "d7a98c7594f5": {
+      "targetId": "ISIC_0151457",
+      "answer": "SHAPE: ELONGATED | The central lesion is elongated and narrow, with a visible length-to-width ratio greater than 1.8."
+    },
+    "da8a05538f3f": {
+      "targetId": "ISIC_0110461",
+      "answer": "SHAPE: ROUND | The central lesion appears approximately circular."
+    },
+    "de56a1ed295f": {
+      "targetId": "ISIC_0076308",
+      "answer": "SHAPE: ELONGATED | The lesion is moderately longer than wide, with a visible length-to-width ratio greater than 1.25."
+    },
+    "e8d856fd1cfd": {
+      "targetId": "ISIC_0293021",
+      "answer": "SHAPE: ELONGATED | The central lesion is moderately longer than wide."
+    },
+    "ed62421957b4": {
+      "targetId": "ISIC_0151457",
+      "answer": "SHAPE: ELONGATED | The lesion is elongated and narrow, with a visible length-to-width ratio greater than 1.8."
+    },
+    "edab8dba4f07": {
+      "targetId": "ISIC_0136183",
+      "answer": "SHAPE: ROUND | The lesion appears as a small, round spot with a slightly irregular border."
+    },
+    "efd05f984771": {
+      "targetId": "ISIC_0110707",
+      "answer": "SHAPE: ROUND | The central lesion appears approximately circular."
+    },
+    "f13883dee80c": {
+      "targetId": "ISIC_0266256",
+      "answer": "SHAPE: OVAL | The lesion appears moderately longer than wide with a visible outline."
+    },
+    "f6d227c86d9a": {
+      "targetId": "ISIC_0111820",
+      "answer": "SHAPE: OVAL | The central lesion is moderately longer than wide."
+    },
+    "f8087fb6292b": {
+      "targetId": "ISIC_0128157",
+      "answer": "SHAPE: ROUND | The central lesion appears to be approximately circular."
+    },
+    "f9bbd8a0b98c": {
+      "targetId": "ISIC_0301199",
+      "answer": "SHAPE: ROUND | The central lesion appears approximately circular."
+    },
+    "fa327b5e06cd": {
+      "targetId": "ISIC_0110707",
+      "answer": "SHAPE: ROUND | The central lesion appears as a small, round spot with a slightly irregular border, visible against the skin texture."
+    },
+    "fb645fc7a4ab": {
+      "targetId": "ISIC_0076308",
+      "answer": "SHAPE: OVAL | The central lesion is moderately longer than wide, with a somewhat irregular outline."
+    },
+    "ffeeaf606013": {
+      "targetId": "ISIC_0293021",
+      "answer": "SHAPE: OVAL | The lesion is moderately longer than wide, with a visible outline."
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "19a4e61fce5686c43250809738c08a7317c98aee66da0afe3c61073b95bae6ee",
+  "raw": "V061\tcannot_assess\tFuzzy, hair-covered edge and a second small spot nearby make the outline unclear.\nV062\tdifferent\tIrregular red patch that bulges toward the lower right, so its sides don't match.\nV063\tcannot_assess\tFaint purplish patch with low contrast against the surrounding skin; edges can't be traced.\nV064\tsimilar\tSmooth, sharply bordered tilted oval with matching sides on both axes.\nV065\tdifferent\tDark patch with a paler brown extension on the left and an uneven edge, so the sides differ.\nV066\tcannot_assess\tInk marking and crusted dark spots obscure the edge of a single spot.\nV067\tcannot_assess\tSeveral separate raised bumps rather than one distinct spot.\nV068\tcannot_assess\tMultiple crusted spots within a diffuse red area; no single reliable outline.\nV069\tcannot_assess\tHair crosses the scaly patch and its edge is indistinct.\nV070\tdifferent\tLobed red outline that extends further to the left than the right, with an uneven lower edge.\nV071\tdifferent\tDark lobed spot with a notch and bumps on opposite corners, so the sides don't match.\nV072\tcannot_assess\tPink-purple scaly patch with low-contrast, diffuse edges.",
+  "decisions": [
+    {
+      "handle": "V061",
+      "answer": "cannot_assess",
+      "reason": "Fuzzy, hair-covered edge and a second small spot nearby make the outline unclear."
+    },
+    {
+      "handle": "V062",
+      "answer": "different",
+      "reason": "Irregular red patch that bulges toward the lower right, so its sides don't match."
+    },
+    {
+      "handle": "V063",
+      "answer": "cannot_assess",
+      "reason": "Faint purplish patch with low contrast against the surrounding skin; edges can't be traced."
+    },
+    {
+      "handle": "V064",
+      "answer": "similar",
+      "reason": "Smooth, sharply bordered tilted oval with matching sides on both axes."
+    },
+    {
+      "handle": "V065",
+      "answer": "different",
+      "reason": "Dark patch with a paler brown extension on the left and an uneven edge, so the sides differ."
+    },
+    {
+      "handle": "V066",
+      "answer": "cannot_assess",
+      "reason": "Ink marking and crusted dark spots obscure the edge of a single spot."
+    },
+    {
+      "handle": "V067",
+      "answer": "cannot_assess",
+      "reason": "Several separate raised bumps rather than one distinct spot."
+    },
+    {
+      "handle": "V068",
+      "answer": "cannot_assess",
+      "reason": "Multiple crusted spots within a diffuse red area; no single reliable outline."
+    },
+    {
+      "handle": "V069",
+      "answer": "cannot_assess",
+      "reason": "Hair crosses the scaly patch and its edge is indistinct."
+    },
+    {
+      "handle": "V070",
+      "answer": "different",
+      "reason": "Lobed red outline that extends further to the left than the right, with an uneven lower edge."
+    },
+    {
+      "handle": "V071",
+      "answer": "different",
+      "reason": "Dark lobed spot with a notch and bumps on opposite corners, so the sides don't match."
+    },
+    {
+      "handle": "V072",
+      "answer": "cannot_assess",
+      "reason": "Pink-purple scaly patch with low-contrast, diffuse edges."
+    }
+  ]
+}

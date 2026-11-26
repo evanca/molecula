@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "8171b8cdb51686c3380731a31e101941022a98d80bf19e17dc35bd64981320a1",
+  "raw": "V121\tcannot_assess\tLow contrast against skin with blurred, grayish edges; outline not reliably visible\nV122\tcannot_assess\tHair crosses the spot and obscures the outline\nV123\tsimilar\tCompact tilted oval with comparable sides on both axes\nV124\tdifferent\tIrregular patchy outline with dark crescent on one side and faded areas on the other\nV125\tsimilar\tRound, compact dark spot with comparable sides\nV126\tcannot_assess\tPale, low-contrast, hazy edges; outline not clearly defined\nV127\tdifferent\tDark center with a pointed extension to one side; sides are unequal\nV128\tsimilar\tRoughly round, even outline; a thin hair doesn't obscure the edge\nV129\tcannot_assess\tSurrounding marker ring and hair make the edge hard to judge reliably\nV130\tsimilar\tElongated tilted oval with comparable sides on both axes\nV131\tcannot_assess\tSoft, blurred edges with low contrast; outline unclear\nV132\tcannot_assess\tTiny spot with marker lines around it; outline not reliably visible",
+  "decisions": [
+    {
+      "handle": "V121",
+      "answer": "cannot_assess",
+      "reason": "Low contrast against skin with blurred, grayish edges; outline not reliably visible"
+    },
+    {
+      "handle": "V122",
+      "answer": "cannot_assess",
+      "reason": "Hair crosses the spot and obscures the outline"
+    },
+    {
+      "handle": "V123",
+      "answer": "similar",
+      "reason": "Compact tilted oval with comparable sides on both axes"
+    },
+    {
+      "handle": "V124",
+      "answer": "different",
+      "reason": "Irregular patchy outline with dark crescent on one side and faded areas on the other"
+    },
+    {
+      "handle": "V125",
+      "answer": "similar",
+      "reason": "Round, compact dark spot with comparable sides"
+    },
+    {
+      "handle": "V126",
+      "answer": "cannot_assess",
+      "reason": "Pale, low-contrast, hazy edges; outline not clearly defined"
+    },
+    {
+      "handle": "V127",
+      "answer": "different",
+      "reason": "Dark center with a pointed extension to one side; sides are unequal"
+    },
+    {
+      "handle": "V128",
+      "answer": "similar",
+      "reason": "Roughly round, even outline; a thin hair doesn't obscure the edge"
+    },
+    {
+      "handle": "V129",
+      "answer": "cannot_assess",
+      "reason": "Surrounding marker ring and hair make the edge hard to judge reliably"
+    },
+    {
+      "handle": "V130",
+      "answer": "similar",
+      "reason": "Elongated tilted oval with comparable sides on both axes"
+    },
+    {
+      "handle": "V131",
+      "answer": "cannot_assess",
+      "reason": "Soft, blurred edges with low contrast; outline unclear"
+    },
+    {
+      "handle": "V132",
+      "answer": "cannot_assess",
+      "reason": "Tiny spot with marker lines around it; outline not reliably visible"
+    }
+  ]
+}

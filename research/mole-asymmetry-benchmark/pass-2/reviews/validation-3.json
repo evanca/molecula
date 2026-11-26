@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "42724b4d372fd5a96d06e89835dd1c7089ea41aa6a082f5a0f7baa0d6107a9ae",
+  "raw": "V025\tdifferent\tElongated tilted outline with lumpy, uneven edges; the two sides do not match.\nV026\tcannot_assess\tPale, blurry, low-contrast spot with no reliably visible outline.\nV027\tsimilar\tCompact, roughly round outline with matching sides.\nV028\tcannot_assess\tHair and a bluish, blurry edge obscure the outline.\nV029\tcannot_assess\tVery small, low-resolution speck; the outline can't be judged reliably.\nV030\tsimilar\tSmooth, tilted oval with matching sides on both axes.\nV031\tdifferent\tIrregular top edge with a notch, while the lower outline is rounded.\nV032\tsimilar\tRound to slightly oval outline with matching sides, though the edges are soft.\nV033\tsimilar\tCompact, round outline with matching sides.\nV034\tdifferent\tSmall elongated outline with uneven, irregular edges on both sides.\nV035\tcannot_assess\tHair crosses the spot and blurs its edges, so the outline is not reliable.\nV036\tdifferent\tOval overall, but the edge is lumpy with a notch on one side that the opposite side lacks.",
+  "decisions": [
+    {
+      "handle": "V025",
+      "answer": "different",
+      "reason": "Elongated tilted outline with lumpy, uneven edges; the two sides do not match."
+    },
+    {
+      "handle": "V026",
+      "answer": "cannot_assess",
+      "reason": "Pale, blurry, low-contrast spot with no reliably visible outline."
+    },
+    {
+      "handle": "V027",
+      "answer": "similar",
+      "reason": "Compact, roughly round outline with matching sides."
+    },
+    {
+      "handle": "V028",
+      "answer": "cannot_assess",
+      "reason": "Hair and a bluish, blurry edge obscure the outline."
+    },
+    {
+      "handle": "V029",
+      "answer": "cannot_assess",
+      "reason": "Very small, low-resolution speck; the outline can't be judged reliably."
+    },
+    {
+      "handle": "V030",
+      "answer": "similar",
+      "reason": "Smooth, tilted oval with matching sides on both axes."
+    },
+    {
+      "handle": "V031",
+      "answer": "different",
+      "reason": "Irregular top edge with a notch, while the lower outline is rounded."
+    },
+    {
+      "handle": "V032",
+      "answer": "similar",
+      "reason": "Round to slightly oval outline with matching sides, though the edges are soft."
+    },
+    {
+      "handle": "V033",
+      "answer": "similar",
+      "reason": "Compact, round outline with matching sides."
+    },
+    {
+      "handle": "V034",
+      "answer": "different",
+      "reason": "Small elongated outline with uneven, irregular edges on both sides."
+    },
+    {
+      "handle": "V035",
+      "answer": "cannot_assess",
+      "reason": "Hair crosses the spot and blurs its edges, so the outline is not reliable."
+    },
+    {
+      "handle": "V036",
+      "answer": "different",
+      "reason": "Oval overall, but the edge is lumpy with a notch on one side that the opposite side lacks."
+    }
+  ]
+}

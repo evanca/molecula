@@ -1,0 +1,2066 @@
+{
+  "interpretation": "Software-feature agreement, not clinical accuracy. Reference-only tertiles/IQR. Five-neighbour median, global-median and 1000 random-five bootstrap medians. Paired bootstrap over 24 independent held-out groups; no multiplicity correction.",
+  "retrievalSha256": "5c8174cfe42a7a7fa28bcad82fd0e5be0738787ba9fdde99335af3f55e583d1b",
+  "features": {
+    "BORDER_ASYMMETRY": {
+      "column": "tbp_lv_symm_2axis",
+      "referenceTertiles": [
+        0.239320556097561,
+        0.34898163683818034
+      ],
+      "referenceIQR": 0.17345095,
+      "retrievedMAE": 0.07230743184059754,
+      "globalMedianMAE": 0.09790746881650329,
+      "randomFiveMAE": 0.1137705082709279,
+      "retrievedNormalizedMAE": 0.41687538661850826,
+      "globalNormalizedMAE": 0.5644677576946295,
+      "maeImprovementOverGlobal": 0.025600036975905748,
+      "pairedBootstrap95CI": [
+        0.0018266708772736952,
+        0.047886546755090124
+      ],
+      "retrievedBandAgreement": 11,
+      "globalBandAgreement": 7,
+      "sameBandNeighbours": 54,
+      "neighbourComparisons": 120
+    },
+    "COLOR_ASYMMETRY": {
+      "column": "tbp_lv_radial_color_std_max",
+      "referenceTertiles": [
+        0.6823454666666666,
+        1.1464073481744865
+      ],
+      "referenceIQR": 0.7359455735264991,
+      "retrievedMAE": 0.44688883281862896,
+      "globalMedianMAE": 0.4380963851724897,
+      "randomFiveMAE": 0.5079674763752231,
+      "retrievedNormalizedMAE": 0.6072308182753651,
+      "globalNormalizedMAE": 0.5952836744070928,
+      "maeImprovementOverGlobal": -0.008792447646139257,
+      "pairedBootstrap95CI": [
+        -0.10054606174875035,
+        0.07765924414494074
+      ],
+      "retrievedBandAgreement": 10,
+      "globalBandAgreement": 8,
+      "sameBandNeighbours": 56,
+      "neighbourComparisons": 120
+    },
+    "ELONGATION": {
+      "column": "tbp_lv_eccentricity",
+      "referenceTertiles": [
+        0.695519822417292,
+        0.8199786507807887
+      ],
+      "referenceIQR": 0.1959192582985807,
+      "retrievedMAE": 0.10891805993522437,
+      "globalMedianMAE": 0.08619009642712612,
+      "randomFiveMAE": 0.10714762710873478,
+      "retrievedNormalizedMAE": 0.5559334027757158,
+      "globalNormalizedMAE": 0.439926616584943,
+      "maeImprovementOverGlobal": -0.022727963508098248,
+      "pairedBootstrap95CI": [
+        -0.04867925093708634,
+        0.005464123095202754
+      ],
+      "retrievedBandAgreement": 10,
+      "globalBandAgreement": 11,
+      "sameBandNeighbours": 49,
+      "neighbourComparisons": 120
+    }
+  },
+  "perQuery": {
+    "ISIC_0076308": {
+      "BORDER_ASYMMETRY": {
+        "id": "ISIC_0076308",
+        "target": 0.3170732,
+        "targetBand": "MEDIUM",
+        "neighbours": [
+          0.225,
+          0.2758621,
+          0.3802817,
+          0.284313725490196,
+          0.512048192771084
+        ],
+        "neighbourBands": [
+          "LOW",
+          "MEDIUM",
+          "HIGH",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "retrievedMedian": 0.284313725490196,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.285714285714286,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.03275947450980399,
+        "baselineAbsoluteError": 0.031358914285714024,
+        "randomFiveMeanAbsoluteError": 0.057631959348265316,
+        "sameBandNeighbours": 2
+      },
+      "COLOR_ASYMMETRY": {
+        "id": "ISIC_0076308",
+        "target": 1.075399,
+        "targetBand": "MEDIUM",
+        "neighbours": [
+          1.02575446666647,
+          0.568138,
+          0.0,
+          0.367014763988071,
+          0.0
+        ],
+        "neighbourBands": [
+          "MEDIUM",
+          "LOW",
+          "LOW",
+          "LOW",
+          "LOW"
+        ],
+        "retrievedMedian": 0.367014763988071,
+        "retrievedBand": "LOW",
+        "globalMedian": 0.8993657468039644,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.708384236011929,
+        "baselineAbsoluteError": 0.17603325319603558,
+        "randomFiveMeanAbsoluteError": 0.26507654843949,
+        "sameBandNeighbours": 1
+      },
+      "ELONGATION": {
+        "id": "ISIC_0076308",
+        "target": 0.7611423,
+        "targetBand": "MEDIUM",
+        "neighbours": [
+          0.697954654809472,
+          0.8778264,
+          0.8643325,
+          0.77227920766335,
+          0.852232663152712
+        ],
+        "neighbourBands": [
+          "MEDIUM",
+          "HIGH",
+          "HIGH",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "retrievedMedian": 0.852232663152712,
+        "retrievedBand": "HIGH",
+        "globalMedian": 0.7667111561460676,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.0910903631527119,
+        "baselineAbsoluteError": 0.005568856146067502,
+        "randomFiveMeanAbsoluteError": 0.06022218740629839,
+        "sameBandNeighbours": 2
+      }
+    },
+    "ISIC_0128157": {
+      "BORDER_ASYMMETRY": {
+        "id": "ISIC_0128157",
+        "target": 0.3095823,
+        "targetBand": "MEDIUM",
+        "neighbours": [
+          0.297619047619048,
+          0.372413793103448,
+          0.211267605633803,
+          0.300411522633745,
+          0.4802632
+        ],
+        "neighbourBands": [
+          "MEDIUM",
+          "HIGH",
+          "LOW",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "retrievedMedian": 0.300411522633745,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.285714285714286,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.00917077736625499,
+        "baselineAbsoluteError": 0.023868014285714,
+        "randomFiveMeanAbsoluteError": 0.05829301945582462,
+        "sameBandNeighbours": 2
+      },
+      "COLOR_ASYMMETRY": {
+        "id": "ISIC_0128157",
+        "target": 1.257825,
+        "targetBand": "HIGH",
+        "neighbours": [
+          0.924254202738532,
+          0.365481580751749,
+          0.601128818587763,
+          1.57544696500701,
+          0.3983842
+        ],
+        "neighbourBands": [
+          "MEDIUM",
+          "LOW",
+          "LOW",
+          "HIGH",
+          "LOW"
+        ],
+        "retrievedMedian": 0.601128818587763,
+        "retrievedBand": "LOW",
+        "globalMedian": 0.8993657468039644,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.656696181412237,
+        "baselineAbsoluteError": 0.35845925319603555,
+        "randomFiveMeanAbsoluteError": 0.41517546950683787,
+        "sameBandNeighbours": 1
+      },
+      "ELONGATION": {
+        "id": "ISIC_0128157",
+        "target": 0.8759888,
+        "targetBand": "HIGH",
+        "neighbours": [
+          0.6755195544541,
+          0.883160279566708,
+          0.681484180441238,
+          0.641804469713196,
+          0.866836
+        ],
+        "neighbourBands": [
+          "LOW",
+          "HIGH",
+          "LOW",
+          "LOW",
+          "HIGH"
+        ],
+        "retrievedMedian": 0.681484180441238,
+        "retrievedBand": "LOW",
+        "globalMedian": 0.7667111561460676,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.19450461955876197,
+        "baselineAbsoluteError": 0.10927764385393246,
+        "randomFiveMeanAbsoluteError": 0.11890423748503562,
+        "sameBandNeighbours": 2
+      }
+    },
+    "ISIC_0151213": {
+      "BORDER_ASYMMETRY": {
+        "id": "ISIC_0151213",
+        "target": 0.200854700854701,
+        "targetBand": "LOW",
+        "neighbours": [
+          0.184210526315789,
+          0.243055555555555,
+          0.1433121,
+          0.1477833,
+          0.2053872
+        ],
+        "neighbourBands": [
+          "LOW",
+          "MEDIUM",
+          "LOW",
+          "LOW",
+          "LOW"
+        ],
+        "retrievedMedian": 0.184210526315789,
+        "retrievedBand": "LOW",
+        "globalMedian": 0.285714285714286,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.01664417453891201,
+        "baselineAbsoluteError": 0.08485958485958497,
+        "randomFiveMeanAbsoluteError": 0.09520532925906279,
+        "sameBandNeighbours": 4
+      },
+      "COLOR_ASYMMETRY": {
+        "id": "ISIC_0151213",
+        "target": 1.00393811405702,
+        "targetBand": "MEDIUM",
+        "neighbours": [
+          1.03514174239676,
+          0.700705342063833,
+          0.9313176,
+          0.8455309,
+          1.881057
+        ],
+        "neighbourBands": [
+          "MEDIUM",
+          "MEDIUM",
+          "MEDIUM",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "retrievedMedian": 0.9313176,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.8993657468039644,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.07262051405702008,
+        "baselineAbsoluteError": 0.10457236725305563,
+        "randomFiveMeanAbsoluteError": 0.25830122583537285,
+        "sameBandNeighbours": 4
+      },
+      "ELONGATION": {
+        "id": "ISIC_0151213",
+        "target": 0.773957464605629,
+        "targetBand": "MEDIUM",
+        "neighbours": [
+          0.835288822443329,
+          0.800022655170415,
+          0.7189411,
+          0.6769908,
+          0.3911929
+        ],
+        "neighbourBands": [
+          "HIGH",
+          "MEDIUM",
+          "MEDIUM",
+          "LOW",
+          "LOW"
+        ],
+        "retrievedMedian": 0.7189411,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.7667111561460676,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.055016364605628976,
+        "baselineAbsoluteError": 0.0072463084595614236,
+        "randomFiveMeanAbsoluteError": 0.06118724376372652,
+        "sameBandNeighbours": 2
+      }
+    },
+    "ISIC_0223542": {
+      "BORDER_ASYMMETRY": {
+        "id": "ISIC_0223542",
+        "target": 0.1946903,
+        "targetBand": "LOW",
+        "neighbours": [
+          0.258883248730964,
+          0.284810126582278,
+          0.25,
+          0.2346939,
+          0.3552632
+        ],
+        "neighbourBands": [
+          "MEDIUM",
+          "MEDIUM",
+          "MEDIUM",
+          "LOW",
+          "HIGH"
+        ],
+        "retrievedMedian": 0.258883248730964,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.285714285714286,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.06419294873096401,
+        "baselineAbsoluteError": 0.09102398571428597,
+        "randomFiveMeanAbsoluteError": 0.10425342921478056,
+        "sameBandNeighbours": 1
+      },
+      "COLOR_ASYMMETRY": {
+        "id": "ISIC_0223542",
+        "target": 0.6072434,
+        "targetBand": "LOW",
+        "neighbours": [
+          0.784330051231,
+          0.884122969497657,
+          0.0,
+          1.09594,
+          0.9377986
+        ],
+        "neighbourBands": [
+          "MEDIUM",
+          "MEDIUM",
+          "LOW",
+          "MEDIUM",
+          "MEDIUM"
+        ],
+        "retrievedMedian": 0.884122969497657,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.8993657468039644,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.276879569497657,
+        "baselineAbsoluteError": 0.29212234680396443,
+        "randomFiveMeanAbsoluteError": 0.34760240476859006,
+        "sameBandNeighbours": 1
+      },
+      "ELONGATION": {
+        "id": "ISIC_0223542",
+        "target": 0.805455,
+        "targetBand": "MEDIUM",
+        "neighbours": [
+          0.624274726614016,
+          0.64724032343199,
+          0.876490824865236,
+          0.8654836,
+          0.5260232
+        ],
+        "neighbourBands": [
+          "LOW",
+          "LOW",
+          "HIGH",
+          "HIGH",
+          "LOW"
+        ],
+        "retrievedMedian": 0.64724032343199,
+        "retrievedBand": "LOW",
+        "globalMedian": 0.7667111561460676,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.15821467656801003,
+        "baselineAbsoluteError": 0.03874384385393248,
+        "randomFiveMeanAbsoluteError": 0.07073833009060727,
+        "sameBandNeighbours": 0
+      }
+    },
+    "ISIC_0136183": {
+      "BORDER_ASYMMETRY": {
+        "id": "ISIC_0136183",
+        "target": 0.304878,
+        "targetBand": "MEDIUM",
+        "neighbours": [
+          0.201923076923077,
+          0.2019231,
+          0.177570093457944,
+          0.333333333333333,
+          0.251121076233184
+        ],
+        "neighbourBands": [
+          "LOW",
+          "LOW",
+          "LOW",
+          "MEDIUM",
+          "MEDIUM"
+        ],
+        "retrievedMedian": 0.2019231,
+        "retrievedBand": "LOW",
+        "globalMedian": 0.285714285714286,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.10295489999999999,
+        "baselineAbsoluteError": 0.019163714285714006,
+        "randomFiveMeanAbsoluteError": 0.055147258257549236,
+        "sameBandNeighbours": 2
+      },
+      "COLOR_ASYMMETRY": {
+        "id": "ISIC_0136183",
+        "target": 0.7961798,
+        "targetBand": "MEDIUM",
+        "neighbours": [
+          1.06128522359857,
+          0.9048878,
+          0.998043450393308,
+          0.304752586347258,
+          0.988167454694117
+        ],
+        "neighbourBands": [
+          "MEDIUM",
+          "MEDIUM",
+          "MEDIUM",
+          "LOW",
+          "MEDIUM"
+        ],
+        "retrievedMedian": 0.988167454694117,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.8993657468039644,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.19198765469411705,
+        "baselineAbsoluteError": 0.10318594680396442,
+        "randomFiveMeanAbsoluteError": 0.2534636624661156,
+        "sameBandNeighbours": 4
+      },
+      "ELONGATION": {
+        "id": "ISIC_0136183",
+        "target": 0.6834385,
+        "targetBand": "LOW",
+        "neighbours": [
+          0.575316977245957,
+          0.7209822,
+          0.539815073847902,
+          0.767598243432923,
+          0.445471569180426
+        ],
+        "neighbourBands": [
+          "LOW",
+          "MEDIUM",
+          "LOW",
+          "MEDIUM",
+          "LOW"
+        ],
+        "retrievedMedian": 0.575316977245957,
+        "retrievedBand": "LOW",
+        "globalMedian": 0.7667111561460676,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.10812152275404296,
+        "baselineAbsoluteError": 0.0832726561460676,
+        "randomFiveMeanAbsoluteError": 0.09420132225556611,
+        "sameBandNeighbours": 3
+      }
+    },
+    "ISIC_0269099": {
+      "BORDER_ASYMMETRY": {
+        "id": "ISIC_0269099",
+        "target": 0.221274326846174,
+        "targetBand": "LOW",
+        "neighbours": [
+          0.178282009724473,
+          0.250965250965251,
+          0.2397959,
+          0.246124031007752,
+          0.271653543307087
+        ],
+        "neighbourBands": [
+          "LOW",
+          "MEDIUM",
+          "MEDIUM",
+          "MEDIUM",
+          "MEDIUM"
+        ],
+        "retrievedMedian": 0.246124031007752,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.285714285714286,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.024849704161577973,
+        "baselineAbsoluteError": 0.06443995886811196,
+        "randomFiveMeanAbsoluteError": 0.07940870161151191,
+        "sameBandNeighbours": 1
+      },
+      "COLOR_ASYMMETRY": {
+        "id": "ISIC_0269099",
+        "target": 2.30467833794527,
+        "targetBand": "HIGH",
+        "neighbours": [
+          1.06739803250179,
+          0.778603863844283,
+          1.290472,
+          1.70481849315747,
+          0.570050110110711
+        ],
+        "neighbourBands": [
+          "MEDIUM",
+          "MEDIUM",
+          "HIGH",
+          "HIGH",
+          "LOW"
+        ],
+        "retrievedMedian": 1.06739803250179,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.8993657468039644,
+        "globalBand": "MEDIUM",
+        "absoluteError": 1.23728030544348,
+        "baselineAbsoluteError": 1.4053125911413056,
+        "randomFiveMeanAbsoluteError": 1.3828296401150404,
+        "sameBandNeighbours": 2
+      },
+      "ELONGATION": {
+        "id": "ISIC_0269099",
+        "target": 0.484562520738773,
+        "targetBand": "LOW",
+        "neighbours": [
+          0.567021914120796,
+          0.608970739084763,
+          0.7420727,
+          0.421875293817767,
+          0.667413937112204
+        ],
+        "neighbourBands": [
+          "LOW",
+          "LOW",
+          "MEDIUM",
+          "LOW",
+          "LOW"
+        ],
+        "retrievedMedian": 0.608970739084763,
+        "retrievedBand": "LOW",
+        "globalMedian": 0.7667111561460676,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.12440821834598997,
+        "baselineAbsoluteError": 0.28214863540729457,
+        "randomFiveMeanAbsoluteError": 0.27296461989903703,
+        "sameBandNeighbours": 4
+      }
+    },
+    "ISIC_0111929": {
+      "BORDER_ASYMMETRY": {
+        "id": "ISIC_0111929",
+        "target": 0.266409266409266,
+        "targetBand": "MEDIUM",
+        "neighbours": [
+          0.161137440758294,
+          0.267857142857143,
+          0.617283950617284,
+          0.2580645,
+          0.4272727
+        ],
+        "neighbourBands": [
+          "LOW",
+          "MEDIUM",
+          "HIGH",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "retrievedMedian": 0.267857142857143,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.285714285714286,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.0014478764478770279,
+        "baselineAbsoluteError": 0.019305019305019988,
+        "randomFiveMeanAbsoluteError": 0.05752447928206294,
+        "sameBandNeighbours": 2
+      },
+      "COLOR_ASYMMETRY": {
+        "id": "ISIC_0111929",
+        "target": 0.727250265481359,
+        "targetBand": "MEDIUM",
+        "neighbours": [
+          1.08354594270308,
+          0.442543242725881,
+          0.0,
+          0.7541007,
+          0.4317223
+        ],
+        "neighbourBands": [
+          "MEDIUM",
+          "LOW",
+          "LOW",
+          "MEDIUM",
+          "LOW"
+        ],
+        "retrievedMedian": 0.442543242725881,
+        "retrievedBand": "LOW",
+        "globalMedian": 0.8993657468039644,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.28470702275547793,
+        "baselineAbsoluteError": 0.17211548132260546,
+        "randomFiveMeanAbsoluteError": 0.2861997123567947,
+        "sameBandNeighbours": 2
+      },
+      "ELONGATION": {
+        "id": "ISIC_0111929",
+        "target": 0.599045493125801,
+        "targetBand": "LOW",
+        "neighbours": [
+          0.646808650778643,
+          0.765427260690338,
+          0.917324816563503,
+          0.4562617,
+          0.7691932
+        ],
+        "neighbourBands": [
+          "LOW",
+          "MEDIUM",
+          "HIGH",
+          "LOW",
+          "MEDIUM"
+        ],
+        "retrievedMedian": 0.765427260690338,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.7667111561460676,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.16638176756453693,
+        "baselineAbsoluteError": 0.16766566302026653,
+        "randomFiveMeanAbsoluteError": 0.16111047797426892,
+        "sameBandNeighbours": 2
+      }
+    },
+    "ISIC_0151457": {
+      "BORDER_ASYMMETRY": {
+        "id": "ISIC_0151457",
+        "target": 0.1789216,
+        "targetBand": "LOW",
+        "neighbours": [
+          0.2414966,
+          0.2710027100271,
+          0.205882352941176,
+          0.1416667,
+          0.153846153846154
+        ],
+        "neighbourBands": [
+          "MEDIUM",
+          "MEDIUM",
+          "LOW",
+          "LOW",
+          "LOW"
+        ],
+        "retrievedMedian": 0.205882352941176,
+        "retrievedBand": "LOW",
+        "globalMedian": 0.285714285714286,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.026960752941176003,
+        "baselineAbsoluteError": 0.10679268571428599,
+        "randomFiveMeanAbsoluteError": 0.11687680234918993,
+        "sameBandNeighbours": 3
+      },
+      "COLOR_ASYMMETRY": {
+        "id": "ISIC_0151457",
+        "target": 1.249467,
+        "targetBand": "HIGH",
+        "neighbours": [
+          2.023282,
+          2.19644329531017,
+          1.16595485055003,
+          1.088501,
+          1.0646674884823
+        ],
+        "neighbourBands": [
+          "HIGH",
+          "HIGH",
+          "HIGH",
+          "MEDIUM",
+          "MEDIUM"
+        ],
+        "retrievedMedian": 1.16595485055003,
+        "retrievedBand": "HIGH",
+        "globalMedian": 0.8993657468039644,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.08351214944997021,
+        "baselineAbsoluteError": 0.3501012531960357,
+        "randomFiveMeanAbsoluteError": 0.3840329842120197,
+        "sameBandNeighbours": 3
+      },
+      "ELONGATION": {
+        "id": "ISIC_0151457",
+        "target": 0.8372845,
+        "targetBand": "HIGH",
+        "neighbours": [
+          0.7335427,
+          0.652052652337436,
+          0.735285296032711,
+          0.7323459,
+          0.809958103990444
+        ],
+        "neighbourBands": [
+          "MEDIUM",
+          "LOW",
+          "MEDIUM",
+          "MEDIUM",
+          "MEDIUM"
+        ],
+        "retrievedMedian": 0.7335427,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.7667111561460676,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.1037418,
+        "baselineAbsoluteError": 0.07057334385393244,
+        "randomFiveMeanAbsoluteError": 0.0885044861662782,
+        "sameBandNeighbours": 0
+      }
+    },
+    "ISIC_0153871": {
+      "BORDER_ASYMMETRY": {
+        "id": "ISIC_0153871",
+        "target": 0.5202312,
+        "targetBand": "HIGH",
+        "neighbours": [
+          0.210526315789474,
+          0.342105263157895,
+          0.240963855421687,
+          0.2115385,
+          0.410958904109589
+        ],
+        "neighbourBands": [
+          "LOW",
+          "MEDIUM",
+          "MEDIUM",
+          "LOW",
+          "HIGH"
+        ],
+        "retrievedMedian": 0.240963855421687,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.285714285714286,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.27926734457831304,
+        "baselineAbsoluteError": 0.23451691428571403,
+        "randomFiveMeanAbsoluteError": 0.2225783900125462,
+        "sameBandNeighbours": 1
+      },
+      "COLOR_ASYMMETRY": {
+        "id": "ISIC_0153871",
+        "target": 0.4153551,
+        "targetBand": "LOW",
+        "neighbours": [
+          0.998348538265377,
+          0.0,
+          0.348932550473498,
+          0.6217595,
+          0.578320638516714
+        ],
+        "neighbourBands": [
+          "MEDIUM",
+          "LOW",
+          "LOW",
+          "LOW",
+          "LOW"
+        ],
+        "retrievedMedian": 0.578320638516714,
+        "retrievedBand": "LOW",
+        "globalMedian": 0.8993657468039644,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.16296553851671403,
+        "baselineAbsoluteError": 0.48401064680396444,
+        "randomFiveMeanAbsoluteError": 0.5153678444726275,
+        "sameBandNeighbours": 4
+      },
+      "ELONGATION": {
+        "id": "ISIC_0153871",
+        "target": 0.9060733,
+        "targetBand": "HIGH",
+        "neighbours": [
+          0.706288772873514,
+          0.908680639823447,
+          0.870675223220101,
+          0.8094439,
+          0.596049371893213
+        ],
+        "neighbourBands": [
+          "MEDIUM",
+          "HIGH",
+          "HIGH",
+          "MEDIUM",
+          "LOW"
+        ],
+        "retrievedMedian": 0.8094439,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.7667111561460676,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.09662939999999998,
+        "baselineAbsoluteError": 0.13936214385393242,
+        "randomFiveMeanAbsoluteError": 0.15351418726624058,
+        "sameBandNeighbours": 2
+      }
+    },
+    "ISIC_0174246": {
+      "BORDER_ASYMMETRY": {
+        "id": "ISIC_0174246",
+        "target": 0.1674208,
+        "targetBand": "LOW",
+        "neighbours": [
+          0.288590604026846,
+          0.270042194092827,
+          0.244898,
+          0.1875,
+          0.2361111
+        ],
+        "neighbourBands": [
+          "MEDIUM",
+          "MEDIUM",
+          "MEDIUM",
+          "LOW",
+          "LOW"
+        ],
+        "retrievedMedian": 0.244898,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.285714285714286,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.0774772,
+        "baselineAbsoluteError": 0.11829348571428597,
+        "randomFiveMeanAbsoluteError": 0.1304365451697462,
+        "sameBandNeighbours": 2
+      },
+      "COLOR_ASYMMETRY": {
+        "id": "ISIC_0174246",
+        "target": 0.8659224,
+        "targetBand": "MEDIUM",
+        "neighbours": [
+          1.82169893854465,
+          1.04091450044785,
+          0.9071549,
+          0.8201875,
+          0.5506066
+        ],
+        "neighbourBands": [
+          "HIGH",
+          "MEDIUM",
+          "MEDIUM",
+          "MEDIUM",
+          "LOW"
+        ],
+        "retrievedMedian": 0.9071549,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.8993657468039644,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.041232500000000005,
+        "baselineAbsoluteError": 0.033443346803964435,
+        "randomFiveMeanAbsoluteError": 0.2348139015491514,
+        "sameBandNeighbours": 3
+      },
+      "ELONGATION": {
+        "id": "ISIC_0174246",
+        "target": 0.8421648,
+        "targetBand": "HIGH",
+        "neighbours": [
+          0.731701088477511,
+          0.470790786298231,
+          0.4392169,
+          0.7301436,
+          0.9628224
+        ],
+        "neighbourBands": [
+          "MEDIUM",
+          "LOW",
+          "LOW",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "retrievedMedian": 0.7301436,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.7667111561460676,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.11202120000000004,
+        "baselineAbsoluteError": 0.0754536438539325,
+        "randomFiveMeanAbsoluteError": 0.09369929189845126,
+        "sameBandNeighbours": 1
+      }
+    },
+    "ISIC_0290539": {
+      "BORDER_ASYMMETRY": {
+        "id": "ISIC_0290539",
+        "target": 0.236220472440945,
+        "targetBand": "LOW",
+        "neighbours": [
+          0.265734265734266,
+          0.3103448,
+          0.625,
+          0.358974358974359,
+          0.247191
+        ],
+        "neighbourBands": [
+          "MEDIUM",
+          "MEDIUM",
+          "HIGH",
+          "HIGH",
+          "MEDIUM"
+        ],
+        "retrievedMedian": 0.3103448,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.285714285714286,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.07412432755905499,
+        "baselineAbsoluteError": 0.049493813273340986,
+        "randomFiveMeanAbsoluteError": 0.06972386172419096,
+        "sameBandNeighbours": 0
+      },
+      "COLOR_ASYMMETRY": {
+        "id": "ISIC_0290539",
+        "target": 0.873419877600672,
+        "targetBand": "MEDIUM",
+        "neighbours": [
+          0.639947745105634,
+          0.6140039,
+          0.412697061554953,
+          0.0,
+          0.5196393
+        ],
+        "neighbourBands": [
+          "LOW",
+          "LOW",
+          "LOW",
+          "LOW",
+          "LOW"
+        ],
+        "retrievedMedian": 0.5196393,
+        "retrievedBand": "LOW",
+        "globalMedian": 0.8993657468039644,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.35378057760067194,
+        "baselineAbsoluteError": 0.02594586920329245,
+        "randomFiveMeanAbsoluteError": 0.25763021778428824,
+        "sameBandNeighbours": 0
+      },
+      "ELONGATION": {
+        "id": "ISIC_0290539",
+        "target": 0.73384295814602,
+        "targetBand": "MEDIUM",
+        "neighbours": [
+          0.801089875706677,
+          0.8891606,
+          0.716340865792,
+          0.886844831517201,
+          0.8039542
+        ],
+        "neighbourBands": [
+          "MEDIUM",
+          "HIGH",
+          "MEDIUM",
+          "HIGH",
+          "MEDIUM"
+        ],
+        "retrievedMedian": 0.8039542,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.7667111561460676,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.07011124185397999,
+        "baselineAbsoluteError": 0.03286819800004759,
+        "randomFiveMeanAbsoluteError": 0.06643128977759831,
+        "sameBandNeighbours": 3
+      }
+    },
+    "ISIC_0110461": {
+      "BORDER_ASYMMETRY": {
+        "id": "ISIC_0110461",
+        "target": 0.354166666666667,
+        "targetBand": "HIGH",
+        "neighbours": [
+          0.4010417,
+          0.292452830188679,
+          0.242424242424242,
+          0.4039735,
+          0.308988764044944
+        ],
+        "neighbourBands": [
+          "HIGH",
+          "MEDIUM",
+          "MEDIUM",
+          "HIGH",
+          "MEDIUM"
+        ],
+        "retrievedMedian": 0.308988764044944,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.285714285714286,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.045177902621723,
+        "baselineAbsoluteError": 0.06845238095238104,
+        "randomFiveMeanAbsoluteError": 0.07643599947957824,
+        "sameBandNeighbours": 2
+      },
+      "COLOR_ASYMMETRY": {
+        "id": "ISIC_0110461",
+        "target": 0.583908235822848,
+        "targetBand": "LOW",
+        "neighbours": [
+          1.145929,
+          0.494429975866131,
+          0.45650671476954,
+          0.5210829,
+          0.80567859659805
+        ],
+        "neighbourBands": [
+          "MEDIUM",
+          "LOW",
+          "LOW",
+          "LOW",
+          "MEDIUM"
+        ],
+        "retrievedMedian": 0.5210829,
+        "retrievedBand": "LOW",
+        "globalMedian": 0.8993657468039644,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.062825335822848,
+        "baselineAbsoluteError": 0.3154575109811164,
+        "randomFiveMeanAbsoluteError": 0.3668195086869832,
+        "sameBandNeighbours": 3
+      },
+      "ELONGATION": {
+        "id": "ISIC_0110461",
+        "target": 0.859228695854726,
+        "targetBand": "HIGH",
+        "neighbours": [
+          0.5690289,
+          0.743106378152386,
+          0.798870360642317,
+          0.8129444,
+          0.897854305784017
+        ],
+        "neighbourBands": [
+          "LOW",
+          "MEDIUM",
+          "MEDIUM",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "retrievedMedian": 0.798870360642317,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.7667111561460676,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.060358335212409076,
+        "baselineAbsoluteError": 0.0925175397086585,
+        "randomFiveMeanAbsoluteError": 0.10351849369297403,
+        "sameBandNeighbours": 1
+      }
+    },
+    "ISIC_0293021": {
+      "BORDER_ASYMMETRY": {
+        "id": "ISIC_0293021",
+        "target": 0.13302752293578,
+        "targetBand": "LOW",
+        "neighbours": [
+          0.1024845,
+          0.164,
+          0.199446,
+          0.183035714285714,
+          0.248275862068966
+        ],
+        "neighbourBands": [
+          "LOW",
+          "LOW",
+          "LOW",
+          "LOW",
+          "MEDIUM"
+        ],
+        "retrievedMedian": 0.183035714285714,
+        "retrievedBand": "LOW",
+        "globalMedian": 0.285714285714286,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.050008191349934006,
+        "baselineAbsoluteError": 0.15268676277850599,
+        "randomFiveMeanAbsoluteError": 0.1619946600001657,
+        "sameBandNeighbours": 4
+      },
+      "COLOR_ASYMMETRY": {
+        "id": "ISIC_0293021",
+        "target": 1.33893450210423,
+        "targetBand": "HIGH",
+        "neighbours": [
+          1.686574,
+          1.0228788121598,
+          1.953929,
+          0.838596728238229,
+          0.663866089433177
+        ],
+        "neighbourBands": [
+          "HIGH",
+          "MEDIUM",
+          "HIGH",
+          "MEDIUM",
+          "LOW"
+        ],
+        "retrievedMedian": 1.0228788121598,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.8993657468039644,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.31605568994443,
+        "baselineAbsoluteError": 0.4395687553002656,
+        "randomFiveMeanAbsoluteError": 0.44835962892215436,
+        "sameBandNeighbours": 2
+      },
+      "ELONGATION": {
+        "id": "ISIC_0293021",
+        "target": 0.720903420982797,
+        "targetBand": "MEDIUM",
+        "neighbours": [
+          0.6439484,
+          0.647633566447296,
+          0.7287126,
+          0.701740439805277,
+          0.735026149687971
+        ],
+        "neighbourBands": [
+          "LOW",
+          "LOW",
+          "MEDIUM",
+          "MEDIUM",
+          "MEDIUM"
+        ],
+        "retrievedMedian": 0.701740439805277,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.7667111561460676,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.019162981177520022,
+        "baselineAbsoluteError": 0.045807735163270524,
+        "randomFiveMeanAbsoluteError": 0.07231288537469308,
+        "sameBandNeighbours": 3
+      }
+    },
+    "ISIC_0215795": {
+      "BORDER_ASYMMETRY": {
+        "id": "ISIC_0215795",
+        "target": 0.273084479371316,
+        "targetBand": "MEDIUM",
+        "neighbours": [
+          0.356828193832599,
+          0.223529411764706,
+          0.558603491271821,
+          0.2518677,
+          0.519230769230769
+        ],
+        "neighbourBands": [
+          "HIGH",
+          "LOW",
+          "HIGH",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "retrievedMedian": 0.356828193832599,
+        "retrievedBand": "HIGH",
+        "globalMedian": 0.285714285714286,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.08374371446128298,
+        "baselineAbsoluteError": 0.012629806342969951,
+        "randomFiveMeanAbsoluteError": 0.05549309551282876,
+        "sameBandNeighbours": 1
+      },
+      "COLOR_ASYMMETRY": {
+        "id": "ISIC_0215795",
+        "target": 1.73448671145009,
+        "targetBand": "HIGH",
+        "neighbours": [
+          0.991470892225789,
+          1.03307461349254,
+          1.28581776866535,
+          0.9360836,
+          0.201087535177681
+        ],
+        "neighbourBands": [
+          "MEDIUM",
+          "MEDIUM",
+          "HIGH",
+          "MEDIUM",
+          "LOW"
+        ],
+        "retrievedMedian": 0.991470892225789,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.8993657468039644,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.7430158192243009,
+        "baselineAbsoluteError": 0.8351209646461255,
+        "randomFiveMeanAbsoluteError": 0.8274212495773724,
+        "sameBandNeighbours": 1
+      },
+      "ELONGATION": {
+        "id": "ISIC_0215795",
+        "target": 0.710852904733866,
+        "targetBand": "MEDIUM",
+        "neighbours": [
+          0.617042562175041,
+          0.798355861697198,
+          0.806972144405516,
+          0.5186498,
+          0.866235350630452
+        ],
+        "neighbourBands": [
+          "LOW",
+          "MEDIUM",
+          "MEDIUM",
+          "LOW",
+          "HIGH"
+        ],
+        "retrievedMedian": 0.798355861697198,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.7667111561460676,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.08750295696333199,
+        "baselineAbsoluteError": 0.055858251412201576,
+        "randomFiveMeanAbsoluteError": 0.07791164996766492,
+        "sameBandNeighbours": 2
+      }
+    },
+    "ISIC_0251086": {
+      "BORDER_ASYMMETRY": {
+        "id": "ISIC_0251086",
+        "target": 0.379310344827586,
+        "targetBand": "HIGH",
+        "neighbours": [
+          0.447552447552448,
+          0.220339,
+          0.6206897,
+          0.3427673,
+          0.208
+        ],
+        "neighbourBands": [
+          "HIGH",
+          "LOW",
+          "HIGH",
+          "MEDIUM",
+          "LOW"
+        ],
+        "retrievedMedian": 0.3427673,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.285714285714286,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.036543044827586024,
+        "baselineAbsoluteError": 0.09359605911330005,
+        "randomFiveMeanAbsoluteError": 0.09478045712578813,
+        "sameBandNeighbours": 2
+      },
+      "COLOR_ASYMMETRY": {
+        "id": "ISIC_0251086",
+        "target": 0.0,
+        "targetBand": "LOW",
+        "neighbours": [
+          0.96305262722986,
+          1.047607,
+          0.0,
+          1.357798,
+          0.773776494239889
+        ],
+        "neighbourBands": [
+          "MEDIUM",
+          "MEDIUM",
+          "LOW",
+          "HIGH",
+          "MEDIUM"
+        ],
+        "retrievedMedian": 0.96305262722986,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.8993657468039644,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.96305262722986,
+        "baselineAbsoluteError": 0.8993657468039644,
+        "randomFiveMeanAbsoluteError": 0.9162754121640316,
+        "sameBandNeighbours": 1
+      },
+      "ELONGATION": {
+        "id": "ISIC_0251086",
+        "target": 0.845227996194719,
+        "targetBand": "HIGH",
+        "neighbours": [
+          0.828877706343426,
+          0.6761956,
+          0.8347067,
+          0.4629324,
+          0.755784709831195
+        ],
+        "neighbourBands": [
+          "HIGH",
+          "LOW",
+          "HIGH",
+          "LOW",
+          "MEDIUM"
+        ],
+        "retrievedMedian": 0.755784709831195,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.7667111561460676,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.08944328636352405,
+        "baselineAbsoluteError": 0.07851684004865145,
+        "randomFiveMeanAbsoluteError": 0.09565144438851308,
+        "sameBandNeighbours": 2
+      }
+    },
+    "ISIC_0266256": {
+      "BORDER_ASYMMETRY": {
+        "id": "ISIC_0266256",
+        "target": 0.147869674185464,
+        "targetBand": "LOW",
+        "neighbours": [
+          0.1191489,
+          0.162454873646209,
+          0.201072386058981,
+          0.158536585365854,
+          0.247524752475247
+        ],
+        "neighbourBands": [
+          "LOW",
+          "LOW",
+          "LOW",
+          "LOW",
+          "MEDIUM"
+        ],
+        "retrievedMedian": 0.162454873646209,
+        "retrievedBand": "LOW",
+        "globalMedian": 0.285714285714286,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.01458519946074499,
+        "baselineAbsoluteError": 0.13784461152882196,
+        "randomFiveMeanAbsoluteError": 0.14900130890314994,
+        "sameBandNeighbours": 4
+      },
+      "COLOR_ASYMMETRY": {
+        "id": "ISIC_0266256",
+        "target": 1.51464960592147,
+        "targetBand": "HIGH",
+        "neighbours": [
+          2.097718,
+          1.54641456573808,
+          1.41913032452984,
+          1.98473773322225,
+          1.75574655890971
+        ],
+        "neighbourBands": [
+          "HIGH",
+          "HIGH",
+          "HIGH",
+          "HIGH",
+          "HIGH"
+        ],
+        "retrievedMedian": 1.75574655890971,
+        "retrievedBand": "HIGH",
+        "globalMedian": 0.8993657468039644,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.24109695298824008,
+        "baselineAbsoluteError": 0.6152838591175056,
+        "randomFiveMeanAbsoluteError": 0.6097729319484007,
+        "sameBandNeighbours": 5
+      },
+      "ELONGATION": {
+        "id": "ISIC_0266256",
+        "target": 0.768107197098185,
+        "targetBand": "MEDIUM",
+        "neighbours": [
+          0.7299483,
+          0.70124511250666,
+          0.832749122005182,
+          0.732801070858606,
+          0.599572573148522
+        ],
+        "neighbourBands": [
+          "MEDIUM",
+          "MEDIUM",
+          "HIGH",
+          "MEDIUM",
+          "LOW"
+        ],
+        "retrievedMedian": 0.7299483,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.7667111561460676,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.038158897098184985,
+        "baselineAbsoluteError": 0.0013960409521174277,
+        "randomFiveMeanAbsoluteError": 0.06044330160432701,
+        "sameBandNeighbours": 3
+      }
+    },
+    "ISIC_0301199": {
+      "BORDER_ASYMMETRY": {
+        "id": "ISIC_0301199",
+        "target": 0.289473684210526,
+        "targetBand": "MEDIUM",
+        "neighbours": [
+          0.226470588235294,
+          0.208695652173913,
+          0.175141242937853,
+          0.1935484,
+          0.1320132
+        ],
+        "neighbourBands": [
+          "LOW",
+          "LOW",
+          "LOW",
+          "LOW",
+          "LOW"
+        ],
+        "retrievedMedian": 0.1935484,
+        "retrievedBand": "LOW",
+        "globalMedian": 0.285714285714286,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.09592528421052599,
+        "baselineAbsoluteError": 0.0037593984962400184,
+        "randomFiveMeanAbsoluteError": 0.05585403425696818,
+        "sameBandNeighbours": 0
+      },
+      "COLOR_ASYMMETRY": {
+        "id": "ISIC_0301199",
+        "target": 1.2590663654611,
+        "targetBand": "HIGH",
+        "neighbours": [
+          1.26520888030666,
+          0.914874560367284,
+          0.864851856497912,
+          0.9368626,
+          1.54067
+        ],
+        "neighbourBands": [
+          "HIGH",
+          "MEDIUM",
+          "MEDIUM",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "retrievedMedian": 0.9368626,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.8993657468039644,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.3222037654611001,
+        "baselineAbsoluteError": 0.35970061865713565,
+        "randomFiveMeanAbsoluteError": 0.3979361671111076,
+        "sameBandNeighbours": 2
+      },
+      "ELONGATION": {
+        "id": "ISIC_0301199",
+        "target": 0.577842805611678,
+        "targetBand": "LOW",
+        "neighbours": [
+          0.645611023678672,
+          0.644524491509202,
+          0.57639605693142,
+          0.5900002,
+          0.615403
+        ],
+        "neighbourBands": [
+          "LOW",
+          "LOW",
+          "LOW",
+          "LOW",
+          "LOW"
+        ],
+        "retrievedMedian": 0.615403,
+        "retrievedBand": "LOW",
+        "globalMedian": 0.7667111561460676,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.03756019438832203,
+        "baselineAbsoluteError": 0.18886835053438955,
+        "randomFiveMeanAbsoluteError": 0.1853311965988055,
+        "sameBandNeighbours": 5
+      }
+    },
+    "ISIC_0124837": {
+      "BORDER_ASYMMETRY": {
+        "id": "ISIC_0124837",
+        "target": 0.208333333333333,
+        "targetBand": "LOW",
+        "neighbours": [
+          0.182389937106918,
+          0.2019231,
+          0.2264151,
+          0.1826087,
+          0.215686274509804
+        ],
+        "neighbourBands": [
+          "LOW",
+          "LOW",
+          "LOW",
+          "LOW",
+          "LOW"
+        ],
+        "retrievedMedian": 0.2019231,
+        "retrievedBand": "LOW",
+        "globalMedian": 0.285714285714286,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.006410233333333015,
+        "baselineAbsoluteError": 0.07738095238095297,
+        "randomFiveMeanAbsoluteError": 0.08941262407272288,
+        "sameBandNeighbours": 5
+      },
+      "COLOR_ASYMMETRY": {
+        "id": "ISIC_0124837",
+        "target": 1.84067458768773,
+        "targetBand": "HIGH",
+        "neighbours": [
+          1.75590055704735,
+          0.9048878,
+          2.12742,
+          0.9521285,
+          0.797632129154199
+        ],
+        "neighbourBands": [
+          "HIGH",
+          "MEDIUM",
+          "HIGH",
+          "MEDIUM",
+          "MEDIUM"
+        ],
+        "retrievedMedian": 0.9521285,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.8993657468039644,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.8885460876877299,
+        "baselineAbsoluteError": 0.9413088408837655,
+        "randomFiveMeanAbsoluteError": 0.9284891801425712,
+        "sameBandNeighbours": 2
+      },
+      "ELONGATION": {
+        "id": "ISIC_0124837",
+        "target": 0.796670816330818,
+        "targetBand": "MEDIUM",
+        "neighbours": [
+          0.525336067432257,
+          0.7209822,
+          0.7234244,
+          0.6077065,
+          0.62096794035932
+        ],
+        "neighbourBands": [
+          "LOW",
+          "MEDIUM",
+          "MEDIUM",
+          "LOW",
+          "LOW"
+        ],
+        "retrievedMedian": 0.62096794035932,
+        "retrievedBand": "LOW",
+        "globalMedian": 0.7667111561460676,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.17570287597149803,
+        "baselineAbsoluteError": 0.029959660184750492,
+        "randomFiveMeanAbsoluteError": 0.06892856516606417,
+        "sameBandNeighbours": 2
+      }
+    },
+    "ISIC_0110707": {
+      "BORDER_ASYMMETRY": {
+        "id": "ISIC_0110707",
+        "target": 0.304964539007092,
+        "targetBand": "MEDIUM",
+        "neighbours": [
+          0.6380597,
+          0.348780487804878,
+          0.343511450381679,
+          0.473684210526316,
+          0.2846154
+        ],
+        "neighbourBands": [
+          "HIGH",
+          "MEDIUM",
+          "MEDIUM",
+          "HIGH",
+          "MEDIUM"
+        ],
+        "retrievedMedian": 0.348780487804878,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.285714285714286,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.04381594879778605,
+        "baselineAbsoluteError": 0.019250253292805997,
+        "randomFiveMeanAbsoluteError": 0.05599763236115457,
+        "sameBandNeighbours": 3
+      },
+      "COLOR_ASYMMETRY": {
+        "id": "ISIC_0110707",
+        "target": 0.943572455784693,
+        "targetBand": "MEDIUM",
+        "neighbours": [
+          0.6288222,
+          1.02628897678247,
+          1.43316079469336,
+          0.712930268516953,
+          1.390296
+        ],
+        "neighbourBands": [
+          "LOW",
+          "MEDIUM",
+          "HIGH",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "retrievedMedian": 1.02628897678247,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.8993657468039644,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.08271652099777715,
+        "baselineAbsoluteError": 0.04420670898072854,
+        "randomFiveMeanAbsoluteError": 0.24244727470313995,
+        "sameBandNeighbours": 2
+      },
+      "ELONGATION": {
+        "id": "ISIC_0110707",
+        "target": 0.78787658352498,
+        "targetBand": "MEDIUM",
+        "neighbours": [
+          0.7182808,
+          0.950497519520445,
+          0.617177835709985,
+          0.402938908644439,
+          0.7170434
+        ],
+        "neighbourBands": [
+          "MEDIUM",
+          "HIGH",
+          "LOW",
+          "LOW",
+          "MEDIUM"
+        ],
+        "retrievedMedian": 0.7170434,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.7667111561460676,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.07083318352498003,
+        "baselineAbsoluteError": 0.02116542737891247,
+        "randomFiveMeanAbsoluteError": 0.0657323234850981,
+        "sameBandNeighbours": 2
+      }
+    },
+    "ISIC_0206688": {
+      "BORDER_ASYMMETRY": {
+        "id": "ISIC_0206688",
+        "target": 0.203208556149733,
+        "targetBand": "LOW",
+        "neighbours": [
+          0.256198347107438,
+          0.1896552,
+          0.206349206349206,
+          0.2826087,
+          0.255102040816326
+        ],
+        "neighbourBands": [
+          "MEDIUM",
+          "LOW",
+          "LOW",
+          "MEDIUM",
+          "MEDIUM"
+        ],
+        "retrievedMedian": 0.255102040816326,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.285714285714286,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.05189348466659299,
+        "baselineAbsoluteError": 0.08250572956455299,
+        "randomFiveMeanAbsoluteError": 0.09424809327573398,
+        "sameBandNeighbours": 2
+      },
+      "COLOR_ASYMMETRY": {
+        "id": "ISIC_0206688",
+        "target": 1.10658235543841,
+        "targetBand": "MEDIUM",
+        "neighbours": [
+          0.862737640418732,
+          0.8812435,
+          0.438601949477634,
+          0.5440944,
+          0.585878303080724
+        ],
+        "neighbourBands": [
+          "MEDIUM",
+          "MEDIUM",
+          "LOW",
+          "LOW",
+          "LOW"
+        ],
+        "retrievedMedian": 0.585878303080724,
+        "retrievedBand": "LOW",
+        "globalMedian": 0.8993657468039644,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.520704052357686,
+        "baselineAbsoluteError": 0.20721660863444558,
+        "randomFiveMeanAbsoluteError": 0.2996571560531834,
+        "sameBandNeighbours": 2
+      },
+      "ELONGATION": {
+        "id": "ISIC_0206688",
+        "target": 0.61206515764469,
+        "targetBand": "LOW",
+        "neighbours": [
+          0.772475943116275,
+          0.8552135,
+          0.753515271497237,
+          0.8199916,
+          0.768850223760177
+        ],
+        "neighbourBands": [
+          "MEDIUM",
+          "HIGH",
+          "MEDIUM",
+          "HIGH",
+          "MEDIUM"
+        ],
+        "retrievedMedian": 0.772475943116275,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.7667111561460676,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.16041078547158494,
+        "baselineAbsoluteError": 0.1546459985013775,
+        "randomFiveMeanAbsoluteError": 0.14578750134611126,
+        "sameBandNeighbours": 0
+      }
+    },
+    "ISIC_0109936": {
+      "BORDER_ASYMMETRY": {
+        "id": "ISIC_0109936",
+        "target": 0.5714286,
+        "targetBand": "HIGH",
+        "neighbours": [
+          0.330827067669173,
+          0.2335329,
+          0.548148148148148,
+          0.248387096774193,
+          0.415204678362573
+        ],
+        "neighbourBands": [
+          "MEDIUM",
+          "LOW",
+          "HIGH",
+          "MEDIUM",
+          "HIGH"
+        ],
+        "retrievedMedian": 0.330827067669173,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.285714285714286,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.24060153233082693,
+        "baselineAbsoluteError": 0.285714314285714,
+        "randomFiveMeanAbsoluteError": 0.27998336893377235,
+        "sameBandNeighbours": 2
+      },
+      "COLOR_ASYMMETRY": {
+        "id": "ISIC_0109936",
+        "target": 0.0,
+        "targetBand": "LOW",
+        "neighbours": [
+          0.801477334387836,
+          1.284328,
+          0.913460861367099,
+          1.57863507396301,
+          0.295599322374018
+        ],
+        "neighbourBands": [
+          "MEDIUM",
+          "HIGH",
+          "MEDIUM",
+          "HIGH",
+          "LOW"
+        ],
+        "retrievedMedian": 0.913460861367099,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.8993657468039644,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.913460861367099,
+        "baselineAbsoluteError": 0.8993657468039644,
+        "randomFiveMeanAbsoluteError": 0.9170103875990335,
+        "sameBandNeighbours": 1
+      },
+      "ELONGATION": {
+        "id": "ISIC_0109936",
+        "target": 0.8733331,
+        "targetBand": "HIGH",
+        "neighbours": [
+          0.693380965027455,
+          0.5943584,
+          0.900855151915139,
+          0.556550216108523,
+          0.850524864129432
+        ],
+        "neighbourBands": [
+          "LOW",
+          "LOW",
+          "HIGH",
+          "LOW",
+          "HIGH"
+        ],
+        "retrievedMedian": 0.693380965027455,
+        "retrievedBand": "LOW",
+        "globalMedian": 0.7667111561460676,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.17995213497254492,
+        "baselineAbsoluteError": 0.10662194385393242,
+        "randomFiveMeanAbsoluteError": 0.1167646643833986,
+        "sameBandNeighbours": 2
+      }
+    },
+    "ISIC_0111820": {
+      "BORDER_ASYMMETRY": {
+        "id": "ISIC_0111820",
+        "target": 0.402010050251256,
+        "targetBand": "HIGH",
+        "neighbours": [
+          0.402173913043478,
+          0.388663967611336,
+          0.4069767,
+          0.460251046025105,
+          0.172222222222222
+        ],
+        "neighbourBands": [
+          "HIGH",
+          "HIGH",
+          "HIGH",
+          "HIGH",
+          "LOW"
+        ],
+        "retrievedMedian": 0.402173913043478,
+        "retrievedBand": "HIGH",
+        "globalMedian": 0.285714285714286,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.0001638627922219693,
+        "baselineAbsoluteError": 0.11629576453697005,
+        "randomFiveMeanAbsoluteError": 0.11031738784798262,
+        "sameBandNeighbours": 4
+      },
+      "COLOR_ASYMMETRY": {
+        "id": "ISIC_0111820",
+        "target": 0.594315298022531,
+        "targetBand": "LOW",
+        "neighbours": [
+          0.3194384361512,
+          0.491900659893137,
+          0.0,
+          0.620635389079014,
+          0.696078530692649
+        ],
+        "neighbourBands": [
+          "LOW",
+          "LOW",
+          "LOW",
+          "LOW",
+          "MEDIUM"
+        ],
+        "retrievedMedian": 0.491900659893137,
+        "retrievedBand": "LOW",
+        "globalMedian": 0.8993657468039644,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.102414638129394,
+        "baselineAbsoluteError": 0.3050504487814334,
+        "randomFiveMeanAbsoluteError": 0.3766551983371454,
+        "sameBandNeighbours": 4
+      },
+      "ELONGATION": {
+        "id": "ISIC_0111820",
+        "target": 0.819433595070596,
+        "targetBand": "MEDIUM",
+        "neighbours": [
+          0.833778573396253,
+          0.742978284937286,
+          0.9198315,
+          0.73501938902008,
+          0.728816531378383
+        ],
+        "neighbourBands": [
+          "HIGH",
+          "MEDIUM",
+          "HIGH",
+          "MEDIUM",
+          "MEDIUM"
+        ],
+        "retrievedMedian": 0.742978284937286,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.7667111561460676,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.07645531013330997,
+        "baselineAbsoluteError": 0.052722438924528436,
+        "randomFiveMeanAbsoluteError": 0.0750473274759572,
+        "sameBandNeighbours": 3
+      }
+    },
+    "ISIC_0167043": {
+      "BORDER_ASYMMETRY": {
+        "id": "ISIC_0167043",
+        "target": 0.6582278,
+        "targetBand": "HIGH",
+        "neighbours": [
+          0.3970588,
+          0.232394366197183,
+          0.385289,
+          0.19774011299435,
+          0.3566434
+        ],
+        "neighbourBands": [
+          "HIGH",
+          "LOW",
+          "HIGH",
+          "LOW",
+          "HIGH"
+        ],
+        "retrievedMedian": 0.3566434,
+        "retrievedBand": "HIGH",
+        "globalMedian": 0.285714285714286,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.30158440000000003,
+        "baselineAbsoluteError": 0.37251351428571405,
+        "randomFiveMeanAbsoluteError": 0.3640107258257849,
+        "sameBandNeighbours": 3
+      },
+      "COLOR_ASYMMETRY": {
+        "id": "ISIC_0167043",
+        "target": 0.0,
+        "targetBand": "LOW",
+        "neighbours": [
+          0.0,
+          0.911462379630277,
+          1.015396,
+          1.0781391521293,
+          0.4434805
+        ],
+        "neighbourBands": [
+          "LOW",
+          "MEDIUM",
+          "MEDIUM",
+          "MEDIUM",
+          "LOW"
+        ],
+        "retrievedMedian": 0.911462379630277,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.8993657468039644,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.911462379630277,
+        "baselineAbsoluteError": 0.8993657468039644,
+        "randomFiveMeanAbsoluteError": 0.938334839750012,
+        "sameBandNeighbours": 2
+      },
+      "ELONGATION": {
+        "id": "ISIC_0167043",
+        "target": 0.9474317,
+        "targetBand": "HIGH",
+        "neighbours": [
+          0.7214095,
+          0.703535947371733,
+          0.8157401,
+          0.564525759781343,
+          0.8204868
+        ],
+        "neighbourBands": [
+          "MEDIUM",
+          "MEDIUM",
+          "MEDIUM",
+          "LOW",
+          "HIGH"
+        ],
+        "retrievedMedian": 0.7214095,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.7667111561460676,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.22602219999999995,
+        "baselineAbsoluteError": 0.18072054385393244,
+        "randomFiveMeanAbsoluteError": 0.19014489405861099,
+        "sameBandNeighbours": 1
+      }
+    },
+    "ISIC_0206951": {
+      "BORDER_ASYMMETRY": {
+        "id": "ISIC_0206951",
+        "target": 0.201680672268908,
+        "targetBand": "LOW",
+        "neighbours": [
+          0.1,
+          0.3828125,
+          0.256756756756757,
+          0.1162791,
+          0.288690476190476
+        ],
+        "neighbourBands": [
+          "LOW",
+          "HIGH",
+          "MEDIUM",
+          "LOW",
+          "MEDIUM"
+        ],
+        "retrievedMedian": 0.256756756756757,
+        "retrievedBand": "MEDIUM",
+        "globalMedian": 0.285714285714286,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.05507608448784901,
+        "baselineAbsoluteError": 0.08403361344537796,
+        "randomFiveMeanAbsoluteError": 0.09588303522190847,
+        "sameBandNeighbours": 2
+      },
+      "COLOR_ASYMMETRY": {
+        "id": "ISIC_0206951",
+        "target": 1.14736507882508,
+        "targetBand": "HIGH",
+        "neighbours": [
+          1.658058,
+          0.9041746,
+          1.73509608619216,
+          2.54131,
+          6.09804394385519
+        ],
+        "neighbourBands": [
+          "HIGH",
+          "MEDIUM",
+          "HIGH",
+          "HIGH",
+          "HIGH"
+        ],
+        "retrievedMedian": 1.73509608619216,
+        "retrievedBand": "HIGH",
+        "globalMedian": 0.8993657468039644,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.5877310073670801,
+        "baselineAbsoluteError": 0.24799933202111557,
+        "randomFiveMeanAbsoluteError": 0.32154688650389074,
+        "sameBandNeighbours": 4
+      },
+      "ELONGATION": {
+        "id": "ISIC_0206951",
+        "target": 0.719130548860731,
+        "targetBand": "MEDIUM",
+        "neighbours": [
+          0.4989052,
+          0.7933976,
+          0.606901426096219,
+          0.4540159,
+          0.707606164586984
+        ],
+        "neighbourBands": [
+          "LOW",
+          "MEDIUM",
+          "LOW",
+          "LOW",
+          "MEDIUM"
+        ],
+        "retrievedMedian": 0.606901426096219,
+        "retrievedBand": "LOW",
+        "globalMedian": 0.7667111561460676,
+        "globalBand": "MEDIUM",
+        "absoluteError": 0.11222912276451202,
+        "baselineAbsoluteError": 0.04758060728533653,
+        "randomFiveMeanAbsoluteError": 0.0724911290843083,
+        "sameBandNeighbours": 2
+      }
+    }
+  }
+}

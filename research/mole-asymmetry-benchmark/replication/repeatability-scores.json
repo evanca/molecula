@@ -1,0 +1,379 @@
+{
+  "evidenceSha256": {
+    "replies.jsonl": "16ea765f52d3d22f5d444a0d77d310bce80d18549a83f20b8ba288cedf91a476",
+    "original-resolution-replies.jsonl": "aabf27e627da5952da39c2adb89244e926e85c4d11a3fe265e8a244268b8e1d4",
+    "repeatability-replies.jsonl": "c325779e39a5a2e75ffd8ded9d5cbf65ec2264c3be5655a2377f550b998d8003"
+  },
+  "referenceCounts": {
+    "no": 7,
+    "yes": 8
+  },
+  "bothCannotAssess": 4,
+  "variedAnswers": 8,
+  "metrics": {
+    "first": {
+      "graded": {
+        "scorable": 15,
+        "correct": 11,
+        "accuracy": 0.7333333333333333,
+        "balancedAccuracy": 0.7232142857142857,
+        "coverage": 1.0,
+        "intervals95": {
+          "accuracy": [
+            0.5333333333333333,
+            0.9333333333333333
+          ],
+          "balancedAccuracy": [
+            0.5089285714285714,
+            0.9285714285714286
+          ],
+          "coverage": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "answeredUnassessable": 4
+    },
+    "second": {
+      "graded": {
+        "scorable": 15,
+        "correct": 12,
+        "accuracy": 0.8,
+        "balancedAccuracy": 0.7857142857142857,
+        "coverage": 1.0,
+        "intervals95": {
+          "accuracy": [
+            0.6,
+            0.9333333333333333
+          ],
+          "balancedAccuracy": [
+            0.5714285714285714,
+            0.9285714285714286
+          ],
+          "coverage": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "answeredUnassessable": 4
+    },
+    "third": {
+      "graded": {
+        "scorable": 15,
+        "correct": 10,
+        "accuracy": 0.6666666666666666,
+        "balancedAccuracy": 0.6517857142857143,
+        "coverage": 1.0,
+        "intervals95": {
+          "accuracy": [
+            0.4666666666666667,
+            0.8666666666666667
+          ],
+          "balancedAccuracy": [
+            0.4464285714285714,
+            0.8571428571428572
+          ],
+          "coverage": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "answeredUnassessable": 4
+    },
+    "majorityVote": {
+      "graded": {
+        "scorable": 15,
+        "correct": 11,
+        "accuracy": 0.7333333333333333,
+        "balancedAccuracy": 0.7232142857142857,
+        "coverage": 1.0,
+        "intervals95": {
+          "accuracy": [
+            0.5333333333333333,
+            0.9333333333333333
+          ],
+          "balancedAccuracy": [
+            0.5089285714285714,
+            0.9285714285714286
+          ],
+          "coverage": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "answeredUnassessable": 4
+    },
+    "unanimousVote": {
+      "graded": {
+        "scorable": 15,
+        "correct": 8,
+        "accuracy": 0.5333333333333333,
+        "balancedAccuracy": 0.5089285714285714,
+        "coverage": 0.6,
+        "intervals95": {
+          "accuracy": [
+            0.3333333333333333,
+            0.7333333333333333
+          ],
+          "balancedAccuracy": [
+            0.3214285714285714,
+            0.7142857142857143
+          ],
+          "coverage": [
+            0.4,
+            0.8
+          ]
+        }
+      },
+      "answeredUnassessable": 2
+    }
+  },
+  "photos": {
+    "PAT_2162_4820_913.png": {
+      "reference": "no",
+      "bothCannotAssess": false,
+      "runs": [
+        "yes",
+        "no",
+        "yes"
+      ],
+      "majorityVote": "yes",
+      "unanimousVote": null
+    },
+    "PAT_1597_2666_130.png": {
+      "reference": "no",
+      "bothCannotAssess": false,
+      "runs": [
+        "yes",
+        "no",
+        "no"
+      ],
+      "majorityVote": "no",
+      "unanimousVote": null
+    },
+    "PAT_1197_713_520.png": {
+      "reference": null,
+      "bothCannotAssess": true,
+      "runs": [
+        "no",
+        "no",
+        "no"
+      ],
+      "majorityVote": "no",
+      "unanimousVote": "no"
+    },
+    "PAT_1401_1373_881.png": {
+      "reference": "yes",
+      "bothCannotAssess": false,
+      "runs": [
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "majorityVote": "yes",
+      "unanimousVote": "yes"
+    },
+    "PAT_900_1711_622.png": {
+      "reference": null,
+      "bothCannotAssess": true,
+      "runs": [
+        "no",
+        "no",
+        "yes"
+      ],
+      "majorityVote": "no",
+      "unanimousVote": null
+    },
+    "PAT_884_1683_538.png": {
+      "reference": "yes",
+      "bothCannotAssess": false,
+      "runs": [
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "majorityVote": "yes",
+      "unanimousVote": "yes"
+    },
+    "PAT_1345_1223_175.png": {
+      "reference": "yes",
+      "bothCannotAssess": false,
+      "runs": [
+        "no",
+        "yes",
+        "no"
+      ],
+      "majorityVote": "no",
+      "unanimousVote": null
+    },
+    "PAT_333_702_840.png": {
+      "reference": "yes",
+      "bothCannotAssess": false,
+      "runs": [
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "majorityVote": "yes",
+      "unanimousVote": "yes"
+    },
+    "PAT_1735_3241_207.png": {
+      "reference": null,
+      "bothCannotAssess": true,
+      "runs": [
+        "yes",
+        "yes",
+        "no"
+      ],
+      "majorityVote": "yes",
+      "unanimousVote": null
+    },
+    "PAT_1940_3901_900.png": {
+      "reference": null,
+      "bothCannotAssess": false,
+      "runs": [
+        "no",
+        "no",
+        "no"
+      ],
+      "majorityVote": "no",
+      "unanimousVote": "no"
+    },
+    "PAT_622_1185_922.png": {
+      "reference": "yes",
+      "bothCannotAssess": false,
+      "runs": [
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "majorityVote": "yes",
+      "unanimousVote": "yes"
+    },
+    "PAT_2159_4792_718.png": {
+      "reference": null,
+      "bothCannotAssess": false,
+      "runs": [
+        "no",
+        "no",
+        "no"
+      ],
+      "majorityVote": "no",
+      "unanimousVote": "no"
+    },
+    "PAT_614_1166_885.png": {
+      "reference": "yes",
+      "bothCannotAssess": false,
+      "runs": [
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "majorityVote": "yes",
+      "unanimousVote": "yes"
+    },
+    "PAT_1914_3821_427.png": {
+      "reference": "no",
+      "bothCannotAssess": false,
+      "runs": [
+        "no",
+        "no",
+        "yes"
+      ],
+      "majorityVote": "no",
+      "unanimousVote": null
+    },
+    "PAT_465_901_627.png": {
+      "reference": "no",
+      "bothCannotAssess": false,
+      "runs": [
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "majorityVote": "yes",
+      "unanimousVote": "yes"
+    },
+    "PAT_756_1496_599.png": {
+      "reference": "no",
+      "bothCannotAssess": false,
+      "runs": [
+        "no",
+        "yes",
+        "yes"
+      ],
+      "majorityVote": "yes",
+      "unanimousVote": null
+    },
+    "PAT_286_1459_666.png": {
+      "reference": null,
+      "bothCannotAssess": true,
+      "runs": [
+        "no",
+        "no",
+        "no"
+      ],
+      "majorityVote": "no",
+      "unanimousVote": "no"
+    },
+    "PAT_1089_375_677.png": {
+      "reference": "no",
+      "bothCannotAssess": false,
+      "runs": [
+        "no",
+        "no",
+        "no"
+      ],
+      "majorityVote": "no",
+      "unanimousVote": "no"
+    },
+    "PAT_801_1518_78.png": {
+      "reference": "yes",
+      "bothCannotAssess": false,
+      "runs": [
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "majorityVote": "yes",
+      "unanimousVote": "yes"
+    },
+    "PAT_100_393_898.png": {
+      "reference": null,
+      "bothCannotAssess": false,
+      "runs": [
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "majorityVote": "yes",
+      "unanimousVote": "yes"
+    },
+    "PAT_966_1825_584.png": {
+      "reference": "yes",
+      "bothCannotAssess": false,
+      "runs": [
+        "yes",
+        "yes",
+        "yes"
+      ],
+      "majorityVote": "yes",
+      "unanimousVote": "yes"
+    },
+    "PAT_1364_1246_143.png": {
+      "reference": "no",
+      "bothCannotAssess": false,
+      "runs": [
+        "no",
+        "yes",
+        "no"
+      ],
+      "majorityVote": "no",
+      "unanimousVote": null
+    }
+  }
+}

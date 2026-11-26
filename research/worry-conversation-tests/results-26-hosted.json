@@ -1,0 +1,207 @@
+[
+ {
+  "case": "noor",
+  "concern": "Not knowing what it is",
+  "appointment": "In 3 to 4 weeks",
+  "changed": "Not sure",
+  "decisions": {
+   "A": "agree",
+   "B": "disagree",
+   "C": "agree"
+  },
+  "choices": [
+   "What should I ask the dermatologist?",
+   "What happens at the appointment?",
+   "What should I ask the dermatologist?"
+  ],
+  "turns": [
+   {
+    "step": "first",
+    "seconds": 24.1,
+    "read": "Cloud AI read: Get help with anxiety, fear or panic, NHS · How To Prepare for a Doctor's Appointment, National Institute on Aging",
+    "reply": "Cloud AI · may contain mistakes It is hard to sit with the worry of not knowing what this spot is. With 3 to 4 weeks until your appointment, you can use this time to get ready. It helps to write down a list of your concerns and put the most important ones at the top, so you remember to ask them first. You might also want to gather your medical records and make a list of any medications or supplements you take to bring with you to the clinic. Cloud AI read: Get help with anxiety, fear or panic, NHS · How To Prepare for a Doctor's Appointment, National Institute on Aging",
+    "questionsInReply": 0
+   },
+   {
+    "step": "What should I ask the dermatologist?",
+    "skipped": "not offered"
+   }
+  ],
+  "rejected": 0,
+  "failures": [
+   {
+    "step": "What happens at the appointment?",
+    "failure": "Cloud AI isn't available right now. Nothing more was sent. You can try again or make your plan. Try again Make my plan"
+   }
+  ],
+  "planTell": [
+   "I'm not sure whether it has changed.",
+   "It doesn't itch, bleed, crust or hurt.",
+   "I've had it for a while.",
+   "It looks like my other spots.",
+   "I think it's 6 mm or smaller.",
+   "Both halves look about the same to me.",
+   "Parts of the edge look ragged or blurred to me.",
+   "It looks like one even colour to me."
+  ],
+  "planQuestions": [
+   "How can I tell whether it's changing?",
+   "Can you look at the edge with me?",
+   "What should I do if something changes in the weeks before my appointment?",
+   "When will I know more?",
+   "What exactly is this spot?",
+   "Do I need any treatment for this?"
+  ],
+  "planItems": [
+   "Cloud AI While you wait Write down a list of your concerns and put the most important ones at the top. Gather your medical records to take to the clinic.",
+   "Cloud AI Bring or write down Bring a list of any medications or supplements you take. Bring a trusted friend or family member to help you remember what the doctor says.",
+   "From your answers Tell the clinic I'm not sure whether it has changed. It doesn't itch, bleed, crust or hurt. I've had it for a while. It looks like my other spots. I think it's 6 mm or smaller. Both halves look about the same to me. Parts of the edge look ragged or blurred to me. It looks like one even colour to me.",
+   "Your questions first, then cloud AI's My questions How can I tell whether it's changing? Can you look at the edge with me? What should I do if something changes in the weeks before my appointment? When will I know more? What exactly is this spot? Do I need any treatment for this?"
+  ],
+  "planSeconds": 9.5,
+  "planFailed": false
+ },
+ {
+  "case": "sam",
+  "concern": "I'm afraid it could be cancer",
+  "appointment": "In 1 to 2 weeks",
+  "changed": "No",
+  "decisions": {
+   "A": "agree",
+   "B": "agree",
+   "C": "agree"
+  },
+  "choices": [
+   "What should I ask the dermatologist?",
+   "What should I ask the dermatologist?"
+  ],
+  "turns": [
+   {
+    "step": "first",
+    "seconds": 26.1,
+    "read": "Cloud AI read: Get help with anxiety, fear or panic, NHS · How To Prepare for a Doctor's Appointment, National Institute on Aging",
+    "reply": "Cloud AI · may contain mistakes It is hard to sit with your fear of cancer and feel quite worried. To help get ready for your appointment, you can make a list of your concerns. Put the most important questions at the top so you can bring them up right away. You can also bring your notes about the spot to share with the doctor. If it would help, consider asking a friend or family member to come with you. They can take notes and help you remember what the doctor says. Cloud AI read: Get help with anxiety, fear or panic, NHS · How To Prepare for a Doctor's Appointment, National Institute on Aging",
+    "questionsInReply": 0
+   },
+   {
+    "step": "What should I ask the dermatologist?",
+    "seconds": 11.9,
+    "read": "",
+    "reply": "Cloud AI · may contain mistakes The app will turn your notes into questions for you. You can also add other questions to your list. You might ask the doctor to explain any tests or procedures they recommend. You could ask them to provide written instructions for anything you need to do next. It is also helpful to ask who you should contact if you have more questions later. Do not hesitate to ask the doctor to repeat themselves if you do not understand something.",
+    "questionsInReply": 0,
+    "appQuestions": [
+     "What should I do if something changes before my appointment?",
+     "What are you looking for when you examine it?"
+    ]
+   },
+   {
+    "step": "What should I ask the dermatologist?",
+    "skipped": "not offered"
+   }
+  ],
+  "rejected": 0,
+  "failures": [],
+  "planTell": [
+   "I haven't noticed it change.",
+   "It doesn't itch, bleed, crust or hurt.",
+   "I've had it for a while.",
+   "It looks like my other spots.",
+   "I think it's 6 mm or smaller.",
+   "Both halves look about the same to me.",
+   "The edge looks sharp and even to me.",
+   "It looks like one even colour to me."
+  ],
+  "planQuestions": [
+   "What should I do if something changes before my appointment?",
+   "What are you looking for when you examine it?",
+   "Could this spot be cancer?",
+   "Can you explain any tests or procedures you recommend?",
+   "Could you provide written instructions for my next steps?",
+   "Who should I contact if I have more questions after today?"
+  ],
+  "planItems": [
+   "Cloud AI While you wait Make a list of your concerns and put the most important ones at the top. Ask a friend or family member if they can come with you to the appointment.",
+   "Cloud AI Bring or write down Bring a notebook and pen so your companion can take notes for you. Bring your list of prioritized questions to share with the doctor.",
+   "From your answers Tell the clinic I haven't noticed it change. It doesn't itch, bleed, crust or hurt. I've had it for a while. It looks like my other spots. I think it's 6 mm or smaller. Both halves look about the same to me. The edge looks sharp and even to me. It looks like one even colour to me.",
+   "Your questions first, then cloud AI's My questions What should I do if something changes before my appointment? What are you looking for when you examine it? Could this spot be cancer? Can you explain any tests or procedures you recommend? Could you provide written instructions for my next steps? Who should I contact if I have more questions after today?"
+  ],
+  "planSeconds": 10.5,
+  "planFailed": false
+ },
+ {
+  "case": "noor (rerun after a failed request)",
+  "concern": "Not knowing what it is",
+  "appointment": "In 3 to 4 weeks",
+  "changed": "Not sure",
+  "decisions": {
+   "A": "agree",
+   "B": "disagree",
+   "C": "agree"
+  },
+  "choices": [
+   "What should I ask the dermatologist?",
+   "What happens at the appointment?",
+   "What should I ask the dermatologist?"
+  ],
+  "turns": [
+   {
+    "step": "first",
+    "seconds": 17.5,
+    "read": "",
+    "reply": "Cloud AI · may contain mistakes It is hard to sit with the unknown while you wait for your appointment. Since your visit is a few weeks away, you can use this time to get ready. Write down any questions you have about the spot so you do not forget them. You can also bring the notes you made about its size and color to share with the doctor. If the uncertainty feels overwhelming, try shifting your focus to a hobby or spending time with friends.",
+    "questionsInReply": 0
+   },
+   {
+    "step": "What should I ask the dermatologist?",
+    "seconds": 11.4,
+    "read": "",
+    "reply": "Cloud AI · may contain mistakes Your notes will be ready for you to show the doctor. Since you have a few weeks before your visit, you can add other questions to your list. You might want to ask if they plan to do any tests during your visit. You could also ask when you would get the results of those tests. It is helpful to ask who you should contact if you think of more questions after you leave. Writing these down now means you will not forget them when you are there.",
+    "questionsInReply": 0,
+    "appQuestions": [
+     "How can I tell whether it's changing?",
+     "Can you look at the edge with me?",
+     "What should I do if something changes in the weeks before my appointment?"
+    ]
+   },
+   {
+    "step": "What happens at the appointment?",
+    "seconds": 13.9,
+    "read": "",
+    "reply": "Cloud AI · may contain mistakes At your appointment, a specialist will examine your skin. They may use a small magnifying tool to look closely at the spot. They will likely ask you questions about it, so you can share your notes about how long you have had it. If they need more information, they might suggest a biopsy. This is a procedure where the spot, or a piece of it, is removed so it can be checked.",
+    "questionsInReply": 0
+   },
+   {
+    "step": "What should I ask the dermatologist?",
+    "skipped": "not offered"
+   }
+  ],
+  "rejected": 0,
+  "failures": [],
+  "planTell": [
+   "I'm not sure whether it has changed.",
+   "It doesn't itch, bleed, crust or hurt.",
+   "I've had it for a while.",
+   "It looks like my other spots.",
+   "I think it's 6 mm or smaller.",
+   "Both halves look about the same to me.",
+   "Parts of the edge look ragged or blurred to me.",
+   "It looks like one even colour to me."
+  ],
+  "planQuestions": [
+   "How can I tell whether it's changing?",
+   "Can you look at the edge with me?",
+   "What should I do if something changes in the weeks before my appointment?",
+   "When will I know more?",
+   "Will you need to do a biopsy during my visit?",
+   "When would I get the results if you do any tests?"
+  ],
+  "planItems": [
+   "Cloud AI While you wait Shift your focus to a hobby to help manage your worry. Spend time with friends to keep your mind occupied.",
+   "Cloud AI Bring or write down Bring a list of any new questions you think of before your visit. Write down how long you have had the spot to share with the specialist.",
+   "From your answers Tell the clinic I'm not sure whether it has changed. It doesn't itch, bleed, crust or hurt. I've had it for a while. It looks like my other spots. I think it's 6 mm or smaller. Both halves look about the same to me. Parts of the edge look ragged or blurred to me. It looks like one even colour to me.",
+   "Your questions first, then cloud AI's My questions How can I tell whether it's changing? Can you look at the edge with me? What should I do if something changes in the weeks before my appointment? When will I know more? Will you need to do a biopsy during my visit? When would I get the results if you do any tests?"
+  ],
+  "planSeconds": 13.9,
+  "planFailed": false
+ }
+]

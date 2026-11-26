@@ -1,0 +1,2418 @@
+{
+  "localizationProtocolSha256": "243a78d36a66d9c8f1a747781340d07d0c8ead1ac7f64545a370a3c3f6eaaad8",
+  "fullFrameResultsSha256": "4db029cd9891c5493aeef59ad9f218bfc32b0b1a02814b281ca5754d3f4327bf",
+  "localized": 55,
+  "localizedConfirmed": 21,
+  "summary": {
+    "original": {
+      "fullFrame": {
+        "scorable": 21,
+        "correct": 6,
+        "accuracy": 0.2857142857142857,
+        "balancedAccuracy": 0.2857142857142857,
+        "coverage": 0.2857142857142857,
+        "intervals95": {
+          "accuracy": [
+            0.09523809523809523,
+            0.47619047619047616
+          ],
+          "balancedAccuracy": [
+            0.10714285714285714,
+            0.5
+          ],
+          "coverage": [
+            0.09523809523809523,
+            0.47619047619047616
+          ]
+        }
+      },
+      "cropped": {
+        "scorable": 21,
+        "correct": 7,
+        "accuracy": 0.3333333333333333,
+        "balancedAccuracy": 0.3214285714285714,
+        "coverage": 0.3333333333333333,
+        "intervals95": {
+          "accuracy": [
+            0.14285714285714285,
+            0.5238095238095238
+          ],
+          "balancedAccuracy": [
+            0.14285714285714285,
+            0.5357142857142857
+          ],
+          "coverage": [
+            0.14285714285714285,
+            0.5238095238095238
+          ]
+        }
+      },
+      "paired": {
+        "rightOnlyFullFrame": 1,
+        "rightOnlyCropped": 2
+      },
+      "fullFrameAnswersAll": 13,
+      "croppedAnswersAll": 16
+    },
+    "smoothed": {
+      "fullFrame": {
+        "scorable": 21,
+        "correct": 5,
+        "accuracy": 0.23809523809523808,
+        "balancedAccuracy": 0.25,
+        "coverage": 0.2857142857142857,
+        "intervals95": {
+          "accuracy": [
+            0.09523809523809523,
+            0.42857142857142855
+          ],
+          "balancedAccuracy": [
+            0.07142857142857142,
+            0.4642857142857143
+          ],
+          "coverage": [
+            0.09523809523809523,
+            0.47619047619047616
+          ]
+        }
+      },
+      "cropped": {
+        "scorable": 21,
+        "correct": 6,
+        "accuracy": 0.2857142857142857,
+        "balancedAccuracy": 0.2857142857142857,
+        "coverage": 0.3333333333333333,
+        "intervals95": {
+          "accuracy": [
+            0.09523809523809523,
+            0.47619047619047616
+          ],
+          "balancedAccuracy": [
+            0.10714285714285714,
+            0.5
+          ],
+          "coverage": [
+            0.14285714285714285,
+            0.5238095238095238
+          ]
+        }
+      },
+      "paired": {
+        "rightOnlyFullFrame": 0,
+        "rightOnlyCropped": 1
+      },
+      "fullFrameAnswersAll": 13,
+      "croppedAnswersAll": 16
+    }
+  },
+  "grabcutExploratory": {
+    "original": {
+      "fullFrame": {
+        "scorable": 21,
+        "correct": 6,
+        "accuracy": 0.2857142857142857,
+        "balancedAccuracy": 0.2857142857142857,
+        "coverage": 0.2857142857142857,
+        "intervals95": {
+          "accuracy": [
+            0.09523809523809523,
+            0.47619047619047616
+          ],
+          "balancedAccuracy": [
+            0.10714285714285714,
+            0.5
+          ],
+          "coverage": [
+            0.09523809523809523,
+            0.47619047619047616
+          ]
+        }
+      },
+      "cropped": {
+        "scorable": 21,
+        "correct": 15,
+        "accuracy": 0.7142857142857143,
+        "balancedAccuracy": 0.6785714285714286,
+        "coverage": 0.9047619047619048,
+        "intervals95": {
+          "accuracy": [
+            0.5238095238095238,
+            0.9047619047619048
+          ],
+          "balancedAccuracy": [
+            0.4642857142857143,
+            0.8928571428571428
+          ],
+          "coverage": [
+            0.7619047619047619,
+            1.0
+          ]
+        }
+      },
+      "paired": {
+        "rightOnlyFullFrame": 2,
+        "rightOnlyCropped": 11
+      },
+      "fullFrameAnswersAll": 13,
+      "croppedAnswersAll": 41
+    },
+    "smoothed": {
+      "fullFrame": {
+        "scorable": 21,
+        "correct": 5,
+        "accuracy": 0.23809523809523808,
+        "balancedAccuracy": 0.25,
+        "coverage": 0.2857142857142857,
+        "intervals95": {
+          "accuracy": [
+            0.09523809523809523,
+            0.42857142857142855
+          ],
+          "balancedAccuracy": [
+            0.07142857142857142,
+            0.4642857142857143
+          ],
+          "coverage": [
+            0.09523809523809523,
+            0.47619047619047616
+          ]
+        }
+      },
+      "cropped": {
+        "scorable": 21,
+        "correct": 15,
+        "accuracy": 0.7142857142857143,
+        "balancedAccuracy": 0.7142857142857143,
+        "coverage": 0.9047619047619048,
+        "intervals95": {
+          "accuracy": [
+            0.5238095238095238,
+            0.9047619047619048
+          ],
+          "balancedAccuracy": [
+            0.5,
+            0.8928571428571428
+          ],
+          "coverage": [
+            0.7619047619047619,
+            1.0
+          ]
+        }
+      },
+      "paired": {
+        "rightOnlyFullFrame": 2,
+        "rightOnlyCropped": 12
+      },
+      "fullFrameAnswersAll": 13,
+      "croppedAnswersAll": 41
+    }
+  },
+  "photos": [
+    {
+      "name": "PAT_419_833_148.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        30,
+        40,
+        68,
+        82
+      ],
+      "cropPixels": [
+        0,
+        0,
+        750,
+        750
+      ],
+      "rejection": [
+        "boundary touches frame",
+        "implausible area"
+      ],
+      "grabcutCropped": {
+        "original": "similar",
+        "smoothed": "different"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_378_769_36.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "different",
+        "smoothed": "different"
+      },
+      "box": [
+        41,
+        53,
+        67,
+        83
+      ],
+      "cropPixels": [
+        89,
+        135,
+        496,
+        542
+      ],
+      "rejection": [],
+      "grabcutCropped": {
+        "original": "similar",
+        "smoothed": "similar"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_91_354_332.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": null,
+      "cropPixels": null,
+      "rejection": [
+        "spot location uncertain or crop cannot contain the box"
+      ],
+      "grabcutCropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "grabcutRejection": [
+        "spot location uncertain or crop cannot contain the box"
+      ]
+    },
+    {
+      "name": "PAT_1468_3656_337.png",
+      "expected": "similar",
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        30,
+        32,
+        58,
+        64
+      ],
+      "cropPixels": [
+        30,
+        60,
+        630,
+        660
+      ],
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "grabcutCropped": {
+        "original": "similar",
+        "smoothed": "similar"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_1046_203_511.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        37,
+        37,
+        60,
+        64
+      ],
+      "cropPixels": [
+        39,
+        44,
+        220,
+        225
+      ],
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "grabcutCropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "grabcutRejection": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "name": "PAT_1723_3218_111.png",
+      "expected": "different",
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        35,
+        30,
+        75,
+        75
+      ],
+      "cropPixels": [
+        0,
+        0,
+        768,
+        768
+      ],
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "grabcutCropped": {
+        "original": "similar",
+        "smoothed": "different"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_1536_1819_562.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": null,
+      "cropPixels": null,
+      "rejection": [
+        "spot location uncertain or crop cannot contain the box"
+      ],
+      "grabcutCropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "grabcutRejection": [
+        "spot location uncertain or crop cannot contain the box"
+      ]
+    },
+    {
+      "name": "PAT_803_1522_907.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        38,
+        50,
+        72,
+        72
+      ],
+      "cropPixels": [
+        95,
+        116,
+        747,
+        768
+      ],
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "grabcutCropped": {
+        "original": "similar",
+        "smoothed": "similar"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_1575_2516_618.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": null,
+      "cropPixels": null,
+      "rejection": [
+        "spot location uncertain or crop cannot contain the box"
+      ],
+      "grabcutCropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "grabcutRejection": [
+        "spot location uncertain or crop cannot contain the box"
+      ]
+    },
+    {
+      "name": "PAT_1769_3342_63.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": null,
+      "cropPixels": null,
+      "rejection": [
+        "spot location uncertain or crop cannot contain the box"
+      ],
+      "grabcutCropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "grabcutRejection": [
+        "spot location uncertain or crop cannot contain the box"
+      ]
+    },
+    {
+      "name": "PAT_1376_1297_686.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        38,
+        38,
+        54,
+        56
+      ],
+      "cropPixels": [
+        180,
+        187,
+        526,
+        533
+      ],
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "grabcutCropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "grabcutRejection": [
+        "weak contrast"
+      ]
+    },
+    {
+      "name": "PAT_313_669_935.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        28,
+        43,
+        68,
+        80
+      ],
+      "cropPixels": [
+        0,
+        0,
+        454,
+        454
+      ],
+      "rejection": [
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "grabcutCropped": {
+        "original": "similar",
+        "smoothed": "similar"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_138_206_507.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        24,
+        12,
+        85,
+        88
+      ],
+      "cropPixels": [
+        0,
+        0,
+        768,
+        768
+      ],
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area"
+      ],
+      "grabcutCropped": {
+        "original": "similar",
+        "smoothed": "similar"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_1141_526_416.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": null,
+      "cropPixels": null,
+      "rejection": [
+        "spot location uncertain or crop cannot contain the box"
+      ],
+      "grabcutCropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "grabcutRejection": [
+        "spot location uncertain or crop cannot contain the box"
+      ]
+    },
+    {
+      "name": "PAT_1581_2570_738.png",
+      "expected": null,
+      "full": {
+        "original": "different",
+        "smoothed": "different"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": null,
+      "cropPixels": null,
+      "rejection": [
+        "spot location uncertain or crop cannot contain the box"
+      ],
+      "grabcutCropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "grabcutRejection": [
+        "spot location uncertain or crop cannot contain the box"
+      ]
+    },
+    {
+      "name": "PAT_1906_3798_588.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        30,
+        45,
+        68,
+        69
+      ],
+      "cropPixels": [
+        6,
+        21,
+        411,
+        426
+      ],
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "grabcutCropped": {
+        "original": "similar",
+        "smoothed": "similar"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_275_424_966.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        33,
+        32,
+        76,
+        76
+      ],
+      "cropPixels": [
+        0,
+        0,
+        768,
+        768
+      ],
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "grabcutCropped": {
+        "original": "different",
+        "smoothed": "different"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_1245_844_471.png",
+      "expected": "similar",
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "similar",
+        "smoothed": "similar"
+      },
+      "box": [
+        36,
+        41,
+        66,
+        64
+      ],
+      "cropPixels": [
+        58,
+        65,
+        385,
+        392
+      ],
+      "rejection": [],
+      "grabcutCropped": {
+        "original": "similar",
+        "smoothed": "similar"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_191_294_419.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        26,
+        27,
+        70,
+        71
+      ],
+      "cropPixels": [
+        0,
+        0,
+        767,
+        767
+      ],
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "grabcutCropped": {
+        "original": "different",
+        "smoothed": "different"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_1036_169_687.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": null,
+      "cropPixels": null,
+      "rejection": [
+        "spot location uncertain or crop cannot contain the box"
+      ],
+      "grabcutCropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "grabcutRejection": [
+        "spot location uncertain or crop cannot contain the box"
+      ]
+    },
+    {
+      "name": "PAT_375_763_732.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        32,
+        34,
+        70,
+        63
+      ],
+      "cropPixels": [
+        8,
+        2,
+        236,
+        230
+      ],
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "grabcutCropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "grabcutRejection": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "name": "PAT_1441_1531_670.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        40,
+        46,
+        61,
+        58
+      ],
+      "cropPixels": [
+        185,
+        197,
+        589,
+        601
+      ],
+      "rejection": [
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "grabcutCropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "grabcutRejection": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "name": "PAT_1407_1402_734.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": null,
+      "cropPixels": null,
+      "rejection": [
+        "spot location uncertain or crop cannot contain the box"
+      ],
+      "grabcutCropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "grabcutRejection": [
+        "spot location uncertain or crop cannot contain the box"
+      ]
+    },
+    {
+      "name": "PAT_1754_3308_783.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": null,
+      "cropPixels": null,
+      "rejection": [
+        "spot location uncertain or crop cannot contain the box"
+      ],
+      "grabcutCropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "grabcutRejection": [
+        "spot location uncertain or crop cannot contain the box"
+      ]
+    },
+    {
+      "name": "PAT_406_1542_754.png",
+      "expected": "similar",
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        42,
+        48,
+        65,
+        70
+      ],
+      "cropPixels": [
+        189,
+        232,
+        631,
+        674
+      ],
+      "rejection": [
+        "unstable area"
+      ],
+      "grabcutCropped": {
+        "original": "similar",
+        "smoothed": "similar"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_319_678_357.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        40,
+        46,
+        62,
+        66
+      ],
+      "cropPixels": [
+        180,
+        218,
+        603,
+        641
+      ],
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "grabcutCropped": {
+        "original": "different",
+        "smoothed": "different"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_2114_4609_615.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": null,
+      "cropPixels": null,
+      "rejection": [
+        "spot location uncertain or crop cannot contain the box"
+      ],
+      "grabcutCropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "grabcutRejection": [
+        "spot location uncertain or crop cannot contain the box"
+      ]
+    },
+    {
+      "name": "PAT_719_1361_234.png",
+      "expected": "different",
+      "full": {
+        "original": "different",
+        "smoothed": "different"
+      },
+      "cropped": {
+        "original": "different",
+        "smoothed": "different"
+      },
+      "box": [
+        22,
+        28,
+        70,
+        88
+      ],
+      "cropPixels": [
+        0,
+        0,
+        768,
+        768
+      ],
+      "rejection": [],
+      "grabcutCropped": {
+        "original": "different",
+        "smoothed": "different"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_185_285_97.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        26,
+        22,
+        78,
+        74
+      ],
+      "cropPixels": [
+        0,
+        0,
+        768,
+        768
+      ],
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "grabcutCropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "grabcutRejection": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "name": "PAT_212_327_532.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        25,
+        50,
+        85,
+        92
+      ],
+      "cropPixels": [
+        1,
+        0,
+        768,
+        767
+      ],
+      "rejection": [
+        "boundary touches frame"
+      ],
+      "grabcutCropped": {
+        "original": "similar",
+        "smoothed": "different"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_1063_269_755.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": null,
+      "cropPixels": null,
+      "rejection": [
+        "spot location uncertain or crop cannot contain the box"
+      ],
+      "grabcutCropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "grabcutRejection": [
+        "spot location uncertain or crop cannot contain the box"
+      ]
+    },
+    {
+      "name": "PAT_1593_2651_122.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": null,
+      "cropPixels": null,
+      "rejection": [
+        "spot location uncertain or crop cannot contain the box"
+      ],
+      "grabcutCropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "grabcutRejection": [
+        "spot location uncertain or crop cannot contain the box"
+      ]
+    },
+    {
+      "name": "PAT_1410_1410_46.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        40,
+        42,
+        75,
+        72
+      ],
+      "cropPixels": [
+        96,
+        96,
+        768,
+        768
+      ],
+      "rejection": [
+        "unstable axis ratio",
+        "boundary touches frame"
+      ],
+      "grabcutCropped": {
+        "original": "different",
+        "smoothed": "different"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_878_1663_7.png",
+      "expected": "similar",
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        38,
+        40,
+        62,
+        64
+      ],
+      "cropPixels": [
+        153,
+        168,
+        614,
+        629
+      ],
+      "rejection": [
+        "unstable area"
+      ],
+      "grabcutCropped": {
+        "original": "different",
+        "smoothed": "different"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_1707_3148_237.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        30,
+        40,
+        65,
+        75
+      ],
+      "cropPixels": [
+        28,
+        96,
+        700,
+        768
+      ],
+      "rejection": [
+        "unstable axis ratio",
+        "boundary touches frame"
+      ],
+      "grabcutCropped": {
+        "original": "different",
+        "smoothed": "different"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_562_1110_360.png",
+      "expected": "different",
+      "full": {
+        "original": "different",
+        "smoothed": "different"
+      },
+      "cropped": {
+        "original": "different",
+        "smoothed": "different"
+      },
+      "box": [
+        30,
+        31,
+        74,
+        78
+      ],
+      "cropPixels": [
+        0,
+        0,
+        763,
+        763
+      ],
+      "rejection": [],
+      "grabcutCropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "grabcutRejection": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "name": "PAT_824_1561_796.png",
+      "expected": "similar",
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        43,
+        42,
+        58,
+        60
+      ],
+      "cropPixels": [
+        214,
+        218,
+        560,
+        564
+      ],
+      "rejection": [
+        "unstable axis ratio"
+      ],
+      "grabcutCropped": {
+        "original": "similar",
+        "smoothed": "similar"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_268_413_643.png",
+      "expected": "different",
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        22,
+        30,
+        65,
+        65
+      ],
+      "cropPixels": [
+        0,
+        0,
+        768,
+        768
+      ],
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area"
+      ],
+      "grabcutCropped": {
+        "original": "different",
+        "smoothed": "different"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_1027_128_854.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": null,
+      "cropPixels": null,
+      "rejection": [
+        "spot location uncertain or crop cannot contain the box"
+      ],
+      "grabcutCropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "grabcutRejection": [
+        "spot location uncertain or crop cannot contain the box"
+      ]
+    },
+    {
+      "name": "PAT_615_1167_722.png",
+      "expected": "similar",
+      "full": {
+        "original": "similar",
+        "smoothed": "similar"
+      },
+      "cropped": {
+        "original": "similar",
+        "smoothed": "similar"
+      },
+      "box": [
+        34,
+        37,
+        67,
+        67
+      ],
+      "cropPixels": [
+        70,
+        82,
+        704,
+        716
+      ],
+      "rejection": [],
+      "grabcutCropped": {
+        "original": "similar",
+        "smoothed": "similar"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_63_1075_498.png",
+      "expected": "similar",
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "similar",
+        "smoothed": "different"
+      },
+      "box": [
+        27,
+        30,
+        70,
+        78
+      ],
+      "cropPixels": [
+        0,
+        0,
+        768,
+        768
+      ],
+      "rejection": [],
+      "grabcutCropped": {
+        "original": "similar",
+        "smoothed": "different"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_202_307_424.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "different",
+        "smoothed": "different"
+      },
+      "box": [
+        37,
+        43,
+        53,
+        58
+      ],
+      "cropPixels": [
+        191,
+        233,
+        499,
+        541
+      ],
+      "rejection": [],
+      "grabcutCropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "grabcutRejection": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "name": "PAT_1624_2807_679.png",
+      "expected": "similar",
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        32,
+        37,
+        69,
+        72
+      ],
+      "cropPixels": [
+        24,
+        43,
+        566,
+        585
+      ],
+      "rejection": [
+        "unstable area"
+      ],
+      "grabcutCropped": {
+        "original": "similar",
+        "smoothed": "similar"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_223_1067_569.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": null,
+      "cropPixels": null,
+      "rejection": [
+        "spot location uncertain or crop cannot contain the box"
+      ],
+      "grabcutCropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "grabcutRejection": [
+        "spot location uncertain or crop cannot contain the box"
+      ]
+    },
+    {
+      "name": "PAT_691_1311_2.png",
+      "expected": null,
+      "full": {
+        "original": "different",
+        "smoothed": "different"
+      },
+      "cropped": {
+        "original": "different",
+        "smoothed": "different"
+      },
+      "box": [
+        38,
+        31,
+        76,
+        72
+      ],
+      "cropPixels": [
+        0,
+        0,
+        768,
+        768
+      ],
+      "rejection": [],
+      "grabcutCropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "grabcutRejection": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "name": "PAT_1402_1376_160.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": null,
+      "cropPixels": null,
+      "rejection": [
+        "spot location uncertain or crop cannot contain the box"
+      ],
+      "grabcutCropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "grabcutRejection": [
+        "spot location uncertain or crop cannot contain the box"
+      ]
+    },
+    {
+      "name": "PAT_413_819_550.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": null,
+      "cropPixels": null,
+      "rejection": [
+        "spot location uncertain or crop cannot contain the box"
+      ],
+      "grabcutCropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "grabcutRejection": [
+        "spot location uncertain or crop cannot contain the box"
+      ]
+    },
+    {
+      "name": "PAT_65_101_847.png",
+      "expected": null,
+      "full": {
+        "original": "different",
+        "smoothed": "different"
+      },
+      "cropped": {
+        "original": "different",
+        "smoothed": "different"
+      },
+      "box": [
+        35,
+        36,
+        67,
+        68
+      ],
+      "cropPixels": [
+        84,
+        91,
+        699,
+        706
+      ],
+      "rejection": [],
+      "grabcutCropped": {
+        "original": "different",
+        "smoothed": "different"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_423_839_717.png",
+      "expected": null,
+      "full": {
+        "original": "different",
+        "smoothed": "different"
+      },
+      "cropped": {
+        "original": "different",
+        "smoothed": "different"
+      },
+      "box": [
+        18,
+        54,
+        78,
+        88
+      ],
+      "cropPixels": [
+        0,
+        1,
+        767,
+        768
+      ],
+      "rejection": [],
+      "grabcutCropped": {
+        "original": "different",
+        "smoothed": "different"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_267_1061_152.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        30,
+        43,
+        51,
+        63
+      ],
+      "cropPixels": [
+        91,
+        171,
+        427,
+        507
+      ],
+      "rejection": [
+        "boundary touches frame"
+      ],
+      "grabcutCropped": {
+        "original": "different",
+        "smoothed": "different"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_1931_3879_727.png",
+      "expected": null,
+      "full": {
+        "original": "different",
+        "smoothed": "different"
+      },
+      "cropped": {
+        "original": "different",
+        "smoothed": "different"
+      },
+      "box": [
+        35,
+        48,
+        80,
+        85
+      ],
+      "cropPixels": [
+        0,
+        0,
+        768,
+        768
+      ],
+      "rejection": [],
+      "grabcutCropped": {
+        "original": "similar",
+        "smoothed": "different"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_645_1300_463.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        39,
+        37,
+        75,
+        69
+      ],
+      "cropPixels": [
+        76,
+        61,
+        768,
+        753
+      ],
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area"
+      ],
+      "grabcutCropped": {
+        "original": "similar",
+        "smoothed": "similar"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_581_1114_116.png",
+      "expected": "different",
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        21,
+        25,
+        60,
+        80
+      ],
+      "cropPixels": [
+        0,
+        0,
+        767,
+        767
+      ],
+      "rejection": [
+        "boundary touches frame"
+      ],
+      "grabcutCropped": {
+        "original": "different",
+        "smoothed": "different"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_1713_3179_888.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        20,
+        40,
+        70,
+        68
+      ],
+      "cropPixels": [
+        0,
+        0,
+        768,
+        768
+      ],
+      "rejection": [
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "grabcutCropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "grabcutRejection": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "name": "PAT_271_418_14.png",
+      "expected": "similar",
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        30,
+        25,
+        72,
+        82
+      ],
+      "cropPixels": [
+        0,
+        0,
+        753,
+        753
+      ],
+      "rejection": [
+        "boundary touches frame"
+      ],
+      "grabcutCropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "grabcutRejection": [
+        "weak contrast"
+      ]
+    },
+    {
+      "name": "PAT_49_75_326.png",
+      "expected": null,
+      "full": {
+        "original": "different",
+        "smoothed": "different"
+      },
+      "cropped": {
+        "original": "different",
+        "smoothed": "different"
+      },
+      "box": [
+        18,
+        15,
+        78,
+        88
+      ],
+      "cropPixels": [
+        0,
+        0,
+        570,
+        570
+      ],
+      "rejection": [],
+      "grabcutCropped": {
+        "original": "different",
+        "smoothed": "different"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_53_1144_892.png",
+      "expected": "different",
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        32,
+        35,
+        77,
+        72
+      ],
+      "cropPixels": [
+        0,
+        0,
+        768,
+        768
+      ],
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "grabcutCropped": {
+        "original": "different",
+        "smoothed": "different"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_868_1657_698.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": null,
+      "cropPixels": null,
+      "rejection": [
+        "spot location uncertain or crop cannot contain the box"
+      ],
+      "grabcutCropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "grabcutRejection": [
+        "spot location uncertain or crop cannot contain the box"
+      ]
+    },
+    {
+      "name": "PAT_167_258_711.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "different",
+        "smoothed": "different"
+      },
+      "box": [
+        44,
+        36,
+        65,
+        53
+      ],
+      "cropPixels": [
+        216,
+        139,
+        620,
+        543
+      ],
+      "rejection": [],
+      "grabcutCropped": {
+        "original": "similar",
+        "smoothed": "different"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_649_1233_229.png",
+      "expected": "different",
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        26,
+        30,
+        66,
+        66
+      ],
+      "cropPixels": [
+        0,
+        0,
+        750,
+        750
+      ],
+      "rejection": [
+        "unstable axis ratio",
+        "boundary touches frame"
+      ],
+      "grabcutCropped": {
+        "original": "similar",
+        "smoothed": "similar"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_1308_1095_117.png",
+      "expected": "similar",
+      "full": {
+        "original": "similar",
+        "smoothed": "different"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        40,
+        41,
+        60,
+        63
+      ],
+      "cropPixels": [
+        139,
+        150,
+        478,
+        489
+      ],
+      "rejection": [
+        "unstable axis ratio"
+      ],
+      "grabcutCropped": {
+        "original": "similar",
+        "smoothed": "similar"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_211_319_777.png",
+      "expected": null,
+      "full": {
+        "original": "different",
+        "smoothed": "different"
+      },
+      "cropped": {
+        "original": "different",
+        "smoothed": "different"
+      },
+      "box": [
+        40,
+        42,
+        68,
+        72
+      ],
+      "cropPixels": [
+        89,
+        101,
+        479,
+        491
+      ],
+      "rejection": [],
+      "grabcutCropped": {
+        "original": "different",
+        "smoothed": "different"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_814_1532_545.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        38,
+        35,
+        68,
+        78
+      ],
+      "cropPixels": [
+        0,
+        0,
+        768,
+        768
+      ],
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "grabcutCropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "grabcutRejection": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "name": "PAT_721_1365_819.png",
+      "expected": "similar",
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        37,
+        31,
+        60,
+        60
+      ],
+      "cropPixels": [
+        91,
+        69,
+        635,
+        613
+      ],
+      "rejection": [
+        "boundary touches frame"
+      ],
+      "grabcutCropped": {
+        "original": "similar",
+        "smoothed": "similar"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_751_1497_215.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        28,
+        35,
+        62,
+        68
+      ],
+      "cropPixels": [
+        19,
+        69,
+        672,
+        722
+      ],
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "grabcutCropped": {
+        "original": "different",
+        "smoothed": "different"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_454_884_28.png",
+      "expected": "similar",
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        20,
+        18,
+        83,
+        82
+      ],
+      "cropPixels": [
+        0,
+        0,
+        249,
+        249
+      ],
+      "rejection": [
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "grabcutCropped": {
+        "original": "similar",
+        "smoothed": "similar"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_1350_1230_878.png",
+      "expected": "similar",
+      "full": {
+        "original": "similar",
+        "smoothed": "similar"
+      },
+      "cropped": {
+        "original": "similar",
+        "smoothed": "similar"
+      },
+      "box": [
+        37,
+        34,
+        63,
+        62
+      ],
+      "cropPixels": [
+        74,
+        48,
+        351,
+        325
+      ],
+      "rejection": [],
+      "grabcutCropped": {
+        "original": "different",
+        "smoothed": "different"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_906_1723_560.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        38,
+        30,
+        66,
+        75
+      ],
+      "cropPixels": [
+        0,
+        0,
+        768,
+        768
+      ],
+      "rejection": [
+        "weak contrast",
+        "implausible area"
+      ],
+      "grabcutCropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "grabcutRejection": [
+        "weak contrast"
+      ]
+    },
+    {
+      "name": "PAT_641_3704_317.png",
+      "expected": "similar",
+      "full": {
+        "original": "similar",
+        "smoothed": "similar"
+      },
+      "cropped": {
+        "original": "similar",
+        "smoothed": "similar"
+      },
+      "box": [
+        37,
+        41,
+        63,
+        60
+      ],
+      "cropPixels": [
+        131,
+        134,
+        619,
+        622
+      ],
+      "rejection": [],
+      "grabcutCropped": {
+        "original": "similar",
+        "smoothed": "similar"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_337_706_254.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        28,
+        33,
+        75,
+        80
+      ],
+      "cropPixels": [
+        0,
+        1,
+        767,
+        768
+      ],
+      "rejection": [
+        "weak contrast",
+        "boundary touches frame"
+      ],
+      "grabcutCropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "grabcutRejection": [
+        "weak contrast"
+      ]
+    },
+    {
+      "name": "PAT_2109_4598_112.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        27,
+        10,
+        75,
+        85
+      ],
+      "cropPixels": [
+        1,
+        0,
+        768,
+        767
+      ],
+      "rejection": [
+        "boundary touches frame"
+      ],
+      "grabcutCropped": {
+        "original": "similar",
+        "smoothed": "similar"
+      },
+      "grabcutRejection": []
+    },
+    {
+      "name": "PAT_1893_3761_666.png",
+      "expected": null,
+      "full": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "cropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "box": [
+        37,
+        36,
+        55,
+        57
+      ],
+      "cropPixels": [
+        106,
+        109,
+        393,
+        396
+      ],
+      "rejection": [
+        "weak contrast",
+        "implausible area"
+      ],
+      "grabcutCropped": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      },
+      "grabcutRejection": [
+        "weak contrast"
+      ]
+    }
+  ]
+}

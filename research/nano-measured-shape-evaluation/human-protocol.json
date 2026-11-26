@@ -1,0 +1,542 @@
+{
+  "frozenAt": "2026-11-19T06:37:00.941830+00:00",
+  "study": "measured-shape-human-development-v1",
+  "developmentIds": [
+    "ISIC_0076308",
+    "ISIC_0128157",
+    "ISIC_0151213",
+    "ISIC_0223542",
+    "ISIC_0136183",
+    "ISIC_0269099",
+    "ISIC_0111929",
+    "ISIC_0151457",
+    "ISIC_0153871",
+    "ISIC_0174246",
+    "ISIC_0290539",
+    "ISIC_0110461",
+    "ISIC_0293021",
+    "ISIC_0215795",
+    "ISIC_0251086",
+    "ISIC_0266256",
+    "ISIC_0301199",
+    "ISIC_0124837",
+    "ISIC_0110707",
+    "ISIC_0206688",
+    "ISIC_0109936",
+    "ISIC_0111820",
+    "ISIC_0167043",
+    "ISIC_0206951"
+  ],
+  "options": {
+    "expectedInputs": [
+      {
+        "type": "text",
+        "languages": [
+          "en"
+        ]
+      },
+      {
+        "type": "image"
+      }
+    ],
+    "expectedOutputs": [
+      {
+        "type": "text",
+        "languages": [
+          "en"
+        ]
+      }
+    ],
+    "temperature": 0,
+    "topK": 3
+  },
+  "inferenceAPI": "Firebase AI Logic getGenerativeModel/generateContent",
+  "mode": "ONLY_ON_DEVICE",
+  "expectedSessions": 20,
+  "expectedMaskRejections": 4,
+  "humanArm": "FROZEN",
+  "developmentGate": {
+    "minimumCorrect": 12,
+    "denominator": 24,
+    "maximumUnsupported": 2
+  },
+  "selectionPriority": [
+    "automatic_text",
+    "human_text",
+    "photo_measurements"
+  ],
+  "reservedGroups": 40,
+  "reservedImagesAndCompanions": 217,
+  "holdoutOpened": false,
+  "hashes": {
+    "evaluation-plan.md": "8ea1a459921b22073f7c52f18e96fb88b554a80638163568a530f14712221f54",
+    "geometry.py": "902d36901b193d3cf8b5cb99fae1ddb3ebefbbf76a0f52f9dc9709db61fe04f6",
+    "common.py": "754657f47f4a0b6e24223e0c0e0ffbcf0cce7ba05dadff05a46d7ba03dbb46db",
+    "prepare.py": "35bb36b40bb41661300985545b0fac75bb500d232c21e64ac26dade1170304bc",
+    "prepared.json": "7cdfb15b420aee1e68e8ab4159a708fa5dda1aa7086c5d70817af63c626905fe",
+    "baseline.json": "3c262cf8e118637af0d2997ec250254896ab1cb5e2b3ea877e4b653d9597e20c",
+    "text-prompt.txt": "a149acfafd89d6a9573b06b2416be7533a067135f7b91833229f9d8b3e6b6ef1",
+    "photo-measurements-prompt.txt": "f88bdca09bfdfcb94b03a396512074a69e6c42baa9d7c51cf9e0e5da33128b64",
+    "run.mjs": "738f45901f0e8a36a1ec27f62f4d7dd3585180bd1582d8dd9d175322ff57619d",
+    "runtime.mjs": "937c0896d24211a0a0741bf7c95c397cbc78c564e2d1f28a10190d34c9ec0742",
+    "freeze.py": "702e0d2c24bee253937f17168a472b98efb1e21b1d961d9ea00baa16ce111a54",
+    "browser/runner.js": "bd78225713dcbf320e4e619f8faa106866e088b7802e026259475481be7277cd",
+    "browser/instrument.js": "65467de6ea0055b6a4b53eb0e182fc5540b880c56bb08bee2d519665241bb94b",
+    "browser/index.html": "6867dda947585b140502b0327a6d5ccd48ae3b98867978f5e8617324ca765dc2",
+    "browser/manifest.json": "e460e1997a23fff5d6df51ec494b071d3c0e574ea0760e3d7b71af301b6525ec",
+    "tracing_server.py": "ca8fca0a9a4cc09286e5733a7cde1c0cfd006c2763d5ab78b7229d5ad2940b17",
+    "ui/index.html": "a2ad71bb0ea8d4a15be09ce49f5afef190cb00e2d08dc1164dbcf3273fc02f7f",
+    "ui/tracing.js": "585f5ebca649627425af45cfd933acb3a9ef15ce980d31221bc62dd10bd32a81",
+    "ui/style.css": "ce6bf93cca832bef8cc710d0312855e056d7cb959e5c1289dd622d9f5112fbdb",
+    "../nano-feature-retrieval-evaluation/data/split.json": "fe43212dc63a939ee60d6ce368ec44d6ea3b0098b1f82e5e0f3d9df4131e315f",
+    "../nano-feature-retrieval-evaluation/target-annotations.json": "8fe6f59395681990a9e5b2f36a1a2b9e8079d801badf2e3c0f9ad99950b9ba80",
+    "../nano-outline-evaluation/mask-qc.json": "b69c06139627f2dccea129b33895ad4f971884b6f41cdedd83192830b1602f12",
+    "../nano-outline-evaluation/prepared.json": "008deec5498f9eb57ce01214d5f4b8fb9b2dc2f1a6f5e5c8eef50a934d4f3692",
+    "../nano-outline-evaluation/parameters.json": "aaae17514e7d53e0607f76b6f6e03c42e261640ebf7817fd99d3abc10be56f79",
+    "../nano-outline-evaluation/silhouette.py": "1dc01faa3f2ea3d2b483157b1ea8781f285a39ad0c388e0e76e18c2ca70319e5",
+    "../nano-feature-retrieval-evaluation/shape_features.py": "742ce894cba12de5fcbe2f78041ebd12b2ad67a1bc1bf584765d3d523c209bfa",
+    "../../website/src/infrastructure/firebase/local-mole-analyzer.ts": "2bf1ac371f2eba9b06b93ff51711470b3509adcf0a38f733b7093de718e7ff1c",
+    "../../website/src/infrastructure/firebase/cloud-education.ts": "d3fc2ac009a4e764542319d66d422e181353c0af9d68de90540bd482159f2f13",
+    "../../website/src/infrastructure/firebase/config.ts": "7bda17d370962cc46c3d0aa0bb708f357074cab16d74317fef1238988afe6c5e",
+    "extension/index.html": "ed10b6124eff55ed083178132050c0e85fe34fcd897dcd43186d4ce95d0c0cdb",
+    "extension/manifest.json": "e460e1997a23fff5d6df51ec494b071d3c0e574ea0760e3d7b71af301b6525ec",
+    "extension/assets/index-CI_8hdKP.js": "a03c513f6cd0523314e0379a6031cf37755598329ceff704ed96950353b8657a",
+    "protocol.json": "c9c80524d5d3a2d6277d451644b72cc9d63922740c66cd6a663e852088159ab2",
+    "human-traces.json": "d035bd6a22e9236bfb5ab206591c1f809292ad116b90fe9f315399ecfa21103b",
+    "human-prepared.json": "81cf0867ad4c2be071e222c5a0a4d5bfe744cbc573be14b4a469c468be346aad",
+    "prepare_human.py": "8a2757fa6624b0ce3182202e5a0fb9d122002ca3560248849d9d8e2ea9ef7fb7",
+    "run-human.mjs": "b4e9764ffdb9c45c7036c1ec9870d8644435fc9e6596c7151be38ffe14494366",
+    "integrity.py": "23398accd348c12ea4a14e0faee20f5408905b896c83485b69ce4ac37f949c22",
+    "human-collection-interface.json": "f963c8fe1c77177ca3cfc0767317878c6dff353a6dd9c6f5b3e1546744f883fc"
+  },
+  "jobs": [
+    {
+      "index": 0,
+      "targetId": "ISIC_0076308",
+      "condition": "human_text",
+      "status": "SCHEDULED",
+      "parts": [
+        {
+          "type": "text",
+          "value": "Explain only the supplied outline measurements in one short plain-English sentence. Local code, not you, has selected the shape category. Copy CODE CATEGORY exactly. ROUND means approximately equal length and width (ratio below 1.25); OVAL means moderately longer than wide (1.25 to below 1.8); ELONGATED means clearly stretched and narrow (1.8 or more). Describe that length-to-width relationship. You may restate supplied numbers but must not invent measurements. Do not infer color, border texture, symmetry, hairs, position, lobes, physical size, diagnosis, risk, or medical advice. The outline may be imperfect; these numbers are not a clinical assessment. Return one line: SHAPE: ROUND, OVAL, or ELONGATED | one short explanation of the supplied length-to-width relationship. If the supplied data cannot be explained, return SHAPE: UNCERTAIN | a short data limitation."
+        },
+        {
+          "type": "text",
+          "value": "Computed outline measurements (image pixels, not physical size): length=35.146 px; width=32.833 px; length/width=1.070425; axis angle=78.131 degrees clockwise from image right, modulo 180. CODE CATEGORY: ROUND."
+        }
+      ],
+      "inputSha256": "74388a7b531f9f088d7f6bafd2cb046a505f6872ac6dc3ff4ed8ec3218ec1dd4",
+      "codeCategory": "ROUND",
+      "rejection": null
+    },
+    {
+      "index": 1,
+      "targetId": "ISIC_0128157",
+      "condition": "human_text",
+      "status": "SCHEDULED",
+      "parts": [
+        {
+          "type": "text",
+          "value": "Explain only the supplied outline measurements in one short plain-English sentence. Local code, not you, has selected the shape category. Copy CODE CATEGORY exactly. ROUND means approximately equal length and width (ratio below 1.25); OVAL means moderately longer than wide (1.25 to below 1.8); ELONGATED means clearly stretched and narrow (1.8 or more). Describe that length-to-width relationship. You may restate supplied numbers but must not invent measurements. Do not infer color, border texture, symmetry, hairs, position, lobes, physical size, diagnosis, risk, or medical advice. The outline may be imperfect; these numbers are not a clinical assessment. Return one line: SHAPE: ROUND, OVAL, or ELONGATED | one short explanation of the supplied length-to-width relationship. If the supplied data cannot be explained, return SHAPE: UNCERTAIN | a short data limitation."
+        },
+        {
+          "type": "text",
+          "value": "Computed outline measurements (image pixels, not physical size): length=43.769 px; width=35.328 px; length/width=1.238939; axis angle=16.888 degrees clockwise from image right, modulo 180. CODE CATEGORY: ROUND."
+        }
+      ],
+      "inputSha256": "271a91b9eadb55677c658515ebcc2918ad886174484c60802f8a7d1963ffc983",
+      "codeCategory": "ROUND",
+      "rejection": null
+    },
+    {
+      "index": 2,
+      "targetId": "ISIC_0151213",
+      "condition": "human_text",
+      "status": "SCHEDULED",
+      "parts": [
+        {
+          "type": "text",
+          "value": "Explain only the supplied outline measurements in one short plain-English sentence. Local code, not you, has selected the shape category. Copy CODE CATEGORY exactly. ROUND means approximately equal length and width (ratio below 1.25); OVAL means moderately longer than wide (1.25 to below 1.8); ELONGATED means clearly stretched and narrow (1.8 or more). Describe that length-to-width relationship. You may restate supplied numbers but must not invent measurements. Do not infer color, border texture, symmetry, hairs, position, lobes, physical size, diagnosis, risk, or medical advice. The outline may be imperfect; these numbers are not a clinical assessment. Return one line: SHAPE: ROUND, OVAL, or ELONGATED | one short explanation of the supplied length-to-width relationship. If the supplied data cannot be explained, return SHAPE: UNCERTAIN | a short data limitation."
+        },
+        {
+          "type": "text",
+          "value": "Computed outline measurements (image pixels, not physical size): length=39.886 px; width=29.725 px; length/width=1.341808; axis angle=8.044 degrees clockwise from image right, modulo 180. CODE CATEGORY: OVAL."
+        }
+      ],
+      "inputSha256": "db49dde2a6b995cbfc93d21d7c76580ccc7817c83dbbb738e48688050ecee043",
+      "codeCategory": "OVAL",
+      "rejection": null
+    },
+    {
+      "index": 3,
+      "targetId": "ISIC_0223542",
+      "condition": "human_text",
+      "status": "SCHEDULED",
+      "parts": [
+        {
+          "type": "text",
+          "value": "Explain only the supplied outline measurements in one short plain-English sentence. Local code, not you, has selected the shape category. Copy CODE CATEGORY exactly. ROUND means approximately equal length and width (ratio below 1.25); OVAL means moderately longer than wide (1.25 to below 1.8); ELONGATED means clearly stretched and narrow (1.8 or more). Describe that length-to-width relationship. You may restate supplied numbers but must not invent measurements. Do not infer color, border texture, symmetry, hairs, position, lobes, physical size, diagnosis, risk, or medical advice. The outline may be imperfect; these numbers are not a clinical assessment. Return one line: SHAPE: ROUND, OVAL, or ELONGATED | one short explanation of the supplied length-to-width relationship. If the supplied data cannot be explained, return SHAPE: UNCERTAIN | a short data limitation."
+        },
+        {
+          "type": "text",
+          "value": "Computed outline measurements (image pixels, not physical size): length=35.041 px; width=22.181 px; length/width=1.579741; axis angle=29.390 degrees clockwise from image right, modulo 180. CODE CATEGORY: OVAL."
+        }
+      ],
+      "inputSha256": "9c7798b048ec213c33366f25c4931c2ad2997bf3fc4701d86027a82c6e2394f4",
+      "codeCategory": "OVAL",
+      "rejection": null
+    },
+    {
+      "index": 4,
+      "targetId": "ISIC_0136183",
+      "condition": "human_text",
+      "status": "SCHEDULED",
+      "parts": [
+        {
+          "type": "text",
+          "value": "Explain only the supplied outline measurements in one short plain-English sentence. Local code, not you, has selected the shape category. Copy CODE CATEGORY exactly. ROUND means approximately equal length and width (ratio below 1.25); OVAL means moderately longer than wide (1.25 to below 1.8); ELONGATED means clearly stretched and narrow (1.8 or more). Describe that length-to-width relationship. You may restate supplied numbers but must not invent measurements. Do not infer color, border texture, symmetry, hairs, position, lobes, physical size, diagnosis, risk, or medical advice. The outline may be imperfect; these numbers are not a clinical assessment. Return one line: SHAPE: ROUND, OVAL, or ELONGATED | one short explanation of the supplied length-to-width relationship. If the supplied data cannot be explained, return SHAPE: UNCERTAIN | a short data limitation."
+        },
+        {
+          "type": "text",
+          "value": "Computed outline measurements (image pixels, not physical size): length=21.081 px; width=16.113 px; length/width=1.308296; axis angle=59.653 degrees clockwise from image right, modulo 180. CODE CATEGORY: OVAL."
+        }
+      ],
+      "inputSha256": "2d7775ccedd86abd708a5a8a0bef259cb2040961c7e74654e0a195772cd790b9",
+      "codeCategory": "OVAL",
+      "rejection": null
+    },
+    {
+      "index": 5,
+      "targetId": "ISIC_0269099",
+      "condition": "human_text",
+      "status": "SCHEDULED",
+      "parts": [
+        {
+          "type": "text",
+          "value": "Explain only the supplied outline measurements in one short plain-English sentence. Local code, not you, has selected the shape category. Copy CODE CATEGORY exactly. ROUND means approximately equal length and width (ratio below 1.25); OVAL means moderately longer than wide (1.25 to below 1.8); ELONGATED means clearly stretched and narrow (1.8 or more). Describe that length-to-width relationship. You may restate supplied numbers but must not invent measurements. Do not infer color, border texture, symmetry, hairs, position, lobes, physical size, diagnosis, risk, or medical advice. The outline may be imperfect; these numbers are not a clinical assessment. Return one line: SHAPE: ROUND, OVAL, or ELONGATED | one short explanation of the supplied length-to-width relationship. If the supplied data cannot be explained, return SHAPE: UNCERTAIN | a short data limitation."
+        },
+        {
+          "type": "text",
+          "value": "Computed outline measurements (image pixels, not physical size): length=77.417 px; width=69.878 px; length/width=1.107895; axis angle=31.424 degrees clockwise from image right, modulo 180. CODE CATEGORY: ROUND."
+        }
+      ],
+      "inputSha256": "c1e9e1329b3a01c1236cdc8308a059f43e55c08a1a9758f843781e936fa88950",
+      "codeCategory": "ROUND",
+      "rejection": null
+    },
+    {
+      "index": 6,
+      "targetId": "ISIC_0111929",
+      "condition": "human_text",
+      "status": "SCHEDULED",
+      "parts": [
+        {
+          "type": "text",
+          "value": "Explain only the supplied outline measurements in one short plain-English sentence. Local code, not you, has selected the shape category. Copy CODE CATEGORY exactly. ROUND means approximately equal length and width (ratio below 1.25); OVAL means moderately longer than wide (1.25 to below 1.8); ELONGATED means clearly stretched and narrow (1.8 or more). Describe that length-to-width relationship. You may restate supplied numbers but must not invent measurements. Do not infer color, border texture, symmetry, hairs, position, lobes, physical size, diagnosis, risk, or medical advice. The outline may be imperfect; these numbers are not a clinical assessment. Return one line: SHAPE: ROUND, OVAL, or ELONGATED | one short explanation of the supplied length-to-width relationship. If the supplied data cannot be explained, return SHAPE: UNCERTAIN | a short data limitation."
+        },
+        {
+          "type": "text",
+          "value": "Computed outline measurements (image pixels, not physical size): length=49.258 px; width=37.113 px; length/width=1.327240; axis angle=119.831 degrees clockwise from image right, modulo 180. CODE CATEGORY: OVAL."
+        }
+      ],
+      "inputSha256": "4563ad1677b0bcab9467db33098bb8fdc2f52ca6ed0a5eef844c40c98144da94",
+      "codeCategory": "OVAL",
+      "rejection": null
+    },
+    {
+      "index": 7,
+      "targetId": "ISIC_0151457",
+      "condition": "human_text",
+      "status": "SCHEDULED",
+      "parts": [
+        {
+          "type": "text",
+          "value": "Explain only the supplied outline measurements in one short plain-English sentence. Local code, not you, has selected the shape category. Copy CODE CATEGORY exactly. ROUND means approximately equal length and width (ratio below 1.25); OVAL means moderately longer than wide (1.25 to below 1.8); ELONGATED means clearly stretched and narrow (1.8 or more). Describe that length-to-width relationship. You may restate supplied numbers but must not invent measurements. Do not infer color, border texture, symmetry, hairs, position, lobes, physical size, diagnosis, risk, or medical advice. The outline may be imperfect; these numbers are not a clinical assessment. Return one line: SHAPE: ROUND, OVAL, or ELONGATED | one short explanation of the supplied length-to-width relationship. If the supplied data cannot be explained, return SHAPE: UNCERTAIN | a short data limitation."
+        },
+        {
+          "type": "text",
+          "value": "Computed outline measurements (image pixels, not physical size): length=52.616 px; width=28.295 px; length/width=1.859591; axis angle=61.742 degrees clockwise from image right, modulo 180. CODE CATEGORY: ELONGATED."
+        }
+      ],
+      "inputSha256": "cf92c97dcb09d19525bee4008a654f487c58daa527657f7d69ee7444e1d85f48",
+      "codeCategory": "ELONGATED",
+      "rejection": null
+    },
+    {
+      "index": 8,
+      "targetId": "ISIC_0153871",
+      "condition": "human_text",
+      "status": "MASK_REJECTED",
+      "parts": [],
+      "inputSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "codeCategory": null,
+      "rejection": {
+        "human": "Full edge is unclear (Unreadable selected by reviewer)."
+      }
+    },
+    {
+      "index": 9,
+      "targetId": "ISIC_0174246",
+      "condition": "human_text",
+      "status": "SCHEDULED",
+      "parts": [
+        {
+          "type": "text",
+          "value": "Explain only the supplied outline measurements in one short plain-English sentence. Local code, not you, has selected the shape category. Copy CODE CATEGORY exactly. ROUND means approximately equal length and width (ratio below 1.25); OVAL means moderately longer than wide (1.25 to below 1.8); ELONGATED means clearly stretched and narrow (1.8 or more). Describe that length-to-width relationship. You may restate supplied numbers but must not invent measurements. Do not infer color, border texture, symmetry, hairs, position, lobes, physical size, diagnosis, risk, or medical advice. The outline may be imperfect; these numbers are not a clinical assessment. Return one line: SHAPE: ROUND, OVAL, or ELONGATED | one short explanation of the supplied length-to-width relationship. If the supplied data cannot be explained, return SHAPE: UNCERTAIN | a short data limitation."
+        },
+        {
+          "type": "text",
+          "value": "Computed outline measurements (image pixels, not physical size): length=36.936 px; width=23.952 px; length/width=1.542056; axis angle=90.860 degrees clockwise from image right, modulo 180. CODE CATEGORY: OVAL."
+        }
+      ],
+      "inputSha256": "c2654f9c20cbbb6ca55ef83be4973d0d9727c821b759fb1cc61118123af113a5",
+      "codeCategory": "OVAL",
+      "rejection": null
+    },
+    {
+      "index": 10,
+      "targetId": "ISIC_0290539",
+      "condition": "human_text",
+      "status": "SCHEDULED",
+      "parts": [
+        {
+          "type": "text",
+          "value": "Explain only the supplied outline measurements in one short plain-English sentence. Local code, not you, has selected the shape category. Copy CODE CATEGORY exactly. ROUND means approximately equal length and width (ratio below 1.25); OVAL means moderately longer than wide (1.25 to below 1.8); ELONGATED means clearly stretched and narrow (1.8 or more). Describe that length-to-width relationship. You may restate supplied numbers but must not invent measurements. Do not infer color, border texture, symmetry, hairs, position, lobes, physical size, diagnosis, risk, or medical advice. The outline may be imperfect; these numbers are not a clinical assessment. Return one line: SHAPE: ROUND, OVAL, or ELONGATED | one short explanation of the supplied length-to-width relationship. If the supplied data cannot be explained, return SHAPE: UNCERTAIN | a short data limitation."
+        },
+        {
+          "type": "text",
+          "value": "Computed outline measurements (image pixels, not physical size): length=25.390 px; width=21.452 px; length/width=1.183616; axis angle=169.968 degrees clockwise from image right, modulo 180. CODE CATEGORY: ROUND."
+        }
+      ],
+      "inputSha256": "96d171ffc76245dd03a4aa2e84c31825520a0b4fd40bb457aeaa54302a3ee626",
+      "codeCategory": "ROUND",
+      "rejection": null
+    },
+    {
+      "index": 11,
+      "targetId": "ISIC_0110461",
+      "condition": "human_text",
+      "status": "SCHEDULED",
+      "parts": [
+        {
+          "type": "text",
+          "value": "Explain only the supplied outline measurements in one short plain-English sentence. Local code, not you, has selected the shape category. Copy CODE CATEGORY exactly. ROUND means approximately equal length and width (ratio below 1.25); OVAL means moderately longer than wide (1.25 to below 1.8); ELONGATED means clearly stretched and narrow (1.8 or more). Describe that length-to-width relationship. You may restate supplied numbers but must not invent measurements. Do not infer color, border texture, symmetry, hairs, position, lobes, physical size, diagnosis, risk, or medical advice. The outline may be imperfect; these numbers are not a clinical assessment. Return one line: SHAPE: ROUND, OVAL, or ELONGATED | one short explanation of the supplied length-to-width relationship. If the supplied data cannot be explained, return SHAPE: UNCERTAIN | a short data limitation."
+        },
+        {
+          "type": "text",
+          "value": "Computed outline measurements (image pixels, not physical size): length=49.506 px; width=28.468 px; length/width=1.739021; axis angle=95.489 degrees clockwise from image right, modulo 180. CODE CATEGORY: OVAL."
+        }
+      ],
+      "inputSha256": "382c0ae3a43a687e12a9f4a9493241828ba501a15d2a2c2a46b42310c2731ae7",
+      "codeCategory": "OVAL",
+      "rejection": null
+    },
+    {
+      "index": 12,
+      "targetId": "ISIC_0293021",
+      "condition": "human_text",
+      "status": "SCHEDULED",
+      "parts": [
+        {
+          "type": "text",
+          "value": "Explain only the supplied outline measurements in one short plain-English sentence. Local code, not you, has selected the shape category. Copy CODE CATEGORY exactly. ROUND means approximately equal length and width (ratio below 1.25); OVAL means moderately longer than wide (1.25 to below 1.8); ELONGATED means clearly stretched and narrow (1.8 or more). Describe that length-to-width relationship. You may restate supplied numbers but must not invent measurements. Do not infer color, border texture, symmetry, hairs, position, lobes, physical size, diagnosis, risk, or medical advice. The outline may be imperfect; these numbers are not a clinical assessment. Return one line: SHAPE: ROUND, OVAL, or ELONGATED | one short explanation of the supplied length-to-width relationship. If the supplied data cannot be explained, return SHAPE: UNCERTAIN | a short data limitation."
+        },
+        {
+          "type": "text",
+          "value": "Computed outline measurements (image pixels, not physical size): length=35.999 px; width=19.109 px; length/width=1.883922; axis angle=142.684 degrees clockwise from image right, modulo 180. CODE CATEGORY: ELONGATED."
+        }
+      ],
+      "inputSha256": "7481c39a0a43b2e2846f8c2b23e44c0d2e7772348d65cfe48daf39530a992992",
+      "codeCategory": "ELONGATED",
+      "rejection": null
+    },
+    {
+      "index": 13,
+      "targetId": "ISIC_0215795",
+      "condition": "human_text",
+      "status": "SCHEDULED",
+      "parts": [
+        {
+          "type": "text",
+          "value": "Explain only the supplied outline measurements in one short plain-English sentence. Local code, not you, has selected the shape category. Copy CODE CATEGORY exactly. ROUND means approximately equal length and width (ratio below 1.25); OVAL means moderately longer than wide (1.25 to below 1.8); ELONGATED means clearly stretched and narrow (1.8 or more). Describe that length-to-width relationship. You may restate supplied numbers but must not invent measurements. Do not infer color, border texture, symmetry, hairs, position, lobes, physical size, diagnosis, risk, or medical advice. The outline may be imperfect; these numbers are not a clinical assessment. Return one line: SHAPE: ROUND, OVAL, or ELONGATED | one short explanation of the supplied length-to-width relationship. If the supplied data cannot be explained, return SHAPE: UNCERTAIN | a short data limitation."
+        },
+        {
+          "type": "text",
+          "value": "Computed outline measurements (image pixels, not physical size): length=63.272 px; width=63.098 px; length/width=1.002759; axis angle=15.260 degrees clockwise from image right, modulo 180. CODE CATEGORY: ROUND."
+        }
+      ],
+      "inputSha256": "0b8a6f46bbe65ca65ba080a3f943510889d85bcc5aa6e61f652b8f4f0e46c245",
+      "codeCategory": "ROUND",
+      "rejection": null
+    },
+    {
+      "index": 14,
+      "targetId": "ISIC_0251086",
+      "condition": "human_text",
+      "status": "MASK_REJECTED",
+      "parts": [],
+      "inputSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "codeCategory": null,
+      "rejection": {
+        "human": "Full edge is unclear (Unreadable selected by reviewer)."
+      }
+    },
+    {
+      "index": 15,
+      "targetId": "ISIC_0266256",
+      "condition": "human_text",
+      "status": "SCHEDULED",
+      "parts": [
+        {
+          "type": "text",
+          "value": "Explain only the supplied outline measurements in one short plain-English sentence. Local code, not you, has selected the shape category. Copy CODE CATEGORY exactly. ROUND means approximately equal length and width (ratio below 1.25); OVAL means moderately longer than wide (1.25 to below 1.8); ELONGATED means clearly stretched and narrow (1.8 or more). Describe that length-to-width relationship. You may restate supplied numbers but must not invent measurements. Do not infer color, border texture, symmetry, hairs, position, lobes, physical size, diagnosis, risk, or medical advice. The outline may be imperfect; these numbers are not a clinical assessment. Return one line: SHAPE: ROUND, OVAL, or ELONGATED | one short explanation of the supplied length-to-width relationship. If the supplied data cannot be explained, return SHAPE: UNCERTAIN | a short data limitation."
+        },
+        {
+          "type": "text",
+          "value": "Computed outline measurements (image pixels, not physical size): length=57.765 px; width=39.580 px; length/width=1.459456; axis angle=169.354 degrees clockwise from image right, modulo 180. CODE CATEGORY: OVAL."
+        }
+      ],
+      "inputSha256": "f84ea156bb1b71aebcbe9cb77f6e595938ce4b8f4a70f60bb24e2486c40ab5a9",
+      "codeCategory": "OVAL",
+      "rejection": null
+    },
+    {
+      "index": 16,
+      "targetId": "ISIC_0301199",
+      "condition": "human_text",
+      "status": "SCHEDULED",
+      "parts": [
+        {
+          "type": "text",
+          "value": "Explain only the supplied outline measurements in one short plain-English sentence. Local code, not you, has selected the shape category. Copy CODE CATEGORY exactly. ROUND means approximately equal length and width (ratio below 1.25); OVAL means moderately longer than wide (1.25 to below 1.8); ELONGATED means clearly stretched and narrow (1.8 or more). Describe that length-to-width relationship. You may restate supplied numbers but must not invent measurements. Do not infer color, border texture, symmetry, hairs, position, lobes, physical size, diagnosis, risk, or medical advice. The outline may be imperfect; these numbers are not a clinical assessment. Return one line: SHAPE: ROUND, OVAL, or ELONGATED | one short explanation of the supplied length-to-width relationship. If the supplied data cannot be explained, return SHAPE: UNCERTAIN | a short data limitation."
+        },
+        {
+          "type": "text",
+          "value": "Computed outline measurements (image pixels, not physical size): length=25.295 px; width=23.440 px; length/width=1.079140; axis angle=156.916 degrees clockwise from image right, modulo 180. CODE CATEGORY: ROUND."
+        }
+      ],
+      "inputSha256": "20ccc02ba69d72fe9067facb86c5439a44937d3e52d56441c262f215ca9d2d33",
+      "codeCategory": "ROUND",
+      "rejection": null
+    },
+    {
+      "index": 17,
+      "targetId": "ISIC_0124837",
+      "condition": "human_text",
+      "status": "SCHEDULED",
+      "parts": [
+        {
+          "type": "text",
+          "value": "Explain only the supplied outline measurements in one short plain-English sentence. Local code, not you, has selected the shape category. Copy CODE CATEGORY exactly. ROUND means approximately equal length and width (ratio below 1.25); OVAL means moderately longer than wide (1.25 to below 1.8); ELONGATED means clearly stretched and narrow (1.8 or more). Describe that length-to-width relationship. You may restate supplied numbers but must not invent measurements. Do not infer color, border texture, symmetry, hairs, position, lobes, physical size, diagnosis, risk, or medical advice. The outline may be imperfect; these numbers are not a clinical assessment. Return one line: SHAPE: ROUND, OVAL, or ELONGATED | one short explanation of the supplied length-to-width relationship. If the supplied data cannot be explained, return SHAPE: UNCERTAIN | a short data limitation."
+        },
+        {
+          "type": "text",
+          "value": "Computed outline measurements (image pixels, not physical size): length=37.469 px; width=22.179 px; length/width=1.689424; axis angle=143.955 degrees clockwise from image right, modulo 180. CODE CATEGORY: OVAL."
+        }
+      ],
+      "inputSha256": "e3eded7bff0e509fc6093bb773a80a38e469717cfc54653ea6fdea930bf6a76b",
+      "codeCategory": "OVAL",
+      "rejection": null
+    },
+    {
+      "index": 18,
+      "targetId": "ISIC_0110707",
+      "condition": "human_text",
+      "status": "SCHEDULED",
+      "parts": [
+        {
+          "type": "text",
+          "value": "Explain only the supplied outline measurements in one short plain-English sentence. Local code, not you, has selected the shape category. Copy CODE CATEGORY exactly. ROUND means approximately equal length and width (ratio below 1.25); OVAL means moderately longer than wide (1.25 to below 1.8); ELONGATED means clearly stretched and narrow (1.8 or more). Describe that length-to-width relationship. You may restate supplied numbers but must not invent measurements. Do not infer color, border texture, symmetry, hairs, position, lobes, physical size, diagnosis, risk, or medical advice. The outline may be imperfect; these numbers are not a clinical assessment. Return one line: SHAPE: ROUND, OVAL, or ELONGATED | one short explanation of the supplied length-to-width relationship. If the supplied data cannot be explained, return SHAPE: UNCERTAIN | a short data limitation."
+        },
+        {
+          "type": "text",
+          "value": "Computed outline measurements (image pixels, not physical size): length=42.248 px; width=36.419 px; length/width=1.160069; axis angle=147.766 degrees clockwise from image right, modulo 180. CODE CATEGORY: ROUND."
+        }
+      ],
+      "inputSha256": "7a8cd6e7b103ce54e01e8c2eb647ecb5aeb76ca38bc83f2d6b941a93e6905f17",
+      "codeCategory": "ROUND",
+      "rejection": null
+    },
+    {
+      "index": 19,
+      "targetId": "ISIC_0206688",
+      "condition": "human_text",
+      "status": "SCHEDULED",
+      "parts": [
+        {
+          "type": "text",
+          "value": "Explain only the supplied outline measurements in one short plain-English sentence. Local code, not you, has selected the shape category. Copy CODE CATEGORY exactly. ROUND means approximately equal length and width (ratio below 1.25); OVAL means moderately longer than wide (1.25 to below 1.8); ELONGATED means clearly stretched and narrow (1.8 or more). Describe that length-to-width relationship. You may restate supplied numbers but must not invent measurements. Do not infer color, border texture, symmetry, hairs, position, lobes, physical size, diagnosis, risk, or medical advice. The outline may be imperfect; these numbers are not a clinical assessment. Return one line: SHAPE: ROUND, OVAL, or ELONGATED | one short explanation of the supplied length-to-width relationship. If the supplied data cannot be explained, return SHAPE: UNCERTAIN | a short data limitation."
+        },
+        {
+          "type": "text",
+          "value": "Computed outline measurements (image pixels, not physical size): length=39.469 px; width=38.128 px; length/width=1.035170; axis angle=116.587 degrees clockwise from image right, modulo 180. CODE CATEGORY: ROUND."
+        }
+      ],
+      "inputSha256": "1269a5f26c0c6e9075d6f5583484f155a16a5f69c54d240017c0ec304ab19177",
+      "codeCategory": "ROUND",
+      "rejection": null
+    },
+    {
+      "index": 20,
+      "targetId": "ISIC_0109936",
+      "condition": "human_text",
+      "status": "SCHEDULED",
+      "parts": [
+        {
+          "type": "text",
+          "value": "Explain only the supplied outline measurements in one short plain-English sentence. Local code, not you, has selected the shape category. Copy CODE CATEGORY exactly. ROUND means approximately equal length and width (ratio below 1.25); OVAL means moderately longer than wide (1.25 to below 1.8); ELONGATED means clearly stretched and narrow (1.8 or more). Describe that length-to-width relationship. You may restate supplied numbers but must not invent measurements. Do not infer color, border texture, symmetry, hairs, position, lobes, physical size, diagnosis, risk, or medical advice. The outline may be imperfect; these numbers are not a clinical assessment. Return one line: SHAPE: ROUND, OVAL, or ELONGATED | one short explanation of the supplied length-to-width relationship. If the supplied data cannot be explained, return SHAPE: UNCERTAIN | a short data limitation."
+        },
+        {
+          "type": "text",
+          "value": "Computed outline measurements (image pixels, not physical size): length=41.770 px; width=29.842 px; length/width=1.399706; axis angle=66.570 degrees clockwise from image right, modulo 180. CODE CATEGORY: OVAL."
+        }
+      ],
+      "inputSha256": "30d485dbdacd6c0241867e539205861c9d0bfb104fa2a3fcfa35f8db6a28d0cc",
+      "codeCategory": "OVAL",
+      "rejection": null
+    },
+    {
+      "index": 21,
+      "targetId": "ISIC_0111820",
+      "condition": "human_text",
+      "status": "MASK_REJECTED",
+      "parts": [],
+      "inputSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "codeCategory": null,
+      "rejection": {
+        "human": "Full edge is unclear (Unreadable selected by reviewer)."
+      }
+    },
+    {
+      "index": 22,
+      "targetId": "ISIC_0167043",
+      "condition": "human_text",
+      "status": "MASK_REJECTED",
+      "parts": [],
+      "inputSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "codeCategory": null,
+      "rejection": {
+        "human": "Full edge is unclear (Unreadable selected by reviewer)."
+      }
+    },
+    {
+      "index": 23,
+      "targetId": "ISIC_0206951",
+      "condition": "human_text",
+      "status": "SCHEDULED",
+      "parts": [
+        {
+          "type": "text",
+          "value": "Explain only the supplied outline measurements in one short plain-English sentence. Local code, not you, has selected the shape category. Copy CODE CATEGORY exactly. ROUND means approximately equal length and width (ratio below 1.25); OVAL means moderately longer than wide (1.25 to below 1.8); ELONGATED means clearly stretched and narrow (1.8 or more). Describe that length-to-width relationship. You may restate supplied numbers but must not invent measurements. Do not infer color, border texture, symmetry, hairs, position, lobes, physical size, diagnosis, risk, or medical advice. The outline may be imperfect; these numbers are not a clinical assessment. Return one line: SHAPE: ROUND, OVAL, or ELONGATED | one short explanation of the supplied length-to-width relationship. If the supplied data cannot be explained, return SHAPE: UNCERTAIN | a short data limitation."
+        },
+        {
+          "type": "text",
+          "value": "Computed outline measurements (image pixels, not physical size): length=29.425 px; width=23.793 px; length/width=1.236702; axis angle=4.051 degrees clockwise from image right, modulo 180. CODE CATEGORY: ROUND."
+        }
+      ],
+      "inputSha256": "8b74ef4978d9ceb0e6d72e05522274c17ed33d2f3c2a3984a51ec27a91327e6e",
+      "codeCategory": "ROUND",
+      "rejection": null
+    }
+  ]
+}

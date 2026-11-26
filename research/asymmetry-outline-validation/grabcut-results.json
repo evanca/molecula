@@ -1,0 +1,2064 @@
+{
+  "priorProtocolSha256": "6fdbc8a5707754404e5820a1b554635811f2487147908de8862134b6561252cf",
+  "extractorSha256": "4ec39c844e4ee34a74338b4b45e16c500523d65782246e603562992f8db39a92",
+  "opencv": "4.11.0",
+  "numpy": "1.26.4",
+  "threshold": 0.13000247581657737,
+  "ph2": {
+    "metrics": {
+      "scorable": 200,
+      "correct": 116,
+      "accuracy": 0.58,
+      "balancedAccuracy": 0.5394912985274432,
+      "coverage": 0.875,
+      "intervals95": {
+        "accuracy": [
+          0.52,
+          0.64
+        ],
+        "balancedAccuracy": [
+          0.47925033467202144,
+          0.6022551745443312
+        ],
+        "coverage": [
+          0.83,
+          0.92
+        ]
+      }
+    },
+    "photos": [
+      {
+        "id": "IMD002",
+        "answer": "yes",
+        "expertMaskIoU": 0.8336767736237857,
+        "oldMaskIoU": 0.9284277091118137,
+        "prediction": "no",
+        "loss": 0.08227848101265822,
+        "rejection": []
+      },
+      {
+        "id": "IMD003",
+        "answer": "no",
+        "expertMaskIoU": 0.8131997642899234,
+        "oldMaskIoU": 0.8996632996632996,
+        "prediction": "no",
+        "loss": 0.06710605152786098,
+        "rejection": []
+      },
+      {
+        "id": "IMD004",
+        "answer": "yes",
+        "expertMaskIoU": 0.9014481094127111,
+        "oldMaskIoU": 0.8695810564663023,
+        "prediction": "no",
+        "loss": 0.08301240907145913,
+        "rejection": []
+      },
+      {
+        "id": "IMD006",
+        "answer": "yes",
+        "expertMaskIoU": 0.6372170071783545,
+        "oldMaskIoU": 0.6799116997792495,
+        "prediction": "yes",
+        "loss": 0.19237435008665515,
+        "rejection": []
+      },
+      {
+        "id": "IMD008",
+        "answer": "no",
+        "expertMaskIoU": 0.6328938237335184,
+        "oldMaskIoU": 0.6419153365718251,
+        "prediction": "yes",
+        "loss": 0.20285087719298245,
+        "rejection": []
+      },
+      {
+        "id": "IMD009",
+        "answer": "no",
+        "expertMaskIoU": 0.8540012217470984,
+        "oldMaskIoU": 0.6782334384858044,
+        "prediction": "no",
+        "loss": 0.050733496332518335,
+        "rejection": []
+      },
+      {
+        "id": "IMD010",
+        "answer": "no",
+        "expertMaskIoU": 0.9087837837837838,
+        "oldMaskIoU": 0.8479841374752148,
+        "prediction": "no",
+        "loss": 0.046070460704607075,
+        "rejection": []
+      },
+      {
+        "id": "IMD013",
+        "answer": "yes",
+        "expertMaskIoU": 0.669457735247209,
+        "oldMaskIoU": 0.7391653290529695,
+        "prediction": "no",
+        "loss": 0.06698002350176269,
+        "rejection": []
+      },
+      {
+        "id": "IMD014",
+        "answer": "yes",
+        "expertMaskIoU": 0.08510227711308375,
+        "oldMaskIoU": 0.5428202288667405,
+        "prediction": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across seed strengths"
+        ]
+      },
+      {
+        "id": "IMD015",
+        "answer": "no",
+        "expertMaskIoU": 0.9158145875937287,
+        "oldMaskIoU": 0.8861232109520847,
+        "prediction": "no",
+        "loss": 0.05481428056256765,
+        "rejection": []
+      },
+      {
+        "id": "IMD016",
+        "answer": "no",
+        "expertMaskIoU": 0.9370404411764706,
+        "oldMaskIoU": 0.9533271719038817,
+        "prediction": "no",
+        "loss": 0.08046511627906971,
+        "rejection": []
+      },
+      {
+        "id": "IMD017",
+        "answer": "no",
+        "expertMaskIoU": 0.786758527978491,
+        "oldMaskIoU": 0.8674172407998656,
+        "prediction": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "implausible area"
+        ]
+      },
+      {
+        "id": "IMD018",
+        "answer": "no",
+        "expertMaskIoU": 0.9498657117278424,
+        "oldMaskIoU": 0.949740034662045,
+        "prediction": "no",
+        "loss": 0.0702247191011236,
+        "rejection": []
+      },
+      {
+        "id": "IMD019",
+        "answer": "no",
+        "expertMaskIoU": 0.9529806884970613,
+        "oldMaskIoU": 0.9235720032180209,
+        "prediction": "no",
+        "loss": 0.06574394463667821,
+        "rejection": []
+      },
+      {
+        "id": "IMD020",
+        "answer": "no",
+        "expertMaskIoU": 0.9536601746138348,
+        "oldMaskIoU": 0.9387622149837134,
+        "prediction": "no",
+        "loss": 0.037318590186593004,
+        "rejection": []
+      },
+      {
+        "id": "IMD021",
+        "answer": "no",
+        "expertMaskIoU": 0.954171562867215,
+        "oldMaskIoU": 0.8931670281995662,
+        "prediction": "no",
+        "loss": 0.06257449344457688,
+        "rejection": []
+      },
+      {
+        "id": "IMD022",
+        "answer": "no",
+        "expertMaskIoU": 0.7664298401420959,
+        "oldMaskIoU": 0.8163143792795475,
+        "prediction": "no",
+        "loss": 0.07975460122699385,
+        "rejection": []
+      },
+      {
+        "id": "IMD023",
+        "answer": "no",
+        "expertMaskIoU": 0.09010654490106546,
+        "oldMaskIoU": 0.44488228756188747,
+        "prediction": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across seed strengths"
+        ]
+      },
+      {
+        "id": "IMD024",
+        "answer": "no",
+        "expertMaskIoU": 0.8766859344894027,
+        "oldMaskIoU": 0.874409820585458,
+        "prediction": "no",
+        "loss": 0.07785087719298245,
+        "rejection": []
+      },
+      {
+        "id": "IMD025",
+        "answer": "no",
+        "expertMaskIoU": 0.8985181859003143,
+        "oldMaskIoU": 0.8919168591224018,
+        "prediction": "no",
+        "loss": 0.07986447241045502,
+        "rejection": []
+      },
+      {
+        "id": "IMD027",
+        "answer": "no",
+        "expertMaskIoU": 0.9276550249465432,
+        "oldMaskIoU": 0.9302884615384616,
+        "prediction": "no",
+        "loss": 0.06604477611940296,
+        "rejection": []
+      },
+      {
+        "id": "IMD030",
+        "answer": "no",
+        "expertMaskIoU": 0.7432689261957555,
+        "oldMaskIoU": 0.7907419150285352,
+        "prediction": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "implausible area"
+        ]
+      },
+      {
+        "id": "IMD031",
+        "answer": "no",
+        "expertMaskIoU": 0.3946963418965313,
+        "oldMaskIoU": 0.8278340796606175,
+        "prediction": "no",
+        "loss": 0.06628674265146972,
+        "rejection": []
+      },
+      {
+        "id": "IMD032",
+        "answer": "yes",
+        "expertMaskIoU": 0.5535049102607518,
+        "oldMaskIoU": 0.6738134206219313,
+        "prediction": "no",
+        "loss": 0.10213919855378129,
+        "rejection": []
+      },
+      {
+        "id": "IMD033",
+        "answer": "yes",
+        "expertMaskIoU": 0.597691673536686,
+        "oldMaskIoU": 0.8498139287612971,
+        "prediction": "no",
+        "loss": 0.10792349726775952,
+        "rejection": []
+      },
+      {
+        "id": "IMD035",
+        "answer": "yes",
+        "expertMaskIoU": 0.2741846323935876,
+        "oldMaskIoU": 0.39463806970509385,
+        "prediction": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across seed strengths"
+        ]
+      },
+      {
+        "id": "IMD036",
+        "answer": "no",
+        "expertMaskIoU": 0.7124005433727926,
+        "oldMaskIoU": 0.9189398336235248,
+        "prediction": "no",
+        "loss": 0.07874015748031493,
+        "rejection": []
+      },
+      {
+        "id": "IMD037",
+        "answer": "yes",
+        "expertMaskIoU": 0.40540540540540543,
+        "oldMaskIoU": 0.47927927927927927,
+        "prediction": "yes",
+        "loss": 0.2148148148148148,
+        "rejection": []
+      },
+      {
+        "id": "IMD038",
+        "answer": "no",
+        "expertMaskIoU": 0.944947209653092,
+        "oldMaskIoU": 0.8818306010928961,
+        "prediction": "no",
+        "loss": 0.07098283931357252,
+        "rejection": []
+      },
+      {
+        "id": "IMD039",
+        "answer": "no",
+        "expertMaskIoU": 0.8382978723404255,
+        "oldMaskIoU": 0.9252243270189432,
+        "prediction": "no",
+        "loss": 0.06472081218274117,
+        "rejection": []
+      },
+      {
+        "id": "IMD040",
+        "answer": "yes",
+        "expertMaskIoU": 0.8251082251082251,
+        "oldMaskIoU": 0.8106796116504854,
+        "prediction": "no",
+        "loss": 0.069620253164557,
+        "rejection": []
+      },
+      {
+        "id": "IMD041",
+        "answer": "no",
+        "expertMaskIoU": 0.923799932863377,
+        "oldMaskIoU": 0.9521452145214522,
+        "prediction": "no",
+        "loss": 0.06294706723891275,
+        "rejection": []
+      },
+      {
+        "id": "IMD042",
+        "answer": "no",
+        "expertMaskIoU": 0.8693563880883766,
+        "oldMaskIoU": 0.9297017650639074,
+        "prediction": "no",
+        "loss": 0.06601021152443476,
+        "rejection": []
+      },
+      {
+        "id": "IMD043",
+        "answer": "yes",
+        "expertMaskIoU": 0.7577319587628866,
+        "oldMaskIoU": 0.9071593533487298,
+        "prediction": "yes",
+        "loss": 0.20147874306839186,
+        "rejection": []
+      },
+      {
+        "id": "IMD044",
+        "answer": "no",
+        "expertMaskIoU": 0.6849740932642487,
+        "oldMaskIoU": 0.8867012089810017,
+        "prediction": "no",
+        "loss": 0.07502517623363547,
+        "rejection": []
+      },
+      {
+        "id": "IMD045",
+        "answer": "no",
+        "expertMaskIoU": 0.8197573656845754,
+        "oldMaskIoU": 0.8269402319357716,
+        "prediction": "yes",
+        "loss": 0.13091641490433026,
+        "rejection": []
+      },
+      {
+        "id": "IMD047",
+        "answer": "no",
+        "expertMaskIoU": 0.8657074340527577,
+        "oldMaskIoU": 0.8886164623467601,
+        "prediction": "no",
+        "loss": 0.10622850592281241,
+        "rejection": []
+      },
+      {
+        "id": "IMD048",
+        "answer": "yes",
+        "expertMaskIoU": 0.6924324324324325,
+        "oldMaskIoU": 0.8487690504103166,
+        "prediction": "no",
+        "loss": 0.10728744939271251,
+        "rejection": []
+      },
+      {
+        "id": "IMD049",
+        "answer": "yes",
+        "expertMaskIoU": 0.6779869067103109,
+        "oldMaskIoU": 0.787405303030303,
+        "prediction": "yes",
+        "loss": 0.2034454470877769,
+        "rejection": []
+      },
+      {
+        "id": "IMD050",
+        "answer": "no",
+        "expertMaskIoU": 0.7245484400656814,
+        "oldMaskIoU": 0.8640332640332641,
+        "prediction": "no",
+        "loss": 0.04507512520868118,
+        "rejection": []
+      },
+      {
+        "id": "IMD057",
+        "answer": "no",
+        "expertMaskIoU": 0.7594987069822956,
+        "oldMaskIoU": 0.9416319237641453,
+        "prediction": "no",
+        "loss": 0.09350445259298057,
+        "rejection": []
+      },
+      {
+        "id": "IMD058",
+        "answer": "no",
+        "expertMaskIoU": 0.36307106598984773,
+        "oldMaskIoU": 0.6389063878039561,
+        "prediction": "no",
+        "loss": 0.08353722474659209,
+        "rejection": []
+      },
+      {
+        "id": "IMD061",
+        "answer": "yes",
+        "expertMaskIoU": 0.2497905445840814,
+        "oldMaskIoU": 0.4597247157390784,
+        "prediction": "yes",
+        "loss": 0.14135122184954485,
+        "rejection": []
+      },
+      {
+        "id": "IMD063",
+        "answer": "yes",
+        "expertMaskIoU": 0.7256293292785944,
+        "oldMaskIoU": 0.8508193951681027,
+        "prediction": "no",
+        "loss": 0.08125727590221188,
+        "rejection": []
+      },
+      {
+        "id": "IMD064",
+        "answer": "yes",
+        "expertMaskIoU": 0.19091656391286477,
+        "oldMaskIoU": 0.2636662556514591,
+        "prediction": "yes",
+        "loss": 0.19214208826695367,
+        "rejection": []
+      },
+      {
+        "id": "IMD065",
+        "answer": "yes",
+        "expertMaskIoU": 0.39950372208436724,
+        "oldMaskIoU": 0.7242764323685765,
+        "prediction": "no",
+        "loss": 0.09225310467179182,
+        "rejection": []
+      },
+      {
+        "id": "IMD075",
+        "answer": "yes",
+        "expertMaskIoU": 0.70625,
+        "oldMaskIoU": 0.7329861111111111,
+        "prediction": "yes",
+        "loss": 0.25958702064896755,
+        "rejection": []
+      },
+      {
+        "id": "IMD076",
+        "answer": "yes",
+        "expertMaskIoU": 0.3757026858213616,
+        "oldMaskIoU": 0.5666979069040925,
+        "prediction": "yes",
+        "loss": 0.13932399010717234,
+        "rejection": []
+      },
+      {
+        "id": "IMD078",
+        "answer": "yes",
+        "expertMaskIoU": 0.9475594997983058,
+        "oldMaskIoU": 0.9185655584609638,
+        "prediction": "yes",
+        "loss": 0.13771186440677963,
+        "rejection": []
+      },
+      {
+        "id": "IMD080",
+        "answer": "yes",
+        "expertMaskIoU": 0.3133214920071048,
+        "oldMaskIoU": 0.6779263429509735,
+        "prediction": "no",
+        "loss": 0.11753590325018892,
+        "rejection": []
+      },
+      {
+        "id": "IMD085",
+        "answer": "yes",
+        "expertMaskIoU": 0.13974455296769348,
+        "oldMaskIoU": 0.6088588588588588,
+        "prediction": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across seed strengths"
+        ]
+      },
+      {
+        "id": "IMD088",
+        "answer": "yes",
+        "expertMaskIoU": 0.5319757056091461,
+        "oldMaskIoU": 0.601643444087174,
+        "prediction": "yes",
+        "loss": 0.19173942243116182,
+        "rejection": []
+      },
+      {
+        "id": "IMD090",
+        "answer": "yes",
+        "expertMaskIoU": 0.24292268098914624,
+        "oldMaskIoU": 0.5075415611582076,
+        "prediction": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across seed strengths"
+        ]
+      },
+      {
+        "id": "IMD091",
+        "answer": "no",
+        "expertMaskIoU": 0.6205003050640635,
+        "oldMaskIoU": 0.8408785845027456,
+        "prediction": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "implausible area"
+        ]
+      },
+      {
+        "id": "IMD092",
+        "answer": "no",
+        "expertMaskIoU": 0.8337531486146096,
+        "oldMaskIoU": 0.8717948717948718,
+        "prediction": "no",
+        "loss": 0.09064327485380119,
+        "rejection": []
+      },
+      {
+        "id": "IMD101",
+        "answer": "no",
+        "expertMaskIoU": 0.38460441910192444,
+        "oldMaskIoU": 0.7081557260585394,
+        "prediction": "no",
+        "loss": 0.10711638250555966,
+        "rejection": []
+      },
+      {
+        "id": "IMD103",
+        "answer": "no",
+        "expertMaskIoU": 0.858647936786655,
+        "oldMaskIoU": 0.8965819456617002,
+        "prediction": "no",
+        "loss": 0.10940695296523517,
+        "rejection": []
+      },
+      {
+        "id": "IMD105",
+        "answer": "no",
+        "expertMaskIoU": 0.7897350993377483,
+        "oldMaskIoU": 0.7274233637116818,
+        "prediction": "no",
+        "loss": 0.08463949843260188,
+        "rejection": []
+      },
+      {
+        "id": "IMD107",
+        "answer": "no",
+        "expertMaskIoU": 0.8368172623061362,
+        "oldMaskIoU": 0.8434547908232118,
+        "prediction": "no",
+        "loss": 0.07274180655475615,
+        "rejection": []
+      },
+      {
+        "id": "IMD108",
+        "answer": "yes",
+        "expertMaskIoU": 0.7151230949589683,
+        "oldMaskIoU": 0.6920821114369502,
+        "prediction": "no",
+        "loss": 0.11302211302211307,
+        "rejection": []
+      },
+      {
+        "id": "IMD112",
+        "answer": "no",
+        "expertMaskIoU": 0.37438625204582654,
+        "oldMaskIoU": 0.40507364975450083,
+        "prediction": "no",
+        "loss": 0.06229508196721312,
+        "rejection": []
+      },
+      {
+        "id": "IMD118",
+        "answer": "no",
+        "expertMaskIoU": 0.8355104015481374,
+        "oldMaskIoU": 0.7860262008733624,
+        "prediction": "no",
+        "loss": 0.1298326601269475,
+        "rejection": []
+      },
+      {
+        "id": "IMD120",
+        "answer": "no",
+        "expertMaskIoU": 0.4945639602128152,
+        "oldMaskIoU": 0.6399352900392882,
+        "prediction": "no",
+        "loss": 0.1052385406922357,
+        "rejection": []
+      },
+      {
+        "id": "IMD125",
+        "answer": "no",
+        "expertMaskIoU": 0.7361904761904762,
+        "oldMaskIoU": 0.6969985707479752,
+        "prediction": "no",
+        "loss": 0.06528765352294763,
+        "rejection": []
+      },
+      {
+        "id": "IMD126",
+        "answer": "yes",
+        "expertMaskIoU": 0.6438915707389529,
+        "oldMaskIoU": 0.8147329650092081,
+        "prediction": "no",
+        "loss": 0.07384441939120634,
+        "rejection": []
+      },
+      {
+        "id": "IMD132",
+        "answer": "no",
+        "expertMaskIoU": 0.9155446756425949,
+        "oldMaskIoU": 0.8883495145631068,
+        "prediction": "yes",
+        "loss": 0.140625,
+        "rejection": []
+      },
+      {
+        "id": "IMD133",
+        "answer": "no",
+        "expertMaskIoU": 0.7591297591297591,
+        "oldMaskIoU": 0.686671862821512,
+        "prediction": "no",
+        "loss": 0.09887869520897041,
+        "rejection": []
+      },
+      {
+        "id": "IMD134",
+        "answer": "no",
+        "expertMaskIoU": 0.8643434971997511,
+        "oldMaskIoU": 0.820737039350406,
+        "prediction": "no",
+        "loss": 0.08243727598566308,
+        "rejection": []
+      },
+      {
+        "id": "IMD135",
+        "answer": "no",
+        "expertMaskIoU": 0.7057831731579834,
+        "oldMaskIoU": 0.8800539083557951,
+        "prediction": "no",
+        "loss": 0.05375059722885811,
+        "rejection": []
+      },
+      {
+        "id": "IMD137",
+        "answer": "yes",
+        "expertMaskIoU": 0.7613991255465334,
+        "oldMaskIoU": 0.6708307307932542,
+        "prediction": "yes",
+        "loss": 0.14191960623461852,
+        "rejection": []
+      },
+      {
+        "id": "IMD138",
+        "answer": "yes",
+        "expertMaskIoU": 0.8377748167888075,
+        "oldMaskIoU": 0.6838580040187542,
+        "prediction": "no",
+        "loss": 0.09230769230769231,
+        "rejection": []
+      },
+      {
+        "id": "IMD139",
+        "answer": "no",
+        "expertMaskIoU": 0.8380726698262243,
+        "oldMaskIoU": 0.8750988142292491,
+        "prediction": "no",
+        "loss": 0.09416195856873821,
+        "rejection": []
+      },
+      {
+        "id": "IMD140",
+        "answer": "no",
+        "expertMaskIoU": 0.8630824372759857,
+        "oldMaskIoU": 0.8314203730272597,
+        "prediction": "no",
+        "loss": 0.0721991701244813,
+        "rejection": []
+      },
+      {
+        "id": "IMD142",
+        "answer": "no",
+        "expertMaskIoU": 0.8640275387263339,
+        "oldMaskIoU": 0.910958904109589,
+        "prediction": "no",
+        "loss": 0.06175298804780871,
+        "rejection": []
+      },
+      {
+        "id": "IMD143",
+        "answer": "no",
+        "expertMaskIoU": 0.6299862448418156,
+        "oldMaskIoU": 0.731404958677686,
+        "prediction": "no",
+        "loss": 0.11111111111111116,
+        "rejection": []
+      },
+      {
+        "id": "IMD144",
+        "answer": "no",
+        "expertMaskIoU": 0.8465829846582985,
+        "oldMaskIoU": 0.7880055788005579,
+        "prediction": "no",
+        "loss": 0.07742998352553543,
+        "rejection": []
+      },
+      {
+        "id": "IMD146",
+        "answer": "yes",
+        "expertMaskIoU": 0.3751357220412595,
+        "oldMaskIoU": 0.5200650759219089,
+        "prediction": "no",
+        "loss": 0.05354558610709115,
+        "rejection": []
+      },
+      {
+        "id": "IMD147",
+        "answer": "no",
+        "expertMaskIoU": 0.6858316221765913,
+        "oldMaskIoU": 0.7792607802874744,
+        "prediction": "no",
+        "loss": 0.09830339321357284,
+        "rejection": []
+      },
+      {
+        "id": "IMD149",
+        "answer": "no",
+        "expertMaskIoU": 0.9139617607825701,
+        "oldMaskIoU": 0.9673577415086017,
+        "prediction": "no",
+        "loss": 0.09764962442452141,
+        "rejection": []
+      },
+      {
+        "id": "IMD150",
+        "answer": "no",
+        "expertMaskIoU": 0.8834971334971335,
+        "oldMaskIoU": 0.9501707856138236,
+        "prediction": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "implausible area"
+        ]
+      },
+      {
+        "id": "IMD152",
+        "answer": "no",
+        "expertMaskIoU": 0.6743069198864877,
+        "oldMaskIoU": 0.8397729753328967,
+        "prediction": "no",
+        "loss": 0.060478654592496794,
+        "rejection": []
+      },
+      {
+        "id": "IMD153",
+        "answer": "yes",
+        "expertMaskIoU": 0.6258652094717668,
+        "oldMaskIoU": 0.6525223092332908,
+        "prediction": "no",
+        "loss": 0.09924330616996513,
+        "rejection": []
+      },
+      {
+        "id": "IMD154",
+        "answer": "no",
+        "expertMaskIoU": 0.13903448275862068,
+        "oldMaskIoU": 0.6001654487798153,
+        "prediction": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across seed strengths"
+        ]
+      },
+      {
+        "id": "IMD155",
+        "answer": "no",
+        "expertMaskIoU": 0.8040487421383647,
+        "oldMaskIoU": 0.9031809145129225,
+        "prediction": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "implausible area"
+        ]
+      },
+      {
+        "id": "IMD156",
+        "answer": "no",
+        "expertMaskIoU": 0.8853591160220995,
+        "oldMaskIoU": 0.8756906077348067,
+        "prediction": "no",
+        "loss": 0.10510046367851622,
+        "rejection": []
+      },
+      {
+        "id": "IMD157",
+        "answer": "yes",
+        "expertMaskIoU": 0.6670866141732283,
+        "oldMaskIoU": 0.8639370078740157,
+        "prediction": "no",
+        "loss": 0.09150943396226419,
+        "rejection": []
+      },
+      {
+        "id": "IMD159",
+        "answer": "no",
+        "expertMaskIoU": 0.8695106649937264,
+        "oldMaskIoU": 0.7608531994981179,
+        "prediction": "no",
+        "loss": 0.04069264069264067,
+        "rejection": []
+      },
+      {
+        "id": "IMD160",
+        "answer": "no",
+        "expertMaskIoU": 0.6681315350810729,
+        "oldMaskIoU": 0.7805728140627368,
+        "prediction": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "implausible area"
+        ]
+      },
+      {
+        "id": "IMD161",
+        "answer": "no",
+        "expertMaskIoU": 0.6775181305398872,
+        "oldMaskIoU": 0.8165995165189364,
+        "prediction": "no",
+        "loss": 0.12892483349191242,
+        "rejection": []
+      },
+      {
+        "id": "IMD162",
+        "answer": "no",
+        "expertMaskIoU": 0.6215368531102979,
+        "oldMaskIoU": 0.6356508102456874,
+        "prediction": "no",
+        "loss": 0.07148864592094195,
+        "rejection": []
+      },
+      {
+        "id": "IMD164",
+        "answer": "no",
+        "expertMaskIoU": 0.8950772547610493,
+        "oldMaskIoU": 0.9229942693409742,
+        "prediction": "no",
+        "loss": 0.10336538461538458,
+        "rejection": []
+      },
+      {
+        "id": "IMD166",
+        "answer": "no",
+        "expertMaskIoU": 0.19493427380570696,
+        "oldMaskIoU": 0.4493427380570696,
+        "prediction": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across seed strengths"
+        ]
+      },
+      {
+        "id": "IMD168",
+        "answer": "yes",
+        "expertMaskIoU": 0.6271742697735477,
+        "oldMaskIoU": 0.8171074845244795,
+        "prediction": "yes",
+        "loss": 0.18627450980392157,
+        "rejection": []
+      },
+      {
+        "id": "IMD169",
+        "answer": "no",
+        "expertMaskIoU": 0.8949687844289387,
+        "oldMaskIoU": 0.9481320275661952,
+        "prediction": "no",
+        "loss": 0.07263028313500208,
+        "rejection": []
+      },
+      {
+        "id": "IMD170",
+        "answer": "yes",
+        "expertMaskIoU": 0.38571428571428573,
+        "oldMaskIoU": 0.49618067087346396,
+        "prediction": "no",
+        "loss": 0.10474537037037035,
+        "rejection": []
+      },
+      {
+        "id": "IMD171",
+        "answer": "no",
+        "expertMaskIoU": 0.9006391632771644,
+        "oldMaskIoU": 0.9408695652173913,
+        "prediction": "no",
+        "loss": 0.0883301096067054,
+        "rejection": []
+      },
+      {
+        "id": "IMD173",
+        "answer": "no",
+        "expertMaskIoU": 0.8235829039102759,
+        "oldMaskIoU": 0.8632919066383753,
+        "prediction": "no",
+        "loss": 0.048933038999264156,
+        "rejection": []
+      },
+      {
+        "id": "IMD175",
+        "answer": "no",
+        "expertMaskIoU": 0.670333569907736,
+        "oldMaskIoU": 0.794169925346605,
+        "prediction": "no",
+        "loss": 0.0623020063357973,
+        "rejection": []
+      },
+      {
+        "id": "IMD176",
+        "answer": "no",
+        "expertMaskIoU": 0.9118888061553735,
+        "oldMaskIoU": 0.8437810945273632,
+        "prediction": "no",
+        "loss": 0.07955471083355958,
+        "rejection": []
+      },
+      {
+        "id": "IMD177",
+        "answer": "no",
+        "expertMaskIoU": 0.8329718004338394,
+        "oldMaskIoU": 0.7290076335877863,
+        "prediction": "no",
+        "loss": 0.09637774902975416,
+        "rejection": []
+      },
+      {
+        "id": "IMD182",
+        "answer": "no",
+        "expertMaskIoU": 0.9073431241655541,
+        "oldMaskIoU": 0.8336463643681244,
+        "prediction": "no",
+        "loss": 0.06346885054109386,
+        "rejection": []
+      },
+      {
+        "id": "IMD196",
+        "answer": "no",
+        "expertMaskIoU": 0.7446808510638298,
+        "oldMaskIoU": 0.704,
+        "prediction": "yes",
+        "loss": 0.17287784679089024,
+        "rejection": []
+      },
+      {
+        "id": "IMD197",
+        "answer": "no",
+        "expertMaskIoU": 0.714107365792759,
+        "oldMaskIoU": 0.854873871068203,
+        "prediction": "no",
+        "loss": 0.09392747924858014,
+        "rejection": []
+      },
+      {
+        "id": "IMD198",
+        "answer": "no",
+        "expertMaskIoU": 0.8880053015241882,
+        "oldMaskIoU": 0.7842351369405478,
+        "prediction": "no",
+        "loss": 0.07612712490761275,
+        "rejection": []
+      },
+      {
+        "id": "IMD199",
+        "answer": "no",
+        "expertMaskIoU": 0.9587831207065751,
+        "oldMaskIoU": 0.9107312440645774,
+        "prediction": "no",
+        "loss": 0.04678068410462777,
+        "rejection": []
+      },
+      {
+        "id": "IMD200",
+        "answer": "no",
+        "expertMaskIoU": 0.9180161943319838,
+        "oldMaskIoU": 0.8838582677165354,
+        "prediction": "no",
+        "loss": 0.06970362239297478,
+        "rejection": []
+      },
+      {
+        "id": "IMD203",
+        "answer": "no",
+        "expertMaskIoU": 0.7798933739527799,
+        "oldMaskIoU": 0.834855403348554,
+        "prediction": "no",
+        "loss": 0.10829268292682925,
+        "rejection": []
+      },
+      {
+        "id": "IMD204",
+        "answer": "no",
+        "expertMaskIoU": 0.8893129770992366,
+        "oldMaskIoU": 0.9132075471698113,
+        "prediction": "no",
+        "loss": 0.04925053533190582,
+        "rejection": []
+      },
+      {
+        "id": "IMD206",
+        "answer": "no",
+        "expertMaskIoU": 0.8923841059602649,
+        "oldMaskIoU": 0.8897370653095844,
+        "prediction": "no",
+        "loss": 0.06832298136645965,
+        "rejection": []
+      },
+      {
+        "id": "IMD207",
+        "answer": "no",
+        "expertMaskIoU": 0.7005136309758988,
+        "oldMaskIoU": 0.6592797783933518,
+        "prediction": "no",
+        "loss": 0.11536297129994377,
+        "rejection": []
+      },
+      {
+        "id": "IMD208",
+        "answer": "no",
+        "expertMaskIoU": 0.8994795055302537,
+        "oldMaskIoU": 0.8421737715587374,
+        "prediction": "no",
+        "loss": 0.08782074448861588,
+        "rejection": []
+      },
+      {
+        "id": "IMD210",
+        "answer": "yes",
+        "expertMaskIoU": 0.5912830776072937,
+        "oldMaskIoU": 0.7301798800799467,
+        "prediction": "yes",
+        "loss": 0.20872508461827755,
+        "rejection": []
+      },
+      {
+        "id": "IMD211",
+        "answer": "yes",
+        "expertMaskIoU": 0.7758193335169374,
+        "oldMaskIoU": 0.8063851699279093,
+        "prediction": "no",
+        "loss": 0.052035398230088514,
+        "rejection": []
+      },
+      {
+        "id": "IMD219",
+        "answer": "yes",
+        "expertMaskIoU": 0.3335642535503983,
+        "oldMaskIoU": 0.5430125807548453,
+        "prediction": "no",
+        "loss": 0.09068881966078224,
+        "rejection": []
+      },
+      {
+        "id": "IMD226",
+        "answer": "yes",
+        "expertMaskIoU": 0.5006035003017502,
+        "oldMaskIoU": 0.563971031985516,
+        "prediction": "no",
+        "loss": 0.11693791440626888,
+        "rejection": []
+      },
+      {
+        "id": "IMD240",
+        "answer": "yes",
+        "expertMaskIoU": 0.1829523643343221,
+        "oldMaskIoU": 0.31285988483685223,
+        "prediction": "yes",
+        "loss": 0.16022889842632337,
+        "rejection": []
+      },
+      {
+        "id": "IMD242",
+        "answer": "yes",
+        "expertMaskIoU": 0.8096031085206772,
+        "oldMaskIoU": 0.7906006674082313,
+        "prediction": "no",
+        "loss": 0.12277701778385774,
+        "rejection": []
+      },
+      {
+        "id": "IMD243",
+        "answer": "no",
+        "expertMaskIoU": 0.8425096030729834,
+        "oldMaskIoU": 0.8904249871991807,
+        "prediction": "no",
+        "loss": 0.07446808510638303,
+        "rejection": []
+      },
+      {
+        "id": "IMD251",
+        "answer": "yes",
+        "expertMaskIoU": 0.6936141304347826,
+        "oldMaskIoU": 0.7146212566059894,
+        "prediction": "no",
+        "loss": 0.11233885819521183,
+        "rejection": []
+      },
+      {
+        "id": "IMD254",
+        "answer": "yes",
+        "expertMaskIoU": 0.4716981132075472,
+        "oldMaskIoU": 0.8154096834264432,
+        "prediction": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across seed strengths"
+        ]
+      },
+      {
+        "id": "IMD256",
+        "answer": "yes",
+        "expertMaskIoU": 0.7764794572182435,
+        "oldMaskIoU": 0.8085186581228797,
+        "prediction": "yes",
+        "loss": 0.18834951456310678,
+        "rejection": []
+      },
+      {
+        "id": "IMD278",
+        "answer": "yes",
+        "expertMaskIoU": 0.7934621099554234,
+        "oldMaskIoU": 0.7455357142857143,
+        "prediction": "no",
+        "loss": 0.07196261682242988,
+        "rejection": []
+      },
+      {
+        "id": "IMD279",
+        "answer": "yes",
+        "expertMaskIoU": 0.8377976190476191,
+        "oldMaskIoU": 0.80817843866171,
+        "prediction": "no",
+        "loss": 0.10815602836879434,
+        "rejection": []
+      },
+      {
+        "id": "IMD280",
+        "answer": "yes",
+        "expertMaskIoU": 0.7610687022900763,
+        "oldMaskIoU": 0.8044478527607362,
+        "prediction": "no",
+        "loss": 0.10657370517928288,
+        "rejection": []
+      },
+      {
+        "id": "IMD284",
+        "answer": "yes",
+        "expertMaskIoU": 0.15331699962306822,
+        "oldMaskIoU": 0.4637203166226913,
+        "prediction": "no",
+        "loss": 0.08051628764597418,
+        "rejection": []
+      },
+      {
+        "id": "IMD285",
+        "answer": "no",
+        "expertMaskIoU": 0.7950909090909091,
+        "oldMaskIoU": 0.8702054171968733,
+        "prediction": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "implausible area"
+        ]
+      },
+      {
+        "id": "IMD304",
+        "answer": "yes",
+        "expertMaskIoU": 0.6884288747346072,
+        "oldMaskIoU": 0.7144390767579173,
+        "prediction": "no",
+        "loss": 0.12132629992464206,
+        "rejection": []
+      },
+      {
+        "id": "IMD305",
+        "answer": "yes",
+        "expertMaskIoU": 0.6308777429467085,
+        "oldMaskIoU": 0.6622754491017964,
+        "prediction": "yes",
+        "loss": 0.21114864864864868,
+        "rejection": []
+      },
+      {
+        "id": "IMD306",
+        "answer": "no",
+        "expertMaskIoU": 0.8106343283582089,
+        "oldMaskIoU": 0.8941289701636189,
+        "prediction": "no",
+        "loss": 0.11843460350154478,
+        "rejection": []
+      },
+      {
+        "id": "IMD312",
+        "answer": "yes",
+        "expertMaskIoU": 0.89485559566787,
+        "oldMaskIoU": 0.8947606142728094,
+        "prediction": "no",
+        "loss": 0.1269521410579345,
+        "rejection": []
+      },
+      {
+        "id": "IMD328",
+        "answer": "no",
+        "expertMaskIoU": 0.8122270742358079,
+        "oldMaskIoU": 0.8898550724637682,
+        "prediction": "yes",
+        "loss": 0.1577060931899642,
+        "rejection": []
+      },
+      {
+        "id": "IMD331",
+        "answer": "no",
+        "expertMaskIoU": 0.887187751813054,
+        "oldMaskIoU": 0.9362549800796812,
+        "prediction": "no",
+        "loss": 0.10879419764279241,
+        "rejection": []
+      },
+      {
+        "id": "IMD339",
+        "answer": "yes",
+        "expertMaskIoU": 0.8198854763144195,
+        "oldMaskIoU": 0.7309299895506792,
+        "prediction": "no",
+        "loss": 0.09544879898862202,
+        "rejection": []
+      },
+      {
+        "id": "IMD347",
+        "answer": "no",
+        "expertMaskIoU": 0.4715952128465384,
+        "oldMaskIoU": 0.7958194486519237,
+        "prediction": "yes",
+        "loss": 0.13684548666880825,
+        "rejection": []
+      },
+      {
+        "id": "IMD348",
+        "answer": "yes",
+        "expertMaskIoU": 0.34389337994319424,
+        "oldMaskIoU": 0.570398689240852,
+        "prediction": "no",
+        "loss": 0.10257224515719277,
+        "rejection": []
+      },
+      {
+        "id": "IMD349",
+        "answer": "yes",
+        "expertMaskIoU": 0.3244594594594595,
+        "oldMaskIoU": 0.6618918918918919,
+        "prediction": "yes",
+        "loss": 0.15410245730945438,
+        "rejection": []
+      },
+      {
+        "id": "IMD356",
+        "answer": "no",
+        "expertMaskIoU": 0.7482800485633346,
+        "oldMaskIoU": 0.8748987854251012,
+        "prediction": "no",
+        "loss": 0.06702702702702701,
+        "rejection": []
+      },
+      {
+        "id": "IMD360",
+        "answer": "no",
+        "expertMaskIoU": 0.8205714285714286,
+        "oldMaskIoU": 0.8833902161547212,
+        "prediction": "no",
+        "loss": 0.04649548924358082,
+        "rejection": []
+      },
+      {
+        "id": "IMD364",
+        "answer": "no",
+        "expertMaskIoU": 0.6827118644067797,
+        "oldMaskIoU": 0.5335593220338983,
+        "prediction": "yes",
+        "loss": 0.1330685203574975,
+        "rejection": []
+      },
+      {
+        "id": "IMD365",
+        "answer": "no",
+        "expertMaskIoU": 0.5467404674046741,
+        "oldMaskIoU": 0.5738007380073801,
+        "prediction": "no",
+        "loss": 0.0956130483689539,
+        "rejection": []
+      },
+      {
+        "id": "IMD367",
+        "answer": "no",
+        "expertMaskIoU": 0.7895953757225433,
+        "oldMaskIoU": 0.7389124566139607,
+        "prediction": "no",
+        "loss": 0.0921501706484642,
+        "rejection": []
+      },
+      {
+        "id": "IMD368",
+        "answer": "yes",
+        "expertMaskIoU": 0.014084507042253521,
+        "oldMaskIoU": 0.6474178403755868,
+        "prediction": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across seed strengths",
+          "implausible area"
+        ]
+      },
+      {
+        "id": "IMD369",
+        "answer": "no",
+        "expertMaskIoU": 0.7996189266433789,
+        "oldMaskIoU": 0.8335979676087647,
+        "prediction": "no",
+        "loss": 0.09451945988880062,
+        "rejection": []
+      },
+      {
+        "id": "IMD370",
+        "answer": "yes",
+        "expertMaskIoU": 0.7794814608307779,
+        "oldMaskIoU": 0.7872874268190688,
+        "prediction": "no",
+        "loss": 0.12696709585121602,
+        "rejection": []
+      },
+      {
+        "id": "IMD371",
+        "answer": "no",
+        "expertMaskIoU": 0.6303630363036303,
+        "oldMaskIoU": 0.7537339353942341,
+        "prediction": "no",
+        "loss": 0.10774317993937721,
+        "rejection": []
+      },
+      {
+        "id": "IMD372",
+        "answer": "no",
+        "expertMaskIoU": 0.7964824120603015,
+        "oldMaskIoU": 0.7143584521384929,
+        "prediction": "no",
+        "loss": 0.11953883495145634,
+        "rejection": []
+      },
+      {
+        "id": "IMD374",
+        "answer": "no",
+        "expertMaskIoU": 0.8105646630236795,
+        "oldMaskIoU": 0.6773308957952467,
+        "prediction": "yes",
+        "loss": 0.1319910514541387,
+        "rejection": []
+      },
+      {
+        "id": "IMD375",
+        "answer": "no",
+        "expertMaskIoU": 0.7794803464357095,
+        "oldMaskIoU": 0.802675585284281,
+        "prediction": "no",
+        "loss": 0.08905852417302795,
+        "rejection": []
+      },
+      {
+        "id": "IMD376",
+        "answer": "no",
+        "expertMaskIoU": 0.8690928843020098,
+        "oldMaskIoU": 0.8231106243154436,
+        "prediction": "yes",
+        "loss": 0.14241486068111453,
+        "rejection": []
+      },
+      {
+        "id": "IMD378",
+        "answer": "no",
+        "expertMaskIoU": 0.638731596828992,
+        "oldMaskIoU": 0.6257887073289112,
+        "prediction": "no",
+        "loss": 0.05648429584599801,
+        "rejection": []
+      },
+      {
+        "id": "IMD379",
+        "answer": "no",
+        "expertMaskIoU": 0.8919834399698908,
+        "oldMaskIoU": 0.8271558245083207,
+        "prediction": "no",
+        "loss": 0.09819555182543016,
+        "rejection": []
+      },
+      {
+        "id": "IMD380",
+        "answer": "no",
+        "expertMaskIoU": 0.9199157007376185,
+        "oldMaskIoU": 0.8416313559322034,
+        "prediction": "no",
+        "loss": 0.07858769931662868,
+        "rejection": []
+      },
+      {
+        "id": "IMD381",
+        "answer": "no",
+        "expertMaskIoU": 0.6912941176470588,
+        "oldMaskIoU": 0.7428235294117647,
+        "prediction": "no",
+        "loss": 0.09972770592239621,
+        "rejection": []
+      },
+      {
+        "id": "IMD382",
+        "answer": "yes",
+        "expertMaskIoU": 0.9093191088798243,
+        "oldMaskIoU": 0.8410804020100503,
+        "prediction": "no",
+        "loss": 0.054808686659772454,
+        "rejection": []
+      },
+      {
+        "id": "IMD383",
+        "answer": "no",
+        "expertMaskIoU": 0.7582065652522018,
+        "oldMaskIoU": 0.717948717948718,
+        "prediction": "no",
+        "loss": 0.07067510548523204,
+        "rejection": []
+      },
+      {
+        "id": "IMD384",
+        "answer": "no",
+        "expertMaskIoU": 0.8958470665787739,
+        "oldMaskIoU": 0.9301397205588823,
+        "prediction": "yes",
+        "loss": 0.1986947063089195,
+        "rejection": []
+      },
+      {
+        "id": "IMD385",
+        "answer": "no",
+        "expertMaskIoU": 0.8074556641331886,
+        "oldMaskIoU": 0.8723939611790079,
+        "prediction": "no",
+        "loss": 0.05625000000000002,
+        "rejection": []
+      },
+      {
+        "id": "IMD386",
+        "answer": "no",
+        "expertMaskIoU": 0.8201871657754011,
+        "oldMaskIoU": 0.8849498327759198,
+        "prediction": "yes",
+        "loss": 0.17100977198697065,
+        "rejection": []
+      },
+      {
+        "id": "IMD388",
+        "answer": "yes",
+        "expertMaskIoU": 0.5042033626901521,
+        "oldMaskIoU": 0.6641313050440353,
+        "prediction": "no",
+        "loss": 0.07066296149265583,
+        "rejection": []
+      },
+      {
+        "id": "IMD389",
+        "answer": "no",
+        "expertMaskIoU": 0.6776137390780356,
+        "oldMaskIoU": 0.8243446821331727,
+        "prediction": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "implausible area"
+        ]
+      },
+      {
+        "id": "IMD390",
+        "answer": "no",
+        "expertMaskIoU": 0.7910250769907611,
+        "oldMaskIoU": 0.6904340124003543,
+        "prediction": "no",
+        "loss": 0.07004964147821291,
+        "rejection": []
+      },
+      {
+        "id": "IMD392",
+        "answer": "no",
+        "expertMaskIoU": 0.8809801633605601,
+        "oldMaskIoU": 0.8526315789473684,
+        "prediction": "no",
+        "loss": 0.10488126649076512,
+        "rejection": []
+      },
+      {
+        "id": "IMD393",
+        "answer": "no",
+        "expertMaskIoU": 0.6387256418187442,
+        "oldMaskIoU": 0.7678267594740913,
+        "prediction": "no",
+        "loss": 0.1251512950859356,
+        "rejection": []
+      },
+      {
+        "id": "IMD394",
+        "answer": "no",
+        "expertMaskIoU": 0.846692607003891,
+        "oldMaskIoU": 0.8445656408258668,
+        "prediction": "yes",
+        "loss": 0.1330885727397889,
+        "rejection": []
+      },
+      {
+        "id": "IMD395",
+        "answer": "no",
+        "expertMaskIoU": 0.8646864686468647,
+        "oldMaskIoU": 0.881979695431472,
+        "prediction": "no",
+        "loss": 0.061236448871960114,
+        "rejection": []
+      },
+      {
+        "id": "IMD396",
+        "answer": "yes",
+        "expertMaskIoU": 0.7668458040512609,
+        "oldMaskIoU": 0.7713931376601901,
+        "prediction": "yes",
+        "loss": 0.13854447439353101,
+        "rejection": []
+      },
+      {
+        "id": "IMD397",
+        "answer": "no",
+        "expertMaskIoU": 0.5727611940298507,
+        "oldMaskIoU": 0.6816697761194029,
+        "prediction": "yes",
+        "loss": 0.1620521172638436,
+        "rejection": []
+      },
+      {
+        "id": "IMD398",
+        "answer": "yes",
+        "expertMaskIoU": 0.2378945092952875,
+        "oldMaskIoU": 0.45157803718115,
+        "prediction": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across seed strengths"
+        ]
+      },
+      {
+        "id": "IMD399",
+        "answer": "no",
+        "expertMaskIoU": 0.8074935400516796,
+        "oldMaskIoU": 0.8052563550193882,
+        "prediction": "yes",
+        "loss": 0.15298507462686572,
+        "rejection": []
+      },
+      {
+        "id": "IMD400",
+        "answer": "no",
+        "expertMaskIoU": 0.7883146865565619,
+        "oldMaskIoU": 0.7867163914047238,
+        "prediction": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "implausible area"
+        ]
+      },
+      {
+        "id": "IMD402",
+        "answer": "no",
+        "expertMaskIoU": 0.8209054593874834,
+        "oldMaskIoU": 0.829723425524825,
+        "prediction": "no",
+        "loss": 0.10004050222762251,
+        "rejection": []
+      },
+      {
+        "id": "IMD403",
+        "answer": "yes",
+        "expertMaskIoU": 0.30296254891000557,
+        "oldMaskIoU": 0.6212775379165283,
+        "prediction": "yes",
+        "loss": 0.1523985239852399,
+        "rejection": []
+      },
+      {
+        "id": "IMD404",
+        "answer": "yes",
+        "expertMaskIoU": 0.5245758264824208,
+        "oldMaskIoU": 0.6496580746975276,
+        "prediction": "no",
+        "loss": 0.09160305343511455,
+        "rejection": []
+      },
+      {
+        "id": "IMD405",
+        "answer": "yes",
+        "expertMaskIoU": 0.8550939663699307,
+        "oldMaskIoU": 0.8981481481481481,
+        "prediction": "no",
+        "loss": 0.0731566820276498,
+        "rejection": []
+      },
+      {
+        "id": "IMD406",
+        "answer": "yes",
+        "expertMaskIoU": 0.5192934316583776,
+        "oldMaskIoU": 0.6092249657064472,
+        "prediction": "yes",
+        "loss": 0.1727212681638045,
+        "rejection": []
+      },
+      {
+        "id": "IMD407",
+        "answer": "yes",
+        "expertMaskIoU": 0.33123096998695084,
+        "oldMaskIoU": 0.6353017521090201,
+        "prediction": "no",
+        "loss": 0.09980302035456334,
+        "rejection": []
+      },
+      {
+        "id": "IMD408",
+        "answer": "yes",
+        "expertMaskIoU": 0.13656999907347356,
+        "oldMaskIoU": 0.671175762068007,
+        "prediction": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across seed strengths"
+        ]
+      },
+      {
+        "id": "IMD409",
+        "answer": "yes",
+        "expertMaskIoU": 0.11728009981285091,
+        "oldMaskIoU": 0.2945726762320649,
+        "prediction": "yes",
+        "loss": 0.19042553191489364,
+        "rejection": []
+      },
+      {
+        "id": "IMD410",
+        "answer": "yes",
+        "expertMaskIoU": 0.14324042331196898,
+        "oldMaskIoU": 0.41079147413921596,
+        "prediction": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across seed strengths"
+        ]
+      },
+      {
+        "id": "IMD411",
+        "answer": "yes",
+        "expertMaskIoU": 0.1414855987872663,
+        "oldMaskIoU": 0.39253831901633823,
+        "prediction": "yes",
+        "loss": 0.2583333333333333,
+        "rejection": []
+      },
+      {
+        "id": "IMD413",
+        "answer": "yes",
+        "expertMaskIoU": 0.23084200567644275,
+        "oldMaskIoU": 0.4088758923196009,
+        "prediction": "no",
+        "loss": 0.09873323397913558,
+        "rejection": []
+      },
+      {
+        "id": "IMD417",
+        "answer": "yes",
+        "expertMaskIoU": 0.1958513396715644,
+        "oldMaskIoU": 0.158599827139153,
+        "prediction": "no",
+        "loss": 0.08296557811120919,
+        "rejection": []
+      },
+      {
+        "id": "IMD418",
+        "answer": "yes",
+        "expertMaskIoU": 0.2653851671209296,
+        "oldMaskIoU": 0.518067106395182,
+        "prediction": "no",
+        "loss": 0.11891891891891893,
+        "rejection": []
+      },
+      {
+        "id": "IMD419",
+        "answer": "yes",
+        "expertMaskIoU": 0.33002732516951727,
+        "oldMaskIoU": 0.7069762766385203,
+        "prediction": "no",
+        "loss": 0.10303587856485741,
+        "rejection": []
+      },
+      {
+        "id": "IMD420",
+        "answer": "yes",
+        "expertMaskIoU": 0.33058403923316987,
+        "oldMaskIoU": 0.4915292019616585,
+        "prediction": "no",
+        "loss": 0.12204989885367501,
+        "rejection": []
+      },
+      {
+        "id": "IMD421",
+        "answer": "yes",
+        "expertMaskIoU": 0.08550355126570752,
+        "oldMaskIoU": 0.49138087461440755,
+        "prediction": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across seed strengths"
+        ]
+      },
+      {
+        "id": "IMD423",
+        "answer": "no",
+        "expertMaskIoU": 0.5197970799307102,
+        "oldMaskIoU": 0.5957130467104448,
+        "prediction": "no",
+        "loss": 0.11651637399145709,
+        "rejection": []
+      },
+      {
+        "id": "IMD424",
+        "answer": "yes",
+        "expertMaskIoU": 0.2584409136047666,
+        "oldMaskIoU": 0.2821913273750414,
+        "prediction": "no",
+        "loss": 0.09798270893371763,
+        "rejection": []
+      },
+      {
+        "id": "IMD425",
+        "answer": "yes",
+        "expertMaskIoU": 0.2522548455190942,
+        "oldMaskIoU": 0.28986758779504895,
+        "prediction": "yes",
+        "loss": 0.13959680486877135,
+        "rejection": []
+      },
+      {
+        "id": "IMD426",
+        "answer": "yes",
+        "expertMaskIoU": 0.21169125993189558,
+        "oldMaskIoU": 0.3107264472190692,
+        "prediction": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across seed strengths"
+        ]
+      },
+      {
+        "id": "IMD427",
+        "answer": "no",
+        "expertMaskIoU": 0.8294190358467244,
+        "oldMaskIoU": 0.8590852904820766,
+        "prediction": "no",
+        "loss": 0.08549299970211499,
+        "rejection": []
+      },
+      {
+        "id": "IMD429",
+        "answer": "no",
+        "expertMaskIoU": 0.8498647430117223,
+        "oldMaskIoU": 0.9068825910931174,
+        "prediction": "no",
+        "loss": 0.07533156498673743,
+        "rejection": []
+      },
+      {
+        "id": "IMD430",
+        "answer": "no",
+        "expertMaskIoU": 0.7598475222363406,
+        "oldMaskIoU": 0.8610169491525423,
+        "prediction": "no",
+        "loss": 0.08133704735376046,
+        "rejection": []
+      },
+      {
+        "id": "IMD431",
+        "answer": "yes",
+        "expertMaskIoU": 0.643701514591799,
+        "oldMaskIoU": 0.7578500184706317,
+        "prediction": "no",
+        "loss": 0.0840746054519369,
+        "rejection": []
+      },
+      {
+        "id": "IMD432",
+        "answer": "yes",
+        "expertMaskIoU": 0.8908600077130736,
+        "oldMaskIoU": 0.7161949685534591,
+        "prediction": "yes",
+        "loss": 0.14455277660025434,
+        "rejection": []
+      },
+      {
+        "id": "IMD433",
+        "answer": "yes",
+        "expertMaskIoU": 0.8365384615384616,
+        "oldMaskIoU": 0.837465564738292,
+        "prediction": "no",
+        "loss": 0.11456628477905073,
+        "rejection": []
+      },
+      {
+        "id": "IMD434",
+        "answer": "yes",
+        "expertMaskIoU": 0.7454918032786885,
+        "oldMaskIoU": 0.822680412371134,
+        "prediction": "no",
+        "loss": 0.08938244853737809,
+        "rejection": []
+      },
+      {
+        "id": "IMD435",
+        "answer": "yes",
+        "expertMaskIoU": 0.13454507468923013,
+        "oldMaskIoU": 0.4766530868066437,
+        "prediction": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across seed strengths"
+        ]
+      },
+      {
+        "id": "IMD436",
+        "answer": "yes",
+        "expertMaskIoU": 0.6019131714495953,
+        "oldMaskIoU": 0.7508462104488595,
+        "prediction": "yes",
+        "loss": 0.13251833740831298,
+        "rejection": []
+      },
+      {
+        "id": "IMD437",
+        "answer": "yes",
+        "expertMaskIoU": 0.8242594737713056,
+        "oldMaskIoU": 0.8899553202051961,
+        "prediction": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "implausible area"
+        ]
+      }
+    ],
+    "medianMaskIoU": 0.7586681621909804,
+    "pairedMedianIoU": {
+      "grabcut": 0.7668458040512609,
+      "original": 0.8063851699279093
+    }
+  },
+  "isic": {
+    "metrics": {
+      "scorable": 21,
+      "correct": 15,
+      "accuracy": 0.7142857142857143,
+      "balancedAccuracy": 0.6785714285714286,
+      "coverage": 0.9047619047619048,
+      "intervals95": {
+        "accuracy": [
+          0.5238095238095238,
+          0.9047619047619048
+        ],
+        "balancedAccuracy": [
+          0.4642857142857143,
+          0.8928571428571428
+        ],
+        "coverage": [
+          0.7619047619047619,
+          1.0
+        ]
+      }
+    },
+    "photos": [
+      {
+        "id": "V001",
+        "answer": "no",
+        "prediction": "no",
+        "loss": 0.05765407554671964,
+        "rejection": []
+      },
+      {
+        "id": "V002",
+        "answer": "no",
+        "prediction": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across seed strengths"
+        ]
+      },
+      {
+        "id": "V004",
+        "answer": "no",
+        "prediction": "no",
+        "loss": 0.09270216962524658,
+        "rejection": []
+      },
+      {
+        "id": "V005",
+        "answer": "no",
+        "prediction": "no",
+        "loss": 0.06984126984126982,
+        "rejection": []
+      },
+      {
+        "id": "V006",
+        "answer": "no",
+        "prediction": "no",
+        "loss": 0.09487179487179487,
+        "rejection": []
+      },
+      {
+        "id": "V007",
+        "answer": "no",
+        "prediction": "no",
+        "loss": 0.11070110701107017,
+        "rejection": []
+      },
+      {
+        "id": "V017",
+        "answer": "no",
+        "prediction": "yes",
+        "loss": 0.13780260707635006,
+        "rejection": []
+      },
+      {
+        "id": "V022",
+        "answer": "no",
+        "prediction": "no",
+        "loss": 0.053962900505902245,
+        "rejection": []
+      },
+      {
+        "id": "V023",
+        "answer": "yes",
+        "prediction": "no",
+        "loss": 0.0909946658299341,
+        "rejection": []
+      },
+      {
+        "id": "V025",
+        "answer": "no",
+        "prediction": "no",
+        "loss": 0.06343283582089554,
+        "rejection": []
+      },
+      {
+        "id": "V026",
+        "answer": "no",
+        "prediction": "no",
+        "loss": 0.07919930374238471,
+        "rejection": []
+      },
+      {
+        "id": "V031",
+        "answer": "yes",
+        "prediction": "yes",
+        "loss": 0.196039603960396,
+        "rejection": []
+      },
+      {
+        "id": "V032",
+        "answer": "yes",
+        "prediction": "yes",
+        "loss": 0.2295081967213115,
+        "rejection": []
+      },
+      {
+        "id": "V034",
+        "answer": "yes",
+        "prediction": "yes",
+        "loss": 0.23694779116465858,
+        "rejection": []
+      },
+      {
+        "id": "V035",
+        "answer": "no",
+        "prediction": "no",
+        "loss": 0.05007292173067579,
+        "rejection": []
+      },
+      {
+        "id": "V037",
+        "answer": "no",
+        "prediction": "no",
+        "loss": 0.09738717339667458,
+        "rejection": []
+      },
+      {
+        "id": "V039",
+        "answer": "no",
+        "prediction": "no",
+        "loss": 0.09963547995139732,
+        "rejection": []
+      },
+      {
+        "id": "V040",
+        "answer": "yes",
+        "prediction": "no",
+        "loss": 0.09546539379474939,
+        "rejection": []
+      },
+      {
+        "id": "V043",
+        "answer": "yes",
+        "prediction": "no",
+        "loss": 0.10354609929078018,
+        "rejection": []
+      },
+      {
+        "id": "V044",
+        "answer": "no",
+        "prediction": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across seed strengths"
+        ]
+      },
+      {
+        "id": "V045",
+        "answer": "yes",
+        "prediction": "yes",
+        "loss": 0.13636363636363635,
+        "rejection": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,305 @@
+{
+  "issue": 54,
+  "checkpoint": {
+    "file": "mobile_sam.pt",
+    "bytes": 40728226,
+    "sha256": "6dbb90523a35330fedd7f1d3dfc66f995213d81b29a5ca8108dbcdd4e37d6c2f",
+    "revision": "f706ad9c4eb7f219c00d9050e46328518ffb65d2",
+    "variant": "vit_t"
+  },
+  "preprocess": "Unedited RGB, official ResizeLongestSide and SAM normalization and padding.",
+  "tap": "One positive tap at the central pixel of each archive crop. Record ambiguity and missed targets from the input contact sheet before inference. Never adjust the tap.",
+  "selection": "Official multimask predictor. Select the highest predicted IoU at the model default mask threshold. Ties favor the first returned mask.",
+  "visualQuality": "Accept only if the mask covers the intended spot substantially, retains its gross boundary and omits major surrounding skin, hairs, or other spots. Reject uncertain, missed, clipped, and failed outlines. Review without reference masks or predicted IoU.",
+  "overlap": "IoU and symmetric boundary F1 at two original pixels against usable human traces. Include rejected predictions when a mask exists.",
+  "images": [
+    {
+      "case": 1,
+      "imageId": "ISIC_0076308",
+      "file": "../nano-isic-5000-evaluation/images/ISIC_0076308.jpg",
+      "sha256": "13a971e964fa93d5b373a946767400d44dea799bc071c993643169cdd4cbc37d",
+      "tap": [
+        62,
+        62
+      ],
+      "width": 125,
+      "height": 125
+    },
+    {
+      "case": 2,
+      "imageId": "ISIC_0128157",
+      "file": "../nano-isic-5000-evaluation/images/ISIC_0128157.jpg",
+      "sha256": "3e7e99070c5217a5c23e970f860d71ed37c69fe7de038af0d2f69539c72f4691",
+      "tap": [
+        60,
+        60
+      ],
+      "width": 121,
+      "height": 121
+    },
+    {
+      "case": 3,
+      "imageId": "ISIC_0151213",
+      "file": "../nano-isic-5000-evaluation/images/ISIC_0151213.jpg",
+      "sha256": "8d72eae8af574a8e6eb194839b885c89a7c9b4e80b721961bf6d540c19fff137",
+      "tap": [
+        71,
+        71
+      ],
+      "width": 143,
+      "height": 143
+    },
+    {
+      "case": 4,
+      "imageId": "ISIC_0223542",
+      "file": "../nano-isic-5000-evaluation/images/ISIC_0223542.jpg",
+      "sha256": "11513a6474d1d35505ef010ddfd4d70eec69dfcf14b8b6a4e86b34211f8dbc17",
+      "tap": [
+        77,
+        77
+      ],
+      "width": 155,
+      "height": 155
+    },
+    {
+      "case": 5,
+      "imageId": "ISIC_0136183",
+      "file": "../nano-isic-5000-evaluation/images/ISIC_0136183.jpg",
+      "sha256": "2d5563f60f257147a605614c1dbaf8249e080f8e5337002ec337b5ac7c24c992",
+      "tap": [
+        60,
+        60
+      ],
+      "width": 121,
+      "height": 121
+    },
+    {
+      "case": 6,
+      "imageId": "ISIC_0269099",
+      "file": "../nano-isic-5000-evaluation/images/ISIC_0269099.jpg",
+      "sha256": "70a5b7ce9c62095361297e1d03bef68ce247363df96f33f9e44391632f387ecf",
+      "tap": [
+        63,
+        63
+      ],
+      "width": 127,
+      "height": 127
+    },
+    {
+      "case": 7,
+      "imageId": "ISIC_0111929",
+      "file": "../nano-isic-5000-evaluation/images/ISIC_0111929.jpg",
+      "sha256": "e0e4e611c5a06e467820c49f4d5655fa18e3fe6cf917bfece9d70e9d819cb163",
+      "tap": [
+        55,
+        55
+      ],
+      "width": 111,
+      "height": 111
+    },
+    {
+      "case": 8,
+      "imageId": "ISIC_0151457",
+      "file": "../nano-isic-5000-evaluation/images/ISIC_0151457.jpg",
+      "sha256": "3104ccbddd693e7d43b585ff5c58351335dadb4bde5cbeaabe03688944109e69",
+      "tap": [
+        55,
+        55
+      ],
+      "width": 111,
+      "height": 111
+    },
+    {
+      "case": 9,
+      "imageId": "ISIC_0153871",
+      "file": "../nano-isic-5000-evaluation/images/ISIC_0153871.jpg",
+      "sha256": "581f9a444ec62c4c8f778d52154a552a190367df1deb813d9b8fb7f6fc1b6d5f",
+      "tap": [
+        59,
+        59
+      ],
+      "width": 119,
+      "height": 119
+    },
+    {
+      "case": 10,
+      "imageId": "ISIC_0174246",
+      "file": "../nano-isic-5000-evaluation/images/ISIC_0174246.jpg",
+      "sha256": "405da08f813d5a064cacae56446ee53823400bddd6b45223d31eaaf3e9325dc7",
+      "tap": [
+        73,
+        73
+      ],
+      "width": 147,
+      "height": 147
+    },
+    {
+      "case": 11,
+      "imageId": "ISIC_0290539",
+      "file": "../nano-isic-5000-evaluation/images/ISIC_0290539.jpg",
+      "sha256": "f06112ec5d32a8c3b5fb4de2eb53db194c7ad507cf55cbdf44bd50244bbe5cd7",
+      "tap": [
+        68,
+        68
+      ],
+      "width": 137,
+      "height": 137
+    },
+    {
+      "case": 12,
+      "imageId": "ISIC_0110461",
+      "file": "../nano-isic-5000-evaluation/images/ISIC_0110461.jpg",
+      "sha256": "2c32d39612621e808cd237083c179c00d59aca2a558bff024f19aa1dd834798b",
+      "tap": [
+        56,
+        56
+      ],
+      "width": 113,
+      "height": 113
+    },
+    {
+      "case": 13,
+      "imageId": "ISIC_0293021",
+      "file": "../nano-isic-5000-evaluation/images/ISIC_0293021.jpg",
+      "sha256": "a086944a54d6c4a61f71c035bfb4a0b877fa502462142218665efb83b833cf86",
+      "tap": [
+        54,
+        54
+      ],
+      "width": 109,
+      "height": 109
+    },
+    {
+      "case": 14,
+      "imageId": "ISIC_0215795",
+      "file": "../nano-isic-5000-evaluation/images/ISIC_0215795.jpg",
+      "sha256": "d7d95a032b56d3ae1080c53fbb81f617caab231986864f6e329376591f8a43a7",
+      "tap": [
+        68,
+        68
+      ],
+      "width": 137,
+      "height": 137
+    },
+    {
+      "case": 15,
+      "imageId": "ISIC_0251086",
+      "file": "../nano-isic-5000-evaluation/images/ISIC_0251086.jpg",
+      "sha256": "8bcee31628cd377428317a0956dec4290bbc896efd9feacdc7dcf65b91419468",
+      "tap": [
+        57,
+        57
+      ],
+      "width": 115,
+      "height": 115
+    },
+    {
+      "case": 16,
+      "imageId": "ISIC_0266256",
+      "file": "../nano-isic-5000-evaluation/images/ISIC_0266256.jpg",
+      "sha256": "718faf24e91eb14633b157c8938c6faa60ed2f82805f30a3ff8a1242669d8f65",
+      "tap": [
+        70,
+        70
+      ],
+      "width": 141,
+      "height": 141
+    },
+    {
+      "case": 17,
+      "imageId": "ISIC_0301199",
+      "file": "../nano-isic-5000-evaluation/images/ISIC_0301199.jpg",
+      "sha256": "2ae6ccdb9467514cf82abbde10015ea1cd2a4c1efd7da204aa72fdeb796b8290",
+      "tap": [
+        57,
+        57
+      ],
+      "width": 115,
+      "height": 115
+    },
+    {
+      "case": 18,
+      "imageId": "ISIC_0124837",
+      "file": "../nano-isic-5000-evaluation/images/ISIC_0124837.jpg",
+      "sha256": "e7bff81e1873eeeafa2a2971df0ceeaf9760d95761f53a957e1149f763855935",
+      "tap": [
+        61,
+        61
+      ],
+      "width": 123,
+      "height": 123
+    },
+    {
+      "case": 19,
+      "imageId": "ISIC_0110707",
+      "file": "../nano-isic-5000-evaluation/images/ISIC_0110707.jpg",
+      "sha256": "2175c7b27900d18f8aa85f7b2fc2870bd49e4dbd6751fb3a36011f1c28d59e55",
+      "tap": [
+        67,
+        67
+      ],
+      "width": 135,
+      "height": 135
+    },
+    {
+      "case": 20,
+      "imageId": "ISIC_0206688",
+      "file": "../nano-isic-5000-evaluation/images/ISIC_0206688.jpg",
+      "sha256": "9b23c22161bf5e42e89b265c399020584980f2e429161bc2ccee5cfaba5db451",
+      "tap": [
+        69,
+        69
+      ],
+      "width": 139,
+      "height": 139
+    },
+    {
+      "case": 21,
+      "imageId": "ISIC_0109936",
+      "file": "../nano-isic-5000-evaluation/images/ISIC_0109936.jpg",
+      "sha256": "9392e0b236fb50c73cb7c3485fc0978ea61292bab53ecebc635464a3e76e0b91",
+      "tap": [
+        70,
+        70
+      ],
+      "width": 141,
+      "height": 141
+    },
+    {
+      "case": 22,
+      "imageId": "ISIC_0111820",
+      "file": "../nano-isic-5000-evaluation/images/ISIC_0111820.jpg",
+      "sha256": "b63c540780318f391390e76b82b7c56f76939d0841b4c2cea91f5a147bafdca3",
+      "tap": [
+        94,
+        94
+      ],
+      "width": 189,
+      "height": 189
+    },
+    {
+      "case": 23,
+      "imageId": "ISIC_0167043",
+      "file": "../nano-isic-5000-evaluation/images/ISIC_0167043.jpg",
+      "sha256": "676e3688d8168e596c6b9b6589f4803f57b80eecdf14fd9783772146a2231dec",
+      "tap": [
+        67,
+        67
+      ],
+      "width": 135,
+      "height": 135
+    },
+    {
+      "case": 24,
+      "imageId": "ISIC_0206951",
+      "file": "../nano-isic-5000-evaluation/images/ISIC_0206951.jpg",
+      "sha256": "823a797225d65fba59c585fd43ec568e6ddffa996c48e0f2bfc70c30f23b8e5c",
+      "tap": [
+        60,
+        60
+      ],
+      "width": 121,
+      "height": 121
+    }
+  ]
+}

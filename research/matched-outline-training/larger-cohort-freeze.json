@@ -1,0 +1,17 @@
+{
+  "calibrationResultsSha256": "039bd28fdffe94ed4f86fce06f54710964ab38390dbd509decfc1f3b92073d2f",
+  "rule": "Fit one cutoff per arm to maximize pooled balanced accuracy on the two earlier mole cohorts.",
+  "targetCohortSha256": "67775af880f64e940a4c99513001bcaa9e5e9f5eefba25a9793f2dd9d60c9799",
+  "targetAssetsSha256": "89e1e1bfaa6f4c35eec513e603f9c22507b3908861637bafcfbe0fa076f17805",
+  "targetReviewPlanSha256": "a4c732109705ffbd7c7d753f4b29cd5e31499ad3f01cdbf2f72ec2c63c6ff1e8",
+  "arms": {
+    "control": {
+      "threshold": 0.7716532051563263,
+      "weightsSha256": "18bf9c4b540e898650dee7bda0a50e75585548a9680fb26fa4b19451ed18d0cc"
+    },
+    "paired": {
+      "threshold": 1.4322430491447449,
+      "weightsSha256": "be3c401ef98249134f91c35bafc1d1f12949ff59adfc4cc74f72059db984d1f1"
+    }
+  }
+}

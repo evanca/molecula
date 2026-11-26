@@ -1,0 +1,61 @@
+/* Step 2: the A, B and C review, shared by the check and the on-device test page (?on-device). */
+
+.review-progress { display: flex; }
+.review-split { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 32px; }
+.review-photo { flex: 2 1 380px; }
+.review-photo img { max-height: 420px; object-fit: contain; background: var(--color-page); }
+.review-column { flex: 3 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 16px; }
+.observations { display: flex; flex-direction: column; gap: 16px; }
+@media (min-width: 900px) {
+  .review-photo { position: sticky; top: 12px; }
+}
+
+/* A card under review: the AI's words in a white box, the person's answer below. */
+.review-card { min-width: 0; margin: 0; padding: 24px 28px; border: 0; border-radius: var(--radius-card); background: var(--color-card); display: flex; flex-direction: column; gap: 12px; }
+.review-card-describe { border: 1.5px dashed var(--color-control-border); background: var(--color-page); }
+.check-app .review-card-title, .review-card-title {
+  float: left;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 0 0 4px;
+  padding: 0;
+  color: var(--color-ink);
+  font-size: 20px;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.review-card-title + * { clear: both; }
+.ai-box { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 14px 16px; border-radius: var(--radius-nested); background: var(--color-page); }
+.review-card-describe .ai-box { background: var(--color-card); }
+.review-card .ai-text { margin: 0; color: var(--color-ink); font-size: 16px; line-height: 1.5; }
+.review-card .review-prompt { display: flex; align-items: flex-start; gap: 10px; margin: 4px 0 0; color: var(--color-ink); font-size: 15px; line-height: 1.5; font-weight: 600; }
+.review-prompt::before { content: ''; flex: none; width: 6px; height: 6px; margin-top: 8px; border-radius: var(--radius-pill); background: var(--color-ink); }
+.you-see { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; padding: 14px 16px; border: 1px solid var(--color-ink); border-radius: var(--radius-nested); background: var(--color-page); }
+.review-card .review-note { display: flex; align-items: flex-start; gap: 10px; margin: 0; padding: 12px 16px; border-radius: var(--radius-nested); background: var(--color-page); color: var(--color-body); font-size: 14px; }
+.review-note svg { flex: none; margin-top: 1px; }
+.review-card .review-done { align-self: flex-start; }
+.inline-link { display: inline; min-height: 0; font-weight: 600; color: var(--color-ink); }
+
+/* A reviewed card folded into a record. */
+.review-record { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 6px 16px; align-items: start; padding: 20px 24px; border-radius: var(--radius-card); background: var(--color-card); }
+.review-record > .letter-tile { grid-row: span 2; }
+.review-record-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.check-app .review-record-title, .review-record-title { margin: 0; font-size: 18px; line-height: 1.3; font-weight: 600; }
+.review-change { min-height: 44px; font-size: 14px; font-weight: 500; color: var(--color-ink); }
+.who-said { display: flex; flex-direction: column; gap: 8px; }
+.who-said .who-line { display: flex; align-items: baseline; gap: 12px; margin: 0; font-size: 15px; line-height: 1.5; }
+.who-line .chip { flex: none; min-width: 64px; }
+.who-ai { color: var(--color-body); }
+.who-said .who-you { color: var(--color-ink); }
+
+/* In a narrow window each label moves above its line, so the AI's words and yours never share a row. */
+@media (max-width: 700px) {
+  .review-card { padding: 20px; }
+  .review-record { grid-template-columns: 32px minmax(0, 1fr); align-items: center; padding: 20px; }
+  .review-record > .letter-tile { grid-row: auto; width: 32px; height: 32px; border-radius: 10px; font-size: 18px; }
+  .review-record .who-said { grid-column: 1 / -1; }
+  .who-said .who-line { flex-direction: column; align-items: flex-start; gap: 6px; }
+}

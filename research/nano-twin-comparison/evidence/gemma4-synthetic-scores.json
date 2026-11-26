@@ -1,0 +1,485 @@
+{
+  "component": "gemma4_component 2026.11.3.1140",
+  "chrome": "160.0.8173.0",
+  "pairs": [
+    {
+      "orders": [
+        "asymmetry-00-order-1",
+        "asymmetry-00-order-2"
+      ],
+      "id": "asymmetry-00",
+      "question": "asymmetry",
+      "answer": "same",
+      "control": "identical",
+      "first": "same",
+      "second": "same",
+      "consistent": true,
+      "prediction": "same"
+    },
+    {
+      "orders": [
+        "asymmetry-01-order-1",
+        "asymmetry-01-order-2"
+      ],
+      "id": "asymmetry-01",
+      "question": "asymmetry",
+      "answer": "same",
+      "control": "identical",
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "asymmetry-02-order-1",
+        "asymmetry-02-order-2"
+      ],
+      "id": "asymmetry-02",
+      "question": "asymmetry",
+      "answer": "same",
+      "control": "trait_already_absent",
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "asymmetry-03-order-1",
+        "asymmetry-03-order-2"
+      ],
+      "id": "asymmetry-03",
+      "question": "asymmetry",
+      "answer": "same",
+      "control": "trait_already_absent",
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "asymmetry-04-order-1",
+        "asymmetry-04-order-2"
+      ],
+      "id": "asymmetry-04",
+      "question": "asymmetry",
+      "answer": "same",
+      "control": "trait_already_absent",
+      "first": "same",
+      "second": "same",
+      "consistent": true,
+      "prediction": "same"
+    },
+    {
+      "orders": [
+        "asymmetry-05-order-1",
+        "asymmetry-05-order-2"
+      ],
+      "id": "asymmetry-05",
+      "question": "asymmetry",
+      "answer": "different",
+      "control": null,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "asymmetry-06-order-1",
+        "asymmetry-06-order-2"
+      ],
+      "id": "asymmetry-06",
+      "question": "asymmetry",
+      "answer": "different",
+      "control": null,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "asymmetry-07-order-1",
+        "asymmetry-07-order-2"
+      ],
+      "id": "asymmetry-07",
+      "question": "asymmetry",
+      "answer": "different",
+      "control": null,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "asymmetry-08-order-1",
+        "asymmetry-08-order-2"
+      ],
+      "id": "asymmetry-08",
+      "question": "asymmetry",
+      "answer": "different",
+      "control": null,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "asymmetry-09-order-1",
+        "asymmetry-09-order-2"
+      ],
+      "id": "asymmetry-09",
+      "question": "asymmetry",
+      "answer": "different",
+      "control": null,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "border-00-order-1",
+        "border-00-order-2"
+      ],
+      "id": "border-00",
+      "question": "border",
+      "answer": "same",
+      "control": "identical",
+      "first": "same",
+      "second": "different",
+      "consistent": false,
+      "prediction": null
+    },
+    {
+      "orders": [
+        "border-01-order-1",
+        "border-01-order-2"
+      ],
+      "id": "border-01",
+      "question": "border",
+      "answer": "same",
+      "control": "identical",
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "border-02-order-1",
+        "border-02-order-2"
+      ],
+      "id": "border-02",
+      "question": "border",
+      "answer": "same",
+      "control": "trait_already_absent",
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "border-03-order-1",
+        "border-03-order-2"
+      ],
+      "id": "border-03",
+      "question": "border",
+      "answer": "same",
+      "control": "trait_already_absent",
+      "first": "same",
+      "second": "different",
+      "consistent": false,
+      "prediction": null
+    },
+    {
+      "orders": [
+        "border-04-order-1",
+        "border-04-order-2"
+      ],
+      "id": "border-04",
+      "question": "border",
+      "answer": "same",
+      "control": "trait_already_absent",
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "border-05-order-1",
+        "border-05-order-2"
+      ],
+      "id": "border-05",
+      "question": "border",
+      "answer": "different",
+      "control": null,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "border-06-order-1",
+        "border-06-order-2"
+      ],
+      "id": "border-06",
+      "question": "border",
+      "answer": "different",
+      "control": null,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "border-07-order-1",
+        "border-07-order-2"
+      ],
+      "id": "border-07",
+      "question": "border",
+      "answer": "different",
+      "control": null,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "border-08-order-1",
+        "border-08-order-2"
+      ],
+      "id": "border-08",
+      "question": "border",
+      "answer": "different",
+      "control": null,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "border-09-order-1",
+        "border-09-order-2"
+      ],
+      "id": "border-09",
+      "question": "border",
+      "answer": "different",
+      "control": null,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "color-00-order-1",
+        "color-00-order-2"
+      ],
+      "id": "color-00",
+      "question": "color",
+      "answer": "same",
+      "control": "identical",
+      "first": "same",
+      "second": "same",
+      "consistent": true,
+      "prediction": "same"
+    },
+    {
+      "orders": [
+        "color-01-order-1",
+        "color-01-order-2"
+      ],
+      "id": "color-01",
+      "question": "color",
+      "answer": "same",
+      "control": "identical",
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "color-02-order-1",
+        "color-02-order-2"
+      ],
+      "id": "color-02",
+      "question": "color",
+      "answer": "same",
+      "control": "trait_already_absent",
+      "first": "different",
+      "second": "same",
+      "consistent": false,
+      "prediction": null
+    },
+    {
+      "orders": [
+        "color-03-order-1",
+        "color-03-order-2"
+      ],
+      "id": "color-03",
+      "question": "color",
+      "answer": "same",
+      "control": "trait_already_absent",
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "color-04-order-1",
+        "color-04-order-2"
+      ],
+      "id": "color-04",
+      "question": "color",
+      "answer": "same",
+      "control": "trait_already_absent",
+      "first": "different",
+      "second": "same",
+      "consistent": false,
+      "prediction": null
+    },
+    {
+      "orders": [
+        "color-05-order-1",
+        "color-05-order-2"
+      ],
+      "id": "color-05",
+      "question": "color",
+      "answer": "different",
+      "control": null,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "color-06-order-1",
+        "color-06-order-2"
+      ],
+      "id": "color-06",
+      "question": "color",
+      "answer": "different",
+      "control": null,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "color-07-order-1",
+        "color-07-order-2"
+      ],
+      "id": "color-07",
+      "question": "color",
+      "answer": "different",
+      "control": null,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "color-08-order-1",
+        "color-08-order-2"
+      ],
+      "id": "color-08",
+      "question": "color",
+      "answer": "different",
+      "control": null,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "color-09-order-1",
+        "color-09-order-2"
+      ],
+      "id": "color-09",
+      "question": "color",
+      "answer": "different",
+      "control": null,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    }
+  ],
+  "summary": {
+    "asymmetry": {
+      "pairs": 10,
+      "correct": 7,
+      "orderConsistent": 10,
+      "controls": 5,
+      "wrongDifferentControlsConsistent": 3,
+      "wrongDifferentControlCalls": 6,
+      "controlsByType": {
+        "identical": {
+          "pairs": 2,
+          "wrongDifferentCalls": 2
+        },
+        "trait_already_absent": {
+          "pairs": 3,
+          "wrongDifferentCalls": 4
+        }
+      },
+      "passed": false
+    },
+    "border": {
+      "pairs": 10,
+      "correct": 5,
+      "orderConsistent": 8,
+      "controls": 5,
+      "wrongDifferentControlsConsistent": 3,
+      "wrongDifferentControlCalls": 8,
+      "controlsByType": {
+        "identical": {
+          "pairs": 2,
+          "wrongDifferentCalls": 3
+        },
+        "trait_already_absent": {
+          "pairs": 3,
+          "wrongDifferentCalls": 5
+        }
+      },
+      "passed": false
+    },
+    "color": {
+      "pairs": 10,
+      "correct": 6,
+      "orderConsistent": 8,
+      "controls": 5,
+      "wrongDifferentControlsConsistent": 2,
+      "wrongDifferentControlCalls": 6,
+      "controlsByType": {
+        "identical": {
+          "pairs": 2,
+          "wrongDifferentCalls": 2
+        },
+        "trait_already_absent": {
+          "pairs": 3,
+          "wrongDifferentCalls": 4
+        }
+      },
+      "passed": false
+    }
+  }
+}

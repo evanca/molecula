@@ -1,0 +1,1162 @@
+{
+  "protocolSha256": "27805f7b7e7689772a7084f32541c5c0ae22749c1e68b4fcf401ed301be8eef9",
+  "confirmedCounts": {
+    "similar": 14,
+    "different": 7
+  },
+  "minimumMet": false,
+  "results": {
+    "original": {
+      "answeredOverall": 13,
+      "descriptive": {
+        "scorable": 21,
+        "correct": 6,
+        "accuracy": 0.2857142857142857,
+        "balancedAccuracy": 0.2857142857142857,
+        "coverage": 0.2857142857142857,
+        "intervals95": {
+          "accuracy": [
+            0.09523809523809523,
+            0.47619047619047616
+          ],
+          "balancedAccuracy": [
+            0.10714285714285714,
+            0.5
+          ],
+          "coverage": [
+            0.09523809523809523,
+            0.47619047619047616
+          ]
+        }
+      }
+    },
+    "smoothed": {
+      "answeredOverall": 13,
+      "descriptive": {
+        "scorable": 21,
+        "correct": 5,
+        "accuracy": 0.23809523809523808,
+        "balancedAccuracy": 0.25,
+        "coverage": 0.2857142857142857,
+        "intervals95": {
+          "accuracy": [
+            0.09523809523809523,
+            0.42857142857142855
+          ],
+          "balancedAccuracy": [
+            0.07142857142857142,
+            0.4642857142857143
+          ],
+          "coverage": [
+            0.09523809523809523,
+            0.47619047619047616
+          ]
+        }
+      }
+    }
+  },
+  "photos": [
+    {
+      "name": "PAT_419_833_148.png",
+      "reviews": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "boundary touches frame",
+        "implausible area"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_378_769_36.png",
+      "reviews": [
+        "different",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "unstable axis ratio"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_91_354_332.png",
+      "reviews": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "unstable axis ratio",
+        "boundary touches frame"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_1468_3656_337.png",
+      "reviews": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "similar",
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_1046_203_511.png",
+      "reviews": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "unstable axis ratio"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_1723_3218_111.png",
+      "reviews": [
+        "different",
+        "different"
+      ],
+      "confirmed": "different",
+      "rejection": [
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_1536_1819_562.png",
+      "reviews": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "boundary touches frame"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_803_1522_907.png",
+      "reviews": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "boundary touches frame"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_1575_2516_618.png",
+      "reviews": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "unstable axis ratio",
+        "boundary touches frame"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_1769_3342_63.png",
+      "reviews": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "boundary touches frame"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_1376_1297_686.png",
+      "reviews": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_313_669_935.png",
+      "reviews": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_138_206_507.png",
+      "reviews": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_1141_526_416.png",
+      "reviews": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "weak contrast"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_1581_2570_738.png",
+      "reviews": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [],
+      "predictions": {
+        "original": "different",
+        "smoothed": "different"
+      }
+    },
+    {
+      "name": "PAT_1906_3798_588.png",
+      "reviews": [
+        "cannot_assess",
+        "different"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_275_424_966.png",
+      "reviews": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_1245_844_471.png",
+      "reviews": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "similar",
+      "rejection": [
+        "unstable axis ratio"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_191_294_419.png",
+      "reviews": [
+        "different",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_1036_169_687.png",
+      "reviews": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "weak contrast",
+        "implausible area"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_375_763_732.png",
+      "reviews": [
+        "cannot_assess",
+        "different"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_1441_1531_670.png",
+      "reviews": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_1407_1402_734.png",
+      "reviews": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "weak contrast",
+        "implausible area"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_1754_3308_783.png",
+      "reviews": [
+        "cannot_assess",
+        "different"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "weak contrast"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_406_1542_754.png",
+      "reviews": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "similar",
+      "rejection": [
+        "boundary touches frame",
+        "implausible area"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_319_678_357.png",
+      "reviews": [
+        "similar",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_2114_4609_615.png",
+      "reviews": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "boundary touches frame"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_719_1361_234.png",
+      "reviews": [
+        "different",
+        "different"
+      ],
+      "confirmed": "different",
+      "rejection": [],
+      "predictions": {
+        "original": "different",
+        "smoothed": "different"
+      }
+    },
+    {
+      "name": "PAT_185_285_97.png",
+      "reviews": [
+        "cannot_assess",
+        "similar"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_212_327_532.png",
+      "reviews": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "boundary touches frame"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_1063_269_755.png",
+      "reviews": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "weak contrast",
+        "implausible area"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_1593_2651_122.png",
+      "reviews": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "boundary touches frame"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_1410_1410_46.png",
+      "reviews": [
+        "cannot_assess",
+        "different"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "unstable axis ratio",
+        "boundary touches frame"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_878_1663_7.png",
+      "reviews": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "similar",
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_1707_3148_237.png",
+      "reviews": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "unstable axis ratio"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_562_1110_360.png",
+      "reviews": [
+        "different",
+        "different"
+      ],
+      "confirmed": "different",
+      "rejection": [],
+      "predictions": {
+        "original": "different",
+        "smoothed": "different"
+      }
+    },
+    {
+      "name": "PAT_824_1561_796.png",
+      "reviews": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "similar",
+      "rejection": [
+        "boundary touches frame",
+        "implausible area"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_268_413_643.png",
+      "reviews": [
+        "different",
+        "different"
+      ],
+      "confirmed": "different",
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_1027_128_854.png",
+      "reviews": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "boundary touches frame"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_615_1167_722.png",
+      "reviews": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "similar",
+      "rejection": [],
+      "predictions": {
+        "original": "similar",
+        "smoothed": "similar"
+      }
+    },
+    {
+      "name": "PAT_63_1075_498.png",
+      "reviews": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "similar",
+      "rejection": [
+        "unstable axis ratio"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_202_307_424.png",
+      "reviews": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_1624_2807_679.png",
+      "reviews": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "similar",
+      "rejection": [
+        "unstable area"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_223_1067_569.png",
+      "reviews": [
+        "cannot_assess",
+        "different"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "boundary touches frame",
+        "implausible area"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_691_1311_2.png",
+      "reviews": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [],
+      "predictions": {
+        "original": "different",
+        "smoothed": "different"
+      }
+    },
+    {
+      "name": "PAT_1402_1376_160.png",
+      "reviews": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_413_819_550.png",
+      "reviews": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "unstable axis ratio"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_65_101_847.png",
+      "reviews": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [],
+      "predictions": {
+        "original": "different",
+        "smoothed": "different"
+      }
+    },
+    {
+      "name": "PAT_423_839_717.png",
+      "reviews": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [],
+      "predictions": {
+        "original": "different",
+        "smoothed": "different"
+      }
+    },
+    {
+      "name": "PAT_267_1061_152.png",
+      "reviews": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "tiny/missing component"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_1931_3879_727.png",
+      "reviews": [
+        "cannot_assess",
+        "different"
+      ],
+      "confirmed": null,
+      "rejection": [],
+      "predictions": {
+        "original": "different",
+        "smoothed": "different"
+      }
+    },
+    {
+      "name": "PAT_645_1300_463.png",
+      "reviews": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_581_1114_116.png",
+      "reviews": [
+        "different",
+        "different"
+      ],
+      "confirmed": "different",
+      "rejection": [
+        "boundary touches frame"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_1713_3179_888.png",
+      "reviews": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_271_418_14.png",
+      "reviews": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "similar",
+      "rejection": [
+        "boundary touches frame"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_49_75_326.png",
+      "reviews": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [],
+      "predictions": {
+        "original": "different",
+        "smoothed": "different"
+      }
+    },
+    {
+      "name": "PAT_53_1144_892.png",
+      "reviews": [
+        "different",
+        "different"
+      ],
+      "confirmed": "different",
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_868_1657_698.png",
+      "reviews": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_167_258_711.png",
+      "reviews": [
+        "similar",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_649_1233_229.png",
+      "reviews": [
+        "different",
+        "different"
+      ],
+      "confirmed": "different",
+      "rejection": [
+        "unstable axis ratio",
+        "boundary touches frame"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_1308_1095_117.png",
+      "reviews": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "similar",
+      "rejection": [],
+      "predictions": {
+        "original": "similar",
+        "smoothed": "different"
+      }
+    },
+    {
+      "name": "PAT_211_319_777.png",
+      "reviews": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [],
+      "predictions": {
+        "original": "different",
+        "smoothed": "different"
+      }
+    },
+    {
+      "name": "PAT_814_1532_545.png",
+      "reviews": [
+        "similar",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_721_1365_819.png",
+      "reviews": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "similar",
+      "rejection": [
+        "unstable axis ratio",
+        "boundary touches frame"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_751_1497_215.png",
+      "reviews": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "unstable area"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_454_884_28.png",
+      "reviews": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "similar",
+      "rejection": [
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_1350_1230_878.png",
+      "reviews": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "similar",
+      "rejection": [],
+      "predictions": {
+        "original": "similar",
+        "smoothed": "similar"
+      }
+    },
+    {
+      "name": "PAT_906_1723_560.png",
+      "reviews": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "weak contrast",
+        "implausible area"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_641_3704_317.png",
+      "reviews": [
+        "similar",
+        "similar"
+      ],
+      "confirmed": "similar",
+      "rejection": [],
+      "predictions": {
+        "original": "similar",
+        "smoothed": "similar"
+      }
+    },
+    {
+      "name": "PAT_337_706_254.png",
+      "reviews": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "weak contrast"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_2109_4598_112.png",
+      "reviews": [
+        "cannot_assess",
+        "different"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "boundary touches frame"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    },
+    {
+      "name": "PAT_1893_3761_666.png",
+      "reviews": [
+        "cannot_assess",
+        "cannot_assess"
+      ],
+      "confirmed": null,
+      "rejection": [
+        "implausible area"
+      ],
+      "predictions": {
+        "original": "cannot_assess",
+        "smoothed": "cannot_assess"
+      }
+    }
+  ]
+}

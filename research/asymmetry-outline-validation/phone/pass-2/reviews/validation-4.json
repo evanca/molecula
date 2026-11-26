@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "8c1110eb2bc95c596f1d13ae35f1c6753d6dd60765bd8af708b62f285d4cb992",
+  "raw": "V037\tdifferent\tMarker outline is irregular and angular with uneven sides; the lesion edge inside is indistinct.\nV038\tcannot_assess\tHair and a faint marker ring surround a small central sore, so no single clear lesion outline is visible.\nV039\tcannot_assess\tSeveral small bumps with skin folds and no single clearly outlined spot.\nV040\tcannot_assess\tSmall central sore sits inside a faint marker ring, and the pale diffuse surroundings give no reliable outline.\nV041\tsimilar\tRound dome with a fairly even circular outline; both sides match across the axes.\nV042\tcannot_assess\tNo distinct single spot is visible; the texture is mottled and low in contrast.\nV043\tdifferent\tRaised lump with a bulging rounded left side and a tapering, irregular right side.\nV044\tcannot_assess\tSeveral faint blotches with low contrast and no single defined spot.\nV045\tdifferent\tPink spot with an uneven outline, flatter on one side and bulging on the other, with a marker stroke nearby.\nV046\tsimilar\tSmooth, well-defined oval with matching sides across both axes.\nV047\tcannot_assess\tDiffuse scaly pink patch with fuzzy edges and no clear outline.\nV048\tdifferent\tGray-brown spot with a lobed, uneven outline; the sides differ across the axes.",
+  "decisions": [
+    {
+      "handle": "V037",
+      "answer": "different",
+      "reason": "Marker outline is irregular and angular with uneven sides; the lesion edge inside is indistinct."
+    },
+    {
+      "handle": "V038",
+      "answer": "cannot_assess",
+      "reason": "Hair and a faint marker ring surround a small central sore, so no single clear lesion outline is visible."
+    },
+    {
+      "handle": "V039",
+      "answer": "cannot_assess",
+      "reason": "Several small bumps with skin folds and no single clearly outlined spot."
+    },
+    {
+      "handle": "V040",
+      "answer": "cannot_assess",
+      "reason": "Small central sore sits inside a faint marker ring, and the pale diffuse surroundings give no reliable outline."
+    },
+    {
+      "handle": "V041",
+      "answer": "similar",
+      "reason": "Round dome with a fairly even circular outline; both sides match across the axes."
+    },
+    {
+      "handle": "V042",
+      "answer": "cannot_assess",
+      "reason": "No distinct single spot is visible; the texture is mottled and low in contrast."
+    },
+    {
+      "handle": "V043",
+      "answer": "different",
+      "reason": "Raised lump with a bulging rounded left side and a tapering, irregular right side."
+    },
+    {
+      "handle": "V044",
+      "answer": "cannot_assess",
+      "reason": "Several faint blotches with low contrast and no single defined spot."
+    },
+    {
+      "handle": "V045",
+      "answer": "different",
+      "reason": "Pink spot with an uneven outline, flatter on one side and bulging on the other, with a marker stroke nearby."
+    },
+    {
+      "handle": "V046",
+      "answer": "similar",
+      "reason": "Smooth, well-defined oval with matching sides across both axes."
+    },
+    {
+      "handle": "V047",
+      "answer": "cannot_assess",
+      "reason": "Diffuse scaly pink patch with fuzzy edges and no clear outline."
+    },
+    {
+      "handle": "V048",
+      "answer": "different",
+      "reason": "Gray-brown spot with a lobed, uneven outline; the sides differ across the axes."
+    }
+  ]
+}

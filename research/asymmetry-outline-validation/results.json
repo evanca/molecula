@@ -1,0 +1,770 @@
+{
+  "protocolSha256": "6fdbc8a5707754404e5820a1b554635811f2487147908de8862134b6561252cf",
+  "blindReplySha256": {
+    "validation-1.json": "ef57d8a02aa9b34a9979538d4d853c3b39a3c872b703395fa01b3dbdd1bd331e",
+    "validation-2.json": "8fd2e665e70ede841531a790300f98ae31969152f0406701a5092344e5d28e48",
+    "validation-3.json": "cc68d6a55dff498b2b76ad332acdbc8cd9746d169df6b827f8df1597b75fb7e4",
+    "validation-4.json": "ca270e59f49312e9445e5ffad5324e7251ea1bd638af2057bacb754210c3bb66"
+  },
+  "confirmedPerAnswer": {
+    "no": 14,
+    "yes": 7
+  },
+  "outlineUsableAllCandidates": 30,
+  "metrics": null,
+  "photos": [
+    {
+      "imageId": "ISIC_4462397",
+      "archiveScore": 0.1258278,
+      "archiveAnswer": "no",
+      "handle": "V001",
+      "sha256": "95440f79f481131c2f9e494ea7e190d1163323f0337ab824ac861b401e90b9ba",
+      "blindReview": {
+        "handle": "V001",
+        "answer": "similar",
+        "reason": "Small compact oval with matching sides on both axes"
+      },
+      "confirmed": true,
+      "prediction": "no",
+      "mirrorLoss": 0.03717472118959109,
+      "outlineRejectReasons": []
+    },
+    {
+      "imageId": "ISIC_7650005",
+      "archiveScore": 0.1564246,
+      "archiveAnswer": "no",
+      "handle": "V002",
+      "sha256": "04f9935de7e7299f216c236af18d195d3f3ef8f24843714b94305e6e637ac556",
+      "blindReview": {
+        "handle": "V002",
+        "answer": "similar",
+        "reason": "Small roundish dark spot with an even outline, despite the mottled background"
+      },
+      "confirmed": true,
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "outlineRejectReasons": [
+        "unstable axis ratio"
+      ]
+    },
+    {
+      "imageId": "ISIC_3679424",
+      "archiveScore": 0.442307692307692,
+      "archiveAnswer": "yes",
+      "handle": "V003",
+      "sha256": "d1b870987790a0d76c75cad5cff0ef2eca8b1f21306faeeb02f68596dfed4a37",
+      "blindReview": {
+        "handle": "V003",
+        "answer": "cannot_assess",
+        "reason": "Very faint, with hair crossing the spot so the outline is unclear"
+      },
+      "confirmed": false,
+      "prediction": "yes",
+      "mirrorLoss": 0.1546762589928058,
+      "outlineRejectReasons": []
+    },
+    {
+      "imageId": "ISIC_7521282",
+      "archiveScore": 0.1563636,
+      "archiveAnswer": "no",
+      "handle": "V004",
+      "sha256": "99dedfb8a62f68080afe620a02161cb0feb598bdccff2b0fc06000a444ae68e2",
+      "blindReview": {
+        "handle": "V004",
+        "answer": "similar",
+        "reason": "Compact, slightly angular, tilted shape with roughly matching sides"
+      },
+      "confirmed": true,
+      "prediction": "no",
+      "mirrorLoss": 0.051724137931034475,
+      "outlineRejectReasons": []
+    },
+    {
+      "imageId": "ISIC_2733122",
+      "archiveScore": 0.1022727,
+      "archiveAnswer": "no",
+      "handle": "V005",
+      "sha256": "2ac44c7357881c1dc8b8c5d10214670a7e9e4e1658baac16eb4fcd292ac69ec6",
+      "blindReview": {
+        "handle": "V005",
+        "answer": "similar",
+        "reason": "Round dark spot with an even outline"
+      },
+      "confirmed": true,
+      "prediction": "no",
+      "mirrorLoss": 0.03409090909090906,
+      "outlineRejectReasons": []
+    },
+    {
+      "imageId": "ISIC_9386489",
+      "archiveScore": 0.116363636363636,
+      "archiveAnswer": "no",
+      "handle": "V006",
+      "sha256": "dfa608f33208541ee3795ac0241922892ab3914bc7561dd40343532c8e336b9a",
+      "blindReview": {
+        "handle": "V006",
+        "answer": "similar",
+        "reason": "Roughly oval with matching sides; the small separate dot above is not part of the main outline"
+      },
+      "confirmed": true,
+      "prediction": "no",
+      "mirrorLoss": 0.06633291614518144,
+      "outlineRejectReasons": []
+    },
+    {
+      "imageId": "ISIC_8732301",
+      "archiveScore": 0.176,
+      "archiveAnswer": "no",
+      "handle": "V007",
+      "sha256": "4df352423a7d6e4feed9dfcdb6947e1752d3fbb393f1387a26ff48799585c21d",
+      "blindReview": {
+        "handle": "V007",
+        "answer": "similar",
+        "reason": "Small narrow tilted oval with matching sides along its length"
+      },
+      "confirmed": true,
+      "prediction": "yes",
+      "mirrorLoss": 0.13300492610837433,
+      "outlineRejectReasons": []
+    },
+    {
+      "imageId": "ISIC_1435332",
+      "archiveScore": 0.5258152,
+      "archiveAnswer": "yes",
+      "handle": "V008",
+      "sha256": "32e383351dc17640dbc3c932ab93199b12db2504cfa09b1018ac75bfcdef21b4",
+      "blindReview": {
+        "handle": "V008",
+        "answer": "cannot_assess",
+        "reason": "Hair covers the spot and the outline is not reliably visible"
+      },
+      "confirmed": false,
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "outlineRejectReasons": [
+        "boundary touches frame"
+      ]
+    },
+    {
+      "imageId": "ISIC_8433374",
+      "archiveScore": 0.174721189591078,
+      "archiveAnswer": "no",
+      "handle": "V009",
+      "sha256": "62bd6f5d934296adaab36e5d98ea5837a691e7fa92b104ceb9df24965b3c8ec8",
+      "blindReview": {
+        "handle": "V009",
+        "answer": "cannot_assess",
+        "reason": "Low contrast and fuzzy edges make the outline unclear"
+      },
+      "confirmed": false,
+      "prediction": "no",
+      "mirrorLoss": 0.11386986301369861,
+      "outlineRejectReasons": []
+    },
+    {
+      "imageId": "ISIC_8132426",
+      "archiveScore": 0.1680672,
+      "archiveAnswer": "no",
+      "handle": "V010",
+      "sha256": "7f2046641435efe5d9b19125966342d34b294ee5f8cc0f078960bc0d5cee279b",
+      "blindReview": {
+        "handle": "V010",
+        "answer": "cannot_assess",
+        "reason": "Faint and low contrast against the background, so the border is not reliable"
+      },
+      "confirmed": false,
+      "prediction": "yes",
+      "mirrorLoss": 0.13418530351437696,
+      "outlineRejectReasons": []
+    },
+    {
+      "imageId": "ISIC_1436050",
+      "archiveScore": 0.5241935,
+      "archiveAnswer": "yes",
+      "handle": "V011",
+      "sha256": "0c0958863a0626fecd7d47a19a876bfa644a44a3604965b0e0a3748ea6a4347a",
+      "blindReview": {
+        "handle": "V011",
+        "answer": "similar",
+        "reason": "Round, even raised outline with matching sides"
+      },
+      "confirmed": false,
+      "prediction": "no",
+      "mirrorLoss": 0.07925200356188777,
+      "outlineRejectReasons": []
+    },
+    {
+      "imageId": "ISIC_8448726",
+      "archiveScore": 0.3753846,
+      "archiveAnswer": "yes",
+      "handle": "V012",
+      "sha256": "53019d0390210555a89465c0e5b8b6e290ec9f24802750922021f32d8d996830",
+      "blindReview": {
+        "handle": "V012",
+        "answer": "cannot_assess",
+        "reason": "Hair crosses the spot and contrast is low, so the outline is unclear"
+      },
+      "confirmed": false,
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "outlineRejectReasons": [
+        "unstable axis ratio",
+        "unstable area",
+        "boundary touches frame"
+      ]
+    },
+    {
+      "imageId": "ISIC_3847636",
+      "archiveScore": 0.390625,
+      "archiveAnswer": "yes",
+      "handle": "V013",
+      "sha256": "8e09806126899ca46f91351fb2b7d3f26c0ae6db893326ee5acf6aa169d7ab0d",
+      "blindReview": {
+        "handle": "V013",
+        "answer": "similar",
+        "reason": "Small, smooth, elongated oval with matching sides along both axes."
+      },
+      "confirmed": false,
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "outlineRejectReasons": [
+        "unstable axis ratio"
+      ]
+    },
+    {
+      "imageId": "ISIC_0662599",
+      "archiveScore": 0.3666667,
+      "archiveAnswer": "yes",
+      "handle": "V014",
+      "sha256": "c35dbdb468b7ea84972317c20f75165c8a34594bf8b817ce711823268bdd7cb5",
+      "blindReview": {
+        "handle": "V014",
+        "answer": "cannot_assess",
+        "reason": "Very small, low contrast against the striped skin texture, so the outline is unclear."
+      },
+      "confirmed": false,
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "outlineRejectReasons": [
+        "unstable axis ratio"
+      ]
+    },
+    {
+      "imageId": "ISIC_5164950",
+      "archiveScore": 0.373913043478261,
+      "archiveAnswer": "yes",
+      "handle": "V015",
+      "sha256": "fd933c6a00924bc1fd00717d984b72029ef20c2ff886305d9aaa4b382f9c8ca0",
+      "blindReview": {
+        "handle": "V015",
+        "answer": "cannot_assess",
+        "reason": "Small and faint, with a hair crossing it and an unclear outline."
+      },
+      "confirmed": false,
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "outlineRejectReasons": [
+        "unstable area"
+      ]
+    },
+    {
+      "imageId": "ISIC_0975449",
+      "archiveScore": 0.4166667,
+      "archiveAnswer": "yes",
+      "handle": "V016",
+      "sha256": "d3b7cd91411b586c5b4004bd216e5f4db9fcf8ecb94ed276957430a36e38d3ea",
+      "blindReview": {
+        "handle": "V016",
+        "answer": "cannot_assess",
+        "reason": "Small, low contrast against the wrinkled skin, so the edge is not reliably visible."
+      },
+      "confirmed": false,
+      "prediction": "no",
+      "mirrorLoss": 0.11397058823529416,
+      "outlineRejectReasons": []
+    },
+    {
+      "imageId": "ISIC_6488595",
+      "archiveScore": 0.165413533834586,
+      "archiveAnswer": "no",
+      "handle": "V017",
+      "sha256": "b934c4c76d5d49e027bc6d94ea00d89b59a7a8970f88260fa2ef40813ba7b4a8",
+      "blindReview": {
+        "handle": "V017",
+        "answer": "similar",
+        "reason": "Compact rounded oval with a fairly even outline on both axes."
+      },
+      "confirmed": true,
+      "prediction": "no",
+      "mirrorLoss": 0.09591194968553463,
+      "outlineRejectReasons": []
+    },
+    {
+      "imageId": "ISIC_8500805",
+      "archiveScore": 0.452631578947368,
+      "archiveAnswer": "yes",
+      "handle": "V018",
+      "sha256": "57cdb3b33c3d09ce8d36a2125e09e079f2762054a30ef21dea9209fdd93f0965",
+      "blindReview": {
+        "handle": "V018",
+        "answer": "cannot_assess",
+        "reason": "Dark, low contrast and blurry, so the outline is not reliably visible."
+      },
+      "confirmed": false,
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "outlineRejectReasons": [
+        "unstable axis ratio"
+      ]
+    },
+    {
+      "imageId": "ISIC_7959531",
+      "archiveScore": 0.3571429,
+      "archiveAnswer": "yes",
+      "handle": "V019",
+      "sha256": "79e28ad9901dc5c39dc7b07107685ea170ea44b561946c77ac1e5d2c161c9a6d",
+      "blindReview": {
+        "handle": "V019",
+        "answer": "cannot_assess",
+        "reason": "Blurry and low contrast against the dark background, with indistinct edges."
+      },
+      "confirmed": false,
+      "prediction": "yes",
+      "mirrorLoss": 0.22297297297297303,
+      "outlineRejectReasons": []
+    },
+    {
+      "imageId": "ISIC_1652980",
+      "archiveScore": 0.371345029239766,
+      "archiveAnswer": "yes",
+      "handle": "V020",
+      "sha256": "dc3b66cde7fa2f992fb6721ab5425991d039cfe816abd0f9313b0d3fb42031f1",
+      "blindReview": {
+        "handle": "V020",
+        "answer": "cannot_assess",
+        "reason": "Two separate marks and hair across the area, so there is no single spot."
+      },
+      "confirmed": false,
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "outlineRejectReasons": [
+        "unstable area"
+      ]
+    },
+    {
+      "imageId": "ISIC_9997210",
+      "archiveScore": 0.3642384,
+      "archiveAnswer": "yes",
+      "handle": "V021",
+      "sha256": "acf4dad0cd97d09c64010f3e26e2292711e7035c8db9a5251f293e780e4ab2e3",
+      "blindReview": {
+        "handle": "V021",
+        "answer": "cannot_assess",
+        "reason": "Faint, diffuse and blurry edges, so the outline is not reliably visible."
+      },
+      "confirmed": false,
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "outlineRejectReasons": [
+        "unstable axis ratio",
+        "unstable area"
+      ]
+    },
+    {
+      "imageId": "ISIC_3873970",
+      "archiveScore": 0.1433121,
+      "archiveAnswer": "no",
+      "handle": "V022",
+      "sha256": "002480aae3be52c8aeeac8f148937a9d7d250e52132d24f6b26ad2bded2bc1cc",
+      "blindReview": {
+        "handle": "V022",
+        "answer": "similar",
+        "reason": "Compact oval with a reasonably even outline on both axes."
+      },
+      "confirmed": true,
+      "prediction": "no",
+      "mirrorLoss": 0.06170886075949367,
+      "outlineRejectReasons": []
+    },
+    {
+      "imageId": "ISIC_2377354",
+      "archiveScore": 0.3681747,
+      "archiveAnswer": "yes",
+      "handle": "V023",
+      "sha256": "4dadd2d4f6fea9a3918f2fde3191a2a65193a1ce557869b672672fd443adad7f",
+      "blindReview": {
+        "handle": "V023",
+        "answer": "different",
+        "reason": "Pale tapered shape, rounded on one end and narrowing to the other, so the sides differ."
+      },
+      "confirmed": true,
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "outlineRejectReasons": [
+        "boundary touches frame"
+      ]
+    },
+    {
+      "imageId": "ISIC_1598709",
+      "archiveScore": 0.129237288135593,
+      "archiveAnswer": "no",
+      "handle": "V024",
+      "sha256": "9489b57ccdfee3f658e2d4e33b2fb9d5812ee41d0bce305a129132549c92eca5",
+      "blindReview": {
+        "handle": "V024",
+        "answer": "different",
+        "reason": "Irregular outline with an uneven, lumpy border and a bulge on one side, so the sides differ."
+      },
+      "confirmed": false,
+      "prediction": "no",
+      "mirrorLoss": 0.06675811614083216,
+      "outlineRejectReasons": []
+    },
+    {
+      "imageId": "ISIC_9030678",
+      "archiveScore": 0.1342282,
+      "archiveAnswer": "no",
+      "handle": "V025",
+      "sha256": "a1a82cfed2c6054d11affc227b790d298e2680f377be5226ffec27a97f658b77",
+      "blindReview": {
+        "handle": "V025",
+        "answer": "similar",
+        "reason": "Small compact roundish spot with sides that look alike on both axes."
+      },
+      "confirmed": true,
+      "prediction": "no",
+      "mirrorLoss": 0.05932203389830504,
+      "outlineRejectReasons": []
+    },
+    {
+      "imageId": "ISIC_5239349",
+      "archiveScore": 0.1104034,
+      "archiveAnswer": "no",
+      "handle": "V026",
+      "sha256": "148ce601c76515e0c26493c4b72ab2873920e82f72c958f511afecd4bc4ae529",
+      "blindReview": {
+        "handle": "V026",
+        "answer": "similar",
+        "reason": "Smooth oval outline with matching sides along both axes."
+      },
+      "confirmed": true,
+      "prediction": "no",
+      "mirrorLoss": 0.0591054313099042,
+      "outlineRejectReasons": []
+    },
+    {
+      "imageId": "ISIC_1643289",
+      "archiveScore": 0.134529147982063,
+      "archiveAnswer": "no",
+      "handle": "V027",
+      "sha256": "a5926aed966064fcc2af58246b82faa58ac443c1550398e435a8e10022c85048",
+      "blindReview": {
+        "handle": "V027",
+        "answer": "different",
+        "reason": "Outline is uneven, with a peaked top edge and a flatter bottom edge."
+      },
+      "confirmed": false,
+      "prediction": "no",
+      "mirrorLoss": 0.06800618238021638,
+      "outlineRejectReasons": []
+    },
+    {
+      "imageId": "ISIC_9186485",
+      "archiveScore": 0.1780105,
+      "archiveAnswer": "no",
+      "handle": "V028",
+      "sha256": "67bf6c4ad2b5680b4247f6e621b8d01c77d8e4976d08adfcfd5403ec25d56161",
+      "blindReview": {
+        "handle": "V028",
+        "answer": "different",
+        "reason": "Irregular outline with a protrusion at the top and uneven sides."
+      },
+      "confirmed": false,
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "outlineRejectReasons": [
+        "unstable axis ratio"
+      ]
+    },
+    {
+      "imageId": "ISIC_4474643",
+      "archiveScore": 0.36036036036036,
+      "archiveAnswer": "yes",
+      "handle": "V029",
+      "sha256": "131e82689d5e67097953ec417d7e22b2b31710175f967eadf8864956ebdbb01d",
+      "blindReview": {
+        "handle": "V029",
+        "answer": "similar",
+        "reason": "Small compact round-to-oval spot with matching sides."
+      },
+      "confirmed": false,
+      "prediction": "yes",
+      "mirrorLoss": 0.35853658536585364,
+      "outlineRejectReasons": []
+    },
+    {
+      "imageId": "ISIC_7459158",
+      "archiveScore": 0.5172414,
+      "archiveAnswer": "yes",
+      "handle": "V030",
+      "sha256": "b535dd6b2b0cf9ece52b083494313e5fb58d238d9afe824b9f2db41217e93cbf",
+      "blindReview": {
+        "handle": "V030",
+        "answer": "cannot_assess",
+        "reason": "Hair and low contrast leave the outline unclear, with no clear single spot."
+      },
+      "confirmed": false,
+      "prediction": "yes",
+      "mirrorLoss": 0.1526425591098748,
+      "outlineRejectReasons": []
+    },
+    {
+      "imageId": "ISIC_6921747",
+      "archiveScore": 0.4256293,
+      "archiveAnswer": "yes",
+      "handle": "V031",
+      "sha256": "3a8f27a4622163f10d92c4d78d881a0abaecdc8da62b1fe6d73160ebc1483591",
+      "blindReview": {
+        "handle": "V031",
+        "answer": "different",
+        "reason": "Elongated, scattered patchy outline with clearly uneven sides."
+      },
+      "confirmed": true,
+      "prediction": "yes",
+      "mirrorLoss": 0.23263888888888884,
+      "outlineRejectReasons": []
+    },
+    {
+      "imageId": "ISIC_2676742",
+      "archiveScore": 0.368965517241379,
+      "archiveAnswer": "yes",
+      "handle": "V032",
+      "sha256": "1ca1d7d25dbbcb4d6b5d7dcfd1269b371411908c3955bafce2f478661253b2f7",
+      "blindReview": {
+        "handle": "V032",
+        "answer": "different",
+        "reason": "Dense left lobe extends into a tail on the right, so the sides differ."
+      },
+      "confirmed": true,
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "outlineRejectReasons": [
+        "unstable axis ratio"
+      ]
+    },
+    {
+      "imageId": "ISIC_8472484",
+      "archiveScore": 0.4427083,
+      "archiveAnswer": "yes",
+      "handle": "V033",
+      "sha256": "af79bd591d4ef4cb2a2d54bbba5195713c23b5c324ee6a7e3b7a823d02565ff3",
+      "blindReview": {
+        "handle": "V033",
+        "answer": "cannot_assess",
+        "reason": "Low contrast and diffuse edges, with surrounding mottling, prevent a reliable outline."
+      },
+      "confirmed": false,
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "outlineRejectReasons": [
+        "unstable area"
+      ]
+    },
+    {
+      "imageId": "ISIC_0883434",
+      "archiveScore": 0.35,
+      "archiveAnswer": "yes",
+      "handle": "V034",
+      "sha256": "2122b51a2d5e9374a3b9917588df4d559ad29c88066b3a8c529008593525b752",
+      "blindReview": {
+        "handle": "V034",
+        "answer": "different",
+        "reason": "Small ragged outline with an irregular, notched shape."
+      },
+      "confirmed": true,
+      "prediction": "no",
+      "mirrorLoss": 0.1061007957559682,
+      "outlineRejectReasons": []
+    },
+    {
+      "imageId": "ISIC_8944269",
+      "archiveScore": 0.106382978723404,
+      "archiveAnswer": "no",
+      "handle": "V035",
+      "sha256": "3b9b0ee88d8a04e3be11aaac76df942ea16ec2d83b2f7c7d2c347da4c2e8fcab",
+      "blindReview": {
+        "handle": "V035",
+        "answer": "similar",
+        "reason": "Round, evenly bordered shape with matching sides."
+      },
+      "confirmed": true,
+      "prediction": "no",
+      "mirrorLoss": 0.039171544349392184,
+      "outlineRejectReasons": []
+    },
+    {
+      "imageId": "ISIC_0724130",
+      "archiveScore": 0.366197183098592,
+      "archiveAnswer": "yes",
+      "handle": "V036",
+      "sha256": "23d7b23f4745f7268bf8d1b78100e8e8430e64b8b64923f2dcc91e6f7bcb4f82",
+      "blindReview": {
+        "handle": "V036",
+        "answer": "cannot_assess",
+        "reason": "Surrounding redness and the ring around the center blur the outline, so a single spot is not reliably visible."
+      },
+      "confirmed": false,
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "outlineRejectReasons": [
+        "unstable area"
+      ]
+    },
+    {
+      "imageId": "ISIC_1988334",
+      "archiveScore": 0.1578947,
+      "archiveAnswer": "no",
+      "handle": "V037",
+      "sha256": "635f055824a641d2505030378885ab6976d4a053f21f16a69b62f7b5a7cf1043",
+      "blindReview": {
+        "handle": "V037",
+        "answer": "similar",
+        "reason": "Small compact roundish brown spot with an even outline on both sides of its axes."
+      },
+      "confirmed": true,
+      "prediction": "no",
+      "mirrorLoss": 0.101010101010101,
+      "outlineRejectReasons": []
+    },
+    {
+      "imageId": "ISIC_5898434",
+      "archiveScore": 0.376106194690266,
+      "archiveAnswer": "yes",
+      "handle": "V038",
+      "sha256": "f540ad11d13628cbd978eeb702cfbea006253ae983527936d8ca8704d0a0dccf",
+      "blindReview": {
+        "handle": "V038",
+        "answer": "cannot_assess",
+        "reason": "Pink patch has diffuse, low-contrast edges that blend into the surrounding skin, so no clear outline is visible."
+      },
+      "confirmed": false,
+      "prediction": "cannot assess",
+      "mirrorLoss": null,
+      "outlineRejectReasons": [
+        "unstable axis ratio"
+      ]
+    },
+    {
+      "imageId": "ISIC_8614292",
+      "archiveScore": 0.116379310344828,
+      "archiveAnswer": "no",
+      "handle": "V039",
+      "sha256": "a883fcbce1cc4877617a719cd38fd41967fddd0a2a1800a99098f7f37a0f5dfd",
+      "blindReview": {
+        "handle": "V039",
+        "answer": "similar",
+        "reason": "Round-to-oval dark spot with a fairly smooth outline and matching sides across both axes."
+      },
+      "confirmed": true,
+      "prediction": "no",
+      "mirrorLoss": 0.06594488188976377,
+      "outlineRejectReasons": []
+    },
+    {
+      "imageId": "ISIC_4884580",
+      "archiveScore": 0.3653846,
+      "archiveAnswer": "yes",
+      "handle": "V040",
+      "sha256": "32dfe5a5ee266d072aec2a208168e2060058ec16c583238aabb984a4a2c93ac0",
+      "blindReview": {
+        "handle": "V040",
+        "answer": "different",
+        "reason": "The outline is irregular, with a lumpy upper right side and a flatter, differently shaped lower left side."
+      },
+      "confirmed": true,
+      "prediction": "yes",
+      "mirrorLoss": 0.1357220412595005,
+      "outlineRejectReasons": []
+    },
+    {
+      "imageId": "ISIC_9286372",
+      "archiveScore": 0.3826087,
+      "archiveAnswer": "yes",
+      "handle": "V041",
+      "sha256": "8db49bb0ee35bb96faf1868c18870259ffb1d477d9f5790bea775eb26f19c5ee",
+      "blindReview": {
+        "handle": "V041",
+        "answer": "similar",
+        "reason": "Small tilted oval with matching sides along its long and short axes."
+      },
+      "confirmed": false,
+      "prediction": "no",
+      "mirrorLoss": 0.07294429708222816,
+      "outlineRejectReasons": []
+    },
+    {
+      "imageId": "ISIC_6487502",
+      "archiveScore": 0.429292929292929,
+      "archiveAnswer": "yes",
+      "handle": "V042",
+      "sha256": "99d016b415a7e619e9856a1e05736d148f1dffa4cfc61238f38f513d15ef3070",
+      "blindReview": {
+        "handle": "V042",
+        "answer": "cannot_assess",
+        "reason": "Reddish patches appear as several adjacent blotches with hair and other marks nearby, so there is no single clear spot outline."
+      },
+      "confirmed": false,
+      "prediction": "no",
+      "mirrorLoss": 0.08720930232558144,
+      "outlineRejectReasons": []
+    },
+    {
+      "imageId": "ISIC_1347304",
+      "archiveScore": 0.3623693,
+      "archiveAnswer": "yes",
+      "handle": "V043",
+      "sha256": "39ce6783c4a73fac4a6207c6a2f3cc8bb5aaced78db79794346f4963fc65a064",
+      "blindReview": {
+        "handle": "V043",
+        "answer": "different",
+        "reason": "Rounded pink body on the right with a narrow tail extending to the left, so the two sides along the long axis differ clearly."
+      },
+      "confirmed": true,
+      "prediction": "yes",
+      "mirrorLoss": 0.16115453998797358,
+      "outlineRejectReasons": []
+    },
+    {
+      "imageId": "ISIC_0650649",
+      "archiveScore": 0.1602564,
+      "archiveAnswer": "no",
+      "handle": "V044",
+      "sha256": "14e0629247419552431d481011f86388fa571115f028cc20e4c52a18b98bcbe8",
+      "blindReview": {
+        "handle": "V044",
+        "answer": "similar",
+        "reason": "Narrow, elongated dark spot whose two sides match along both axes."
+      },
+      "confirmed": true,
+      "prediction": "no",
+      "mirrorLoss": 0.058394160583941646,
+      "outlineRejectReasons": []
+    },
+    {
+      "imageId": "ISIC_9053764",
+      "archiveScore": 0.3669355,
+      "archiveAnswer": "yes",
+      "handle": "V045",
+      "sha256": "e7a6252040d14011b8eabb89146b6bae9b1056270f39bccac7edff979a6ec1dc",
+      "blindReview": {
+        "handle": "V045",
+        "answer": "different",
+        "reason": "A darker, thicker mass on the right and a fainter, tapering extension on the left give clearly different sides."
+      },
+      "confirmed": true,
+      "prediction": "yes",
+      "mirrorLoss": 0.18155619596541783,
+      "outlineRejectReasons": []
+    }
+  ]
+}

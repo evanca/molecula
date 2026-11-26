@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "f703ac23be5faa8a6046c9fea8c7f81351d019a70453c926fc9be1725c09cb59",
+  "raw": "V109\tcannot_assess\ttwo ink arrows and small white patches; no single clear spot outline\nV110\tsimilar\tcompact, roughly round-oval gray-brown spot with smooth, even outline on both sides\nV111\tsimilar\tink-circled roughly round patch; outline is even across both axes\nV112\tcannot_assess\tpinkish patch with soft, blended edges against skin; outline not reliably defined\nV113\tdifferent\ttriangular-shaped brown patch; the sides differ across the axes\nV114\tcannot_assess\tdark crusted center with diffuse reddish surround; edge unclear\nV115\tdifferent\tdark spot with irregular outline and dotted extension on the upper right side only\nV116\tcannot_assess\treddish area with fold-like crease and diffuse edges; no clear single outline\nV117\tcannot_assess\tfaint pink area with very low contrast; no definable outline\nV118\tcannot_assess\tmultiple pale patches with blue marks and hair; no single spot\nV119\tcannot_assess\thair covers the area and the reddish patch is poorly defined\nV120\tcannot_assess\tpale patch with low contrast and blurred edges against mottled skin",
+  "decisions": [
+    {
+      "handle": "V109",
+      "answer": "cannot_assess",
+      "reason": "two ink arrows and small white patches; no single clear spot outline"
+    },
+    {
+      "handle": "V110",
+      "answer": "similar",
+      "reason": "compact, roughly round-oval gray-brown spot with smooth, even outline on both sides"
+    },
+    {
+      "handle": "V111",
+      "answer": "similar",
+      "reason": "ink-circled roughly round patch; outline is even across both axes"
+    },
+    {
+      "handle": "V112",
+      "answer": "cannot_assess",
+      "reason": "pinkish patch with soft, blended edges against skin; outline not reliably defined"
+    },
+    {
+      "handle": "V113",
+      "answer": "different",
+      "reason": "triangular-shaped brown patch; the sides differ across the axes"
+    },
+    {
+      "handle": "V114",
+      "answer": "cannot_assess",
+      "reason": "dark crusted center with diffuse reddish surround; edge unclear"
+    },
+    {
+      "handle": "V115",
+      "answer": "different",
+      "reason": "dark spot with irregular outline and dotted extension on the upper right side only"
+    },
+    {
+      "handle": "V116",
+      "answer": "cannot_assess",
+      "reason": "reddish area with fold-like crease and diffuse edges; no clear single outline"
+    },
+    {
+      "handle": "V117",
+      "answer": "cannot_assess",
+      "reason": "faint pink area with very low contrast; no definable outline"
+    },
+    {
+      "handle": "V118",
+      "answer": "cannot_assess",
+      "reason": "multiple pale patches with blue marks and hair; no single spot"
+    },
+    {
+      "handle": "V119",
+      "answer": "cannot_assess",
+      "reason": "hair covers the area and the reddish patch is poorly defined"
+    },
+    {
+      "handle": "V120",
+      "answer": "cannot_assess",
+      "reason": "pale patch with low contrast and blurred edges against mottled skin"
+    }
+  ]
+}

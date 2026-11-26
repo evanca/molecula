@@ -1,0 +1,5626 @@
+{
+  "stage": "archive-asymmetry",
+  "images": {
+    "ISIC_0265695-asymmetry-0-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0265695-asymmetry-0-order-1.png",
+      "sha256": "37ae265288e7802e281662f26295ee64683f1361d4f61ff43ba6d4ba8894722b"
+    },
+    "ISIC_0265695-asymmetry-0-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0265695-asymmetry-0-order-2.png",
+      "sha256": "755f4744e16e6925fb782fde8966b933bb8e57e0f48142cb95cb3fcaac3ec161"
+    },
+    "ISIC_0265695-asymmetry-1-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0265695-asymmetry-1-order-1.png",
+      "sha256": "73fc7f1d0ed78847275f46032c91f7d01688e3d7f7db2be2dd3110b359e94ef4"
+    },
+    "ISIC_0265695-asymmetry-1-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0265695-asymmetry-1-order-2.png",
+      "sha256": "2b53010fcf6193b6bff9ea2611f6365f49783a7cd31df313623915851aad1fe1"
+    },
+    "ISIC_0278432-asymmetry-0-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0278432-asymmetry-0-order-1.png",
+      "sha256": "ff55a74f4ede6de86d6b509b729048e5b6c89ff9c1d105de694bbda9155a1f74"
+    },
+    "ISIC_0278432-asymmetry-0-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0278432-asymmetry-0-order-2.png",
+      "sha256": "5e617965f416bc2e84f0dbe67cf0a91e27ab0196e0573b779cdd5b7185e4b154"
+    },
+    "ISIC_0278432-asymmetry-1-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0278432-asymmetry-1-order-1.png",
+      "sha256": "246846e9d06d151f3849170056b85fbf4ddabd42e1f591e90c3013d42a545d3b"
+    },
+    "ISIC_0278432-asymmetry-1-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0278432-asymmetry-1-order-2.png",
+      "sha256": "6f4f9c93254576ced35d334fa3c768e9cf0c5be8277a6b07275455e283c0dc50"
+    },
+    "ISIC_0155886-asymmetry-0-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0155886-asymmetry-0-order-1.png",
+      "sha256": "31a996ed41956b2ed50bb996c76fd6ee78ac648271ea3cafb41384c58fc14228"
+    },
+    "ISIC_0155886-asymmetry-0-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0155886-asymmetry-0-order-2.png",
+      "sha256": "e8487b83a28bc7f3b1d9e049a1657a4a3a5f660afef3b517c2e63d3f64759575"
+    },
+    "ISIC_0155886-asymmetry-1-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0155886-asymmetry-1-order-1.png",
+      "sha256": "971364c73f07dbf05b0f8f64b9833a0ebcd96459c4809ce029e1ca0945b6f061"
+    },
+    "ISIC_0155886-asymmetry-1-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0155886-asymmetry-1-order-2.png",
+      "sha256": "b653a10f8d0b1441f35cea17426cb2dede18588c7e9d4249fa1371ae66e644e5"
+    },
+    "ISIC_0122874-asymmetry-0-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0122874-asymmetry-0-order-1.png",
+      "sha256": "3e904cc19a95c3db8077e74edff7ae53985f6464574cdd6df9f653be7c39f1a3"
+    },
+    "ISIC_0122874-asymmetry-0-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0122874-asymmetry-0-order-2.png",
+      "sha256": "5ab2879d0293135943de468c58a51fbf8c12fdf46ccef72c4fa1c43c3bfbedb5"
+    },
+    "ISIC_0122874-asymmetry-1-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0122874-asymmetry-1-order-1.png",
+      "sha256": "86a9397ca5fe331155513147b52f22391e48dfb33c89bd54c6123905901a097e"
+    },
+    "ISIC_0122874-asymmetry-1-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0122874-asymmetry-1-order-2.png",
+      "sha256": "f968761b4d8d22b0689ebb26ccb3074ecc13244c51e05bd28dc9bfb9d54557b6"
+    },
+    "ISIC_0143274-asymmetry-0-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0143274-asymmetry-0-order-1.png",
+      "sha256": "46e78758bcfa91210d50e4707bb88128949c2a5a3b999d415c5d552048496e1f"
+    },
+    "ISIC_0143274-asymmetry-0-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0143274-asymmetry-0-order-2.png",
+      "sha256": "79d1f4035b8b92b5aeca3bc1e5cb4c7345c08c551479980532ef8a7bec7d604c"
+    },
+    "ISIC_0143274-asymmetry-1-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0143274-asymmetry-1-order-1.png",
+      "sha256": "65754a465f56e2f7ba92bba88c14007d9805015c1af6ca37ba205bba02da3548"
+    },
+    "ISIC_0143274-asymmetry-1-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0143274-asymmetry-1-order-2.png",
+      "sha256": "b7eff87b12b749d6bb6eb7656c1d54b814c323c1a4d741772b6e582e0d59b444"
+    },
+    "ISIC_0274426-asymmetry-0-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0274426-asymmetry-0-order-1.png",
+      "sha256": "671ffc99ffb99cd42a1ff854e82b04c62dadc02102c8a1702b276412b7122c82"
+    },
+    "ISIC_0274426-asymmetry-0-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0274426-asymmetry-0-order-2.png",
+      "sha256": "db4bd0e1f15ddf265a238908188fdaf5b163a0162261999d70d3a5279aad6c9f"
+    },
+    "ISIC_0274426-asymmetry-1-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0274426-asymmetry-1-order-1.png",
+      "sha256": "0951241bb02bc08b8fe14ecf93bf66473fb7ca343507e8b99d39ad302dd94be8"
+    },
+    "ISIC_0274426-asymmetry-1-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0274426-asymmetry-1-order-2.png",
+      "sha256": "39e568846f211cbc1959479adffad42a73e93e768266b7ce8469d1fba29ae5c2"
+    },
+    "ISIC_0125850-asymmetry-0-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0125850-asymmetry-0-order-1.png",
+      "sha256": "6d5fc4a7c574bd6d1c233d666e4b9796ba6be44b1b5c023c4f210f4013a1f91d"
+    },
+    "ISIC_0125850-asymmetry-0-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0125850-asymmetry-0-order-2.png",
+      "sha256": "30e110b63c4181868be2f2db50c4de4549b0909d981915ae88daa3ac1c742935"
+    },
+    "ISIC_0125850-asymmetry-1-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0125850-asymmetry-1-order-1.png",
+      "sha256": "d76307a16a3ffc1039d0947466220b3fd779585c5961ec9bc3b79486c8e72f9b"
+    },
+    "ISIC_0125850-asymmetry-1-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0125850-asymmetry-1-order-2.png",
+      "sha256": "8f911d5ed612538133b3e0aef50ca88e7eb567349dc93fe837042858d4541b7c"
+    },
+    "ISIC_0052355-asymmetry-0-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0052355-asymmetry-0-order-1.png",
+      "sha256": "569146c2332cf0e892650790e40ab34399814ebd7943dc200bfd8ff70ed7ebf9"
+    },
+    "ISIC_0052355-asymmetry-0-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0052355-asymmetry-0-order-2.png",
+      "sha256": "2ed5988844b2dfb7a59d0753a2ccaee8559624d20070c42fe17e8df12f589219"
+    },
+    "ISIC_0052355-asymmetry-1-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0052355-asymmetry-1-order-1.png",
+      "sha256": "a3527415b186642ded40230ab0e1094d02468207f1d86febd0e339da199ac703"
+    },
+    "ISIC_0052355-asymmetry-1-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0052355-asymmetry-1-order-2.png",
+      "sha256": "9726a7ff8ab6874bf010d4c1c9ec9753e7b9a42331c85fe60d151e8961ef423a"
+    },
+    "ISIC_0182774-asymmetry-0-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0182774-asymmetry-0-order-1.png",
+      "sha256": "a7b18b3de6f0afd80328be132998ca75483219636f8138bdfa0de242a31542f4"
+    },
+    "ISIC_0182774-asymmetry-0-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0182774-asymmetry-0-order-2.png",
+      "sha256": "92e1a73f65b359fab8dfe207c005da904a61540f605d7777b71e44c450aa2939"
+    },
+    "ISIC_0182774-asymmetry-1-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0182774-asymmetry-1-order-1.png",
+      "sha256": "11620012f866d7987073c3ea9bd0722e931bff000f12b8fd740938fc29a7e4c0"
+    },
+    "ISIC_0182774-asymmetry-1-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0182774-asymmetry-1-order-2.png",
+      "sha256": "56a9ee391c8f09eec804206888a0cf335d387b9ae6fdf9d42338e4da923d17ec"
+    },
+    "ISIC_0160576-asymmetry-0-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0160576-asymmetry-0-order-1.png",
+      "sha256": "e238a9b0f8439e3e6fea76bc46f7347480720773a68c66ee9febd8fdbc6bb97f"
+    },
+    "ISIC_0160576-asymmetry-0-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0160576-asymmetry-0-order-2.png",
+      "sha256": "5ff6eb26c68ce562a76f667a9298c3418a04f1fae969fd35cca42db863559e46"
+    },
+    "ISIC_0160576-asymmetry-1-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0160576-asymmetry-1-order-1.png",
+      "sha256": "a427dc194d84e3e32de8897f80f0750472b70d8b742a046a15a8ec46bf3ba45a"
+    },
+    "ISIC_0160576-asymmetry-1-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0160576-asymmetry-1-order-2.png",
+      "sha256": "73e75cf15ce417e03c3fbe898deaad3e7f95e972ccd2072ee1c66b656153aebc"
+    },
+    "ISIC_0203027-asymmetry-0-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0203027-asymmetry-0-order-1.png",
+      "sha256": "d888e94ea29eedfbf5c7b1bf00db29872097973d155281f6719b815c41c3aa22"
+    },
+    "ISIC_0203027-asymmetry-0-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0203027-asymmetry-0-order-2.png",
+      "sha256": "959ff34aee1a6d52c29e23d27d12d00044d42dc65d591c98ab0270f77a25f81e"
+    },
+    "ISIC_0203027-asymmetry-1-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0203027-asymmetry-1-order-1.png",
+      "sha256": "b968e8bb8b8dcf2ebeebe57f8b2d04454fee7b646594bc3dca2ce8b662791258"
+    },
+    "ISIC_0203027-asymmetry-1-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0203027-asymmetry-1-order-2.png",
+      "sha256": "9e80b93029f4cb2a2c2ad6940d8f8c8660dacb502685438d6c63829af9ad809c"
+    },
+    "ISIC_0133792-asymmetry-0-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0133792-asymmetry-0-order-1.png",
+      "sha256": "a8543aa9cbd3efb57ffcf22abfe9beec0c8013ee654ecb4bf307adb8c5bd2420"
+    },
+    "ISIC_0133792-asymmetry-0-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0133792-asymmetry-0-order-2.png",
+      "sha256": "4c2d5ebc4801d2962438a6cd0922d650ee72bbbfa1f05f77aac94eb127d606d3"
+    },
+    "ISIC_0133792-asymmetry-1-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0133792-asymmetry-1-order-1.png",
+      "sha256": "15bdff2b951bb17fad0355a3dea564b0f764ba0091080ec9017549c5d831ffec"
+    },
+    "ISIC_0133792-asymmetry-1-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0133792-asymmetry-1-order-2.png",
+      "sha256": "c3ae237063738d65f53cae7f2ddffeb9d32b9f57cdf1223d3b42be46adce840b"
+    },
+    "ISIC_0300444-asymmetry-0-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0300444-asymmetry-0-order-1.png",
+      "sha256": "5a704934feaf0583eec377b737bca6c0c2486b0718cf4c61bc15f274b885e218"
+    },
+    "ISIC_0300444-asymmetry-0-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0300444-asymmetry-0-order-2.png",
+      "sha256": "a5a11a4c08e30dd3afb4a3dcca4bfb824439d8c07c21fc2cd505fb77a9510657"
+    },
+    "ISIC_0300444-asymmetry-1-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0300444-asymmetry-1-order-1.png",
+      "sha256": "93c6bcd63cd385ef77a4145eecacd8d7d6e393b59d0b2a7602eaacd8a0d00a3d"
+    },
+    "ISIC_0300444-asymmetry-1-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0300444-asymmetry-1-order-2.png",
+      "sha256": "8db2a52d91da333510efaa726e114ed8df65ba3594f07632629a0f7918393adb"
+    },
+    "ISIC_0274367-asymmetry-0-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0274367-asymmetry-0-order-1.png",
+      "sha256": "b183edb9d30fd7191818c2e6191c9de4241d9852d1755961040f973860d9553a"
+    },
+    "ISIC_0274367-asymmetry-0-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0274367-asymmetry-0-order-2.png",
+      "sha256": "dbb931708b06fe84bde11401a99738feda0a7b26c561da1f87ca52a18ec4670b"
+    },
+    "ISIC_0274367-asymmetry-1-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0274367-asymmetry-1-order-1.png",
+      "sha256": "922870af0bfbd2b157778f45049068c0cd045f753517bf110c23f82d5afec58d"
+    },
+    "ISIC_0274367-asymmetry-1-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0274367-asymmetry-1-order-2.png",
+      "sha256": "5da39f89e10ffd20f4782aa09b2d070833b9771a0ac9b0516b8f28797438f41e"
+    },
+    "ISIC_0240001-asymmetry-0-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0240001-asymmetry-0-order-1.png",
+      "sha256": "d3759b11294116f30b942a1b473bf3de922bd44bc40530e323f0996786c4af62"
+    },
+    "ISIC_0240001-asymmetry-0-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0240001-asymmetry-0-order-2.png",
+      "sha256": "0a7c6a695b4ee69c5b2e6d7902fff1323ef6bf5cf77a21ef690c83d9b2d73f04"
+    },
+    "ISIC_0240001-asymmetry-1-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0240001-asymmetry-1-order-1.png",
+      "sha256": "4c211dd239ae4568cba57129398696f5ce3e551a6c3c45007458eee28b4b6bad"
+    },
+    "ISIC_0240001-asymmetry-1-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0240001-asymmetry-1-order-2.png",
+      "sha256": "5bcfdb22362099fb9205fc11ebb03dae4d350dd72547ba3182d8251872c8008c"
+    },
+    "ISIC_0097106-asymmetry-0-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0097106-asymmetry-0-order-1.png",
+      "sha256": "03e543fc4bfd69ed5ddae2f6c98af858bad4a24f625028125ae87cf45e2dd48d"
+    },
+    "ISIC_0097106-asymmetry-0-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0097106-asymmetry-0-order-2.png",
+      "sha256": "6a66b72fa9efb907490a5929a244a417be352a91f73473188ff4358971815886"
+    },
+    "ISIC_0097106-asymmetry-1-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0097106-asymmetry-1-order-1.png",
+      "sha256": "2e4dc29c033c33936886fdb3b7c5e912dd38bf6078d7fbb57c4717923733c4a0"
+    },
+    "ISIC_0097106-asymmetry-1-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0097106-asymmetry-1-order-2.png",
+      "sha256": "dccbda66af0554c1937122e54ed214649a6a5c73dd7bd1371ad618c97bdb63f0"
+    },
+    "ISIC_0145486-asymmetry-0-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0145486-asymmetry-0-order-1.png",
+      "sha256": "e5ebd50f93e110c42d2ede6372ec6e246b7777e67e514176cf95a332965185e5"
+    },
+    "ISIC_0145486-asymmetry-0-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0145486-asymmetry-0-order-2.png",
+      "sha256": "2bf770a5a2fe6d910e0741d7080bc7231f71c43686c44e183012d54a3ee19cfe"
+    },
+    "ISIC_0145486-asymmetry-1-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0145486-asymmetry-1-order-1.png",
+      "sha256": "492a11d745a426b4d91ca733227b84d506a474cd223fcc3b88be3578c1267714"
+    },
+    "ISIC_0145486-asymmetry-1-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0145486-asymmetry-1-order-2.png",
+      "sha256": "a4ae6fa65f5c970ae024edb435b170304c747ab4bc64197ea9b9843b498c457a"
+    },
+    "ISIC_0300389-asymmetry-0-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0300389-asymmetry-0-order-1.png",
+      "sha256": "bef6f578119bfa2aa6666da9da834647c7db8a1bc4afa9506ad48e37023ab529"
+    },
+    "ISIC_0300389-asymmetry-0-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0300389-asymmetry-0-order-2.png",
+      "sha256": "cf14529a48f7c4a3e511d23c4c0fecf775624682107743e8f79987acf74b43da"
+    },
+    "ISIC_0300389-asymmetry-1-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0300389-asymmetry-1-order-1.png",
+      "sha256": "bde9b2247313ed9b3c9a8200fb2038938b4de2dbdf171a740e1e88ead8a422ca"
+    },
+    "ISIC_0300389-asymmetry-1-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0300389-asymmetry-1-order-2.png",
+      "sha256": "1bc910efa661e8bd1c6ffb8776fc7f76a32d9faaf80c74f18021ae072f15ba0c"
+    },
+    "ISIC_0092909-asymmetry-0-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0092909-asymmetry-0-order-1.png",
+      "sha256": "300cbcbf91b3bda92dad419a317b285e7d555015b6bfab6e53e60bc02387f0a9"
+    },
+    "ISIC_0092909-asymmetry-0-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0092909-asymmetry-0-order-2.png",
+      "sha256": "ef96f4daf9da1b95e3d322d3dc86010fd5712fa644e9f8b8fc992fc8987fefb7"
+    },
+    "ISIC_0092909-asymmetry-1-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0092909-asymmetry-1-order-1.png",
+      "sha256": "114fdb9d9e76e562dc98cb0e0d1fec487ed5b7fdc8e96f72a96e368740ebf5e6"
+    },
+    "ISIC_0092909-asymmetry-1-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0092909-asymmetry-1-order-2.png",
+      "sha256": "360545c2636d173aa918437c1cba9394eab33dad85685371453026e03e641ae8"
+    },
+    "ISIC_0205503-asymmetry-0-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0205503-asymmetry-0-order-1.png",
+      "sha256": "9479fa497379ea9edec42302251b16c245cba6919758563c40ee5ebd61de6f68"
+    },
+    "ISIC_0205503-asymmetry-0-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0205503-asymmetry-0-order-2.png",
+      "sha256": "ef15045a78a31487231bb203f952f0b5e4de91f8bbc22c6df4412ab146ab00ed"
+    },
+    "ISIC_0205503-asymmetry-1-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0205503-asymmetry-1-order-1.png",
+      "sha256": "438f4eb5c9074aef803bc11a428be261a53c34a898e25fcf9eb9f554141f37fb"
+    },
+    "ISIC_0205503-asymmetry-1-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0205503-asymmetry-1-order-2.png",
+      "sha256": "66063f26f2d33dda0ea7a5513c3c4e6ab26f48dd58e33567ac8310c05d80aaa0"
+    },
+    "ISIC_0288868-asymmetry-0-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0288868-asymmetry-0-order-1.png",
+      "sha256": "38455254afb75be5a0cc5d5a249a4f5d5a89d8f11801b4c99729d5c4cb0ebb2f"
+    },
+    "ISIC_0288868-asymmetry-0-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0288868-asymmetry-0-order-2.png",
+      "sha256": "4a9b1bbe1baf7e68db267f0488c7d4a38548adc888b4c69bbf24b5824861a06f"
+    },
+    "ISIC_0288868-asymmetry-1-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0288868-asymmetry-1-order-1.png",
+      "sha256": "594874917c1f9aaf50905b8b64933d4db0eac2e479f72ad83dbac06dc7380820"
+    },
+    "ISIC_0288868-asymmetry-1-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0288868-asymmetry-1-order-2.png",
+      "sha256": "a420e5be75ef4ed43bbe465f2a952f90828cdc65555f286ddb61987f89e13823"
+    },
+    "ISIC_0135793-asymmetry-0-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0135793-asymmetry-0-order-1.png",
+      "sha256": "4258babc7ad19e77ff7e21eeb1ff20c87c0a709875778a26df53954086b8aa34"
+    },
+    "ISIC_0135793-asymmetry-0-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0135793-asymmetry-0-order-2.png",
+      "sha256": "800102e9872aa3643dbf97c4456ecb17aed37590d766059cac81d43f7c88de0c"
+    },
+    "ISIC_0135793-asymmetry-1-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0135793-asymmetry-1-order-1.png",
+      "sha256": "88b80f971f3fa874f92604abf8ad6d510b10d8627d2f41761c6de1df22113ccb"
+    },
+    "ISIC_0135793-asymmetry-1-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0135793-asymmetry-1-order-2.png",
+      "sha256": "5b6b3635947c2a497bb01ba747ae8bd5fca3bf1e1cc68fcd6a07514572389666"
+    },
+    "ISIC_0127670-asymmetry-0-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0127670-asymmetry-0-order-1.png",
+      "sha256": "eeae8fe053ae39032cc33e9d317d7de8149a7c26c5f5c9d4c6a65b622bd14862"
+    },
+    "ISIC_0127670-asymmetry-0-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0127670-asymmetry-0-order-2.png",
+      "sha256": "0f959ae8129f4bbd1fed7d6aac6087b902a91d8e1baf460dcdf5e60dcd909e11"
+    },
+    "ISIC_0127670-asymmetry-1-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0127670-asymmetry-1-order-1.png",
+      "sha256": "e1757116f85518c129fd4c1d6ffefad6dc2e17e76a2c89053862a4eb1ab2b8d1"
+    },
+    "ISIC_0127670-asymmetry-1-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0127670-asymmetry-1-order-2.png",
+      "sha256": "a258f90766bb4a07bf7867995daee48ecd963fce57c64e15b9412d5e624a53db"
+    },
+    "ISIC_0108850-asymmetry-0-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0108850-asymmetry-0-order-1.png",
+      "sha256": "f9bb8554cf14065998ac08bae20061212d910de2d3bad8228fc3b01265ac1abb"
+    },
+    "ISIC_0108850-asymmetry-0-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0108850-asymmetry-0-order-2.png",
+      "sha256": "d755b31bab61ed87011c9d981df36708e9a959f082fb8cb9d36b775f91948cf8"
+    },
+    "ISIC_0108850-asymmetry-1-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0108850-asymmetry-1-order-1.png",
+      "sha256": "9a704c741522fcb7b49bef0b57aa2af7f8cbf8882d40109c01a17c868c58e8a4"
+    },
+    "ISIC_0108850-asymmetry-1-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0108850-asymmetry-1-order-2.png",
+      "sha256": "ad1908f8492065e8725141e7bbd19cd06df3e7439b51f5169c6c45cfac06ee59"
+    },
+    "ISIC_0124252-asymmetry-0-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0124252-asymmetry-0-order-1.png",
+      "sha256": "60942c50950856af26b83c36b0d967f43c7bd73b42dc7d0389e8a87290841270"
+    },
+    "ISIC_0124252-asymmetry-0-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0124252-asymmetry-0-order-2.png",
+      "sha256": "c8e0d103cb0898bf86f4cadbebcc781f9d2eb18660d7fac7f6a8158bc394e56d"
+    },
+    "ISIC_0124252-asymmetry-1-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0124252-asymmetry-1-order-1.png",
+      "sha256": "d7df867003d0b9ee2e0ddc15d180fb4a425c44f990fc9b182f1bd6b1a0353b21"
+    },
+    "ISIC_0124252-asymmetry-1-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0124252-asymmetry-1-order-2.png",
+      "sha256": "024400e90f1457b29acccf25e7e0c22486d6185040a11fcaf755297ba7fc6969"
+    },
+    "ISIC_0257876-asymmetry-0-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0257876-asymmetry-0-order-1.png",
+      "sha256": "40acd9bd1dd7fbbeab944b59f1125a40004a5bf2f34ca7aee3d8e230a9a763a6"
+    },
+    "ISIC_0257876-asymmetry-0-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0257876-asymmetry-0-order-2.png",
+      "sha256": "dd747baafc95ffc80ffce58ad5cd6499bb5a3da189040816f55277b6469b507e"
+    },
+    "ISIC_0257876-asymmetry-1-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0257876-asymmetry-1-order-1.png",
+      "sha256": "1ba1fa438b3c21dfbb87e615c84bdc80cd4e0ee095c92fc0c93c53c69b3b2e48"
+    },
+    "ISIC_0257876-asymmetry-1-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0257876-asymmetry-1-order-2.png",
+      "sha256": "987330c236f7e54ee7bdd32a098e70fc6c119db94ddda868a77595bf09103949"
+    },
+    "ISIC_0175667-asymmetry-0-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0175667-asymmetry-0-order-1.png",
+      "sha256": "9db629516e2308f4db2030e57b7dae9102129fddac2f223cc3c6622c59c177f8"
+    },
+    "ISIC_0175667-asymmetry-0-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0175667-asymmetry-0-order-2.png",
+      "sha256": "47d92a22d59c1da4b0b2d1b6d3d27eb78cb9b8445e011ff1b63749bc60ca6525"
+    },
+    "ISIC_0175667-asymmetry-1-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0175667-asymmetry-1-order-1.png",
+      "sha256": "f45c7373cbf62708704531b216615f09dda11d3352885f05d4834f9429324a55"
+    },
+    "ISIC_0175667-asymmetry-1-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0175667-asymmetry-1-order-2.png",
+      "sha256": "e6fe8dd4e97580448a29f6dce80ac02dec73b6995587be74b0f284caf7f5991a"
+    },
+    "ISIC_0259003-asymmetry-0-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0259003-asymmetry-0-order-1.png",
+      "sha256": "3d831fdc63c33b83c07ea56880525cdcbb81a71b626a85bd9adbd70dc6ef04ed"
+    },
+    "ISIC_0259003-asymmetry-0-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0259003-asymmetry-0-order-2.png",
+      "sha256": "f055dfafdbdce954263d0f70bd95acc6b3a2da91ac40b2054bee63d7f285af01"
+    },
+    "ISIC_0259003-asymmetry-1-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0259003-asymmetry-1-order-1.png",
+      "sha256": "246203dff4e63208f76ce36641370d1099e1b0cd5fb357854fb74b64bdddf11f"
+    },
+    "ISIC_0259003-asymmetry-1-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0259003-asymmetry-1-order-2.png",
+      "sha256": "dadfc010e45e9af5669a84308c80ea3bdc0b9b8018e718fa8d1e27d5d3b99dc4"
+    },
+    "ISIC_0208078-asymmetry-0-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0208078-asymmetry-0-order-1.png",
+      "sha256": "42ce39fbfa45150f88a39f2ad9f4db0129e7713c7f4cc234a1c00b81f897ae00"
+    },
+    "ISIC_0208078-asymmetry-0-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0208078-asymmetry-0-order-2.png",
+      "sha256": "6c0c56a9fbf06ab4e6ca5203ce561b026f45d4843874fe2e645c72803faa92e9"
+    },
+    "ISIC_0208078-asymmetry-1-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0208078-asymmetry-1-order-1.png",
+      "sha256": "52ad65fa4034971a9a65ca214dacc416f0de1474dce1e5c2ba48e30e5d53e0e1"
+    },
+    "ISIC_0208078-asymmetry-1-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0208078-asymmetry-1-order-2.png",
+      "sha256": "5b80b07d29d8782453e65f031cac7d737e600587e565ea5d836b98afa710286d"
+    },
+    "ISIC_0292068-asymmetry-0-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0292068-asymmetry-0-order-1.png",
+      "sha256": "9d9a3f101770f9222c4255882318c0223f75754dee75807612f236818527e998"
+    },
+    "ISIC_0292068-asymmetry-0-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0292068-asymmetry-0-order-2.png",
+      "sha256": "ba741427e062b14a2cfef3338094c40203ec6f080808da38712cc3cc575c9519"
+    },
+    "ISIC_0292068-asymmetry-1-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0292068-asymmetry-1-order-1.png",
+      "sha256": "b015705847804bd0a87bad45cd56f7032fd9e352ec1a81a07be9bcc27e0c2fde"
+    },
+    "ISIC_0292068-asymmetry-1-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0292068-asymmetry-1-order-2.png",
+      "sha256": "dc63aee7e5584824c12feb6fad2a18edeb4568eb2186edfa0477de90b1762ae3"
+    },
+    "ISIC_0272929-asymmetry-0-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0272929-asymmetry-0-order-1.png",
+      "sha256": "eba8044bfc9da09c45eb70bceac6b61da4564576a57193e295319db93e484807"
+    },
+    "ISIC_0272929-asymmetry-0-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0272929-asymmetry-0-order-2.png",
+      "sha256": "f558bd174ce40eda6b266910676131051cb338a4a078916a5d89ab370469eed5"
+    },
+    "ISIC_0272929-asymmetry-1-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0272929-asymmetry-1-order-1.png",
+      "sha256": "91cff32330669d386d29e87178e39212d8388e13df10c1a2d6d20b9ccc949b48"
+    },
+    "ISIC_0272929-asymmetry-1-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0272929-asymmetry-1-order-2.png",
+      "sha256": "a8abe70c34d86613909bd53a20abc1a8d3680f6fe023cc87ef14b56af1f65853"
+    },
+    "ISIC_0228919-asymmetry-0-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0228919-asymmetry-0-order-1.png",
+      "sha256": "79135087bc8a796103b93437ffc7f87a71557ad49ef932db100197f336a2827e"
+    },
+    "ISIC_0228919-asymmetry-0-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0228919-asymmetry-0-order-2.png",
+      "sha256": "01f6ae1fd99ef5f689c87d67b73be8cb520a7967f35b909a1d2444d07a0cdf8f"
+    },
+    "ISIC_0228919-asymmetry-1-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0228919-asymmetry-1-order-1.png",
+      "sha256": "e5f6a624f375ecc8420f1e6296234136a7801663153170b2b8f219a1d78f4b3b"
+    },
+    "ISIC_0228919-asymmetry-1-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0228919-asymmetry-1-order-2.png",
+      "sha256": "5c83179676e958f75b7a6f5f8cacc2c32c438f0c0b7c9eb3d726f624314df773"
+    },
+    "ISIC_0206709-asymmetry-0-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0206709-asymmetry-0-order-1.png",
+      "sha256": "42327d21b893d87d65375384e29de8f7cd34245e02b506924cd3c069b04ef5c3"
+    },
+    "ISIC_0206709-asymmetry-0-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0206709-asymmetry-0-order-2.png",
+      "sha256": "691cd387e0e937e3ce450ac79d347d97338b7767ffdcce8de0e7d35c85920a16"
+    },
+    "ISIC_0206709-asymmetry-1-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0206709-asymmetry-1-order-1.png",
+      "sha256": "ef16e1813ed9d925bb1145bb63691ed455eb38cd56d147016c9239d5d7a84dc8"
+    },
+    "ISIC_0206709-asymmetry-1-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0206709-asymmetry-1-order-2.png",
+      "sha256": "3253b6ebac53b7bdb14cefc969ba2da3c5b475311fa038dfe984feac143d78bd"
+    },
+    "ISIC_0084556-asymmetry-0-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0084556-asymmetry-0-order-1.png",
+      "sha256": "731679193e739c45d59713253082b797322f592314f89cb9151c7ba25316f95b"
+    },
+    "ISIC_0084556-asymmetry-0-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0084556-asymmetry-0-order-2.png",
+      "sha256": "5e9bb163234cc96d53029c88838e075b1a024907cf5c2ccbddb5b7a80e8075d2"
+    },
+    "ISIC_0084556-asymmetry-1-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0084556-asymmetry-1-order-1.png",
+      "sha256": "2342f87461e3325fbc57b4b7caf8488b2068b3563ca06310c97b86042601e49c"
+    },
+    "ISIC_0084556-asymmetry-1-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0084556-asymmetry-1-order-2.png",
+      "sha256": "48b7ba3720016a065c9fd39170c83d6df54c17b3ca767d1c2da1efd8e9da5880"
+    },
+    "ISIC_0161188-asymmetry-0-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0161188-asymmetry-0-order-1.png",
+      "sha256": "71a7fc927afa20705bb8eba38aacdb22a785afe16097c8a31cbcd2847265ca1f"
+    },
+    "ISIC_0161188-asymmetry-0-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0161188-asymmetry-0-order-2.png",
+      "sha256": "e09206159b965422b0b71a3bc3f7fb99c54964c8962f18f95c8bec378fca6dd1"
+    },
+    "ISIC_0161188-asymmetry-1-order-1": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0161188-asymmetry-1-order-1.png",
+      "sha256": "ab2228e309a21449f8da898299ca79dc6fd5c90ac2c2b3dc0ae214953eec645f"
+    },
+    "ISIC_0161188-asymmetry-1-order-2": {
+      "file": "nano-twin-comparison/archive-asymmetry/ISIC_0161188-asymmetry-1-order-2.png",
+      "sha256": "71a3c56a20b3033de988fb57f688d3aa882ee3cff0047c646de04a11a67531a1"
+    }
+  },
+  "calls": [
+    {
+      "arm": 1,
+      "imageId": "ISIC_0265695-asymmetry-0-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0265695-asymmetry-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0265695-asymmetry-0-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0265695-asymmetry-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0265695-asymmetry-1-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0265695-asymmetry-1-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0265695-asymmetry-1-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0265695-asymmetry-1-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0278432-asymmetry-0-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0278432-asymmetry-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0278432-asymmetry-0-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0278432-asymmetry-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0278432-asymmetry-1-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0278432-asymmetry-1-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0278432-asymmetry-1-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0278432-asymmetry-1-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0155886-asymmetry-0-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0155886-asymmetry-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0155886-asymmetry-0-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0155886-asymmetry-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0155886-asymmetry-1-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0155886-asymmetry-1-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0155886-asymmetry-1-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0155886-asymmetry-1-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0122874-asymmetry-0-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0122874-asymmetry-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0122874-asymmetry-0-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0122874-asymmetry-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0122874-asymmetry-1-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0122874-asymmetry-1-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0122874-asymmetry-1-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0122874-asymmetry-1-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0143274-asymmetry-0-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0143274-asymmetry-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0143274-asymmetry-0-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0143274-asymmetry-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0143274-asymmetry-1-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0143274-asymmetry-1-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0143274-asymmetry-1-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0143274-asymmetry-1-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0274426-asymmetry-0-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0274426-asymmetry-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0274426-asymmetry-0-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0274426-asymmetry-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0274426-asymmetry-1-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0274426-asymmetry-1-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0274426-asymmetry-1-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0274426-asymmetry-1-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0125850-asymmetry-0-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0125850-asymmetry-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0125850-asymmetry-0-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0125850-asymmetry-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0125850-asymmetry-1-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0125850-asymmetry-1-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0125850-asymmetry-1-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0125850-asymmetry-1-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0052355-asymmetry-0-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0052355-asymmetry-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0052355-asymmetry-0-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0052355-asymmetry-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0052355-asymmetry-1-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0052355-asymmetry-1-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0052355-asymmetry-1-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0052355-asymmetry-1-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0182774-asymmetry-0-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0182774-asymmetry-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0182774-asymmetry-0-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0182774-asymmetry-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0182774-asymmetry-1-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0182774-asymmetry-1-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0182774-asymmetry-1-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0182774-asymmetry-1-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0160576-asymmetry-0-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0160576-asymmetry-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0160576-asymmetry-0-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0160576-asymmetry-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0160576-asymmetry-1-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0160576-asymmetry-1-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0160576-asymmetry-1-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0160576-asymmetry-1-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0203027-asymmetry-0-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0203027-asymmetry-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0203027-asymmetry-0-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0203027-asymmetry-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0203027-asymmetry-1-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0203027-asymmetry-1-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0203027-asymmetry-1-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0203027-asymmetry-1-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0133792-asymmetry-0-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0133792-asymmetry-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0133792-asymmetry-0-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0133792-asymmetry-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0133792-asymmetry-1-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0133792-asymmetry-1-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0133792-asymmetry-1-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0133792-asymmetry-1-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0300444-asymmetry-0-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0300444-asymmetry-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0300444-asymmetry-0-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0300444-asymmetry-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0300444-asymmetry-1-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0300444-asymmetry-1-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0300444-asymmetry-1-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0300444-asymmetry-1-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0274367-asymmetry-0-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0274367-asymmetry-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0274367-asymmetry-0-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0274367-asymmetry-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0274367-asymmetry-1-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0274367-asymmetry-1-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0274367-asymmetry-1-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0274367-asymmetry-1-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0240001-asymmetry-0-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0240001-asymmetry-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0240001-asymmetry-0-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0240001-asymmetry-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0240001-asymmetry-1-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0240001-asymmetry-1-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0240001-asymmetry-1-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0240001-asymmetry-1-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0097106-asymmetry-0-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0097106-asymmetry-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0097106-asymmetry-0-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0097106-asymmetry-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0097106-asymmetry-1-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0097106-asymmetry-1-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0097106-asymmetry-1-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0097106-asymmetry-1-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0145486-asymmetry-0-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0145486-asymmetry-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0145486-asymmetry-0-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0145486-asymmetry-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0145486-asymmetry-1-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0145486-asymmetry-1-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0145486-asymmetry-1-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0145486-asymmetry-1-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0300389-asymmetry-0-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0300389-asymmetry-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0300389-asymmetry-0-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0300389-asymmetry-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0300389-asymmetry-1-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0300389-asymmetry-1-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0300389-asymmetry-1-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0300389-asymmetry-1-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0092909-asymmetry-0-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0092909-asymmetry-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0092909-asymmetry-0-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0092909-asymmetry-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0092909-asymmetry-1-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0092909-asymmetry-1-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0092909-asymmetry-1-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0092909-asymmetry-1-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0205503-asymmetry-0-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0205503-asymmetry-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0205503-asymmetry-0-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0205503-asymmetry-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0205503-asymmetry-1-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0205503-asymmetry-1-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0205503-asymmetry-1-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0205503-asymmetry-1-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0288868-asymmetry-0-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0288868-asymmetry-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0288868-asymmetry-0-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0288868-asymmetry-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0288868-asymmetry-1-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0288868-asymmetry-1-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0288868-asymmetry-1-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0288868-asymmetry-1-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0135793-asymmetry-0-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0135793-asymmetry-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0135793-asymmetry-0-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0135793-asymmetry-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0135793-asymmetry-1-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0135793-asymmetry-1-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0135793-asymmetry-1-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0135793-asymmetry-1-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0127670-asymmetry-0-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0127670-asymmetry-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0127670-asymmetry-0-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0127670-asymmetry-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0127670-asymmetry-1-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0127670-asymmetry-1-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0127670-asymmetry-1-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0127670-asymmetry-1-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0108850-asymmetry-0-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0108850-asymmetry-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0108850-asymmetry-0-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0108850-asymmetry-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0108850-asymmetry-1-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0108850-asymmetry-1-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0108850-asymmetry-1-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0108850-asymmetry-1-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0124252-asymmetry-0-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0124252-asymmetry-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0124252-asymmetry-0-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0124252-asymmetry-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0124252-asymmetry-1-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0124252-asymmetry-1-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0124252-asymmetry-1-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0124252-asymmetry-1-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0257876-asymmetry-0-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0257876-asymmetry-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0257876-asymmetry-0-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0257876-asymmetry-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0257876-asymmetry-1-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0257876-asymmetry-1-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0257876-asymmetry-1-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0257876-asymmetry-1-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0175667-asymmetry-0-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0175667-asymmetry-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0175667-asymmetry-0-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0175667-asymmetry-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0175667-asymmetry-1-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0175667-asymmetry-1-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0175667-asymmetry-1-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0175667-asymmetry-1-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0259003-asymmetry-0-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0259003-asymmetry-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0259003-asymmetry-0-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0259003-asymmetry-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0259003-asymmetry-1-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0259003-asymmetry-1-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0259003-asymmetry-1-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0259003-asymmetry-1-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0208078-asymmetry-0-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0208078-asymmetry-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0208078-asymmetry-0-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0208078-asymmetry-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0208078-asymmetry-1-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0208078-asymmetry-1-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0208078-asymmetry-1-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0208078-asymmetry-1-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0292068-asymmetry-0-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0292068-asymmetry-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0292068-asymmetry-0-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0292068-asymmetry-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0292068-asymmetry-1-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0292068-asymmetry-1-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0292068-asymmetry-1-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0292068-asymmetry-1-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0272929-asymmetry-0-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0272929-asymmetry-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0272929-asymmetry-0-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0272929-asymmetry-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0272929-asymmetry-1-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0272929-asymmetry-1-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0272929-asymmetry-1-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0272929-asymmetry-1-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0228919-asymmetry-0-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0228919-asymmetry-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0228919-asymmetry-0-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0228919-asymmetry-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0228919-asymmetry-1-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0228919-asymmetry-1-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0228919-asymmetry-1-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0228919-asymmetry-1-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0206709-asymmetry-0-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0206709-asymmetry-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0206709-asymmetry-0-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0206709-asymmetry-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0206709-asymmetry-1-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0206709-asymmetry-1-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0206709-asymmetry-1-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0206709-asymmetry-1-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0084556-asymmetry-0-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0084556-asymmetry-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0084556-asymmetry-0-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0084556-asymmetry-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0084556-asymmetry-1-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0084556-asymmetry-1-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0084556-asymmetry-1-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0084556-asymmetry-1-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0161188-asymmetry-0-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0161188-asymmetry-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0161188-asymmetry-0-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0161188-asymmetry-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0161188-asymmetry-1-order-1",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0161188-asymmetry-1-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0161188-asymmetry-1-order-2",
+      "question": "asymmetry",
+      "parts": [
+        {
+          "image": "ISIC_0161188-asymmetry-1-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "orders": [
+        "ISIC_0265695-asymmetry-0-order-1",
+        "ISIC_0265695-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0265695-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0265695",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0265695-asymmetry-1-order-1",
+        "ISIC_0265695-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0265695-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0265695",
+      "axis": 1
+    },
+    {
+      "orders": [
+        "ISIC_0278432-asymmetry-0-order-1",
+        "ISIC_0278432-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0278432-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0278432",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0278432-asymmetry-1-order-1",
+        "ISIC_0278432-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0278432-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0278432",
+      "axis": 1
+    },
+    {
+      "orders": [
+        "ISIC_0155886-asymmetry-0-order-1",
+        "ISIC_0155886-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0155886-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0155886",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0155886-asymmetry-1-order-1",
+        "ISIC_0155886-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0155886-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0155886",
+      "axis": 1
+    },
+    {
+      "orders": [
+        "ISIC_0122874-asymmetry-0-order-1",
+        "ISIC_0122874-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0122874-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0122874",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0122874-asymmetry-1-order-1",
+        "ISIC_0122874-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0122874-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0122874",
+      "axis": 1
+    },
+    {
+      "orders": [
+        "ISIC_0143274-asymmetry-0-order-1",
+        "ISIC_0143274-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0143274-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0143274",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0143274-asymmetry-1-order-1",
+        "ISIC_0143274-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0143274-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0143274",
+      "axis": 1
+    },
+    {
+      "orders": [
+        "ISIC_0274426-asymmetry-0-order-1",
+        "ISIC_0274426-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0274426-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0274426",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0274426-asymmetry-1-order-1",
+        "ISIC_0274426-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0274426-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0274426",
+      "axis": 1
+    },
+    {
+      "orders": [
+        "ISIC_0125850-asymmetry-0-order-1",
+        "ISIC_0125850-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0125850-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0125850",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0125850-asymmetry-1-order-1",
+        "ISIC_0125850-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0125850-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0125850",
+      "axis": 1
+    },
+    {
+      "orders": [
+        "ISIC_0052355-asymmetry-0-order-1",
+        "ISIC_0052355-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0052355-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0052355",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0052355-asymmetry-1-order-1",
+        "ISIC_0052355-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0052355-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0052355",
+      "axis": 1
+    },
+    {
+      "orders": [
+        "ISIC_0182774-asymmetry-0-order-1",
+        "ISIC_0182774-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0182774-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0182774",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0182774-asymmetry-1-order-1",
+        "ISIC_0182774-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0182774-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0182774",
+      "axis": 1
+    },
+    {
+      "orders": [
+        "ISIC_0160576-asymmetry-0-order-1",
+        "ISIC_0160576-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0160576-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0160576",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0160576-asymmetry-1-order-1",
+        "ISIC_0160576-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0160576-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0160576",
+      "axis": 1
+    },
+    {
+      "orders": [
+        "ISIC_0203027-asymmetry-0-order-1",
+        "ISIC_0203027-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0203027-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0203027",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0203027-asymmetry-1-order-1",
+        "ISIC_0203027-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0203027-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0203027",
+      "axis": 1
+    },
+    {
+      "orders": [
+        "ISIC_0133792-asymmetry-0-order-1",
+        "ISIC_0133792-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0133792-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0133792",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0133792-asymmetry-1-order-1",
+        "ISIC_0133792-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0133792-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0133792",
+      "axis": 1
+    },
+    {
+      "orders": [
+        "ISIC_0300444-asymmetry-0-order-1",
+        "ISIC_0300444-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0300444-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0300444",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0300444-asymmetry-1-order-1",
+        "ISIC_0300444-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0300444-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0300444",
+      "axis": 1
+    },
+    {
+      "orders": [
+        "ISIC_0274367-asymmetry-0-order-1",
+        "ISIC_0274367-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0274367-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0274367",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0274367-asymmetry-1-order-1",
+        "ISIC_0274367-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0274367-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0274367",
+      "axis": 1
+    },
+    {
+      "orders": [
+        "ISIC_0240001-asymmetry-0-order-1",
+        "ISIC_0240001-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0240001-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0240001",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0240001-asymmetry-1-order-1",
+        "ISIC_0240001-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0240001-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0240001",
+      "axis": 1
+    },
+    {
+      "orders": [
+        "ISIC_0097106-asymmetry-0-order-1",
+        "ISIC_0097106-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0097106-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0097106",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0097106-asymmetry-1-order-1",
+        "ISIC_0097106-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0097106-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0097106",
+      "axis": 1
+    },
+    {
+      "orders": [
+        "ISIC_0145486-asymmetry-0-order-1",
+        "ISIC_0145486-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0145486-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0145486",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0145486-asymmetry-1-order-1",
+        "ISIC_0145486-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0145486-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0145486",
+      "axis": 1
+    },
+    {
+      "orders": [
+        "ISIC_0300389-asymmetry-0-order-1",
+        "ISIC_0300389-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0300389-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0300389",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0300389-asymmetry-1-order-1",
+        "ISIC_0300389-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0300389-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0300389",
+      "axis": 1
+    },
+    {
+      "orders": [
+        "ISIC_0092909-asymmetry-0-order-1",
+        "ISIC_0092909-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0092909-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0092909",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0092909-asymmetry-1-order-1",
+        "ISIC_0092909-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0092909-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0092909",
+      "axis": 1
+    },
+    {
+      "orders": [
+        "ISIC_0205503-asymmetry-0-order-1",
+        "ISIC_0205503-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0205503-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0205503",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0205503-asymmetry-1-order-1",
+        "ISIC_0205503-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0205503-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0205503",
+      "axis": 1
+    },
+    {
+      "orders": [
+        "ISIC_0288868-asymmetry-0-order-1",
+        "ISIC_0288868-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0288868-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0288868",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0288868-asymmetry-1-order-1",
+        "ISIC_0288868-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0288868-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0288868",
+      "axis": 1
+    },
+    {
+      "orders": [
+        "ISIC_0135793-asymmetry-0-order-1",
+        "ISIC_0135793-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0135793-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0135793",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0135793-asymmetry-1-order-1",
+        "ISIC_0135793-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0135793-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0135793",
+      "axis": 1
+    },
+    {
+      "orders": [
+        "ISIC_0127670-asymmetry-0-order-1",
+        "ISIC_0127670-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0127670-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0127670",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0127670-asymmetry-1-order-1",
+        "ISIC_0127670-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0127670-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0127670",
+      "axis": 1
+    },
+    {
+      "orders": [
+        "ISIC_0108850-asymmetry-0-order-1",
+        "ISIC_0108850-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0108850-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0108850",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0108850-asymmetry-1-order-1",
+        "ISIC_0108850-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0108850-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0108850",
+      "axis": 1
+    },
+    {
+      "orders": [
+        "ISIC_0124252-asymmetry-0-order-1",
+        "ISIC_0124252-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0124252-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0124252",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0124252-asymmetry-1-order-1",
+        "ISIC_0124252-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0124252-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0124252",
+      "axis": 1
+    },
+    {
+      "orders": [
+        "ISIC_0257876-asymmetry-0-order-1",
+        "ISIC_0257876-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0257876-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0257876",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0257876-asymmetry-1-order-1",
+        "ISIC_0257876-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0257876-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0257876",
+      "axis": 1
+    },
+    {
+      "orders": [
+        "ISIC_0175667-asymmetry-0-order-1",
+        "ISIC_0175667-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0175667-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0175667",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0175667-asymmetry-1-order-1",
+        "ISIC_0175667-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0175667-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0175667",
+      "axis": 1
+    },
+    {
+      "orders": [
+        "ISIC_0259003-asymmetry-0-order-1",
+        "ISIC_0259003-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0259003-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0259003",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0259003-asymmetry-1-order-1",
+        "ISIC_0259003-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0259003-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0259003",
+      "axis": 1
+    },
+    {
+      "orders": [
+        "ISIC_0208078-asymmetry-0-order-1",
+        "ISIC_0208078-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0208078-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0208078",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0208078-asymmetry-1-order-1",
+        "ISIC_0208078-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0208078-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0208078",
+      "axis": 1
+    },
+    {
+      "orders": [
+        "ISIC_0292068-asymmetry-0-order-1",
+        "ISIC_0292068-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0292068-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0292068",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0292068-asymmetry-1-order-1",
+        "ISIC_0292068-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0292068-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0292068",
+      "axis": 1
+    },
+    {
+      "orders": [
+        "ISIC_0272929-asymmetry-0-order-1",
+        "ISIC_0272929-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0272929-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0272929",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0272929-asymmetry-1-order-1",
+        "ISIC_0272929-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0272929-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0272929",
+      "axis": 1
+    },
+    {
+      "orders": [
+        "ISIC_0228919-asymmetry-0-order-1",
+        "ISIC_0228919-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0228919-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0228919",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0228919-asymmetry-1-order-1",
+        "ISIC_0228919-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0228919-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0228919",
+      "axis": 1
+    },
+    {
+      "orders": [
+        "ISIC_0206709-asymmetry-0-order-1",
+        "ISIC_0206709-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0206709-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0206709",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0206709-asymmetry-1-order-1",
+        "ISIC_0206709-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0206709-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0206709",
+      "axis": 1
+    },
+    {
+      "orders": [
+        "ISIC_0084556-asymmetry-0-order-1",
+        "ISIC_0084556-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0084556-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0084556",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0084556-asymmetry-1-order-1",
+        "ISIC_0084556-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0084556-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0084556",
+      "axis": 1
+    },
+    {
+      "orders": [
+        "ISIC_0161188-asymmetry-0-order-1",
+        "ISIC_0161188-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0161188-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0161188",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0161188-asymmetry-1-order-1",
+        "ISIC_0161188-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0161188-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0161188",
+      "axis": 1
+    }
+  ],
+  "targets": [
+    {
+      "imageId": "ISIC_0265695",
+      "answer": "yes",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0278432",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0106274",
+      "answer": "yes",
+      "rejection": [
+        "unstable area",
+        "boundary touches frame"
+      ]
+    },
+    {
+      "imageId": "ISIC_0155886",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0122874",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0143274",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0274426",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0125850",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0052355",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0182774",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0160576",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0203027",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0133792",
+      "answer": "yes",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0300444",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0274367",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0240001",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0097106",
+      "answer": "yes",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0145486",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0300389",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0092909",
+      "answer": "yes",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0205503",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0288868",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0135793",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0127670",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0108850",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0124252",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0257876",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0175971",
+      "answer": "yes",
+      "rejection": [
+        "unstable axis ratio"
+      ]
+    },
+    {
+      "imageId": "ISIC_0175667",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0211073",
+      "answer": "yes",
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area",
+        "boundary touches frame"
+      ]
+    },
+    {
+      "imageId": "ISIC_0158391",
+      "answer": "yes",
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area"
+      ]
+    },
+    {
+      "imageId": "ISIC_0259003",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0208078",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0196950",
+      "answer": "yes",
+      "rejection": [
+        "unstable axis ratio"
+      ]
+    },
+    {
+      "imageId": "ISIC_0174717",
+      "answer": "no",
+      "rejection": [
+        "unstable axis ratio"
+      ]
+    },
+    {
+      "imageId": "ISIC_0292068",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0272929",
+      "answer": "yes",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0275188",
+      "answer": "yes",
+      "rejection": [
+        "unstable axis ratio",
+        "boundary touches frame"
+      ]
+    },
+    {
+      "imageId": "ISIC_0248371",
+      "answer": "yes",
+      "rejection": [
+        "unstable axis ratio"
+      ]
+    },
+    {
+      "imageId": "ISIC_0169761",
+      "answer": "yes",
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area",
+        "boundary touches frame"
+      ]
+    },
+    {
+      "imageId": "ISIC_0228919",
+      "answer": "yes",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0290358",
+      "answer": "yes",
+      "rejection": [
+        "unstable axis ratio"
+      ]
+    },
+    {
+      "imageId": "ISIC_0293391",
+      "answer": "yes",
+      "rejection": [
+        "unstable axis ratio",
+        "boundary touches frame"
+      ]
+    },
+    {
+      "imageId": "ISIC_0204482",
+      "answer": "yes",
+      "rejection": [
+        "unstable axis ratio"
+      ]
+    },
+    {
+      "imageId": "ISIC_0206709",
+      "answer": "yes",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0084556",
+      "answer": "yes",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0161188",
+      "answer": "yes",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0197687",
+      "answer": "yes",
+      "rejection": [
+        "unstable axis ratio"
+      ]
+    }
+  ],
+  "options": {
+    "expectedInputs": [
+      {
+        "type": "text",
+        "languages": [
+          "en"
+        ]
+      },
+      {
+        "type": "image"
+      }
+    ],
+    "expectedOutputs": [
+      {
+        "type": "text",
+        "languages": [
+          "en"
+        ]
+      }
+    ]
+  }
+}

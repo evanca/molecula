@@ -1,0 +1,43 @@
+{
+  "recordedAt": "2026-11-18T17:37:35.492138+00:00",
+  "searchTerms": [
+    "ISIC 2024 SLICE-3D Permissive dataset and license",
+    "Chrome Prompt API extension temperature topK image input"
+  ],
+  "sources": [
+    {
+      "url": "https://challenge.isic-archive.com/data/",
+      "kind": "official dataset page",
+      "claim": "Source collection and permissive archive link; sample-specific provenance remains in retained manifest.",
+      "status": "current docs checked 2026-11-18",
+      "publishDate": null
+    },
+    {
+      "url": "https://developer.chrome.com/docs/ai/prompt-api",
+      "kind": "official API documentation",
+      "claim": "Chrome extensions retain temperature/topK and LanguageModel.params; current API documentation supports the harness choice, actual model state verified locally.",
+      "status": "current docs checked 2026-11-18",
+      "publishDate": "2025-05-20",
+      "lastUpdated": "2026-10-21"
+    },
+    {
+      "path": "../nano-isic-5000-evaluation/data/sample.json",
+      "kind": "retained acquisition evidence",
+      "claim": "Original archive, CRC, per-image SHA256, dimensions, licenses and coded grouping fields.",
+      "sha256": "c9882f6c8d02222f608cdd32b4e26d43563da7b3b5c486967edfb2486d93b4fb"
+    },
+    {
+      "path": "../nano-isic-5000-evaluation/data/encoder.json",
+      "kind": "retained encoder evidence",
+      "claim": "Frozen per-image ResNet18 vectors; no new encoder or weight download.",
+      "sha256": "6f3e7818b17da0daed4cceb8d8239f9ecc76c0117c2081662641fcf267efa3c9"
+    },
+    {
+      "path": "../nano-isic-5000-evaluation/sources.json",
+      "kind": "prior source audit",
+      "claim": "Dataset descriptor and prior provenance; inherited, not independently re-audited here.",
+      "sha256": "94d3cb89f8229e9b055d0754ae0fe7c073d0bda096543532966b60139bde25cd"
+    }
+  ],
+  "limitations": "No new external sources establish visual shape cutoffs or segmentation validity. These are frozen experimental definitions. No stronger encoder is evaluated. The document-RAG article is not evidence for this image experiment."
+}

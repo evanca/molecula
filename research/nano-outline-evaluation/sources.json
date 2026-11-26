@@ -1,0 +1,12 @@
+{
+  "checkedDate": "2026-11-18",
+  "searchTerms": ["Firebase AI Logic hybrid web get started supported capabilities", "Firebase hybrid configuration onDeviceParams inferenceSource", "BuildHybridAI 2026 Nano 4 App Check", "Chrome Prompt API extension sampling parameters"],
+  "sources": [
+    {"url":"https://firebasehybridaihackathon.devpost.com/rules","type":"current official rules","claim":"Section 6 requires Chrome/Android Gemini Nano 4 through Firebase AI Logic and App Check; debug tokens are accepted. Supporting libraries are allowed subject to rights.","status":"verified current rules; this is not a full eligibility audit"},
+    {"url":"https://firebase.google.com/docs/ai-logic/hybrid/web/get-started","type":"current official documentation","claim":"Single-turn text with inline JPEG/PNG and structured output is supported. Multi-turn chat and on-device tools/URL context are unsupported.","status":"verified; no 9,216-token statement was found in the currently fetched page, despite the prior review's documentation claim"},
+    {"url":"https://firebase.google.com/docs/ai-logic/hybrid/web/configuration-options","type":"current official documentation","publishDate":"2026-11-18","claim":"ONLY_ON_DEVICE throws when local inference is unavailable. inferenceSource reports execution location. onDeviceParams passes native creation settings.","status":"verified; SDK enum's literal runtime value is lowercase on_device"},
+    {"url":"https://developer.chrome.com/docs/ai/prompt-api","type":"current official documentation","publishDate":"2026-10-21","claim":"Numeric temperature and top-K controls remain available to Chrome extensions; web sampling uses named presets.","status":"verified; capability documentation does not map the retained component to Nano 4"},
+    {"url":"https://doi.org/10.34970/2024-slice-3d-permissive","type":"retained dataset provenance","claim":"Original ISIC SLICE-3D 2024 Permissive photos, attribution and per-image licenses are retained in the source study.","status":"reuse of locally verified source archive; no new download"}
+  ],
+  "contextLimitEvidence":"Read the measured native contextWindow in the saved responses; distinguish runtime evidence from a documentation assertion."
+}

@@ -1,0 +1,7 @@
+Using only this image, assess the visible asymmetry of the main brown or dark spot. Consider the entire connected spot, including all its lobes. Ignore the ruler, surrounding skin marks, and body location. Compare opposite halves through the spot's center, considering both its overall outline and the distribution of pigmentation. A roughly round or oval spot can be approximately symmetric; minor texture or lighting differences alone do not establish asymmetry. Do not assume either symmetry or asymmetry. If the boundary or pigmentation cannot be compared reliably, choose UNCERTAIN.
+
+Answer in exactly two lines:
+ASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN
+REASON: One short sentence describing the specific visible match, mismatch, or limitation; locate it within the spot when possible.
+
+Choose one label, with SYMMETRIC meaning approximately symmetric in this image. Do not diagnose, discuss health or risk, estimate size, or infer features that are not visible.

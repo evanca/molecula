@@ -1,0 +1,13 @@
+{
+  "id": "neutral-spot-crop",
+  "decisionTiming": "Follow-up specified after inspecting the completed context-crop batch and first-pass spot-crop answers, before any follow-up inference.",
+  "rationale": "The first prompt repeatedly elicited left/right lobe or elongated-side explanations across visibly different images. Remove lobe wording and ask whether halves match to probe prompt sensitivity. This is exploratory and was not part of the initial preregistered two-condition comparison.",
+  "comparison": "neutral-spot-crop versus spot-crop: only prompt text deliberately changes. Same tight image crops, pixel hashes, image input type, fresh sessions, extension, Chrome, model component, temperature 0 and top-K 3.",
+  "promptFile": "neutral-prompt.txt",
+  "repetitionsPerPhoto": 3,
+  "expectedSessions": 21,
+  "order": "Three G1 through G7 passes after completion of the original 42 sessions.",
+  "freshSessionPerRun": true,
+  "automaticRetries": 0,
+  "groundTruth": "No owner or clinical asymmetry labels; report observed repeatability, prompt sensitivity and qualitative grounding only."
+}

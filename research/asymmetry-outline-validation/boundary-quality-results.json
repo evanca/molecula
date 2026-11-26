@@ -1,0 +1,3819 @@
+{
+  "shapePredictionsSha256": "23609903f0737044d67e917e65fa4d1fa985be2edfc5a2e4626fc6f727b6cdc6",
+  "method": "Stable full-frame GrabCut outline followed by boundary-to-nearby-skin median color-gradient ratio. Exploratory fixed cutoffs. Abstentions count as misses.",
+  "pooled": [
+    {
+      "cutoff": null,
+      "agreed": {
+        "scorable": 87,
+        "correct": 68,
+        "accuracy": 0.7816091954022989,
+        "balancedAccuracy": 0.7612637362637362,
+        "coverage": 1.0,
+        "intervals95": {
+          "accuracy": [
+            0.6896551724137931,
+            0.8620689655172413
+          ],
+          "balancedAccuracy": [
+            0.6659340659340659,
+            0.8472527472527474
+          ],
+          "coverage": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "answeredUnassessable": 159,
+      "bothUnassessable": 159,
+      "answeredOverall": 312
+    },
+    {
+      "cutoff": 0,
+      "agreed": {
+        "scorable": 87,
+        "correct": 57,
+        "accuracy": 0.6551724137931034,
+        "balancedAccuracy": 0.6368131868131868,
+        "coverage": 0.8275862068965517,
+        "intervals95": {
+          "accuracy": [
+            0.5517241379310345,
+            0.7471264367816092
+          ],
+          "balancedAccuracy": [
+            0.5321428571428571,
+            0.7370879120879121
+          ],
+          "coverage": [
+            0.7471264367816092,
+            0.9080459770114943
+          ]
+        }
+      },
+      "answeredUnassessable": 69,
+      "bothUnassessable": 159,
+      "answeredOverall": 190
+    },
+    {
+      "cutoff": 1,
+      "agreed": {
+        "scorable": 87,
+        "correct": 57,
+        "accuracy": 0.6551724137931034,
+        "balancedAccuracy": 0.6368131868131868,
+        "coverage": 0.8275862068965517,
+        "intervals95": {
+          "accuracy": [
+            0.5517241379310345,
+            0.7471264367816092
+          ],
+          "balancedAccuracy": [
+            0.5321428571428571,
+            0.7370879120879121
+          ],
+          "coverage": [
+            0.7471264367816092,
+            0.9080459770114943
+          ]
+        }
+      },
+      "answeredUnassessable": 69,
+      "bothUnassessable": 159,
+      "answeredOverall": 190
+    },
+    {
+      "cutoff": 1.5,
+      "agreed": {
+        "scorable": 87,
+        "correct": 42,
+        "accuracy": 0.4827586206896552,
+        "balancedAccuracy": 0.45989010989010987,
+        "coverage": 0.6206896551724138,
+        "intervals95": {
+          "accuracy": [
+            0.3793103448275862,
+            0.5862068965517241
+          ],
+          "balancedAccuracy": [
+            0.35906593406593407,
+            0.5651098901098901
+          ],
+          "coverage": [
+            0.5172413793103449,
+            0.7241379310344828
+          ]
+        }
+      },
+      "answeredUnassessable": 28,
+      "bothUnassessable": 159,
+      "answeredOverall": 119
+    }
+  ],
+  "byCohort": {
+    "phone": [
+      {
+        "cutoff": null,
+        "agreed": {
+          "scorable": 21,
+          "correct": 17,
+          "accuracy": 0.8095238095238095,
+          "balancedAccuracy": 0.8214285714285714,
+          "coverage": 1.0,
+          "intervals95": {
+            "accuracy": [
+              0.6190476190476191,
+              0.9523809523809523
+            ],
+            "balancedAccuracy": [
+              0.6428571428571428,
+              0.9642857142857143
+            ],
+            "coverage": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "answeredUnassessable": 38,
+        "bothUnassessable": 38,
+        "answeredOverall": 72
+      },
+      {
+        "cutoff": 0,
+        "agreed": {
+          "scorable": 21,
+          "correct": 13,
+          "accuracy": 0.6190476190476191,
+          "balancedAccuracy": 0.6428571428571428,
+          "coverage": 0.7619047619047619,
+          "intervals95": {
+            "accuracy": [
+              0.42857142857142855,
+              0.8095238095238095
+            ],
+            "balancedAccuracy": [
+              0.42857142857142855,
+              0.8214285714285714
+            ],
+            "coverage": [
+              0.5714285714285714,
+              0.9047619047619048
+            ]
+          }
+        },
+        "answeredUnassessable": 15,
+        "bothUnassessable": 38,
+        "answeredOverall": 39
+      },
+      {
+        "cutoff": 1,
+        "agreed": {
+          "scorable": 21,
+          "correct": 13,
+          "accuracy": 0.6190476190476191,
+          "balancedAccuracy": 0.6428571428571428,
+          "coverage": 0.7619047619047619,
+          "intervals95": {
+            "accuracy": [
+              0.42857142857142855,
+              0.8095238095238095
+            ],
+            "balancedAccuracy": [
+              0.42857142857142855,
+              0.8214285714285714
+            ],
+            "coverage": [
+              0.5714285714285714,
+              0.9047619047619048
+            ]
+          }
+        },
+        "answeredUnassessable": 15,
+        "bothUnassessable": 38,
+        "answeredOverall": 39
+      },
+      {
+        "cutoff": 1.5,
+        "agreed": {
+          "scorable": 21,
+          "correct": 7,
+          "accuracy": 0.3333333333333333,
+          "balancedAccuracy": 0.2857142857142857,
+          "coverage": 0.42857142857142855,
+          "intervals95": {
+            "accuracy": [
+              0.14285714285714285,
+              0.5238095238095238
+            ],
+            "balancedAccuracy": [
+              0.10714285714285714,
+              0.4642857142857143
+            ],
+            "coverage": [
+              0.23809523809523808,
+              0.6190476190476191
+            ]
+          }
+        },
+        "answeredUnassessable": 7,
+        "bothUnassessable": 38,
+        "answeredOverall": 21
+      }
+    ],
+    "direct-phone": [
+      {
+        "cutoff": null,
+        "agreed": {
+          "scorable": 35,
+          "correct": 28,
+          "accuracy": 0.8,
+          "balancedAccuracy": 0.7622377622377623,
+          "coverage": 1.0,
+          "intervals95": {
+            "accuracy": [
+              0.6857142857142857,
+              0.9142857142857143
+            ],
+            "balancedAccuracy": [
+              0.6083916083916083,
+              0.9003496503496504
+            ],
+            "coverage": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "answeredUnassessable": 59,
+        "bothUnassessable": 59,
+        "answeredOverall": 120
+      },
+      {
+        "cutoff": 0,
+        "agreed": {
+          "scorable": 35,
+          "correct": 25,
+          "accuracy": 0.7142857142857143,
+          "balancedAccuracy": 0.6625874125874126,
+          "coverage": 0.8857142857142857,
+          "intervals95": {
+            "accuracy": [
+              0.5714285714285714,
+              0.8571428571428571
+            ],
+            "balancedAccuracy": [
+              0.5087412587412588,
+              0.8164335664335665
+            ],
+            "coverage": [
+              0.7714285714285715,
+              0.9714285714285714
+            ]
+          }
+        },
+        "answeredUnassessable": 25,
+        "bothUnassessable": 59,
+        "answeredOverall": 76
+      },
+      {
+        "cutoff": 1,
+        "agreed": {
+          "scorable": 35,
+          "correct": 25,
+          "accuracy": 0.7142857142857143,
+          "balancedAccuracy": 0.6625874125874126,
+          "coverage": 0.8857142857142857,
+          "intervals95": {
+            "accuracy": [
+              0.5714285714285714,
+              0.8571428571428571
+            ],
+            "balancedAccuracy": [
+              0.5087412587412588,
+              0.8164335664335665
+            ],
+            "coverage": [
+              0.7714285714285715,
+              0.9714285714285714
+            ]
+          }
+        },
+        "answeredUnassessable": 25,
+        "bothUnassessable": 59,
+        "answeredOverall": 76
+      },
+      {
+        "cutoff": 1.5,
+        "agreed": {
+          "scorable": 35,
+          "correct": 17,
+          "accuracy": 0.4857142857142857,
+          "balancedAccuracy": 0.43356643356643354,
+          "coverage": 0.6571428571428571,
+          "intervals95": {
+            "accuracy": [
+              0.34285714285714286,
+              0.6285714285714286
+            ],
+            "balancedAccuracy": [
+              0.28846153846153844,
+              0.5944055944055944
+            ],
+            "coverage": [
+              0.4857142857142857,
+              0.8
+            ]
+          }
+        },
+        "answeredUnassessable": 9,
+        "bothUnassessable": 59,
+        "answeredOverall": 49
+      }
+    ],
+    "phone-adaptation-validation": [
+      {
+        "cutoff": null,
+        "agreed": {
+          "scorable": 31,
+          "correct": 23,
+          "accuracy": 0.7419354838709677,
+          "balancedAccuracy": 0.7375,
+          "coverage": 1.0,
+          "intervals95": {
+            "accuracy": [
+              0.5806451612903226,
+              0.8709677419354839
+            ],
+            "balancedAccuracy": [
+              0.5770833333333334,
+              0.8708333333333333
+            ],
+            "coverage": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "answeredUnassessable": 62,
+        "bothUnassessable": 62,
+        "answeredOverall": 120
+      },
+      {
+        "cutoff": 0,
+        "agreed": {
+          "scorable": 31,
+          "correct": 19,
+          "accuracy": 0.6129032258064516,
+          "balancedAccuracy": 0.6104166666666666,
+          "coverage": 0.8064516129032258,
+          "intervals95": {
+            "accuracy": [
+              0.45161290322580644,
+              0.7741935483870968
+            ],
+            "balancedAccuracy": [
+              0.4458333333333333,
+              0.7729166666666667
+            ],
+            "coverage": [
+              0.6451612903225806,
+              0.9354838709677419
+            ]
+          }
+        },
+        "answeredUnassessable": 29,
+        "bothUnassessable": 62,
+        "answeredOverall": 75
+      },
+      {
+        "cutoff": 1,
+        "agreed": {
+          "scorable": 31,
+          "correct": 19,
+          "accuracy": 0.6129032258064516,
+          "balancedAccuracy": 0.6104166666666666,
+          "coverage": 0.8064516129032258,
+          "intervals95": {
+            "accuracy": [
+              0.45161290322580644,
+              0.7741935483870968
+            ],
+            "balancedAccuracy": [
+              0.4458333333333333,
+              0.7729166666666667
+            ],
+            "coverage": [
+              0.6451612903225806,
+              0.9354838709677419
+            ]
+          }
+        },
+        "answeredUnassessable": 29,
+        "bothUnassessable": 62,
+        "answeredOverall": 75
+      },
+      {
+        "cutoff": 1.5,
+        "agreed": {
+          "scorable": 31,
+          "correct": 18,
+          "accuracy": 0.5806451612903226,
+          "balancedAccuracy": 0.5791666666666666,
+          "coverage": 0.7096774193548387,
+          "intervals95": {
+            "accuracy": [
+              0.41935483870967744,
+              0.7419354838709677
+            ],
+            "balancedAccuracy": [
+              0.4145833333333333,
+              0.7416666666666667
+            ],
+            "coverage": [
+              0.5483870967741935,
+              0.8709677419354839
+            ]
+          }
+        },
+        "answeredUnassessable": 12,
+        "bothUnassessable": 62,
+        "answeredOverall": 49
+      }
+    ]
+  },
+  "photos": [
+    {
+      "id": "PAT_419_833_148.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "logit": 2.0936951637268066,
+      "edgeRatio": 1.1745915412902832,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_378_769_36.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "logit": 1.892258644104004,
+      "edgeRatio": 1.5681604146957397,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_91_354_332.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "logit": -1.2267370223999023,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_1468_3656_337.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "logit": 0.9898115992546082,
+      "edgeRatio": 1.9535586833953857,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1046_203_511.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "logit": 1.4901952743530273,
+      "edgeRatio": 1.3102352619171143,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1723_3218_111.png",
+      "cohort": "phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 1,
+      "logit": -0.4273180067539215,
+      "edgeRatio": 1.2888951301574707,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1536_1819_562.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "logit": 1.9433512687683105,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "implausible area"
+      ]
+    },
+    {
+      "id": "PAT_803_1522_907.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "logit": -0.12936249375343323,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_1575_2516_618.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "logit": 0.3055189847946167,
+      "edgeRatio": 1.473839521408081,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1769_3342_63.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "logit": 3.358673334121704,
+      "edgeRatio": 1.238458275794983,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1376_1297_686.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "logit": -1.7184231281280518,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_313_669_935.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "logit": 1.093529224395752,
+      "edgeRatio": 1.2321559190750122,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_138_206_507.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "logit": 2.30083966255188,
+      "edgeRatio": 1.4124892950057983,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1141_526_416.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "logit": 0.6056455969810486,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "weak contrast"
+      ]
+    },
+    {
+      "id": "PAT_1581_2570_738.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "logit": 2.1629369258880615,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "weak contrast"
+      ]
+    },
+    {
+      "id": "PAT_1906_3798_588.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 3,
+      "logit": 2.8895812034606934,
+      "edgeRatio": 2.123758316040039,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_275_424_966.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "logit": -0.8535465002059937,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_1245_844_471.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 4,
+      "logit": 3.0927505493164062,
+      "edgeRatio": 8.272216796875,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_191_294_419.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "logit": -0.3149987757205963,
+      "edgeRatio": 2.183283567428589,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1036_169_687.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "logit": -2.2834463119506836,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "weak contrast"
+      ]
+    },
+    {
+      "id": "PAT_375_763_732.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "logit": 3.186676263809204,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_1441_1531_670.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "logit": -0.35638928413391113,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_1407_1402_734.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "logit": 0.25224214792251587,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "weak contrast"
+      ]
+    },
+    {
+      "id": "PAT_1754_3308_783.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "logit": -1.4363996982574463,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "weak contrast"
+      ]
+    },
+    {
+      "id": "PAT_406_1542_754.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "logit": -1.2737842798233032,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_319_678_357.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 3,
+      "logit": -3.001896381378174,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_2114_4609_615.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "logit": 0.626175582408905,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_719_1361_234.png",
+      "cohort": "phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 1,
+      "logit": 5.815914630889893,
+      "edgeRatio": 1.3829598426818848,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_185_285_97.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "logit": -0.522882342338562,
+      "edgeRatio": 1.3794084787368774,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_212_327_532.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "logit": -0.2058873474597931,
+      "edgeRatio": 1.5767731666564941,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1063_269_755.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "logit": 2.3075339794158936,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "weak contrast"
+      ]
+    },
+    {
+      "id": "PAT_1593_2651_122.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "logit": 3.150628089904785,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_1410_1410_46.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 3,
+      "logit": -0.7187881469726562,
+      "edgeRatio": 1.3811612129211426,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_878_1663_7.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "logit": -1.0145559310913086,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_1707_3148_237.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "logit": 0.6538203358650208,
+      "edgeRatio": 1.6148134469985962,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_562_1110_360.png",
+      "cohort": "phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 2,
+      "logit": 1.661722183227539,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_824_1561_796.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 1,
+      "logit": -0.46609434485435486,
+      "edgeRatio": 1.8082401752471924,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_268_413_643.png",
+      "cohort": "phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 3,
+      "logit": 2.5338289737701416,
+      "edgeRatio": 1.3999406099319458,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1027_128_854.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "logit": 2.3305912017822266,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_615_1167_722.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "logit": -4.555588245391846,
+      "edgeRatio": 2.0997719764709473,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_63_1075_498.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "logit": -3.385669708251953,
+      "edgeRatio": 1.4446927309036255,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_202_307_424.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "logit": -2.8097212314605713,
+      "edgeRatio": 2.0082125663757324,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1624_2807_679.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "logit": -4.37537145614624,
+      "edgeRatio": 1.582197904586792,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_223_1067_569.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "logit": -0.39200982451438904,
+      "edgeRatio": 3.28200101852417,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_691_1311_2.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "logit": 3.7673163414001465,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_1402_1376_160.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "logit": -0.4088946282863617,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_413_819_550.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "logit": 2.9388959407806396,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_65_101_847.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "logit": -3.40498685836792,
+      "edgeRatio": 1.7655715942382812,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_423_839_717.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "logit": 1.975625991821289,
+      "edgeRatio": 1.7067434787750244,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_267_1061_152.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "logit": -0.6452933549880981,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_1931_3879_727.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 0,
+      "logit": 0.2797558903694153,
+      "edgeRatio": 1.532625675201416,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_645_1300_463.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "logit": -0.7615216970443726,
+      "edgeRatio": 1.6956968307495117,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_581_1114_116.png",
+      "cohort": "phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 3,
+      "logit": 3.7361340522766113,
+      "edgeRatio": 1.3174381256103516,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1713_3179_888.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "logit": -0.387137234210968,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_271_418_14.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 4,
+      "logit": 0.7601493000984192,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "weak contrast"
+      ]
+    },
+    {
+      "id": "PAT_49_75_326.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "logit": -0.9889236688613892,
+      "edgeRatio": 1.4045060873031616,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_53_1144_892.png",
+      "cohort": "phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 3,
+      "logit": 3.5647034645080566,
+      "edgeRatio": 1.2711373567581177,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_868_1657_698.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "logit": 2.3783164024353027,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_167_258_711.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 0,
+      "logit": -1.6222217082977295,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_649_1233_229.png",
+      "cohort": "phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 1,
+      "logit": 1.694549798965454,
+      "edgeRatio": 2.6083803176879883,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1308_1095_117.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 0,
+      "logit": -1.816455364227295,
+      "edgeRatio": 3.570444107055664,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_211_319_777.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "logit": 0.23930710554122925,
+      "edgeRatio": 1.1508535146713257,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_814_1532_545.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "logit": -1.5215845108032227,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_721_1365_819.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "logit": -3.214007616043091,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_751_1497_215.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "logit": 3.574498176574707,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_454_884_28.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "logit": -4.282238483428955,
+      "edgeRatio": 1.2936854362487793,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1350_1230_878.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 0,
+      "logit": -3.8984596729278564,
+      "edgeRatio": 3.2029833793640137,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_906_1723_560.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "logit": -1.8587353229522705,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "weak contrast"
+      ]
+    },
+    {
+      "id": "PAT_641_3704_317.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 4,
+      "logit": -2.510798692703247,
+      "edgeRatio": 4.232106685638428,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_337_706_254.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "logit": 1.242161750793457,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "weak contrast"
+      ]
+    },
+    {
+      "id": "PAT_2109_4598_112.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 3,
+      "logit": 0.09882700443267822,
+      "edgeRatio": 1.476702332496643,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1893_3761_666.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "logit": -4.459033966064453,
+      "edgeRatio": 2.30690598487854,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_2116_4614_671.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "logit": 0.05467545986175537,
+      "edgeRatio": 1.1694655418395996,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1443_1536_166.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 0,
+      "logit": -0.2694152593612671,
+      "edgeRatio": 2.086353302001953,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_2076_4459_450.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "logit": 0.1254623532295227,
+      "edgeRatio": 1.1476659774780273,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1021_112_40.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "logit": -1.5949318408966064,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_264_405_118.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "logit": -2.497926950454712,
+      "edgeRatio": 1.372999906539917,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1029_135_983.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "logit": -2.4562509059906006,
+      "edgeRatio": 1.2731194496154785,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_99_153_636.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 1,
+      "logit": -1.9692223072052002,
+      "edgeRatio": 1.7799327373504639,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_996_6_367.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "logit": 0.8149561285972595,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths",
+        "implausible area"
+      ]
+    },
+    {
+      "id": "PAT_106_158_249.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "logit": 0.7633959650993347,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_1243_837_806.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "logit": -0.2984815537929535,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_742_1402_818.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "logit": -0.14953142404556274,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_115_1138_870.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 0,
+      "logit": 1.750439167022705,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_433_852_20.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 0,
+      "logit": -2.361860990524292,
+      "edgeRatio": 2.5340607166290283,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1374_1284_208.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "logit": -3.540971517562866,
+      "edgeRatio": 1.1942784786224365,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1626_2811_850.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "logit": -3.0883383750915527,
+      "edgeRatio": 2.1338534355163574,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_582_1363_358.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "logit": 4.532917499542236,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "weak contrast"
+      ]
+    },
+    {
+      "id": "PAT_882_1678_192.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "logit": 4.35253381729126,
+      "edgeRatio": 1.7467900514602661,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_237_363_858.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "logit": 0.17545288801193237,
+      "edgeRatio": 1.3214890956878662,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1807_3481_801.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "logit": -0.2736739218235016,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths",
+        "implausible area"
+      ]
+    },
+    {
+      "id": "PAT_746_1407_708.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 0,
+      "logit": 4.399226665496826,
+      "edgeRatio": 2.038437604904175,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_813_1619_543.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "logit": -0.7220892310142517,
+      "edgeRatio": 2.46061372756958,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1551_1889_948.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "logit": -0.7174348831176758,
+      "edgeRatio": 2.1596839427948,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1696_3115_917.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "logit": 2.541438579559326,
+      "edgeRatio": 1.3176908493041992,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1719_3203_18.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "logit": 1.7861394882202148,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_1408_1406_950.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "logit": -1.292292594909668,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_242_368_261.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "logit": 1.4374072551727295,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_1850_3631_519.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "logit": -1.7075634002685547,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths",
+        "implausible area"
+      ]
+    },
+    {
+      "id": "PAT_1902_3790_168.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "logit": 3.920128345489502,
+      "edgeRatio": 1.255362629890442,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_61_299_74.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 4,
+      "logit": -6.939579486846924,
+      "edgeRatio": 2.201599597930908,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_889_1689_986.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 0,
+      "logit": -2.1496479511260986,
+      "edgeRatio": 1.9763603210449219,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1819_3569_217.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "logit": -0.09419482946395874,
+      "edgeRatio": 1.567638635635376,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1506_1735_733.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "logit": 1.1471049785614014,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_1505_1733_128.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "logit": -3.005568742752075,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_677_1349_541.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "logit": 2.595536947250366,
+      "edgeRatio": 1.2471730709075928,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_747_1408_742.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "logit": 0.43437331914901733,
+      "edgeRatio": 1.350870132446289,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1521_1778_763.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 3,
+      "logit": -0.18358507752418518,
+      "edgeRatio": 1.8152188062667847,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1415_1439_295.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "logit": -0.1141822338104248,
+      "edgeRatio": 1.823168158531189,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_2022_4184_111.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "logit": 1.1266930103302002,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_380_773_362.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "logit": 0.3970871567726135,
+      "edgeRatio": 1.2308868169784546,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_931_1762_69.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "logit": -0.7147406339645386,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_1913_3818_991.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "logit": 3.5948691368103027,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_104_1754_276.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "logit": -2.56835675239563,
+      "edgeRatio": 1.644858479499817,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_657_1247_455.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "logit": -0.4759972095489502,
+      "edgeRatio": 1.3133872747421265,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_40_1026_312.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "logit": 1.1402649879455566,
+      "edgeRatio": 3.165072441101074,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_558_1072_486.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "logit": -3.2374937534332275,
+      "edgeRatio": 3.3111307621002197,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_537_1014_961.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "logit": 3.498229503631592,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_503_949_409.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "logit": -1.0861477851867676,
+      "edgeRatio": 1.3885349035263062,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_230_350_872.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "logit": 3.2143044471740723,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "weak contrast"
+      ]
+    },
+    {
+      "id": "PAT_576_1089_435.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "logit": 0.7428073287010193,
+      "edgeRatio": 1.240842580795288,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_887_1688_436.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 4,
+      "logit": -3.9066035747528076,
+      "edgeRatio": 1.4184943437576294,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1594_2656_679.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "logit": 0.5631522536277771,
+      "edgeRatio": 2.7072880268096924,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_87_133_159.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "logit": -2.1798558235168457,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "weak contrast"
+      ]
+    },
+    {
+      "id": "PAT_238_364_387.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "logit": -0.4678807556629181,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "weak contrast"
+      ]
+    },
+    {
+      "id": "PAT_354_1814_619.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 4,
+      "logit": 2.7636618614196777,
+      "edgeRatio": 1.6017553806304932,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1971_3984_534.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 4,
+      "logit": 0.7375430464744568,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_766_1670_458.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "logit": 1.4409794807434082,
+      "edgeRatio": 2.371324062347412,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1274_954_677.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "logit": 1.8353455066680908,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_844_1605_308.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "logit": -2.2400381565093994,
+      "edgeRatio": 1.4731050729751587,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1260_894_63.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "logit": -1.116225004196167,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_1803_3463_639.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "logit": 1.2200887203216553,
+      "edgeRatio": 4.960707664489746,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_535_1012_145.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 1,
+      "logit": 3.4928202629089355,
+      "edgeRatio": 1.4659576416015625,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_2092_4537_438.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "logit": -3.4455337524414062,
+      "edgeRatio": 3.759078025817871,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_108_424_944.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "logit": 1.1609272956848145,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "weak contrast"
+      ]
+    },
+    {
+      "id": "PAT_851_4520_743.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "logit": -0.8087596893310547,
+      "edgeRatio": 2.45235013961792,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_682_1292_978.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "logit": -5.885138034820557,
+      "edgeRatio": 2.209968328475952,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_372_760_267.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 3,
+      "logit": -2.3956027030944824,
+      "edgeRatio": 1.9053808450698853,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1554_2392_767.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "logit": -0.8411061763763428,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_935_1785_530.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "logit": 5.055266380310059,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_1520_1777_935.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "logit": -0.5747812986373901,
+      "edgeRatio": 2.0724666118621826,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1780_3380_542.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 1,
+      "logit": 2.5512733459472656,
+      "edgeRatio": 3.2907135486602783,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1983_4032_502.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "logit": 3.733981132507324,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths",
+        "implausible area"
+      ]
+    },
+    {
+      "id": "PAT_1704_3142_702.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "logit": 0.6968021988868713,
+      "edgeRatio": 2.3182520866394043,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_524_987_738.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "logit": 1.8536558151245117,
+      "edgeRatio": 1.1021580696105957,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_963_1817_593.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 1,
+      "logit": 2.9225752353668213,
+      "edgeRatio": 1.4611632823944092,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_704_1324_359.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 3,
+      "logit": 2.1614322662353516,
+      "edgeRatio": 1.474853515625,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_798_1529_282.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "logit": -2.9381444454193115,
+      "edgeRatio": 6.878795146942139,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1404_1393_540.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "logit": -1.5451710224151611,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "weak contrast"
+      ]
+    },
+    {
+      "id": "PAT_179_277_436.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "logit": -1.8746418952941895,
+      "edgeRatio": 1.5078879594802856,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_864_1645_626.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "logit": -3.457437753677368,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_778_1471_835.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "logit": -1.3924074172973633,
+      "edgeRatio": 1.471521258354187,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_717_1347_899.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "logit": 0.5142297148704529,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_1568_2454_468.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 4,
+      "logit": -1.8826947212219238,
+      "edgeRatio": 3.0997729301452637,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1119_472_513.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "logit": 1.611818790435791,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_2126_4654_644.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 0,
+      "logit": 2.5349690914154053,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_343_717_927.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "logit": 0.21701747179031372,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_867_1650_825.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "logit": 0.8374373316764832,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_1026_124_206.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "logit": 3.517007350921631,
+      "edgeRatio": 1.3751986026763916,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_527_1359_165.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 3,
+      "logit": 0.7310666441917419,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_159_244_102.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "logit": 3.6372485160827637,
+      "edgeRatio": 1.6082425117492676,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_9_17_80.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "logit": 0.2751474976539612,
+      "edgeRatio": 1.293621301651001,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_200_304_139.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 1,
+      "logit": -1.9077363014221191,
+      "edgeRatio": 1.5967708826065063,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1070_304_845.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "logit": 1.518298625946045,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_1514_1760_35.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 4,
+      "logit": -6.458474636077881,
+      "edgeRatio": 1.9671225547790527,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_155_240_211.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 1,
+      "logit": -2.8734302520751953,
+      "edgeRatio": 1.650942087173462,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_943_1793_256.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 1,
+      "logit": -1.9284355640411377,
+      "edgeRatio": 1.7870439291000366,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_937_1768_126.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "logit": 1.5226457118988037,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_1516_1765_530.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 4,
+      "logit": -3.1940793991088867,
+      "edgeRatio": 5.3148956298828125,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_526_991_109.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "logit": 2.7492828369140625,
+      "edgeRatio": 1.7556564807891846,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_220_338_339.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "logit": -0.24056586623191833,
+      "edgeRatio": 1.5770453214645386,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_901_1716_497.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "logit": -1.6592297554016113,
+      "edgeRatio": 1.5295403003692627,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_430_847_315.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 2,
+      "logit": 3.6849217414855957,
+      "edgeRatio": 1.4151982069015503,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_388_1590_518.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "logit": -0.6088666915893555,
+      "edgeRatio": 1.571304440498352,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_726_1371_397.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "logit": -1.362501859664917,
+      "edgeRatio": 1.5438168048858643,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1051_220_356.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "logit": -2.9114677906036377,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "weak contrast"
+      ]
+    },
+    {
+      "id": "PAT_2061_4395_587.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "logit": -3.838233470916748,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_987_1859_859.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "logit": -0.027408957481384277,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_41_57_2.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "logit": -1.016296625137329,
+      "edgeRatio": 1.9917281866073608,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1577_2543_510.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 2,
+      "logit": -1.6738150119781494,
+      "edgeRatio": 2.1936020851135254,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_2093_4542_192.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "logit": 2.959110736846924,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_416_824_540.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 0,
+      "logit": -3.0636441707611084,
+      "edgeRatio": 1.5786807537078857,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_567_1078_978.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "logit": -3.7114005088806152,
+      "edgeRatio": 1.6198991537094116,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_2161_4819_719.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "logit": -3.6947193145751953,
+      "edgeRatio": 2.861285924911499,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_75_113_647.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 1,
+      "logit": -1.9056999683380127,
+      "edgeRatio": 1.22458815574646,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_464_900_548.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 0,
+      "logit": -4.107383728027344,
+      "edgeRatio": 1.6870685815811157,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_412_818_61.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "logit": -2.5076889991760254,
+      "edgeRatio": 1.4310839176177979,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_903_1719_943.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 3,
+      "logit": -3.0269932746887207,
+      "edgeRatio": 1.5305378437042236,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_363_745_516.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "logit": -1.904285192489624,
+      "edgeRatio": 1.3682135343551636,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_262_402_14.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 3,
+      "logit": 4.036675930023193,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_58_91_143.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 1,
+      "logit": -2.012478828430176,
+      "edgeRatio": 2.264887571334839,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_2062_4397_39.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 0,
+      "logit": -6.059150695800781,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "implausible area"
+      ]
+    },
+    {
+      "id": "PAT_136_203_436.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "logit": -1.2785625457763672,
+      "edgeRatio": 1.9019237756729126,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_274_423_374.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "logit": 1.1997675895690918,
+      "edgeRatio": 1.4832000732421875,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_367_753_130.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "logit": 3.2610721588134766,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_359_741_966.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "logit": -2.7404603958129883,
+      "edgeRatio": 1.913239598274231,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_945_1796_583.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "logit": 1.4697647094726562,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_1513_1747_851.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "logit": 3.435802459716797,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "weak contrast"
+      ]
+    },
+    {
+      "id": "PAT_482_924_134.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 4,
+      "logit": -11.27104377746582,
+      "edgeRatio": 1.1002388000488281,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1068_285_845.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 4,
+      "logit": -1.566826343536377,
+      "edgeRatio": 2.4315004348754883,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_698_1150_881.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 0,
+      "logit": -2.3748373985290527,
+      "edgeRatio": 1.7146544456481934,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_955_1810_892.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "logit": -3.6492104530334473,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_455_885_115.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 3,
+      "logit": 1.1922376155853271,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_289_1399_481.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "logit": 1.5199408531188965,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths",
+        "implausible area"
+      ]
+    },
+    {
+      "id": "PAT_1326_1156_139.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 4,
+      "logit": -6.409036159515381,
+      "edgeRatio": 4.5453033447265625,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_227_347_19.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "logit": -2.6175475120544434,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_217_1290_283.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "logit": -0.8564094305038452,
+      "edgeRatio": 1.4169809818267822,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1453_1565_529.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "logit": -0.3853994607925415,
+      "edgeRatio": 1.837683916091919,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1648_2902_292.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "logit": -1.8085920810699463,
+      "edgeRatio": 1.6285628080368042,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_316_674_318.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "logit": 4.326081275939941,
+      "edgeRatio": 1.2522681951522827,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_983_1854_274.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "logit": -0.0032765865325927734,
+      "edgeRatio": 1.6541037559509277,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1393_1355_316.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "logit": 2.6304478645324707,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_457_890_255.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "logit": -0.6178808212280273,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_1014_85_22.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "logit": -0.8711148500442505,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_2160_4814_243.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "logit": 1.5892653465270996,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_514_967_300.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "logit": 0.7720761299133301,
+      "edgeRatio": 1.274070382118225,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1922_3848_451.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 4,
+      "logit": -1.636706829071045,
+      "edgeRatio": 1.6769754886627197,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1127_496_945.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "logit": 0.4195857048034668,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "weak contrast"
+      ]
+    },
+    {
+      "id": "PAT_737_1394_308.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "logit": -5.189505100250244,
+      "edgeRatio": 1.390509009361267,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_392_792_712.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "logit": 0.6635282039642334,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_620_1176_980.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 0,
+      "logit": -0.8810362219810486,
+      "edgeRatio": 1.6370397806167603,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1631_2837_667.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "logit": 2.321049213409424,
+      "edgeRatio": 1.323182225227356,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_823_1558_67.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 4,
+      "logit": 2.7367587089538574,
+      "edgeRatio": 1.509578824043274,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1583_2607_628.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 1,
+      "logit": 5.078770160675049,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_921_1750_313.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "logit": 0.10417652130126953,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_431_850_472.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "logit": -1.0150976181030273,
+      "edgeRatio": 2.021721601486206,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1439_1522_320.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "logit": 1.2247004508972168,
+      "edgeRatio": 1.182556390762329,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1799_3457_209.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "logit": 0.021512269973754883,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_1619_2774_616.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 3,
+      "logit": 0.45996081829071045,
+      "edgeRatio": 1.4792368412017822,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_131_197_974.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 2,
+      "logit": 2.322624683380127,
+      "edgeRatio": 1.8054252862930298,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_771_1490_334.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "logit": -0.001536726951599121,
+      "edgeRatio": 1.7555185556411743,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_2144_4738_120.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 0,
+      "logit": -3.4924449920654297,
+      "edgeRatio": 4.844388961791992,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1019_110_194.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "logit": -4.168576240539551,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_1712_3173_684.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 0,
+      "logit": -1.2266768217086792,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_1907_3801_88.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "logit": -3.6566944122314453,
+      "edgeRatio": 4.168500900268555,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_307_659_85.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "logit": -5.675804615020752,
+      "edgeRatio": 1.030316948890686,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_561_1069_418.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "logit": 4.666669845581055,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_1591_2648_723.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 2,
+      "logit": 1.3325891494750977,
+      "edgeRatio": 2.589447259902954,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1955_3947_778.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "logit": 0.7685031890869141,
+      "edgeRatio": 1.2044869661331177,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1306_1086_124.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "logit": -1.8315938711166382,
+      "edgeRatio": 1.76498544216156,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1033_153_301.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "logit": -1.431746244430542,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_757_4220_942.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "logit": -1.138488531112671,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths",
+        "implausible area"
+      ]
+    },
+    {
+      "id": "PAT_1148_542_708.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "logit": 1.5258781909942627,
+      "edgeRatio": 2.787583351135254,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_229_349_256.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "logit": -2.289433002471924,
+      "edgeRatio": 1.898163080215454,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_800_1514_512.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "logit": -2.7118818759918213,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_749_1414_770.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "logit": 0.6451609134674072,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "weak contrast"
+      ]
+    },
+    {
+      "id": "PAT_970_1833_270.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "logit": -4.54019832611084,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "weak contrast"
+      ]
+    },
+    {
+      "id": "PAT_1094_381_446.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "logit": 2.1958351135253906,
+      "edgeRatio": 1.1766541004180908,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1082_342_705.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "logit": -0.09290075302124023,
+      "edgeRatio": 2.596543312072754,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_258_397_198.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "logit": 0.7979066371917725,
+      "edgeRatio": 1.3872740268707275,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_166_257_586.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "logit": -0.6178110241889954,
+      "edgeRatio": 1.3407678604125977,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_519_979_104.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 4,
+      "logit": -0.7479939460754395,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_201_946_262.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "logit": 2.6653823852539062,
+      "edgeRatio": 1.2487194538116455,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_890_1693_904.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "logit": 1.0773680210113525,
+      "edgeRatio": 1.951295018196106,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1926_3871_371.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "logit": -11.033456802368164,
+      "edgeRatio": 2.4244585037231445,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1433_1499_29.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "logit": 0.24976444244384766,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_330_695_296.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "logit": -1.3151358366012573,
+      "edgeRatio": 1.8950059413909912,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1814_3564_609.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "logit": -0.027745366096496582,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_856_1626_630.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 0,
+      "logit": -1.353986144065857,
+      "edgeRatio": 2.240375518798828,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_838_1587_73.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "logit": 3.0225257873535156,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_1057_242_297.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "logit": 1.7653560638427734,
+      "edgeRatio": 1.2160770893096924,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_328_692_681.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "logit": -0.9396959543228149,
+      "edgeRatio": 1.5711642503738403,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_741_1400_780.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "logit": 2.8924193382263184,
+      "edgeRatio": 1.6060904264450073,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_349_724_133.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 1,
+      "logit": -5.052504539489746,
+      "edgeRatio": 1.3841164112091064,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1429_1491_451.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 3,
+      "logit": 0.1210939884185791,
+      "edgeRatio": 2.203684091567993,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1614_2747_533.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 0,
+      "logit": -0.9602079391479492,
+      "edgeRatio": 2.0410220623016357,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_219_336_376.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "logit": -3.4001305103302,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_493_1862_360.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "logit": -3.5624537467956543,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_126_192_208.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "logit": -0.01751422882080078,
+      "edgeRatio": 1.253251314163208,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1277_964_77.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "logit": 0.24641621112823486,
+      "edgeRatio": 1.5080283880233765,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_168_262_74.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "logit": 3.9090890884399414,
+      "edgeRatio": 1.2130242586135864,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_255_388_77.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "logit": 6.47507381439209,
+      "edgeRatio": 1.5542904138565063,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_638_3680_891.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "logit": 0.2321014404296875,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths",
+        "implausible area"
+      ]
+    },
+    {
+      "id": "PAT_858_1631_427.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "logit": -2.94057035446167,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "implausible area"
+      ]
+    },
+    {
+      "id": "PAT_42_58_13.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "logit": 1.8964214324951172,
+      "edgeRatio": 1.4073662757873535,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_490_933_352.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 3,
+      "logit": -1.3655494451522827,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "weak contrast"
+      ]
+    },
+    {
+      "id": "PAT_1061_254_813.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "logit": -1.0257980823516846,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_2042_4301_636.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 0,
+      "logit": -0.5874251127243042,
+      "edgeRatio": 1.5768308639526367,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1315_1110_317.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "logit": 1.5092735290527344,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_930_1760_560.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "logit": 1.29758620262146,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_73_111_435.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 0,
+      "logit": -3.255434989929199,
+      "edgeRatio": 1.5888210535049438,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_492_937_958.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 0,
+      "logit": 1.9049224853515625,
+      "edgeRatio": 1.7903650999069214,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1171_615_468.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "logit": 0.6826807260513306,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "weak contrast"
+      ]
+    },
+    {
+      "id": "PAT_1403_1392_848.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "logit": -3.786550283432007,
+      "edgeRatio": 1.6044201850891113,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1221_766_430.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 1,
+      "logit": 2.250540256500244,
+      "edgeRatio": 1.8980945348739624,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1653_2916_994.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "logit": 0.4042764902114868,
+      "edgeRatio": 1.8642781972885132,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_495_941_26.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 4,
+      "logit": -0.36989903450012207,
+      "edgeRatio": 1.943312406539917,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_570_1084_637.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "logit": 5.56581974029541,
+      "edgeRatio": 1.376504898071289,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_473_911_610.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "logit": -2.133456230163574,
+      "edgeRatio": 1.2965091466903687,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1526_1792_482.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 0,
+      "logit": -2.6327173709869385,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "weak contrast"
+      ]
+    },
+    {
+      "id": "PAT_609_1159_932.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "logit": -0.6140492558479309,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_1721_3219_130.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 4,
+      "logit": 0.5488064289093018,
+      "edgeRatio": 1.6004008054733276,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_899_1702_32.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "logit": -1.039469599723816,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "weak contrast"
+      ]
+    },
+    {
+      "id": "PAT_1400_1372_276.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "logit": -3.5928945541381836,
+      "edgeRatio": 1.6585135459899902,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_579_1099_837.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "logit": 4.1884660720825195,
+      "edgeRatio": 1.5187371969223022,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1978_4004_82.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 3,
+      "logit": -4.086991310119629,
+      "edgeRatio": 2.7463583946228027,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_997_14_40.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "logit": 2.089522361755371,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "weak contrast"
+      ]
+    },
+    {
+      "id": "PAT_1689_3077_411.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 0,
+      "logit": 0.8920528888702393,
+      "edgeRatio": 3.4681105613708496,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_384_782_292.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "logit": 1.5936765670776367,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "weak contrast"
+      ]
+    },
+    {
+      "id": "PAT_86_131_107.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "logit": 2.2333834171295166,
+      "edgeRatio": 2.0163402557373047,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_794_1507_723.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "logit": 2.7291154861450195,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_370_2558_573.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "logit": 1.8030545711517334,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "weak contrast"
+      ]
+    },
+    {
+      "id": "PAT_190_291_366.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "logit": -3.1392884254455566,
+      "edgeRatio": 1.3439304828643799,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_92_141_551.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "logit": -0.2724173069000244,
+      "edgeRatio": 1.420242190361023,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_656_1246_489.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 0,
+      "logit": 3.451852321624756,
+      "edgeRatio": 2.921379804611206,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1569_2456_393.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "logit": -0.32044780254364014,
+      "edgeRatio": 1.3428281545639038,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_707_1327_245.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 1,
+      "logit": -1.1224167346954346,
+      "edgeRatio": 1.659221887588501,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_655_926_447.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "logit": -1.9219588041305542,
+      "edgeRatio": 1.1343951225280762,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_1031_148_66.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "logit": 0.05534636974334717,
+      "edgeRatio": null,
+      "rejectionReasons": [
+        "outline unstable across seed strengths"
+      ]
+    },
+    {
+      "id": "PAT_2011_4140_787.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "logit": -1.361714243888855,
+      "edgeRatio": 3.1242892742156982,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_780_1473_791.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "logit": -0.9324278831481934,
+      "edgeRatio": 1.6177995204925537,
+      "rejectionReasons": []
+    },
+    {
+      "id": "PAT_160_248_254.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "logit": 2.5766448974609375,
+      "edgeRatio": 1.7499749660491943,
+      "rejectionReasons": []
+    }
+  ]
+}

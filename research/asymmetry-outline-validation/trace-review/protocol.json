@@ -1,0 +1,13 @@
+{
+  "traceAuditSha256": "e9d44876a729b9c46ebc0e816e038ff0c5b6c2b7b118d22936396cf4b5cb98ca",
+  "keySha256": "0a9ee9076cefd34c7b14a14f6b436d74dc47f8285edcab06ecccb3730253b807",
+  "promptSha256": "da4e28d79ab2da9133bfea08a9c3b30624319d447c7d2f0795192fb406b791b4",
+  "candidateCounts": {
+    "all": 20
+  },
+  "sheets": {
+    "validation-1.png": "a0b25defe246ff7a91421035a9be0c0d9c6c8d1ff8548834c71515b8599601ae",
+    "validation-2.png": "15dd1fbbc9dfa1083fbf1173215f7759e82b699ca614dda15b87d9f66f80ba6c"
+  },
+  "score": "Evaluate both masks at the fixed cutoff. Also count historical QC abstentions. Exclude only blind cannot-assess judgments."
+}

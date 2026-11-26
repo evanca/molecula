@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "52a7cd52185f50b58a2111beafdd779be5cb2d5f31facd341b2b1d9299fdd44b",
+  "raw": "V145\tsimilar\tRound dark spot, both sides match despite the blue marker ring\nV146\tsimilar\tCompact tilted oval with smooth, matching sides\nV147\tsimilar\tRoughly oval dark patch, both halves have comparable outlines\nV148\tcannot_assess\tVery faint, low-contrast bluish-grey area with no clear edge\nV149\tcannot_assess\tPale pink raised area, hair crosses it and the edge is unclear\nV150\tsimilar\tTilted brown oval with matching sides along both axes\nV151\tcannot_assess\tPale, low-contrast area with no clear outline\nV152\tsimilar\tElongated tilted oval with matching sides, though the edge is soft\nV153\tcannot_assess\tGrey bump with hairs over it and low contrast, so the outline is unclear\nV154\tcannot_assess\tScattered red and grey marks on white fur, no single spot\nV155\tsimilar\tSmall round dark spot with matching sides despite some hair nearby\nV156\tsimilar\tBrown oval with matching sides, edge visible inside the marker ring",
+  "decisions": [
+    {
+      "handle": "V145",
+      "answer": "similar",
+      "reason": "Round dark spot, both sides match despite the blue marker ring"
+    },
+    {
+      "handle": "V146",
+      "answer": "similar",
+      "reason": "Compact tilted oval with smooth, matching sides"
+    },
+    {
+      "handle": "V147",
+      "answer": "similar",
+      "reason": "Roughly oval dark patch, both halves have comparable outlines"
+    },
+    {
+      "handle": "V148",
+      "answer": "cannot_assess",
+      "reason": "Very faint, low-contrast bluish-grey area with no clear edge"
+    },
+    {
+      "handle": "V149",
+      "answer": "cannot_assess",
+      "reason": "Pale pink raised area, hair crosses it and the edge is unclear"
+    },
+    {
+      "handle": "V150",
+      "answer": "similar",
+      "reason": "Tilted brown oval with matching sides along both axes"
+    },
+    {
+      "handle": "V151",
+      "answer": "cannot_assess",
+      "reason": "Pale, low-contrast area with no clear outline"
+    },
+    {
+      "handle": "V152",
+      "answer": "similar",
+      "reason": "Elongated tilted oval with matching sides, though the edge is soft"
+    },
+    {
+      "handle": "V153",
+      "answer": "cannot_assess",
+      "reason": "Grey bump with hairs over it and low contrast, so the outline is unclear"
+    },
+    {
+      "handle": "V154",
+      "answer": "cannot_assess",
+      "reason": "Scattered red and grey marks on white fur, no single spot"
+    },
+    {
+      "handle": "V155",
+      "answer": "similar",
+      "reason": "Small round dark spot with matching sides despite some hair nearby"
+    },
+    {
+      "handle": "V156",
+      "answer": "similar",
+      "reason": "Brown oval with matching sides, edge visible inside the marker ring"
+    }
+  ]
+}

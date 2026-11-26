@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "4b8a23e784f224622c422bad4466fe3bcab0593a0ad2d652546221d89c27ac25",
+  "raw": "V025\tsimilar\tCompact rounded oval with sides that look alike across both axes\nV026\tcannot_assess\tFaint ring-like outline with low contrast and an unclear edge\nV027\tdifferent\tIrregular crusted patch with an uneven outline on both sides\nV028\tcannot_assess\tNo distinct single spot; diffuse reddish area with low contrast\nV029\tcannot_assess\tElongated reddish area within skin folds; edges not clearly visible\nV030\tcannot_assess\tDiffuse pink patch with blurred, low-contrast edges\nV031\tcannot_assess\tMarker outline overlaps the spot and the actual edge is unclear\nV032\tcannot_assess\tSmall spot at the lip surrounded by hair; outline not reliably visible\nV033\tsimilar\tSmooth oval dark spot with matching sides along its long and short axes\nV034\tdifferent\tJagged, notched outline with uneven lobes and a pale area on one side\nV035\tcannot_assess\tMarker line surrounds the spot and the outline is partly obscured\nV036\tcannot_assess\tMultiple scattered spots with hair; no single center spot",
+  "decisions": [
+    {
+      "handle": "V025",
+      "answer": "similar",
+      "reason": "Compact rounded oval with sides that look alike across both axes"
+    },
+    {
+      "handle": "V026",
+      "answer": "cannot_assess",
+      "reason": "Faint ring-like outline with low contrast and an unclear edge"
+    },
+    {
+      "handle": "V027",
+      "answer": "different",
+      "reason": "Irregular crusted patch with an uneven outline on both sides"
+    },
+    {
+      "handle": "V028",
+      "answer": "cannot_assess",
+      "reason": "No distinct single spot; diffuse reddish area with low contrast"
+    },
+    {
+      "handle": "V029",
+      "answer": "cannot_assess",
+      "reason": "Elongated reddish area within skin folds; edges not clearly visible"
+    },
+    {
+      "handle": "V030",
+      "answer": "cannot_assess",
+      "reason": "Diffuse pink patch with blurred, low-contrast edges"
+    },
+    {
+      "handle": "V031",
+      "answer": "cannot_assess",
+      "reason": "Marker outline overlaps the spot and the actual edge is unclear"
+    },
+    {
+      "handle": "V032",
+      "answer": "cannot_assess",
+      "reason": "Small spot at the lip surrounded by hair; outline not reliably visible"
+    },
+    {
+      "handle": "V033",
+      "answer": "similar",
+      "reason": "Smooth oval dark spot with matching sides along its long and short axes"
+    },
+    {
+      "handle": "V034",
+      "answer": "different",
+      "reason": "Jagged, notched outline with uneven lobes and a pale area on one side"
+    },
+    {
+      "handle": "V035",
+      "answer": "cannot_assess",
+      "reason": "Marker line surrounds the spot and the outline is partly obscured"
+    },
+    {
+      "handle": "V036",
+      "answer": "cannot_assess",
+      "reason": "Multiple scattered spots with hair; no single center spot"
+    }
+  ]
+}

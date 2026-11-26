@@ -1,0 +1,20 @@
+{
+  "checkedAt": "2026-11-18T18:48:22.922475+00:00",
+  "componentManifest": {
+    "manifest_version": 2,
+    "name": "Optimization Guide On Device Model",
+    "version": "2025.8.8.1141",
+    "BaseModelSpec": {
+      "name": "v3Nano",
+      "version": "2025.06.30.1229",
+      "supported_performance_hints": [
+        2,
+        1
+      ]
+    }
+  },
+  "manifestSha256": "b37958a098ee84c968c3359b2f5345956f664232fdfae04078b6a1637505e22f",
+  "nano4IdentityVerified": false,
+  "limitation": "Manifest BaseModelSpec names v3Nano, version 2025.06.30.1229. This is not evidence of Nano 4; no official mapping to Nano 4 was established. Results are for this retained component only. Required Nano 4 compatibility remains unverified; the model/profile was not updated.",
+  "debugPage": "chrome://on-device-internals reports internal debugging pages disabled; no flags changed."
+}

@@ -1,0 +1,45 @@
+{
+  "reservedPhotosExcluded": 217,
+  "runs": [
+    {
+      "component": "gemma4_component 2026.11.3.1140",
+      "chrome": "160.0.8173.0",
+      "cohort": "archive",
+      "calls": 538,
+      "verifiedNativeReplies": 538,
+      "callErrors": 0,
+      "externalInferencePageRequests": 0,
+      "logSha256": "cb9e1260d3ae393475f22f081d90f51911e2f1661d9d5a4b21db614143135e39"
+    },
+    {
+      "component": "nano_v3_gpu_component 2025.8.8.1141",
+      "chrome": "157.0.8103.79",
+      "cohort": "archive",
+      "calls": 395,
+      "verifiedNativeReplies": 395,
+      "callErrors": 0,
+      "externalInferencePageRequests": 0,
+      "logSha256": "85ea24c82cbe1c3204c54e3f5f55e88327069a834f2a31e6d783d843edb0c387"
+    },
+    {
+      "component": "gemma4_component 2026.11.3.1140",
+      "chrome": "160.0.8173.0",
+      "cohort": "phone",
+      "calls": 30,
+      "verifiedNativeReplies": 30,
+      "callErrors": 0,
+      "externalInferencePageRequests": 0,
+      "logSha256": "e3133f1648dbe77befa1c5a0fafc56aa446aae957891b4f3bf08ae9d4480d3d8"
+    },
+    {
+      "component": "nano_v3_gpu_component 2025.8.8.1141",
+      "chrome": "157.0.8103.79",
+      "cohort": "phone",
+      "calls": 19,
+      "verifiedNativeReplies": 19,
+      "callErrors": 0,
+      "externalInferencePageRequests": 0,
+      "logSha256": "ae46d1437663b03c2c9c427d181e6dbef55f7bad53285f52cfdcf2f80f091b61"
+    }
+  ]
+}

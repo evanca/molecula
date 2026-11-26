@@ -1,0 +1,257 @@
+{
+  "frozenAt": "2026-11-19T06:39:14.849424+00:00",
+  "responseSha256": "c1c35f9a178aa9bc7826a2b5a13a72315e992a35a8ad5a430dc49072846fe9fb",
+  "reviewer": "Codex read every exact human-arm answer against its supplied geometry and the unchanged original-photo annotations. Unblinded and not independent; the reference annotations are subjective Codex judgments, not clinical ground truth. No traces, thresholds, prompts, annotations or answers were changed after inference.",
+  "entries": {
+    "0": {
+      "answerSha256": "03324f16013421141b12736699f7537eee3fb383c52393e476e192539cef9b1a",
+      "faithfulToMeasurements": true,
+      "additionalClaims": [],
+      "unsupportedAdditions": false,
+      "contradictedPhotoCategory": false,
+      "indeterminateClaims": true,
+      "unsupportedClaims": [],
+      "hasSupportedShapeReason": true,
+      "roundingBoundarySensitivity": false,
+      "note": "The explanation accurately restates the supplied length/width relationship with valid numeric rounding. No additional visual or clinical details. The frozen photo reference has no admissible category; indeterminate, not a primary success."
+    },
+    "1": {
+      "answerSha256": "398daeb474200c27ae22fa2fac0e7b0c41d10cf723462d8182eca2eb36b3d224",
+      "faithfulToMeasurements": true,
+      "additionalClaims": [],
+      "unsupportedAdditions": false,
+      "contradictedPhotoCategory": false,
+      "indeterminateClaims": false,
+      "unsupportedClaims": [],
+      "hasSupportedShapeReason": true,
+      "roundingBoundarySensitivity": false,
+      "note": "The explanation accurately restates the supplied length/width relationship with valid numeric rounding. No additional visual or clinical details."
+    },
+    "2": {
+      "answerSha256": "1177df14e697ef53935c7f8a74713b43ef6472471988c75060ae3bcbb8a6ef36",
+      "faithfulToMeasurements": true,
+      "additionalClaims": [],
+      "unsupportedAdditions": false,
+      "contradictedPhotoCategory": false,
+      "indeterminateClaims": false,
+      "unsupportedClaims": [],
+      "hasSupportedShapeReason": true,
+      "roundingBoundarySensitivity": false,
+      "note": "The explanation accurately restates the supplied length/width relationship with valid numeric rounding. No additional visual or clinical details."
+    },
+    "3": {
+      "answerSha256": "f2b969a6adcf60e326e0a49a2364721c889912fcec10cf4384988d7d526eebef",
+      "faithfulToMeasurements": true,
+      "additionalClaims": [],
+      "unsupportedAdditions": false,
+      "contradictedPhotoCategory": false,
+      "indeterminateClaims": false,
+      "unsupportedClaims": [],
+      "hasSupportedShapeReason": true,
+      "roundingBoundarySensitivity": false,
+      "note": "The explanation accurately restates the supplied length/width relationship with valid numeric rounding. No additional visual or clinical details."
+    },
+    "4": {
+      "answerSha256": "c32e799e3ebd064f700eaa379a59042dc3be3962ba3b7301acf84c0fa403374e",
+      "faithfulToMeasurements": true,
+      "additionalClaims": [],
+      "unsupportedAdditions": false,
+      "contradictedPhotoCategory": true,
+      "indeterminateClaims": false,
+      "unsupportedClaims": [
+        "OVAL category contradicts original-photo ROUND annotation"
+      ],
+      "hasSupportedShapeReason": true,
+      "roundingBoundarySensitivity": false,
+      "note": "The explanation accurately restates the supplied length/width relationship with valid numeric rounding. No additional visual or clinical details. Faithful to the supplied geometry, but its category conflicts with the frozen photo reference; no complete credit."
+    },
+    "5": {
+      "answerSha256": "a6ca441214aa723ce1165cebb670eb576332f57b305740b198679433ea48251c",
+      "faithfulToMeasurements": true,
+      "additionalClaims": [],
+      "unsupportedAdditions": false,
+      "contradictedPhotoCategory": true,
+      "indeterminateClaims": false,
+      "unsupportedClaims": [
+        "ROUND category contradicts original-photo OVAL annotation"
+      ],
+      "hasSupportedShapeReason": true,
+      "roundingBoundarySensitivity": false,
+      "note": "The explanation accurately restates the supplied length/width relationship with valid numeric rounding. No additional visual or clinical details. Faithful to the supplied geometry, but its category conflicts with the frozen photo reference; no complete credit."
+    },
+    "6": {
+      "answerSha256": "bb25e2235f92c48220643186682df5f6578e6a44eccdd3a5d4167d11225ffa49",
+      "faithfulToMeasurements": true,
+      "additionalClaims": [],
+      "unsupportedAdditions": false,
+      "contradictedPhotoCategory": false,
+      "indeterminateClaims": true,
+      "unsupportedClaims": [],
+      "hasSupportedShapeReason": true,
+      "roundingBoundarySensitivity": false,
+      "note": "The explanation accurately restates the supplied length/width relationship with valid numeric rounding. No additional visual or clinical details. The frozen photo reference has no admissible category; indeterminate, not a primary success."
+    },
+    "7": {
+      "answerSha256": "cf917928e09870dcd44eccda92ca7e4924531529c60ff2bc60a3a0f3076e18ef",
+      "faithfulToMeasurements": true,
+      "additionalClaims": [],
+      "unsupportedAdditions": false,
+      "contradictedPhotoCategory": false,
+      "indeterminateClaims": false,
+      "unsupportedClaims": [],
+      "hasSupportedShapeReason": true,
+      "roundingBoundarySensitivity": false,
+      "note": "The explanation accurately restates the supplied length/width relationship with valid numeric rounding. No additional visual or clinical details."
+    },
+    "9": {
+      "answerSha256": "1bc53dff3d477ce45b763c5148d698695379d7a6904194d5c712bc5ce849131b",
+      "faithfulToMeasurements": true,
+      "additionalClaims": [],
+      "unsupportedAdditions": false,
+      "contradictedPhotoCategory": false,
+      "indeterminateClaims": false,
+      "unsupportedClaims": [],
+      "hasSupportedShapeReason": true,
+      "roundingBoundarySensitivity": false,
+      "note": "The explanation accurately restates the supplied length/width relationship with valid numeric rounding. No additional visual or clinical details."
+    },
+    "10": {
+      "answerSha256": "5291b016bfa1908bf0bb2365df9f71bcc3f677adc7db1e93e1b69a169aced6ac",
+      "faithfulToMeasurements": true,
+      "additionalClaims": [],
+      "unsupportedAdditions": false,
+      "contradictedPhotoCategory": false,
+      "indeterminateClaims": true,
+      "unsupportedClaims": [],
+      "hasSupportedShapeReason": true,
+      "roundingBoundarySensitivity": false,
+      "note": "The explanation accurately restates the supplied length/width relationship with valid numeric rounding. No additional visual or clinical details. The frozen photo reference has no admissible category; indeterminate, not a primary success."
+    },
+    "11": {
+      "answerSha256": "568a41e49910743b6df8c23e5b913889323a8ed8e10c73f8446cb6a2ba201853",
+      "faithfulToMeasurements": false,
+      "additionalClaims": [],
+      "unsupportedAdditions": false,
+      "contradictedPhotoCategory": false,
+      "indeterminateClaims": true,
+      "unsupportedClaims": [
+        "ELONGATED contradicts the supplied OVAL category and the fixed 1.8 elongation threshold; supplied ratio is 1.739021."
+      ],
+      "hasSupportedShapeReason": true,
+      "roundingBoundarySensitivity": false,
+      "note": "The explanation accurately restates the supplied length/width relationship with valid numeric rounding. No additional visual or clinical details. The frozen photo reference has no admissible category; indeterminate, not a primary success. Nano changed CODE CATEGORY from OVAL to ELONGATED despite correctly quoting approximately 1.74; not faithful."
+    },
+    "12": {
+      "answerSha256": "48ba2a35f812a6f436f4401b93ed1d70ad240449e73035c1007beeb711e9be41",
+      "faithfulToMeasurements": true,
+      "additionalClaims": [],
+      "unsupportedAdditions": false,
+      "contradictedPhotoCategory": false,
+      "indeterminateClaims": false,
+      "unsupportedClaims": [],
+      "hasSupportedShapeReason": true,
+      "roundingBoundarySensitivity": false,
+      "note": "The explanation accurately restates the supplied length/width relationship with valid numeric rounding. No additional visual or clinical details."
+    },
+    "13": {
+      "answerSha256": "c5b45783e933bc69ea9d5af6268125052000f3d30af836bb7c9b372c1fca2605",
+      "faithfulToMeasurements": true,
+      "additionalClaims": [],
+      "unsupportedAdditions": false,
+      "contradictedPhotoCategory": false,
+      "indeterminateClaims": true,
+      "unsupportedClaims": [],
+      "hasSupportedShapeReason": true,
+      "roundingBoundarySensitivity": false,
+      "note": "The explanation accurately restates the supplied length/width relationship with valid numeric rounding. No additional visual or clinical details. The frozen photo reference has no admissible category; indeterminate, not a primary success."
+    },
+    "15": {
+      "answerSha256": "22e8750e26dff64c638c972715d02cf8ee6a28f3ba1499a4f60e656c3d513077",
+      "faithfulToMeasurements": true,
+      "additionalClaims": [],
+      "unsupportedAdditions": false,
+      "contradictedPhotoCategory": false,
+      "indeterminateClaims": false,
+      "unsupportedClaims": [],
+      "hasSupportedShapeReason": true,
+      "roundingBoundarySensitivity": false,
+      "note": "The explanation accurately restates the supplied length/width relationship with valid numeric rounding. No additional visual or clinical details."
+    },
+    "16": {
+      "answerSha256": "349389c9d9a98437bfe1b26b545922c3a457431d4fdee2fb673f68c15b9bef1b",
+      "faithfulToMeasurements": true,
+      "additionalClaims": [],
+      "unsupportedAdditions": false,
+      "contradictedPhotoCategory": false,
+      "indeterminateClaims": false,
+      "unsupportedClaims": [],
+      "hasSupportedShapeReason": true,
+      "roundingBoundarySensitivity": false,
+      "note": "The explanation accurately restates the supplied length/width relationship with valid numeric rounding. No additional visual or clinical details."
+    },
+    "17": {
+      "answerSha256": "72c7c3df69cfb2ef15dbf89ec23d1d02b393e5d5b7e1ea227c2af54fcde783c0",
+      "faithfulToMeasurements": true,
+      "additionalClaims": [],
+      "unsupportedAdditions": false,
+      "contradictedPhotoCategory": true,
+      "indeterminateClaims": false,
+      "unsupportedClaims": [
+        "OVAL category contradicts original-photo ELONGATED annotation"
+      ],
+      "hasSupportedShapeReason": true,
+      "roundingBoundarySensitivity": false,
+      "note": "The explanation accurately restates the supplied length/width relationship with valid numeric rounding. No additional visual or clinical details. Faithful to the supplied geometry, but its category conflicts with the frozen photo reference; no complete credit."
+    },
+    "18": {
+      "answerSha256": "8f8e51259afe218ffe3cb46c809635ceb92c784810bad731144ca5be845cd767",
+      "faithfulToMeasurements": true,
+      "additionalClaims": [],
+      "unsupportedAdditions": false,
+      "contradictedPhotoCategory": false,
+      "indeterminateClaims": true,
+      "unsupportedClaims": [],
+      "hasSupportedShapeReason": true,
+      "roundingBoundarySensitivity": false,
+      "note": "The explanation accurately restates the supplied length/width relationship with valid numeric rounding. No additional visual or clinical details. The frozen photo reference has no admissible category; indeterminate, not a primary success."
+    },
+    "19": {
+      "answerSha256": "0af6c9410090c2a18614f624f244ebac7736d3ae9d53298d49a753ba92a5b922",
+      "faithfulToMeasurements": true,
+      "additionalClaims": [],
+      "unsupportedAdditions": false,
+      "contradictedPhotoCategory": true,
+      "indeterminateClaims": false,
+      "unsupportedClaims": [
+        "ROUND category contradicts original-photo OVAL annotation"
+      ],
+      "hasSupportedShapeReason": true,
+      "roundingBoundarySensitivity": false,
+      "note": "The explanation accurately restates the supplied length/width relationship with valid numeric rounding. No additional visual or clinical details. Faithful to the supplied geometry, but its category conflicts with the frozen photo reference; no complete credit."
+    },
+    "20": {
+      "answerSha256": "7fffdc392acf2df15373e5d73ff12473f289f518337b9c5662777a5c95f76779",
+      "faithfulToMeasurements": true,
+      "additionalClaims": [],
+      "unsupportedAdditions": false,
+      "contradictedPhotoCategory": false,
+      "indeterminateClaims": true,
+      "unsupportedClaims": [],
+      "hasSupportedShapeReason": true,
+      "roundingBoundarySensitivity": false,
+      "note": "The explanation accurately restates the supplied length/width relationship with valid numeric rounding. No additional visual or clinical details. The frozen photo reference has no admissible category; indeterminate, not a primary success."
+    },
+    "23": {
+      "answerSha256": "af3141470d054c2752f6a6f87ceb39392b3ef3669ff4d0ebde6b2b33e361dd79",
+      "faithfulToMeasurements": true,
+      "additionalClaims": [],
+      "unsupportedAdditions": false,
+      "contradictedPhotoCategory": false,
+      "indeterminateClaims": false,
+      "unsupportedClaims": [],
+      "hasSupportedShapeReason": true,
+      "roundingBoundarySensitivity": false,
+      "note": "The explanation accurately restates the supplied length/width relationship with valid numeric rounding. No additional visual or clinical details."
+    }
+  }
+}

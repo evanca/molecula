@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "44dd10aa6d6a8d1e60e0e6a0d5765a8d19b78da850e7ca4e5127b8e2df005953",
+  "raw": "V001\tsimilar\tSmall compact oval with matching sides on both axes\nV002\tsimilar\tSmall roundish dark spot with an even outline, despite the mottled background\nV003\tcannot_assess\tVery faint, with hair crossing the spot so the outline is unclear\nV004\tsimilar\tCompact, slightly angular, tilted shape with roughly matching sides\nV005\tsimilar\tRound dark spot with an even outline\nV006\tsimilar\tRoughly oval with matching sides; the small separate dot above is not part of the main outline\nV007\tsimilar\tSmall narrow tilted oval with matching sides along its length\nV008\tcannot_assess\tHair covers the spot and the outline is not reliably visible\nV009\tcannot_assess\tLow contrast and fuzzy edges make the outline unclear\nV010\tcannot_assess\tFaint and low contrast against the background, so the border is not reliable\nV011\tsimilar\tRound, even raised outline with matching sides\nV012\tcannot_assess\tHair crosses the spot and contrast is low, so the outline is unclear",
+  "decisions": [
+    {
+      "handle": "V001",
+      "answer": "similar",
+      "reason": "Small compact oval with matching sides on both axes"
+    },
+    {
+      "handle": "V002",
+      "answer": "similar",
+      "reason": "Small roundish dark spot with an even outline, despite the mottled background"
+    },
+    {
+      "handle": "V003",
+      "answer": "cannot_assess",
+      "reason": "Very faint, with hair crossing the spot so the outline is unclear"
+    },
+    {
+      "handle": "V004",
+      "answer": "similar",
+      "reason": "Compact, slightly angular, tilted shape with roughly matching sides"
+    },
+    {
+      "handle": "V005",
+      "answer": "similar",
+      "reason": "Round dark spot with an even outline"
+    },
+    {
+      "handle": "V006",
+      "answer": "similar",
+      "reason": "Roughly oval with matching sides; the small separate dot above is not part of the main outline"
+    },
+    {
+      "handle": "V007",
+      "answer": "similar",
+      "reason": "Small narrow tilted oval with matching sides along its length"
+    },
+    {
+      "handle": "V008",
+      "answer": "cannot_assess",
+      "reason": "Hair covers the spot and the outline is not reliably visible"
+    },
+    {
+      "handle": "V009",
+      "answer": "cannot_assess",
+      "reason": "Low contrast and fuzzy edges make the outline unclear"
+    },
+    {
+      "handle": "V010",
+      "answer": "cannot_assess",
+      "reason": "Faint and low contrast against the background, so the border is not reliable"
+    },
+    {
+      "handle": "V011",
+      "answer": "similar",
+      "reason": "Round, even raised outline with matching sides"
+    },
+    {
+      "handle": "V012",
+      "answer": "cannot_assess",
+      "reason": "Hair crosses the spot and contrast is low, so the outline is unclear"
+    }
+  ]
+}

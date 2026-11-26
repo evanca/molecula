@@ -1,0 +1,5 @@
+{
+  "runs": [["gemma4", "asymmetry"]],
+  "reason": "The owner accepted 7 of 10 synthetic pairs for this project and requested the frozen real-photo follow-up.",
+  "archiveScoring": "Use the original frozen #57 cohort, scoring implementation and development gate."
+}

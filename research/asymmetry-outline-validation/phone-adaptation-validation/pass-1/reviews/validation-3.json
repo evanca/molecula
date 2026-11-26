@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "4f27334be66a4c5c7b7c45cd19a6459bce01659f486cc1a9febf87901f19e2f9",
+  "raw": "V025\tcannot_assess\tSoft, low-contrast brownish area with blurry edges, so no reliable outline.\nV026\tdifferent\tLobed, bumpy red outline that is uneven from side to side.\nV027\tcannot_assess\tSmall spot with crust and debris, and the edge is not clearly defined.\nV028\tsimilar\tCompact dark oval with a smooth outline, and both sides mirror each other.\nV029\tcannot_assess\tPink area, a dark streak and a faint surrounding patch make it unclear which is the single spot.\nV030\tcannot_assess\tPen ring and pale center obscure the true edge, so the outline is unclear.\nV031\tsimilar\tDark rounded oval with matching sides across both axes.\nV032\tcannot_assess\tSmall spot in a shadowed skin fold with an indistinct edge.\nV033\tcannot_assess\tHairs cross the spot and hide the outline.\nV034\tdifferent\tLobed outline with a notch at the top and an uneven left and right.\nV035\tcannot_assess\tNo distinct single spot, only a diffuse pink area with hair and a pen mark.\nV036\tsimilar\tLarge, well-defined dark round-to-oval spot with matching sides, judged apart from the small neighboring spots.",
+  "decisions": [
+    {
+      "handle": "V025",
+      "answer": "cannot_assess",
+      "reason": "Soft, low-contrast brownish area with blurry edges, so no reliable outline."
+    },
+    {
+      "handle": "V026",
+      "answer": "different",
+      "reason": "Lobed, bumpy red outline that is uneven from side to side."
+    },
+    {
+      "handle": "V027",
+      "answer": "cannot_assess",
+      "reason": "Small spot with crust and debris, and the edge is not clearly defined."
+    },
+    {
+      "handle": "V028",
+      "answer": "similar",
+      "reason": "Compact dark oval with a smooth outline, and both sides mirror each other."
+    },
+    {
+      "handle": "V029",
+      "answer": "cannot_assess",
+      "reason": "Pink area, a dark streak and a faint surrounding patch make it unclear which is the single spot."
+    },
+    {
+      "handle": "V030",
+      "answer": "cannot_assess",
+      "reason": "Pen ring and pale center obscure the true edge, so the outline is unclear."
+    },
+    {
+      "handle": "V031",
+      "answer": "similar",
+      "reason": "Dark rounded oval with matching sides across both axes."
+    },
+    {
+      "handle": "V032",
+      "answer": "cannot_assess",
+      "reason": "Small spot in a shadowed skin fold with an indistinct edge."
+    },
+    {
+      "handle": "V033",
+      "answer": "cannot_assess",
+      "reason": "Hairs cross the spot and hide the outline."
+    },
+    {
+      "handle": "V034",
+      "answer": "different",
+      "reason": "Lobed outline with a notch at the top and an uneven left and right."
+    },
+    {
+      "handle": "V035",
+      "answer": "cannot_assess",
+      "reason": "No distinct single spot, only a diffuse pink area with hair and a pen mark."
+    },
+    {
+      "handle": "V036",
+      "answer": "similar",
+      "reason": "Large, well-defined dark round-to-oval spot with matching sides, judged apart from the small neighboring spots."
+    }
+  ]
+}

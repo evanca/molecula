@@ -1,0 +1,102 @@
+{
+  "frozenAt": "2026-11-18T17:31:39.937989+00:00",
+  "reviewer": "Codex visual QC of proposed boundary, no manual mask editing. Category annotations not read by selector. Assisted gate is not an automated deployment method.",
+  "images": {
+    "ISIC_0076308": {
+      "visualBoundaryUsable": false,
+      "note": "Faint full perimeter not recoverable."
+    },
+    "ISIC_0128157": {
+      "visualBoundaryUsable": false,
+      "note": "Hair included in extension."
+    },
+    "ISIC_0151213": {
+      "visualBoundaryUsable": true,
+      "note": "Broad whole footprint retained."
+    },
+    "ISIC_0223542": {
+      "visualBoundaryUsable": false,
+      "note": "Automatic area/ratio gates fail."
+    },
+    "ISIC_0136183": {
+      "visualBoundaryUsable": true,
+      "note": "Main compact footprint retained; adjacent separate mark excluded."
+    },
+    "ISIC_0269099": {
+      "visualBoundaryUsable": false,
+      "note": "Mask cuts diffuse top/bottom outer footprint."
+    },
+    "ISIC_0111929": {
+      "visualBoundaryUsable": false,
+      "note": "Dim ambiguous connected portions."
+    },
+    "ISIC_0151457": {
+      "visualBoundaryUsable": true,
+      "note": "Full principal footprint retained."
+    },
+    "ISIC_0153871": {
+      "visualBoundaryUsable": false,
+      "note": "Ragged textured core misses diffuse outer boundary."
+    },
+    "ISIC_0174246": {
+      "visualBoundaryUsable": false,
+      "note": "Mask omits fading upper taper."
+    },
+    "ISIC_0290539": {
+      "visualBoundaryUsable": false,
+      "note": "Hair dominates; automatic gates fail."
+    },
+    "ISIC_0110461": {
+      "visualBoundaryUsable": false,
+      "note": "Dense hair masks true boundary."
+    },
+    "ISIC_0293021": {
+      "visualBoundaryUsable": true,
+      "note": "Broad diagonal footprint retained despite soft edge."
+    },
+    "ISIC_0215795": {
+      "visualBoundaryUsable": false,
+      "note": "Creases and automatic ratio instability."
+    },
+    "ISIC_0251086": {
+      "visualBoundaryUsable": false,
+      "note": "Tiny speck; weak contrast and area gate fail."
+    },
+    "ISIC_0266256": {
+      "visualBoundaryUsable": true,
+      "note": "Broad whole footprint retained."
+    },
+    "ISIC_0301199": {
+      "visualBoundaryUsable": true,
+      "note": "Full compact footprint retained."
+    },
+    "ISIC_0124837": {
+      "visualBoundaryUsable": true,
+      "note": "Main footprint retained; inner slit not treated as background."
+    },
+    "ISIC_0110707": {
+      "visualBoundaryUsable": false,
+      "note": "Tiny mark merged into skin crease."
+    },
+    "ISIC_0206688": {
+      "visualBoundaryUsable": false,
+      "note": "Only darker core recovered; diffuse perimeter omitted."
+    },
+    "ISIC_0109936": {
+      "visualBoundaryUsable": false,
+      "note": "Hair and unstable area."
+    },
+    "ISIC_0111820": {
+      "visualBoundaryUsable": false,
+      "note": "Blurred area merges into black padding."
+    },
+    "ISIC_0167043": {
+      "visualBoundaryUsable": false,
+      "note": "Wrong connected skin structure; unstable area."
+    },
+    "ISIC_0206951": {
+      "visualBoundaryUsable": true,
+      "note": "Complete small spot above padding retained."
+    }
+  }
+}

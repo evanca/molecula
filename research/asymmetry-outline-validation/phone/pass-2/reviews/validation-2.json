@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "451c971cbfba95155fddadf971d647ec60035850a8199f6fa95c1585d694c6eb",
+  "raw": "V013\tdifferent\tIrregular, lobed outline with an uneven purple-crusted border\nV014\tcannot_assess\tNo single distinct spot; diffuse, patchy area with low contrast\nV015\tcannot_assess\tMarker ink circles and covers the area; the central outline is not clearly visible\nV016\tcannot_assess\tVery faint, low-contrast spot; only a marker outline is visible\nV017\tcannot_assess\tBlurred, soft-edged red area with no reliable outline\nV018\tcannot_assess\tDiffuse mottled area with no single defined spot\nV019\tcannot_assess\tHair and marker lines cross the area and hide the border\nV020\tcannot_assess\tDense hair over the spot hides the outline\nV021\tcannot_assess\tTwo faint brown patches next to hair, with no single clear outline\nV022\tsimilar\tCompact, roughly round spot with an even pale border\nV023\tcannot_assess\tFaint scaly patch with low-contrast, indistinct edges\nV024\tdifferent\tAngular raised shape with a pointed lower-right corner and a rounder upper-left side",
+  "decisions": [
+    {
+      "handle": "V013",
+      "answer": "different",
+      "reason": "Irregular, lobed outline with an uneven purple-crusted border"
+    },
+    {
+      "handle": "V014",
+      "answer": "cannot_assess",
+      "reason": "No single distinct spot; diffuse, patchy area with low contrast"
+    },
+    {
+      "handle": "V015",
+      "answer": "cannot_assess",
+      "reason": "Marker ink circles and covers the area; the central outline is not clearly visible"
+    },
+    {
+      "handle": "V016",
+      "answer": "cannot_assess",
+      "reason": "Very faint, low-contrast spot; only a marker outline is visible"
+    },
+    {
+      "handle": "V017",
+      "answer": "cannot_assess",
+      "reason": "Blurred, soft-edged red area with no reliable outline"
+    },
+    {
+      "handle": "V018",
+      "answer": "cannot_assess",
+      "reason": "Diffuse mottled area with no single defined spot"
+    },
+    {
+      "handle": "V019",
+      "answer": "cannot_assess",
+      "reason": "Hair and marker lines cross the area and hide the border"
+    },
+    {
+      "handle": "V020",
+      "answer": "cannot_assess",
+      "reason": "Dense hair over the spot hides the outline"
+    },
+    {
+      "handle": "V021",
+      "answer": "cannot_assess",
+      "reason": "Two faint brown patches next to hair, with no single clear outline"
+    },
+    {
+      "handle": "V022",
+      "answer": "similar",
+      "reason": "Compact, roughly round spot with an even pale border"
+    },
+    {
+      "handle": "V023",
+      "answer": "cannot_assess",
+      "reason": "Faint scaly patch with low-contrast, indistinct edges"
+    },
+    {
+      "handle": "V024",
+      "answer": "different",
+      "reason": "Angular raised shape with a pointed lower-right corner and a rounder upper-left side"
+    }
+  ]
+}

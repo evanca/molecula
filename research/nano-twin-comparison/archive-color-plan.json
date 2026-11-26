@@ -1,0 +1,4252 @@
+{
+  "stage": "archive-color",
+  "images": {
+    "ISIC_0125850-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0125850-color-0-order-1.png",
+      "sha256": "e4865ce4ef36fc3e7bc5ce8dfb46d39b26f4998d59de8eb2e13399a41f8425e6"
+    },
+    "ISIC_0125850-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0125850-color-0-order-2.png",
+      "sha256": "8fccd1c5b40f92ef7253d48ed8466128762f0e656b9bf7d7c5f5909789e94599"
+    },
+    "ISIC_0203027-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0203027-color-0-order-1.png",
+      "sha256": "8e099ca14d370cf095690cae4eaa011ce3c44cc071497a4e61cdacd238f1640b"
+    },
+    "ISIC_0203027-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0203027-color-0-order-2.png",
+      "sha256": "1df750827724dee48da54517813fb9b6cb1a978785ec0514de901ee9516e420a"
+    },
+    "ISIC_0133792-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0133792-color-0-order-1.png",
+      "sha256": "5d16ca344e919309bc71a11e2e420ac075610c716171a8a42399e69bc64397a2"
+    },
+    "ISIC_0133792-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0133792-color-0-order-2.png",
+      "sha256": "32f177610449caca9ab04debdb0b961d2ffb155229cb90c874fa98b54002450e"
+    },
+    "ISIC_0092909-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0092909-color-0-order-1.png",
+      "sha256": "9e0f64dbbcadf72ff3cbb892148c60fab7997bb060961d8d2a5e60fbfc6449b4"
+    },
+    "ISIC_0092909-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0092909-color-0-order-2.png",
+      "sha256": "b7d6163ff1c8b52a65f3cd1af78ea57a6cb7fa2d41452ef91a97100b655b6c77"
+    },
+    "ISIC_0176975-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0176975-color-0-order-1.png",
+      "sha256": "860d91c5d00b57570187eee33a9473bf9879f174c518dfb710531f63abe9d472"
+    },
+    "ISIC_0176975-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0176975-color-0-order-2.png",
+      "sha256": "eca04daf97710e10983e04bebd6f8f0feeb4d01891caec1c1543b873c8749f77"
+    },
+    "ISIC_0287312-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0287312-color-0-order-1.png",
+      "sha256": "9cac156208dcb5df26c37d6fec0ab48a5ea18dc187cd411391f68ea629e4335c"
+    },
+    "ISIC_0287312-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0287312-color-0-order-2.png",
+      "sha256": "acabb36cb8c2213d0d1a8ff509b0bd6c6c1df4fa2f5c51f7b6bed515964b1250"
+    },
+    "ISIC_0090813-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0090813-color-0-order-1.png",
+      "sha256": "a286cd7fc058116b752d5d0144c0bd423abe323e3d4f551ee358bfdf5f3d287b"
+    },
+    "ISIC_0090813-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0090813-color-0-order-2.png",
+      "sha256": "5116e094347c6464025d7a33bafe54581165e7f2f25fdc8effc63a826f597183"
+    },
+    "ISIC_0097703-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0097703-color-0-order-1.png",
+      "sha256": "04c0171671436fa5e315a2fcdfb1e9716342c4a9bc92c8671b480792b8e87ad6"
+    },
+    "ISIC_0097703-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0097703-color-0-order-2.png",
+      "sha256": "f9ba29b84648d45f21f1402a3263638ab87854744caf4e8bdede8985f45b90f6"
+    },
+    "ISIC_0288406-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0288406-color-0-order-1.png",
+      "sha256": "1e7bcc25b4f572133a003f2147c097bdb9322aa0e766e32616d82abfb323f95e"
+    },
+    "ISIC_0288406-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0288406-color-0-order-2.png",
+      "sha256": "4b789150b08efdf75c128bd0ecf9847fa5da4a1b48f664067794873333b862c4"
+    },
+    "ISIC_0187977-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0187977-color-0-order-1.png",
+      "sha256": "de7b4e8694df1b1b5a0c8cbafa4a3d7806d812bc3eb5509f177848b523318e8c"
+    },
+    "ISIC_0187977-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0187977-color-0-order-2.png",
+      "sha256": "b3a06dc14e0b2d2c46391d098ba524434ff40dc3a59d47c716e8ecd44225dd45"
+    },
+    "ISIC_0225363-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0225363-color-0-order-1.png",
+      "sha256": "5a1fcaa56aa2eab9732fbd2e38bfdd28e2159410459ffb5c500780d5d65d0b26"
+    },
+    "ISIC_0225363-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0225363-color-0-order-2.png",
+      "sha256": "0578e46d4e6228e6444dc50c1213ddae930a620717b351406e05f15f6947bc13"
+    },
+    "ISIC_0078863-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0078863-color-0-order-1.png",
+      "sha256": "73db1647b17727ee4d031e3abc76ceec7118a6ecd35a8be84f335dd106001c3f"
+    },
+    "ISIC_0078863-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0078863-color-0-order-2.png",
+      "sha256": "8e5be976f57dfa4d558d0ab1f3149bc60ac984d6f57a73be062d81a30de825a5"
+    },
+    "ISIC_0277406-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0277406-color-0-order-1.png",
+      "sha256": "9910b046392a832101fa0e8c13dd15d68c335ae6c9062f8e9804838026ef5158"
+    },
+    "ISIC_0277406-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0277406-color-0-order-2.png",
+      "sha256": "ce27b2c721a8833f498070a54044d97f3355bafa752316b707f488b54f24d10e"
+    },
+    "ISIC_0126602-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0126602-color-0-order-1.png",
+      "sha256": "80027561ff93715641ab3da9563100e0a6eb5b8dbd4ee97f285ff80c2d4bd597"
+    },
+    "ISIC_0126602-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0126602-color-0-order-2.png",
+      "sha256": "0d547a27ec690a6316fecd8c3cf6a54aa8bbd6558c140dc00f1d993e08b8339b"
+    },
+    "ISIC_0247991-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0247991-color-0-order-1.png",
+      "sha256": "6b35ed0c22e0dc532fd05fed5bc8ecf449c7b384bc9c1274a7b4151001f7a114"
+    },
+    "ISIC_0247991-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0247991-color-0-order-2.png",
+      "sha256": "ec3a343de16ab215dd13ba85e9c55d08a1dc72530ade40ecdbebcf1b09f835a6"
+    },
+    "ISIC_0142529-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0142529-color-0-order-1.png",
+      "sha256": "3d5a1d000b5a377a6ebb993ba853ec2868e8a00fd8b4762a74509f8b7646f121"
+    },
+    "ISIC_0142529-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0142529-color-0-order-2.png",
+      "sha256": "5b44722e9a1a0a4d8252ffe94418febbd123aa218edd6609123141d832116b33"
+    },
+    "ISIC_0277780-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0277780-color-0-order-1.png",
+      "sha256": "d800a44055da6ade2d540cd9fa80a781904fe4755f8ca0cc6676b26e74dbb651"
+    },
+    "ISIC_0277780-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0277780-color-0-order-2.png",
+      "sha256": "0e0b6fda1e0253055d23363751d0229a4482728cb9b1d4a83893dc1c30fe19d9"
+    },
+    "ISIC_0282184-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0282184-color-0-order-1.png",
+      "sha256": "5d02a3d8ad00dfe5e2fcdb83bb4d3f0f9749544c59ee2763e9acaca13086a5d6"
+    },
+    "ISIC_0282184-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0282184-color-0-order-2.png",
+      "sha256": "3d6b82232a59e3ad764a895a97f725b5c237af7de5fd14920d0014f050caabe1"
+    },
+    "ISIC_0281159-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0281159-color-0-order-1.png",
+      "sha256": "db2f36abcc8088d025c5bbe6590a94bd4a1deaa9cc0c22b65015c1312e339d56"
+    },
+    "ISIC_0281159-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0281159-color-0-order-2.png",
+      "sha256": "71a10fde3162c8e8ad040fee3d9ca5aaf5ceb5ef76d12478a488c2c6951415fc"
+    },
+    "ISIC_0293461-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0293461-color-0-order-1.png",
+      "sha256": "b92064addfab2e2201e0c2b5f7dee568b861ea8fae59a1c397a08cc89a4d6364"
+    },
+    "ISIC_0293461-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0293461-color-0-order-2.png",
+      "sha256": "10e082aedfe1540da823ab37ede84b6ba141c6ebbd1acaeaecb9ba4608750c59"
+    },
+    "ISIC_0261037-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0261037-color-0-order-1.png",
+      "sha256": "73d8d7a7c37154ce758a8ff55916c2900d161cc5af8ec7582910fd456bd8d5f5"
+    },
+    "ISIC_0261037-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0261037-color-0-order-2.png",
+      "sha256": "0d66d9da1e1bd55e781086e4fea4d69315d1f317c32d524f102afe51f70cf0bd"
+    },
+    "ISIC_0206658-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0206658-color-0-order-1.png",
+      "sha256": "d6e97510a5f1b73df7d7df17bd808d58d9b3f22b084c9d554cdd3b835703a100"
+    },
+    "ISIC_0206658-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0206658-color-0-order-2.png",
+      "sha256": "ad47a183b98c78e0bf840c89cc50713cd8f52be3e91777bc99f94e8b2d71ec60"
+    },
+    "ISIC_0254810-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0254810-color-0-order-1.png",
+      "sha256": "16aa4e73240e5e445ea94e6c2e9a768b382ff28978f111a55275ce5934bb03d7"
+    },
+    "ISIC_0254810-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0254810-color-0-order-2.png",
+      "sha256": "c21fcd514262a128f25a379f989d3bb665c5d585e0b0e98a05f64414422c2ea9"
+    },
+    "ISIC_0206827-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0206827-color-0-order-1.png",
+      "sha256": "e7c626cb1474c541c91799445203e0f9b78f40a7742aa0a9aa646e2ac475f7ee"
+    },
+    "ISIC_0206827-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0206827-color-0-order-2.png",
+      "sha256": "4eff760c0b5775e26ee7da3b7970f8ce5ad19f372aa05f5b828485d4d2482e2e"
+    },
+    "ISIC_0119840-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0119840-color-0-order-1.png",
+      "sha256": "25cd208c10923c7134f50d49091fe227ef9ca53fdf5121c8a28ab171863b9381"
+    },
+    "ISIC_0119840-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0119840-color-0-order-2.png",
+      "sha256": "8a6ebb15f1acd1b00cb5848110837231222fa0352a36e4ca33e0a96eb7f72cc2"
+    },
+    "ISIC_0109216-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0109216-color-0-order-1.png",
+      "sha256": "7a6e50d772d690933fbc3915c79e64e87bd7018f69aaf307d9401df7926551d8"
+    },
+    "ISIC_0109216-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0109216-color-0-order-2.png",
+      "sha256": "87b110f4dfc5768d20cf12d44b12bc13381e50517315d17a72eda83f5df9f29d"
+    },
+    "ISIC_0078555-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0078555-color-0-order-1.png",
+      "sha256": "c83fe65eba1ce8885281d5306d43c4bef6856a97cecf75d3e326a3b663e87d33"
+    },
+    "ISIC_0078555-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0078555-color-0-order-2.png",
+      "sha256": "3b32ca23a41d5971a60c8f940c58bcaf8ddb23806abc7eca1250b1b0edea81d8"
+    },
+    "ISIC_0120066-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0120066-color-0-order-1.png",
+      "sha256": "08c65135b9dd915c2e6cfcd917a0e9bedfeb20a90309f7db5e6136d3ca0e6b51"
+    },
+    "ISIC_0120066-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0120066-color-0-order-2.png",
+      "sha256": "29c2b1976cc2df18a4ad247b0db97a97d99979c8c803019ff501b2d49645e019"
+    },
+    "ISIC_0148912-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0148912-color-0-order-1.png",
+      "sha256": "27763b1375846db2d86b96ccceed99adfb2d5f2159759bb33dfc0e0b0e230528"
+    },
+    "ISIC_0148912-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0148912-color-0-order-2.png",
+      "sha256": "c5605ba8f3cbcc7a91bacd9bb8540760b40c7f17956a9ad9cadbcce71ce10a49"
+    },
+    "ISIC_0298148-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0298148-color-0-order-1.png",
+      "sha256": "050ca33541143272dddb341d25ca794124cbd65a18d17fb258606d7d1a0cb4ff"
+    },
+    "ISIC_0298148-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0298148-color-0-order-2.png",
+      "sha256": "c6dcdc5c7820b78a342ba102f37ba3b8d08370e617d9c1e894367327c9bc3711"
+    },
+    "ISIC_0076767-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0076767-color-0-order-1.png",
+      "sha256": "9ca5a4dae2a7edbb55c71151e7e12c4c5bdd2cb7688691349bfcb0ae187178d6"
+    },
+    "ISIC_0076767-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0076767-color-0-order-2.png",
+      "sha256": "5b6a9dbe3a7613381b9de4be09331f220958ddbe9f5e8c7487d3c5cbae62f26d"
+    },
+    "ISIC_0249753-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0249753-color-0-order-1.png",
+      "sha256": "bb06a4846c90fa332b929a3a0ee50b7c5fd26008903db10163743bf0775328fe"
+    },
+    "ISIC_0249753-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0249753-color-0-order-2.png",
+      "sha256": "94e7ed3465ea0ed2a675bfc55e4d095d145cec06dc2718b90164897d9d4e4431"
+    },
+    "ISIC_0159161-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0159161-color-0-order-1.png",
+      "sha256": "da207a9c0c684c0e9621af0898a4b425eef0e3a502589082a29a320f9039fc37"
+    },
+    "ISIC_0159161-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0159161-color-0-order-2.png",
+      "sha256": "26ed891eaae506e226457f00cc877977228b156e9bccdf378039d929fdcd49bb"
+    },
+    "ISIC_0297635-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0297635-color-0-order-1.png",
+      "sha256": "6a9e4161c817c02e954ff925dd91b84517842de12f7d1e918a32a8155acef5ff"
+    },
+    "ISIC_0297635-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0297635-color-0-order-2.png",
+      "sha256": "2a6eb763ad2ad962bde04ba08132de1b4378b990e54c6b3095e96a5ecfa02358"
+    },
+    "ISIC_0103374-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0103374-color-0-order-1.png",
+      "sha256": "932f4f2f36c0267106e0a50d5839cf64bb6da3f3b1c4f4fb800c514a41ff30dd"
+    },
+    "ISIC_0103374-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0103374-color-0-order-2.png",
+      "sha256": "59ceedcb8f662777e2fb88e8ae61576a7ab449266eaa83446f0a8416229f83d0"
+    },
+    "ISIC_0147311-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0147311-color-0-order-1.png",
+      "sha256": "2c08bf43166f045bb11318ceadf0c8c1109f8f7db2494bbea6671b5e461684c9"
+    },
+    "ISIC_0147311-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0147311-color-0-order-2.png",
+      "sha256": "4aabb7a023dc6cde313f38e908b7f2fb10116ea8897561a069b8fc492f86683d"
+    },
+    "ISIC_0251739-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0251739-color-0-order-1.png",
+      "sha256": "79062108cac39de83497c5e35f9d5f6164b985ca4df79bdb9d79f49ae2a1ab89"
+    },
+    "ISIC_0251739-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0251739-color-0-order-2.png",
+      "sha256": "54ae63c76cc819f4effb10b8360e20c782c1692dcb7aa99059ed51e30c7548f0"
+    },
+    "ISIC_0213906-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0213906-color-0-order-1.png",
+      "sha256": "d14e8790383a6504fd152b76199d11c0612913478ee13b5643227e7154e126f5"
+    },
+    "ISIC_0213906-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0213906-color-0-order-2.png",
+      "sha256": "32dfa55b8e4f2eb84296f252911cb0d400980dd8fc93ae6c232450c720cf4eed"
+    },
+    "ISIC_0151095-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0151095-color-0-order-1.png",
+      "sha256": "3363adc9acaa3b74ad8d976e3d6e9b9a2c2ebfb6aa6fc40d359b6da4285855c2"
+    },
+    "ISIC_0151095-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0151095-color-0-order-2.png",
+      "sha256": "0a1a3ad245d8e924a6293d09d31e3e2516576076fd4e8aeffe1f5d572349a2da"
+    },
+    "ISIC_0095892-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0095892-color-0-order-1.png",
+      "sha256": "7e99842e6e09a2cdce1664acbec182d9ba6fdb4348848a9f20c8cd002ccbe86b"
+    },
+    "ISIC_0095892-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0095892-color-0-order-2.png",
+      "sha256": "4225be454b3a555fa4793464516f743f64eb88ee2547df172bd07a8cf9c1d9ab"
+    },
+    "ISIC_0199232-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0199232-color-0-order-1.png",
+      "sha256": "425aa378ecccfd8d088ed0386a8d080a7882134fc99507e0aac46f90c3cb4c00"
+    },
+    "ISIC_0199232-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0199232-color-0-order-2.png",
+      "sha256": "f7c420d864761d49408c9368a381a93b45d6c614859ca3671caadb39782b13e6"
+    },
+    "ISIC_0102299-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0102299-color-0-order-1.png",
+      "sha256": "252532db4425bbf18c6f8d46227cf28b1575872fe06f189c4b779b1ca126f627"
+    },
+    "ISIC_0102299-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0102299-color-0-order-2.png",
+      "sha256": "41314f9cfa394c369b194546bb19ff7d10d96460c00195c421a3919183a26cfa"
+    },
+    "ISIC_0170246-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0170246-color-0-order-1.png",
+      "sha256": "3925c785630a8de2eb106d6cbe7889160c3f0f8a165d8ab8844b531024bc9963"
+    },
+    "ISIC_0170246-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0170246-color-0-order-2.png",
+      "sha256": "adb87d226b9106ea37ae312fee70141e605cf2c318d6df1313a26a9894c3252a"
+    },
+    "ISIC_0277543-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0277543-color-0-order-1.png",
+      "sha256": "ae241ecf98ba31a26068cb2932decc7f53123e0722df99aa3de45100abf4e2e4"
+    },
+    "ISIC_0277543-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0277543-color-0-order-2.png",
+      "sha256": "f73f1354aaa063073fafd376fc70e363be904a551b45e69c31d8057ff0d0e0cb"
+    },
+    "ISIC_0274169-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0274169-color-0-order-1.png",
+      "sha256": "186322d3c6162bc0f02fcaf1dcc6b8e837367266dc8cb8dc0f083d62f9018a27"
+    },
+    "ISIC_0274169-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0274169-color-0-order-2.png",
+      "sha256": "2b5a1bbf748110477b4faa69e5d06b57844e62959ff8243164dadc8da3d7385d"
+    },
+    "ISIC_0298427-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0298427-color-0-order-1.png",
+      "sha256": "703463d727b03b8b1dcc1d65f0a66615f37ccfcdc522917bbc4e8556707ded8b"
+    },
+    "ISIC_0298427-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0298427-color-0-order-2.png",
+      "sha256": "d33f94ff19ba146614fcd01a507f2402fe2775c53f9de7d1924947f58438c37e"
+    },
+    "ISIC_0162096-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0162096-color-0-order-1.png",
+      "sha256": "4da3c327ba44e80210319747ef885e9e6807c3f9cbbbf2175acbb75bc285434c"
+    },
+    "ISIC_0162096-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0162096-color-0-order-2.png",
+      "sha256": "0e5d06303cf9e9cb3d327da60dd8a93f95be020168d4fcf76c2b1cdc2cd5f201"
+    },
+    "ISIC_0192611-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0192611-color-0-order-1.png",
+      "sha256": "5f4b8ea3fd803b78c33dbcc7472eefde6d204d154bef6d905c5546aced1536ba"
+    },
+    "ISIC_0192611-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0192611-color-0-order-2.png",
+      "sha256": "4958a2e8d56bf4d77a954fdeee96e316704b590caf88d327761fd98d1875df47"
+    },
+    "ISIC_0203697-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0203697-color-0-order-1.png",
+      "sha256": "ddca7ea93a16339fc30445cd7d4270abc3fa1693071fab7adb00e529fb770b26"
+    },
+    "ISIC_0203697-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0203697-color-0-order-2.png",
+      "sha256": "1d6a21d44d2651b8565fbfca266ad053189c38e72aebe3665a9522efd1022e81"
+    },
+    "ISIC_0130292-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0130292-color-0-order-1.png",
+      "sha256": "37dc5c9d215b645962f57c01632f42e33338053979a77aeb00b1ede1a06ff6a8"
+    },
+    "ISIC_0130292-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0130292-color-0-order-2.png",
+      "sha256": "587bfd808787210ba7bf836329ed62199c8267db9bd20caffd6b3e86d2cdb7ba"
+    },
+    "ISIC_0222524-color-0-order-1": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0222524-color-0-order-1.png",
+      "sha256": "5eb4d477d453ca0a1812c5ff7e64911b79ef72222ef3247529677509c21600d3"
+    },
+    "ISIC_0222524-color-0-order-2": {
+      "file": "nano-twin-comparison/archive-color/ISIC_0222524-color-0-order-2.png",
+      "sha256": "c4dbf3c9863c340c1626583bc86892943cced24900c4b5cb429f2a4505498447"
+    }
+  },
+  "calls": [
+    {
+      "arm": 1,
+      "imageId": "ISIC_0125850-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0125850-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0125850-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0125850-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0203027-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0203027-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0203027-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0203027-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0133792-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0133792-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0133792-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0133792-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0092909-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0092909-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0092909-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0092909-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0176975-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0176975-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0176975-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0176975-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0287312-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0287312-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0287312-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0287312-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0090813-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0090813-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0090813-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0090813-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0097703-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0097703-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0097703-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0097703-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0288406-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0288406-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0288406-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0288406-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0187977-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0187977-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0187977-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0187977-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0225363-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0225363-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0225363-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0225363-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0078863-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0078863-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0078863-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0078863-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0277406-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0277406-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0277406-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0277406-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0126602-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0126602-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0126602-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0126602-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0247991-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0247991-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0247991-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0247991-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0142529-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0142529-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0142529-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0142529-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0277780-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0277780-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0277780-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0277780-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0282184-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0282184-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0282184-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0282184-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0281159-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0281159-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0281159-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0281159-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0293461-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0293461-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0293461-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0293461-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0261037-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0261037-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0261037-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0261037-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0206658-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0206658-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0206658-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0206658-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0254810-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0254810-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0254810-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0254810-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0206827-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0206827-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0206827-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0206827-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0119840-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0119840-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0119840-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0119840-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0109216-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0109216-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0109216-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0109216-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0078555-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0078555-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0078555-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0078555-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0120066-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0120066-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0120066-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0120066-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0148912-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0148912-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0148912-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0148912-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0298148-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0298148-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0298148-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0298148-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0076767-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0076767-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0076767-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0076767-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0249753-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0249753-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0249753-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0249753-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0159161-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0159161-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0159161-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0159161-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0297635-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0297635-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0297635-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0297635-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0103374-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0103374-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0103374-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0103374-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0147311-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0147311-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0147311-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0147311-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0251739-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0251739-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0251739-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0251739-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0213906-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0213906-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0213906-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0213906-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0151095-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0151095-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0151095-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0151095-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0095892-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0095892-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0095892-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0095892-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0199232-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0199232-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0199232-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0199232-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0102299-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0102299-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0102299-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0102299-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0170246-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0170246-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0170246-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0170246-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0277543-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0277543-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0277543-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0277543-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0274169-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0274169-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0274169-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0274169-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0298427-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0298427-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0298427-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0298427-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0162096-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0162096-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0162096-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0162096-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0192611-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0192611-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0192611-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0192611-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0203697-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0203697-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0203697-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0203697-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0130292-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0130292-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0130292-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0130292-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0222524-color-0-order-1",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0222524-color-0-order-1"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "arm": 1,
+      "imageId": "ISIC_0222524-color-0-order-2",
+      "question": "color",
+      "parts": [
+        {
+          "image": "ISIC_0222524-color-0-order-2"
+        },
+        {
+          "text": "Look only at the visible spots labeled 1 and 2. Are spot 1 and spot 2 the same or different? Ignore their numbered labels. Answer same or different."
+        }
+      ],
+      "constraint": {
+        "type": "object",
+        "required": [
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "same",
+              "different"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "orders": [
+        "ISIC_0125850-color-0-order-1",
+        "ISIC_0125850-color-0-order-2"
+      ],
+      "id": "ISIC_0125850-color-0",
+      "question": "color",
+      "imageId": "ISIC_0125850",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0203027-color-0-order-1",
+        "ISIC_0203027-color-0-order-2"
+      ],
+      "id": "ISIC_0203027-color-0",
+      "question": "color",
+      "imageId": "ISIC_0203027",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0133792-color-0-order-1",
+        "ISIC_0133792-color-0-order-2"
+      ],
+      "id": "ISIC_0133792-color-0",
+      "question": "color",
+      "imageId": "ISIC_0133792",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0092909-color-0-order-1",
+        "ISIC_0092909-color-0-order-2"
+      ],
+      "id": "ISIC_0092909-color-0",
+      "question": "color",
+      "imageId": "ISIC_0092909",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0176975-color-0-order-1",
+        "ISIC_0176975-color-0-order-2"
+      ],
+      "id": "ISIC_0176975-color-0",
+      "question": "color",
+      "imageId": "ISIC_0176975",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0287312-color-0-order-1",
+        "ISIC_0287312-color-0-order-2"
+      ],
+      "id": "ISIC_0287312-color-0",
+      "question": "color",
+      "imageId": "ISIC_0287312",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0090813-color-0-order-1",
+        "ISIC_0090813-color-0-order-2"
+      ],
+      "id": "ISIC_0090813-color-0",
+      "question": "color",
+      "imageId": "ISIC_0090813",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0097703-color-0-order-1",
+        "ISIC_0097703-color-0-order-2"
+      ],
+      "id": "ISIC_0097703-color-0",
+      "question": "color",
+      "imageId": "ISIC_0097703",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0288406-color-0-order-1",
+        "ISIC_0288406-color-0-order-2"
+      ],
+      "id": "ISIC_0288406-color-0",
+      "question": "color",
+      "imageId": "ISIC_0288406",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0187977-color-0-order-1",
+        "ISIC_0187977-color-0-order-2"
+      ],
+      "id": "ISIC_0187977-color-0",
+      "question": "color",
+      "imageId": "ISIC_0187977",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0225363-color-0-order-1",
+        "ISIC_0225363-color-0-order-2"
+      ],
+      "id": "ISIC_0225363-color-0",
+      "question": "color",
+      "imageId": "ISIC_0225363",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0078863-color-0-order-1",
+        "ISIC_0078863-color-0-order-2"
+      ],
+      "id": "ISIC_0078863-color-0",
+      "question": "color",
+      "imageId": "ISIC_0078863",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0277406-color-0-order-1",
+        "ISIC_0277406-color-0-order-2"
+      ],
+      "id": "ISIC_0277406-color-0",
+      "question": "color",
+      "imageId": "ISIC_0277406",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0126602-color-0-order-1",
+        "ISIC_0126602-color-0-order-2"
+      ],
+      "id": "ISIC_0126602-color-0",
+      "question": "color",
+      "imageId": "ISIC_0126602",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0247991-color-0-order-1",
+        "ISIC_0247991-color-0-order-2"
+      ],
+      "id": "ISIC_0247991-color-0",
+      "question": "color",
+      "imageId": "ISIC_0247991",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0142529-color-0-order-1",
+        "ISIC_0142529-color-0-order-2"
+      ],
+      "id": "ISIC_0142529-color-0",
+      "question": "color",
+      "imageId": "ISIC_0142529",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0277780-color-0-order-1",
+        "ISIC_0277780-color-0-order-2"
+      ],
+      "id": "ISIC_0277780-color-0",
+      "question": "color",
+      "imageId": "ISIC_0277780",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0282184-color-0-order-1",
+        "ISIC_0282184-color-0-order-2"
+      ],
+      "id": "ISIC_0282184-color-0",
+      "question": "color",
+      "imageId": "ISIC_0282184",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0281159-color-0-order-1",
+        "ISIC_0281159-color-0-order-2"
+      ],
+      "id": "ISIC_0281159-color-0",
+      "question": "color",
+      "imageId": "ISIC_0281159",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0293461-color-0-order-1",
+        "ISIC_0293461-color-0-order-2"
+      ],
+      "id": "ISIC_0293461-color-0",
+      "question": "color",
+      "imageId": "ISIC_0293461",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0261037-color-0-order-1",
+        "ISIC_0261037-color-0-order-2"
+      ],
+      "id": "ISIC_0261037-color-0",
+      "question": "color",
+      "imageId": "ISIC_0261037",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0206658-color-0-order-1",
+        "ISIC_0206658-color-0-order-2"
+      ],
+      "id": "ISIC_0206658-color-0",
+      "question": "color",
+      "imageId": "ISIC_0206658",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0254810-color-0-order-1",
+        "ISIC_0254810-color-0-order-2"
+      ],
+      "id": "ISIC_0254810-color-0",
+      "question": "color",
+      "imageId": "ISIC_0254810",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0206827-color-0-order-1",
+        "ISIC_0206827-color-0-order-2"
+      ],
+      "id": "ISIC_0206827-color-0",
+      "question": "color",
+      "imageId": "ISIC_0206827",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0119840-color-0-order-1",
+        "ISIC_0119840-color-0-order-2"
+      ],
+      "id": "ISIC_0119840-color-0",
+      "question": "color",
+      "imageId": "ISIC_0119840",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0109216-color-0-order-1",
+        "ISIC_0109216-color-0-order-2"
+      ],
+      "id": "ISIC_0109216-color-0",
+      "question": "color",
+      "imageId": "ISIC_0109216",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0078555-color-0-order-1",
+        "ISIC_0078555-color-0-order-2"
+      ],
+      "id": "ISIC_0078555-color-0",
+      "question": "color",
+      "imageId": "ISIC_0078555",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0120066-color-0-order-1",
+        "ISIC_0120066-color-0-order-2"
+      ],
+      "id": "ISIC_0120066-color-0",
+      "question": "color",
+      "imageId": "ISIC_0120066",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0148912-color-0-order-1",
+        "ISIC_0148912-color-0-order-2"
+      ],
+      "id": "ISIC_0148912-color-0",
+      "question": "color",
+      "imageId": "ISIC_0148912",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0298148-color-0-order-1",
+        "ISIC_0298148-color-0-order-2"
+      ],
+      "id": "ISIC_0298148-color-0",
+      "question": "color",
+      "imageId": "ISIC_0298148",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0076767-color-0-order-1",
+        "ISIC_0076767-color-0-order-2"
+      ],
+      "id": "ISIC_0076767-color-0",
+      "question": "color",
+      "imageId": "ISIC_0076767",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0249753-color-0-order-1",
+        "ISIC_0249753-color-0-order-2"
+      ],
+      "id": "ISIC_0249753-color-0",
+      "question": "color",
+      "imageId": "ISIC_0249753",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0159161-color-0-order-1",
+        "ISIC_0159161-color-0-order-2"
+      ],
+      "id": "ISIC_0159161-color-0",
+      "question": "color",
+      "imageId": "ISIC_0159161",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0297635-color-0-order-1",
+        "ISIC_0297635-color-0-order-2"
+      ],
+      "id": "ISIC_0297635-color-0",
+      "question": "color",
+      "imageId": "ISIC_0297635",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0103374-color-0-order-1",
+        "ISIC_0103374-color-0-order-2"
+      ],
+      "id": "ISIC_0103374-color-0",
+      "question": "color",
+      "imageId": "ISIC_0103374",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0147311-color-0-order-1",
+        "ISIC_0147311-color-0-order-2"
+      ],
+      "id": "ISIC_0147311-color-0",
+      "question": "color",
+      "imageId": "ISIC_0147311",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0251739-color-0-order-1",
+        "ISIC_0251739-color-0-order-2"
+      ],
+      "id": "ISIC_0251739-color-0",
+      "question": "color",
+      "imageId": "ISIC_0251739",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0213906-color-0-order-1",
+        "ISIC_0213906-color-0-order-2"
+      ],
+      "id": "ISIC_0213906-color-0",
+      "question": "color",
+      "imageId": "ISIC_0213906",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0151095-color-0-order-1",
+        "ISIC_0151095-color-0-order-2"
+      ],
+      "id": "ISIC_0151095-color-0",
+      "question": "color",
+      "imageId": "ISIC_0151095",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0095892-color-0-order-1",
+        "ISIC_0095892-color-0-order-2"
+      ],
+      "id": "ISIC_0095892-color-0",
+      "question": "color",
+      "imageId": "ISIC_0095892",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0199232-color-0-order-1",
+        "ISIC_0199232-color-0-order-2"
+      ],
+      "id": "ISIC_0199232-color-0",
+      "question": "color",
+      "imageId": "ISIC_0199232",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0102299-color-0-order-1",
+        "ISIC_0102299-color-0-order-2"
+      ],
+      "id": "ISIC_0102299-color-0",
+      "question": "color",
+      "imageId": "ISIC_0102299",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0170246-color-0-order-1",
+        "ISIC_0170246-color-0-order-2"
+      ],
+      "id": "ISIC_0170246-color-0",
+      "question": "color",
+      "imageId": "ISIC_0170246",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0277543-color-0-order-1",
+        "ISIC_0277543-color-0-order-2"
+      ],
+      "id": "ISIC_0277543-color-0",
+      "question": "color",
+      "imageId": "ISIC_0277543",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0274169-color-0-order-1",
+        "ISIC_0274169-color-0-order-2"
+      ],
+      "id": "ISIC_0274169-color-0",
+      "question": "color",
+      "imageId": "ISIC_0274169",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0298427-color-0-order-1",
+        "ISIC_0298427-color-0-order-2"
+      ],
+      "id": "ISIC_0298427-color-0",
+      "question": "color",
+      "imageId": "ISIC_0298427",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0162096-color-0-order-1",
+        "ISIC_0162096-color-0-order-2"
+      ],
+      "id": "ISIC_0162096-color-0",
+      "question": "color",
+      "imageId": "ISIC_0162096",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0192611-color-0-order-1",
+        "ISIC_0192611-color-0-order-2"
+      ],
+      "id": "ISIC_0192611-color-0",
+      "question": "color",
+      "imageId": "ISIC_0192611",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0203697-color-0-order-1",
+        "ISIC_0203697-color-0-order-2"
+      ],
+      "id": "ISIC_0203697-color-0",
+      "question": "color",
+      "imageId": "ISIC_0203697",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0130292-color-0-order-1",
+        "ISIC_0130292-color-0-order-2"
+      ],
+      "id": "ISIC_0130292-color-0",
+      "question": "color",
+      "imageId": "ISIC_0130292",
+      "axis": 0
+    },
+    {
+      "orders": [
+        "ISIC_0222524-color-0-order-1",
+        "ISIC_0222524-color-0-order-2"
+      ],
+      "id": "ISIC_0222524-color-0",
+      "question": "color",
+      "imageId": "ISIC_0222524",
+      "axis": 0
+    }
+  ],
+  "targets": [
+    {
+      "imageId": "ISIC_0106274",
+      "answer": "yes",
+      "rejection": [
+        "unstable area",
+        "boundary touches frame"
+      ]
+    },
+    {
+      "imageId": "ISIC_0125850",
+      "answer": "yes",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0203027",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0133792",
+      "answer": "yes",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0092909",
+      "answer": "yes",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0176975",
+      "answer": "yes",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0287312",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0090813",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0097703",
+      "answer": "yes",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0208158",
+      "answer": "no",
+      "rejection": [
+        "unstable axis ratio"
+      ]
+    },
+    {
+      "imageId": "ISIC_0115504",
+      "answer": "no",
+      "rejection": [
+        "unstable axis ratio"
+      ]
+    },
+    {
+      "imageId": "ISIC_0288406",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0187977",
+      "answer": "yes",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0225363",
+      "answer": "yes",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0078863",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0277406",
+      "answer": "yes",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0194912",
+      "answer": "no",
+      "rejection": [
+        "unstable axis ratio"
+      ]
+    },
+    {
+      "imageId": "ISIC_0126602",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0192303",
+      "answer": "no",
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area",
+        "boundary touches frame"
+      ]
+    },
+    {
+      "imageId": "ISIC_0247991",
+      "answer": "yes",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0142529",
+      "answer": "yes",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0277780",
+      "answer": "yes",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0282184",
+      "answer": "yes",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0281159",
+      "answer": "yes",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0265104",
+      "answer": "no",
+      "rejection": [
+        "unstable axis ratio"
+      ]
+    },
+    {
+      "imageId": "ISIC_0253529",
+      "answer": "no",
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area"
+      ]
+    },
+    {
+      "imageId": "ISIC_0293461",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0261037",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0226645",
+      "answer": "no",
+      "rejection": [
+        "unstable axis ratio"
+      ]
+    },
+    {
+      "imageId": "ISIC_0206658",
+      "answer": "yes",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0254810",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0206827",
+      "answer": "yes",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0119840",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0109216",
+      "answer": "yes",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0078555",
+      "answer": "yes",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0120066",
+      "answer": "yes",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0148912",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0298148",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0100445",
+      "answer": "no",
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area"
+      ]
+    },
+    {
+      "imageId": "ISIC_0076767",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0249753",
+      "answer": "yes",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0159161",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0297635",
+      "answer": "yes",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0297492",
+      "answer": "no",
+      "rejection": [
+        "unstable axis ratio"
+      ]
+    },
+    {
+      "imageId": "ISIC_0103374",
+      "answer": "yes",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0147311",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0251739",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0213906",
+      "answer": "yes",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0151095",
+      "answer": "yes",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0095892",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0199232",
+      "answer": "yes",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0102299",
+      "answer": "yes",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0170246",
+      "answer": "yes",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0277543",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0274169",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0298427",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0200550",
+      "answer": "no",
+      "rejection": [
+        "unstable axis ratio"
+      ]
+    },
+    {
+      "imageId": "ISIC_0162096",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0264058",
+      "answer": "no",
+      "rejection": [
+        "unstable axis ratio"
+      ]
+    },
+    {
+      "imageId": "ISIC_0192611",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0203697",
+      "answer": "yes",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0130292",
+      "answer": "no",
+      "rejection": []
+    },
+    {
+      "imageId": "ISIC_0222524",
+      "answer": "yes",
+      "rejection": []
+    }
+  ],
+  "options": {
+    "expectedInputs": [
+      {
+        "type": "text",
+        "languages": [
+          "en"
+        ]
+      },
+      {
+        "type": "image"
+      }
+    ],
+    "expectedOutputs": [
+      {
+        "type": "text",
+        "languages": [
+          "en"
+        ]
+      }
+    ]
+  }
+}

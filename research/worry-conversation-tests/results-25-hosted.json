@@ -1,0 +1,78 @@
+[
+ {
+  "case": "noor",
+  "concern": "Not knowing what it is",
+  "appointment": "In 3 to 4 weeks",
+  "changed": "Not sure",
+  "decisions": {
+   "A": "agree",
+   "B": "disagree",
+   "C": "agree"
+  },
+  "choices": [
+   "What should I ask the dermatologist?",
+   "What happens at the appointment?",
+   "What should I ask the dermatologist?"
+  ],
+  "turns": [
+   {
+    "step": "first",
+    "seconds": 32.1,
+    "read": "Cloud AI read: Get help with anxiety, fear or panic, NHS · How To Prepare for a Doctor's Appointment, National Institute on Aging",
+    "reply": "Cloud AI · may contain mistakes Since this is a practice run, we can focus on how to prepare for a real visit. The uncertainty of not knowing what a spot is can be difficult. With an appointment 3 to 4 weeks away, you can use the time to get ready. Try making a list of questions, putting the most important ones at the top. You might also ask a friend to come with you to take notes. Keep your appointment, and contact your clinic if anything changes or worries you. Cloud AI read: Get help with anxiety, fear or panic, NHS · How To Prepare for a Doctor's Appointment, National Institute on Aging",
+    "questionsInReply": 0
+   },
+   {
+    "step": "What should I ask the dermatologist?",
+    "seconds": 13.4,
+    "read": "",
+    "reply": "Cloud AI · may contain mistakes Since the app will turn your notes into questions, you can use the next few weeks to think of other things to ask. You might want to ask what tests you might need during the visit. It is also helpful to ask when you can expect any results and who will contact you. You could also ask what to do if you have more questions after you leave. Writing these down now can help you feel more prepared.",
+    "questionsInReply": 0,
+    "appQuestions": [
+     "How can I tell whether it's changing?",
+     "Can you look at the edge with me?",
+     "What should I do if something changes in the weeks before my appointment?"
+    ]
+   },
+   {
+    "step": "What happens at the appointment?",
+    "seconds": 21.5,
+    "read": "Cloud AI read: Tests and next steps for melanoma skin cancer, NHS",
+    "reply": "Cloud AI · may contain mistakes At your appointment, the specialist will check your skin and ask about any changes you have noticed. They might use a magnifying device to look at the spot more closely. Sometimes, they may cut out the spot and a small area of skin around it to send to a lab for checking. This is called a biopsy. Knowing what to expect can help make the next few weeks of waiting a little easier. Cloud AI read: Tests and next steps for melanoma skin cancer, NHS",
+    "questionsInReply": 0
+   },
+   {
+    "step": "What should I ask the dermatologist?",
+    "skipped": "not offered"
+   }
+  ],
+  "rejected": 0,
+  "failures": [],
+  "planTell": [
+   "I'm not sure whether it has changed.",
+   "It doesn't itch, bleed, crust or hurt.",
+   "I've had it for a while.",
+   "It looks like my other spots.",
+   "I think it's 6 mm or smaller.",
+   "Both halves look about the same to me.",
+   "Parts of the edge look ragged or blurred to me.",
+   "It looks like one even colour to me."
+  ],
+  "planQuestions": [
+   "How can I tell whether it's changing?",
+   "Can you look at the edge with me?",
+   "What should I do if something changes in the weeks before my appointment?",
+   "When will I know more?",
+   "What tests might I need during this visit?",
+   "When can I expect to get my results?"
+  ],
+  "planItems": [
+   "Cloud AI While you wait Plan your route to the clinic so you arrive on time. Arrange for time off work for the day of your visit.",
+   "Cloud AI Bring or write down Bring a list of all the medicines you take. Ask a friend to come with you to take notes.",
+   "From your answers Tell the clinic I'm not sure whether it has changed. It doesn't itch, bleed, crust or hurt. I've had it for a while. It looks like my other spots. I think it's 6 mm or smaller. Both halves look about the same to me. Parts of the edge look ragged or blurred to me. It looks like one even colour to me.",
+   "Your questions first, then cloud AI's My questions How can I tell whether it's changing? Can you look at the edge with me? What should I do if something changes in the weeks before my appointment? When will I know more? What tests might I need during this visit? When can I expect to get my results?"
+  ],
+  "planSeconds": 13.1,
+  "planFailed": false
+ }
+]

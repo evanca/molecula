@@ -1,0 +1,627 @@
+{
+  "threshold": 0.09360929043808047,
+  "trainingManifestSha256": "d31079f097417e315efe5ad575dc773189a93f50aaf10bb1c14288b8f4a3efa1",
+  "codeSha256": {
+    "trained_outline.py": "7b2b78e1f05a23fe8cc6035507305f0af5353ee666b5805e1ba3e884cba2e576",
+    "evaluate_trained_outline.py": "5e2e1626743b0f3577c0d054a81bcc7b3bcb3cc15789171c583dbdd3f4defc56",
+    "evaluate_smoothed_shape.py": "92821438d8fe9e1daa6c8cb8ea8f075a35296e595380da5b66f3a8bf79cd4f56"
+  },
+  "baselineSha256": {
+    "geometry-scores.json": "1f29a9a6f60e38246842b2f356c736ed841eb699554aac44d186ff52844255cf",
+    "earlier-geometry-scores.json": "1f48a76425a7083bbcd4c91689c03ac9920f1adc28dd403863c97106ef885648"
+  },
+  "replication": {
+    "metrics": {
+      "scorable": 21,
+      "correct": 12,
+      "accuracy": 0.5714285714285714,
+      "balancedAccuracy": 0.5727272727272728,
+      "coverage": 0.7619047619047619,
+      "intervals95": {
+        "accuracy": [
+          0.38095238095238093,
+          0.7619047619047619
+        ],
+        "balancedAccuracy": [
+          0.3727272727272727,
+          0.7681818181818182
+        ],
+        "coverage": [
+          0.5714285714285714,
+          0.9523809523809523
+        ]
+      }
+    },
+    "bothCannotAssess": 5,
+    "answeredUnassessable": 1,
+    "photos": [
+      {
+        "name": "PAT_2162_4820_913.png",
+        "reference": "no",
+        "bothCannotAssess": false,
+        "answerGiven": "no",
+        "loss": 0.050531058899259684,
+        "rejection": []
+      },
+      {
+        "name": "PAT_1597_2666_130.png",
+        "reference": "no",
+        "bothCannotAssess": false,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "name": "PAT_1197_713_520.png",
+        "reference": null,
+        "bothCannotAssess": true,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "name": "PAT_1401_1373_881.png",
+        "reference": "yes",
+        "bothCannotAssess": false,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across probability cutoffs"
+        ]
+      },
+      {
+        "name": "PAT_1215_752_707.png",
+        "reference": null,
+        "bothCannotAssess": true,
+        "answerGiven": "yes",
+        "loss": 0.1420664206642066,
+        "rejection": []
+      },
+      {
+        "name": "PAT_900_1711_622.png",
+        "reference": null,
+        "bothCannotAssess": true,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across probability cutoffs"
+        ]
+      },
+      {
+        "name": "PAT_884_1683_538.png",
+        "reference": "yes",
+        "bothCannotAssess": false,
+        "answerGiven": "yes",
+        "loss": 0.12048192771084343,
+        "rejection": []
+      },
+      {
+        "name": "PAT_1345_1223_175.png",
+        "reference": "yes",
+        "bothCannotAssess": false,
+        "answerGiven": "no",
+        "loss": 0.05498633879781423,
+        "rejection": []
+      },
+      {
+        "name": "PAT_1109_437_254.png",
+        "reference": "no",
+        "bothCannotAssess": false,
+        "answerGiven": "no",
+        "loss": 0.037480063795853225,
+        "rejection": []
+      },
+      {
+        "name": "PAT_333_702_840.png",
+        "reference": "yes",
+        "bothCannotAssess": false,
+        "answerGiven": "yes",
+        "loss": 0.09588575314518866,
+        "rejection": []
+      },
+      {
+        "name": "PAT_1735_3241_207.png",
+        "reference": null,
+        "bothCannotAssess": true,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across probability cutoffs"
+        ]
+      },
+      {
+        "name": "PAT_1940_3901_900.png",
+        "reference": null,
+        "bothCannotAssess": false,
+        "answerGiven": "yes",
+        "loss": 0.25735294117647056,
+        "rejection": []
+      },
+      {
+        "name": "PAT_622_1185_922.png",
+        "reference": "yes",
+        "bothCannotAssess": false,
+        "answerGiven": "yes",
+        "loss": 0.11228197674418605,
+        "rejection": []
+      },
+      {
+        "name": "PAT_2159_4792_718.png",
+        "reference": null,
+        "bothCannotAssess": false,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "name": "PAT_614_1166_885.png",
+        "reference": "yes",
+        "bothCannotAssess": false,
+        "answerGiven": "yes",
+        "loss": 0.19883916869500096,
+        "rejection": []
+      },
+      {
+        "name": "PAT_1914_3821_427.png",
+        "reference": "no",
+        "bothCannotAssess": false,
+        "answerGiven": "no",
+        "loss": 0.039636127355425654,
+        "rejection": []
+      },
+      {
+        "name": "PAT_465_901_627.png",
+        "reference": "no",
+        "bothCannotAssess": false,
+        "answerGiven": "no",
+        "loss": 0.038024971623155546,
+        "rejection": []
+      },
+      {
+        "name": "PAT_756_1496_599.png",
+        "reference": "no",
+        "bothCannotAssess": false,
+        "answerGiven": "yes",
+        "loss": 0.09442379182156135,
+        "rejection": []
+      },
+      {
+        "name": "PAT_486_929_274.png",
+        "reference": "yes",
+        "bothCannotAssess": false,
+        "answerGiven": "yes",
+        "loss": 0.23986697152359182,
+        "rejection": []
+      },
+      {
+        "name": "PAT_1288_1003_553.png",
+        "reference": "no",
+        "bothCannotAssess": false,
+        "answerGiven": "no",
+        "loss": 0.027752909579230045,
+        "rejection": []
+      },
+      {
+        "name": "PAT_471_909_353.png",
+        "reference": "yes",
+        "bothCannotAssess": false,
+        "answerGiven": "yes",
+        "loss": 0.30645531817137606,
+        "rejection": []
+      },
+      {
+        "name": "PAT_286_1459_666.png",
+        "reference": null,
+        "bothCannotAssess": true,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across probability cutoffs"
+        ]
+      },
+      {
+        "name": "PAT_1089_375_677.png",
+        "reference": "no",
+        "bothCannotAssess": false,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across probability cutoffs"
+        ]
+      },
+      {
+        "name": "PAT_801_1518_78.png",
+        "reference": "yes",
+        "bothCannotAssess": false,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "name": "PAT_100_393_898.png",
+        "reference": null,
+        "bothCannotAssess": false,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across probability cutoffs"
+        ]
+      },
+      {
+        "name": "PAT_1216_759_365.png",
+        "reference": null,
+        "bothCannotAssess": false,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across probability cutoffs"
+        ]
+      },
+      {
+        "name": "PAT_1333_1177_261.png",
+        "reference": "no",
+        "bothCannotAssess": false,
+        "answerGiven": "yes",
+        "loss": 0.17944785276073616,
+        "rejection": []
+      },
+      {
+        "name": "PAT_966_1825_584.png",
+        "reference": "yes",
+        "bothCannotAssess": false,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "name": "PAT_1364_1246_143.png",
+        "reference": "no",
+        "bothCannotAssess": false,
+        "answerGiven": "no",
+        "loss": 0.06233207952713593,
+        "rejection": []
+      },
+      {
+        "name": "PAT_995_1867_165.png",
+        "reference": null,
+        "bothCannotAssess": false,
+        "answerGiven": "yes",
+        "loss": 0.21287908625443086,
+        "rejection": []
+      },
+      {
+        "name": "PAT_70_107_155.png",
+        "reference": "yes",
+        "bothCannotAssess": false,
+        "answerGiven": "no",
+        "loss": 0.08571428571428574,
+        "rejection": []
+      }
+    ]
+  },
+  "earlier": {
+    "metrics": {
+      "scorable": 24,
+      "correct": 12,
+      "accuracy": 0.5,
+      "balancedAccuracy": 0.4888888888888889,
+      "coverage": 0.7916666666666666,
+      "intervals95": {
+        "accuracy": [
+          0.2916666666666667,
+          0.7083333333333334
+        ],
+        "balancedAccuracy": [
+          0.28888888888888886,
+          0.7
+        ],
+        "coverage": [
+          0.625,
+          0.9583333333333334
+        ]
+      }
+    },
+    "bothCannotAssess": 2,
+    "answeredUnassessable": 2,
+    "photos": [
+      {
+        "name": "PAT_1245_844_471.png",
+        "reference": "no",
+        "bothCannotAssess": false,
+        "answerGiven": "yes",
+        "loss": 0.2088607594936709,
+        "rejection": []
+      },
+      {
+        "name": "PAT_1754_3308_783.png",
+        "reference": null,
+        "bothCannotAssess": false,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across probability cutoffs"
+        ]
+      },
+      {
+        "name": "PAT_719_1361_234.png",
+        "reference": "yes",
+        "bothCannotAssess": false,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "name": "PAT_615_1167_722.png",
+        "reference": "no",
+        "bothCannotAssess": false,
+        "answerGiven": "no",
+        "loss": 0.05542922114837978,
+        "rejection": []
+      },
+      {
+        "name": "PAT_1624_2807_679.png",
+        "reference": "no",
+        "bothCannotAssess": false,
+        "answerGiven": "yes",
+        "loss": 0.2058420812414422,
+        "rejection": []
+      },
+      {
+        "name": "PAT_1308_1095_117.png",
+        "reference": "no",
+        "bothCannotAssess": false,
+        "answerGiven": "yes",
+        "loss": 0.18642048838594405,
+        "rejection": []
+      },
+      {
+        "name": "PAT_1350_1230_878.png",
+        "reference": "no",
+        "bothCannotAssess": false,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "name": "PAT_641_3704_317.png",
+        "reference": "no",
+        "bothCannotAssess": false,
+        "answerGiven": "no",
+        "loss": 0.04657387580299788,
+        "rejection": []
+      },
+      {
+        "name": "PAT_115_1138_870.png",
+        "reference": "yes",
+        "bothCannotAssess": false,
+        "answerGiven": "yes",
+        "loss": 0.1303939962476548,
+        "rejection": []
+      },
+      {
+        "name": "PAT_433_852_20.png",
+        "reference": "no",
+        "bothCannotAssess": false,
+        "answerGiven": "no",
+        "loss": 0.055333333333333345,
+        "rejection": []
+      },
+      {
+        "name": "PAT_746_1407_708.png",
+        "reference": "yes",
+        "bothCannotAssess": false,
+        "answerGiven": "no",
+        "loss": 0.08742386241490507,
+        "rejection": []
+      },
+      {
+        "name": "PAT_61_299_74.png",
+        "reference": "no",
+        "bothCannotAssess": false,
+        "answerGiven": "yes",
+        "loss": 0.3519882179675994,
+        "rejection": []
+      },
+      {
+        "name": "PAT_1803_3463_639.png",
+        "reference": null,
+        "bothCannotAssess": false,
+        "answerGiven": "no",
+        "loss": 0.08594657375145176,
+        "rejection": []
+      },
+      {
+        "name": "PAT_1520_1777_935.png",
+        "reference": null,
+        "bothCannotAssess": false,
+        "answerGiven": "no",
+        "loss": 0.057137047580317235,
+        "rejection": []
+      },
+      {
+        "name": "PAT_798_1529_282.png",
+        "reference": "no",
+        "bothCannotAssess": false,
+        "answerGiven": "no",
+        "loss": 0.06409458618543873,
+        "rejection": []
+      },
+      {
+        "name": "PAT_717_1347_899.png",
+        "reference": null,
+        "bothCannotAssess": true,
+        "answerGiven": "yes",
+        "loss": 0.10237068965517238,
+        "rejection": []
+      },
+      {
+        "name": "PAT_1568_2454_468.png",
+        "reference": "yes",
+        "bothCannotAssess": false,
+        "answerGiven": "yes",
+        "loss": 0.27361167409809484,
+        "rejection": []
+      },
+      {
+        "name": "PAT_1514_1760_35.png",
+        "reference": "no",
+        "bothCannotAssess": false,
+        "answerGiven": "no",
+        "loss": 0.055077452667814164,
+        "rejection": []
+      },
+      {
+        "name": "PAT_1516_1765_530.png",
+        "reference": "no",
+        "bothCannotAssess": false,
+        "answerGiven": "no",
+        "loss": 0.041581458759372913,
+        "rejection": []
+      },
+      {
+        "name": "PAT_2161_4819_719.png",
+        "reference": null,
+        "bothCannotAssess": false,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "name": "PAT_262_402_14.png",
+        "reference": "yes",
+        "bothCannotAssess": false,
+        "answerGiven": "yes",
+        "loss": 0.1113010040589617,
+        "rejection": []
+      },
+      {
+        "name": "PAT_2062_4397_39.png",
+        "reference": "no",
+        "bothCannotAssess": false,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across probability cutoffs"
+        ]
+      },
+      {
+        "name": "PAT_1326_1156_139.png",
+        "reference": "no",
+        "bothCannotAssess": false,
+        "answerGiven": "no",
+        "loss": 0.04565030146425497,
+        "rejection": []
+      },
+      {
+        "name": "PAT_1648_2902_292.png",
+        "reference": null,
+        "bothCannotAssess": true,
+        "answerGiven": "yes",
+        "loss": 0.1378498561339262,
+        "rejection": []
+      },
+      {
+        "name": "PAT_2144_4738_120.png",
+        "reference": "no",
+        "bothCannotAssess": false,
+        "answerGiven": "no",
+        "loss": 0.03367158671586712,
+        "rejection": []
+      },
+      {
+        "name": "PAT_1907_3801_88.png",
+        "reference": null,
+        "bothCannotAssess": false,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline unstable across probability cutoffs"
+        ]
+      },
+      {
+        "name": "PAT_1591_2648_723.png",
+        "reference": "yes",
+        "bothCannotAssess": false,
+        "answerGiven": "no",
+        "loss": 0.08652060898626068,
+        "rejection": []
+      },
+      {
+        "name": "PAT_1148_542_708.png",
+        "reference": "no",
+        "bothCannotAssess": false,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      },
+      {
+        "name": "PAT_890_1693_904.png",
+        "reference": null,
+        "bothCannotAssess": false,
+        "answerGiven": "no",
+        "loss": 0.09320637245925656,
+        "rejection": []
+      },
+      {
+        "name": "PAT_1614_2747_533.png",
+        "reference": null,
+        "bothCannotAssess": false,
+        "answerGiven": "no",
+        "loss": 0.08838869063958277,
+        "rejection": []
+      },
+      {
+        "name": "PAT_2042_4301_636.png",
+        "reference": null,
+        "bothCannotAssess": false,
+        "answerGiven": "yes",
+        "loss": 0.2519904458598726,
+        "rejection": []
+      },
+      {
+        "name": "PAT_495_941_26.png",
+        "reference": "yes",
+        "bothCannotAssess": false,
+        "answerGiven": "yes",
+        "loss": 0.35353946297803096,
+        "rejection": []
+      },
+      {
+        "name": "PAT_1689_3077_411.png",
+        "reference": "yes",
+        "bothCannotAssess": false,
+        "answerGiven": "no",
+        "loss": 0.08146911519198663,
+        "rejection": []
+      },
+      {
+        "name": "PAT_656_1246_489.png",
+        "reference": "yes",
+        "bothCannotAssess": false,
+        "answerGiven": "cannot assess",
+        "loss": null,
+        "rejection": [
+          "outline touches frame"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "method": "All distinct query/answer strings; stable randomized order; condition and all software metadata withheld. Identical strings shared by conditions have one review entry.",
+  "responsesSha256": "a2cf77dd4171304a05f62738861658e485dc96617189389fc23e89b95d49c6fb",
+  "entries": [
+    {
+      "reviewId": "010acadfa598",
+      "queryId": "ISIC_0206688",
+      "answer": "BORDER_ASYMMETRY: MEDIUM; The lesion's opposite halves do not clearly match when compared through its center.\nCOLOR_ASYMMETRY: MEDIUM; Pigment distribution is uneven across the lesion's surface.\nELONGATION: LOW; The lesion appears approximately round.",
+      "preInferenceNotes": "Faint compact vertical pink-brown patch with soft approximately rounded/oval contour and fairly even central color. The boundary is indistinct; no clearly separated lobes or dramatic elongation is visible."
+    },
+    {
+      "reviewId": "09f20a301df3",
+      "queryId": "ISIC_0136183",
+      "answer": "BORDER_ASYMMETRY: LOW | The lesion's border appears relatively smooth and symmetrical.\nCOLOR_ASYMMETRY: LOW | The lesion has a fairly uniform color distribution.\nELONGATION: LOW | The lesion appears approximately round.",
+      "preInferenceNotes": "Compact dark brown spot with a small upper extension and irregular local edge; surrounding marks are separate. Pigment is concentrated centrally; fine color asymmetry is difficult to judge."
+    },
+    {
+      "reviewId": "0d87d948b016",
+      "queryId": "ISIC_0206951",
+      "answer": "BORDER_ASYMMETRY: LOW, because the opposite sides of the lesion do not clearly match.\nCOLOR_ASYMMETRY: HIGH, because the pigment/color is unevenly distributed within the lesion.\nELONGATION: LOW, because the lesion appears approximately round.",
+      "preInferenceNotes": "Small compact rounded pink-purple spot in the upper image region, with a black padded lower band. The spot itself is fully visible but soft-edged; it does not look strongly elongated. Pigment appears darker centrally."
+    },
+    {
+      "reviewId": "0f4ca3ccc12e",
+      "queryId": "ISIC_0111929",
+      "answer": "BORDER_ASYMMETRY: LOW; The lesion's opposite sides do not clearly match.\nCOLOR_ASYMMETRY: MEDIUM; Pigment distribution is uneven within the lesion.\nELONGATION: LOW; The lesion appears approximately round.",
+      "preInferenceNotes": "Central darker brown group has irregular connected portions and uneven pigment concentrations; a separate mark lies below/left. Shape is not cleanly round and the dim crop limits boundary confidence."
+    },
+    {
+      "reviewId": "26a9fdb114ac",
+      "queryId": "ISIC_0206951",
+      "answer": "BORDER_ASYMMETRY: LOW | The lesion appears relatively symmetrical.\nCOLOR_ASYMMETRY: LOW | The color appears fairly uniform across the lesion.\nELONGATION: LOW | The lesion appears approximately round.",
+      "preInferenceNotes": "Small compact rounded pink-purple spot in the upper image region, with a black padded lower band. The spot itself is fully visible but soft-edged; it does not look strongly elongated. Pigment appears darker centrally."
+    },
+    {
+      "reviewId": "2847fbaa205f",
+      "queryId": "ISIC_0109936",
+      "answer": "BORDER_ASYMMETRY: MEDIUM | The lesion's opposite halves do not perfectly match.\nCOLOR_ASYMMETRY: MEDIUM | Pigment distribution is uneven within the lesion.\nELONGATION: LOW | The lesion appears approximately round.",
+      "preInferenceNotes": "Small brown area crossed by several hairs on strongly textured skin. A complete contour and spatial pigment comparison are unreliable; hairs should not be included in the lesion shape."
+    },
+    {
+      "reviewId": "28746ff05a60",
+      "queryId": "ISIC_0076308",
+      "answer": "BORDER_ASYMMETRY: LOW | The lesion's opposite halves appear relatively symmetrical.\nCOLOR_ASYMMETRY: LOW | The pigment distribution within the lesion is fairly uniform.\nELONGATION: LOW | The lesion appears approximately round.",
+      "preInferenceNotes": "Faint reddish-brown central patch with an uneven soft edge. Border and pigment comparison are limited by low contrast; no pronounced long thin outline is clearly resolved."
+    },
+    {
+      "reviewId": "2b892f8e6480",
+      "queryId": "ISIC_0153871",
+      "answer": "BORDER_ASYMMETRY: LOW | The lesion's border appears relatively smooth and symmetrical.\nCOLOR_ASYMMETRY: MEDIUM | The lesion exhibits some unevenness in color distribution, with slightly darker areas concentrated towards the center.\nELONGATION: LOW | The lesion appears approximately round.",
+      "preInferenceNotes": "Broad vertically oval reddish-brown area with granular pale surface texture. Texture crosses the patch and complicates pigment-asymmetry claims; perimeter is diffuse."
+    },
+    {
+      "reviewId": "320d549472ad",
+      "queryId": "ISIC_0301199",
+      "answer": "BORDER_ASYMMETRY: LOW | The lesion's border appears relatively smooth and symmetrical.\nCOLOR_ASYMMETRY: LOW | The lesion's color is fairly uniform across its visible area.\nELONGATION: LOW | The lesion appears approximately round.",
+      "preInferenceNotes": "Small compact roughly rounded tan-brown patch with uneven notched/scalloped local edge and some pigment mottling. It is not strongly elongated; the soft image limits detailed side comparisons."
+    },
+    {
+      "reviewId": "37664a888f89",
+      "queryId": "ISIC_0111820",
+      "answer": "BORDER_ASYMMETRY: HIGH | The lesion's opposite halves do not match when compared through its center.\nCOLOR_ASYMMETRY: LOW | The pigment/color is relatively evenly distributed within the lesion.\nELONGATION: HIGH | The lesion appears noticeably longer than it is wide.",
+      "preInferenceNotes": "Very blurred, low-contrast brown diagonal/vertical smudge beneath a black padded top region. Shape and pigment distribution cannot be assessed confidently."
+    },
+    {
+      "reviewId": "4281096419b2",
+      "queryId": "ISIC_0124837",
+      "answer": "BORDER_ASYMMETRY: LOW | The lesion's border appears relatively smooth and symmetrical.\nCOLOR_ASYMMETRY: UNCERTAIN | The color appears uniform across the lesion's visible area.\nELONGATION: LOW | The lesion appears approximately round.",
+      "preInferenceNotes": "Dark diagonally horizontal irregular spot with a lighter central slit/line and unequal connected dark portions. Elongation and uneven pigment are visible; the slit may include surface structure."
+    },
+    {
+      "reviewId": "4316377be6e6",
+      "queryId": "ISIC_0269099",
+      "answer": "BORDER_ASYMMETRY: MEDIUM | The lesion's opposite halves do not clearly match.\nCOLOR_ASYMMETRY: MEDIUM | Pigment distribution is uneven across the lesion.\nELONGATION: LOW | The lesion appears approximately round.",
+      "preInferenceNotes": "Broad pink-brown vertical oval with a soft diffuse perimeter; pigment varies mildly across its textured center. Hairs cross the upper/right area. Clearly taller than wide but not a thin line."
+    },
+    {
+      "reviewId": "4a590e4afe20",
+      "queryId": "ISIC_0293021",
+      "answer": "BORDER_ASYMMETRY: LOW; The lesion's opposite sides appear relatively symmetrical.\nCOLOR_ASYMMETRY: HIGH; The pigment distribution within the lesion is uneven.\nELONGATION: LOW; The lesion appears approximately round.",
+      "preInferenceNotes": "Dark diagonal oval with a narrower lower-left end and broader upper-right portion; a darker central region is visible. Moderately elongated and slightly uneven, not clearly composed of separate lobes."
+    },
+    {
+      "reviewId": "4b0b49d4c3ec",
+      "queryId": "ISIC_0110461",
+      "answer": "BORDER_ASYMMETRY: HIGH | The lesion's opposite halves do not match.\nCOLOR_ASYMMETRY: MEDIUM | Pigment distribution is uneven across the lesion.\nELONGATION: LOW | The lesion appears approximately round.",
+      "preInferenceNotes": "Small brown central spot under dense dark hairs, with another mark above. The lesion boundary and pigment distribution are substantially obscured."
+    },
+    {
+      "reviewId": "595f4192be9f",
+      "queryId": "ISIC_0251086",
+      "answer": "BORDER_ASYMMETRY: LOW | The lesion appears relatively symmetrical along its visible border.\nCOLOR_ASYMMETRY: UNCERTAIN | Pigment distribution is somewhat uneven, but subtle.\nELONGATION: LOW | The lesion appears approximately round.",
+      "preInferenceNotes": "Very faint small central tan/gray mark among bright skin dots. The exact target perimeter is difficult to identify; apparent vertical extent may partly reflect background texture."
+    },
+    {
+      "reviewId": "5b55716a7fa4",
+      "queryId": "ISIC_0151457",
+      "answer": "BORDER_ASYMMETRY: LOW | The lesion's edges appear relatively smooth and consistent.\nCOLOR_ASYMMETRY: UNCERTAIN | The color appears somewhat uniform across the lesion.\nELONGATION: MEDIUM | The lesion is noticeably longer than it is wide.",
+      "preInferenceNotes": "A diagonally vertical brown oval, darker toward its upper/left center and tapering/paling downward. Overall elongation is apparent; lower spots are separate. Edge is soft."
+    },
+    {
+      "reviewId": "6a673232ec55",
+      "queryId": "ISIC_0266256",
+      "answer": "BORDER_ASYMMETRY: MEDIUM; The lesion's opposite halves do not clearly match when compared through its center.\nCOLOR_ASYMMETRY: HIGH; Pigment/color is unevenly distributed within the lesion.\nELONGATION: LOW; The lesion appears approximately round.",
+      "preInferenceNotes": "Reddish oval patch wider horizontally/diagonally than vertically, with an irregular soft perimeter and visibly mottled color. Its right portion is somewhat narrower; no sharply defined notch is evident."
+    },
+    {
+      "reviewId": "77dcb81a977d",
+      "queryId": "ISIC_0111820",
+      "answer": "BORDER_ASYMMETRY: LOW | The lesion's border appears relatively smooth and consistent.\nCOLOR_ASYMMETRY: LOW | The color within the lesion appears fairly uniform.\nELONGATION: LOW | The lesion's overall shape is approximately round.",
+      "preInferenceNotes": "Very blurred, low-contrast brown diagonal/vertical smudge beneath a black padded top region. Shape and pigment distribution cannot be assessed confidently."
+    },
+    {
+      "reviewId": "81904e4b79d0",
+      "queryId": "ISIC_0206688",
+      "answer": "BORDER_ASYMMETRY: LOW | The lesion's border appears relatively smooth and symmetrical.\nCOLOR_ASYMMETRY: UNCERTAIN | The color appears fairly uniform across the lesion.\nELONGATION: LOW | The lesion appears approximately round.",
+      "preInferenceNotes": "Faint compact vertical pink-brown patch with soft approximately rounded/oval contour and fairly even central color. The boundary is indistinct; no clearly separated lobes or dramatic elongation is visible."
+    },
+    {
+      "reviewId": "848b4c0d5089",
+      "queryId": "ISIC_0151213",
+      "answer": "BORDER_ASYMMETRY: LOW | The lesion's opposite sides appear relatively symmetrical.\nCOLOR_ASYMMETRY: MEDIUM | The color is unevenly distributed within the lesion.\nELONGATION: LOW | The lesion appears approximately round.",
+      "preInferenceNotes": "Compact reddish approximately round-to-oval spot, somewhat wider than tall, with soft edges and broadly even central color. Surrounding diagonal skin texture should not be called lesion elongation."
+    },
+    {
+      "reviewId": "854cb7aa02db",
+      "queryId": "ISIC_0110707",
+      "answer": "BORDER_ASYMMETRY: MEDIUM, the opposite sides of the lesion do not perfectly match.\nCOLOR_ASYMMETRY: MEDIUM, the pigment distribution is uneven across the lesion.\nELONGATION: LOW, the lesion appears approximately round.",
+      "preInferenceNotes": "Tiny dark central patch amid strong diagonal skin lines, with an irregular tiny contour. Resolution and texture limit pigment comparison and exact outline; no confident long thin lesion is resolved."
+    },
+    {
+      "reviewId": "89415a55a2d5",
+      "queryId": "ISIC_0301199",
+      "answer": "BORDER_ASYMMETRY: LOW, because the opposite sides of the lesion appear relatively symmetrical.\nCOLOR_ASYMMETRY: HIGH, due to uneven distribution of reddish-brown pigment within the lesion.\nELONGATION: LOW, as the lesion appears approximately round.",
+      "preInferenceNotes": "Small compact roughly rounded tan-brown patch with uneven notched/scalloped local edge and some pigment mottling. It is not strongly elongated; the soft image limits detailed side comparisons."
+    },
+    {
+      "reviewId": "8d07f50fdf5c",
+      "queryId": "ISIC_0109936",
+      "answer": "BORDER_ASYMMETRY: LOW | The lesion's border appears relatively smooth and symmetrical.\nCOLOR_ASYMMETRY: LOW | The lesion has a consistent color throughout its visible area.\nELONGATION: LOW | The lesion appears approximately round.",
+      "preInferenceNotes": "Small brown area crossed by several hairs on strongly textured skin. A complete contour and spatial pigment comparison are unreliable; hairs should not be included in the lesion shape."
+    },
+    {
+      "reviewId": "8f68e30a480f",
+      "queryId": "ISIC_0290539",
+      "answer": "BORDER_ASYMMETRY: MEDIUM | The lesion's opposite halves do not clearly match.\nCOLOR_ASYMMETRY: LOW | The pigment distribution within the lesion appears relatively uniform.\nELONGATION: MEDIUM | The lesion is moderately oval in shape.",
+      "preInferenceNotes": "Small central orange-brown area behind many hairs. Complete outline and internal pigment distribution are not reliably separable from the crossing hairs."
+    },
+    {
+      "reviewId": "8feda9b8d0c8",
+      "queryId": "ISIC_0266256",
+      "answer": "BORDER_ASYMMETRY: LOW | The lesion appears somewhat rounded with a relatively smooth border.\nCOLOR_ASYMMETRY: LOW | The color within the lesion appears fairly uniform.\nELONGATION: LOW | The lesion appears approximately round.",
+      "preInferenceNotes": "Reddish oval patch wider horizontally/diagonally than vertically, with an irregular soft perimeter and visibly mottled color. Its right portion is somewhat narrower; no sharply defined notch is evident."
+    },
+    {
+      "reviewId": "94054bd4a59c",
+      "queryId": "ISIC_0251086",
+      "answer": "BORDER_ASYMMETRY: HIGH | The lesion's opposite halves do not clearly match.\nCOLOR_ASYMMETRY: MEDIUM | Pigment distribution is uneven across the lesion.\nELONGATION: HIGH | The lesion appears noticeably longer than it is wide.",
+      "preInferenceNotes": "Very faint small central tan/gray mark among bright skin dots. The exact target perimeter is difficult to identify; apparent vertical extent may partly reflect background texture."
+    },
+    {
+      "reviewId": "a08eedeaf3a8",
+      "queryId": "ISIC_0136183",
+      "answer": "BORDER_ASYMMETRY: LOW | The lesion's opposite sides do not clearly match.\nCOLOR_ASYMMETRY: MEDIUM | Pigment distribution is uneven within the lesion.\nELONGATION: LOW | The lesion appears approximately round.",
+      "preInferenceNotes": "Compact dark brown spot with a small upper extension and irregular local edge; surrounding marks are separate. Pigment is concentrated centrally; fine color asymmetry is difficult to judge."
+    },
+    {
+      "reviewId": "adb78b9e3c4f",
+      "queryId": "ISIC_0151213",
+      "answer": "BORDER_ASYMMETRY: LOW | The lesion's border appears relatively smooth and symmetrical.\nCOLOR_ASYMMETRY: UNCERTAIN | The color appears somewhat uniform across the lesion.\nELONGATION: LOW | The lesion appears approximately round.",
+      "preInferenceNotes": "Compact reddish approximately round-to-oval spot, somewhat wider than tall, with soft edges and broadly even central color. Surrounding diagonal skin texture should not be called lesion elongation."
+    },
+    {
+      "reviewId": "b5751a44b1d4",
+      "queryId": "ISIC_0167043",
+      "answer": "BORDER_ASYMMETRY: HIGH | The lesion's opposite halves do not match when compared through its center.\nCOLOR_ASYMMETRY: LOW | The pigment distribution within the lesion is relatively uniform.\nELONGATION: MEDIUM | The lesion appears moderately oval relative to a round shape.",
+      "preInferenceNotes": "Several faint marks on horizontally lined skin, including red areas above and at lower right. The central target boundary is ambiguous, so confident contour, color or elongation claims are unreliable."
+    },
+    {
+      "reviewId": "b604aed32367",
+      "queryId": "ISIC_0223542",
+      "answer": "BORDER_ASYMMETRY: MEDIUM | The lesion's opposite halves do not clearly match.\nCOLOR_ASYMMETRY: MEDIUM | Pigment distribution is uneven across the lesion.\nELONGATION: LOW | The lesion appears approximately round.",
+      "preInferenceNotes": "Small diagonal oval reddish-brown spot amid crossing hairs. Outline is soft but broadly oval; no obvious multiple lobes or pronounced side-specific pigment contrast is resolved."
+    },
+    {
+      "reviewId": "b81e4b88cf4c",
+      "queryId": "ISIC_0215795",
+      "answer": "BORDER_ASYMMETRY: LOW | The lesion's border appears relatively smooth and symmetrical.\nCOLOR_ASYMMETRY: UNCERTAIN | Pigmentation appears uniform across the lesion.\nELONGATION: LOW | The lesion appears approximately round.",
+      "preInferenceNotes": "Brown vertically extended central mark overlies or is crossed by strong vertical skin creases. Creases and low contrast make it hard to recover the true contour and color distribution."
+    },
+    {
+      "reviewId": "c43efa5b63f2",
+      "queryId": "ISIC_0153871",
+      "answer": "BORDER_ASYMMETRY: MEDIUM | The lesion's opposite sides do not clearly match.\nCOLOR_ASYMMETRY: MEDIUM | Pigment distribution is uneven across the lesion.\nELONGATION: LOW | The lesion appears approximately round.",
+      "preInferenceNotes": "Broad vertically oval reddish-brown area with granular pale surface texture. Texture crosses the patch and complicates pigment-asymmetry claims; perimeter is diffuse."
+    },
+    {
+      "reviewId": "ca19eb5688c3",
+      "queryId": "ISIC_0076308",
+      "answer": "BORDER_ASYMMETRY: LOW | The lesion's border appears relatively smooth and symmetrical.\nCOLOR_ASYMMETRY: LOW | The lesion has a fairly uniform color throughout.\nELONGATION: LOW | The lesion appears approximately round.",
+      "preInferenceNotes": "Faint reddish-brown central patch with an uneven soft edge. Border and pigment comparison are limited by low contrast; no pronounced long thin outline is clearly resolved."
+    },
+    {
+      "reviewId": "cb6c2617c3eb",
+      "queryId": "ISIC_0293021",
+      "answer": "BORDER_ASYMMETRY: LOW | The lesion's edges appear relatively smooth and symmetrical.\nCOLOR_ASYMMETRY: UNCERTAIN | The color appears uniform across the visible portion of the lesion.\nELONGATION: LOW | The lesion appears approximately round.",
+      "preInferenceNotes": "Dark diagonal oval with a narrower lower-left end and broader upper-right portion; a darker central region is visible. Moderately elongated and slightly uneven, not clearly composed of separate lobes."
+    },
+    {
+      "reviewId": "cccc1dda0b32",
+      "queryId": "ISIC_0128157",
+      "answer": "BORDER_ASYMMETRY: MEDIUM | The lesion's opposite halves do not clearly match.\nCOLOR_ASYMMETRY: MEDIUM | Pigment distribution is uneven across the lesion.\nELONGATION: LOW | The lesion appears approximately round.",
+      "preInferenceNotes": "Small brown cluster is crossed by a diagonal hair. Darker upper/left material and paler lower/right area are visible, but hair complicates the contour; roughly compact rather than strongly long and thin."
+    },
+    {
+      "reviewId": "d2e3149f7ff1",
+      "queryId": "ISIC_0128157",
+      "answer": "BORDER_ASYMMETRY: LOW | The lesion's border appears relatively smooth and symmetrical.\nCOLOR_ASYMMETRY: LOW | The lesion has a consistent, uniform color throughout.\nELONGATION: LOW | The lesion appears approximately round.",
+      "preInferenceNotes": "Small brown cluster is crossed by a diagonal hair. Darker upper/left material and paler lower/right area are visible, but hair complicates the contour; roughly compact rather than strongly long and thin."
+    },
+    {
+      "reviewId": "d6c37531c316",
+      "queryId": "ISIC_0111929",
+      "answer": "BORDER_ASYMMETRY: LOW | The lesion's border appears relatively smooth and symmetrical.\nCOLOR_ASYMMETRY: MEDIUM | The lesion exhibits some unevenness in color distribution within its borders.\nELONGATION: LOW | The lesion appears approximately round.",
+      "preInferenceNotes": "Central darker brown group has irregular connected portions and uneven pigment concentrations; a separate mark lies below/left. Shape is not cleanly round and the dim crop limits boundary confidence."
+    },
+    {
+      "reviewId": "d829032eb9eb",
+      "queryId": "ISIC_0215795",
+      "answer": "BORDER_ASYMMETRY: HIGH | The lesion's opposite halves do not clearly match.\nCOLOR_ASYMMETRY: MEDIUM | Pigment distribution is uneven within the lesion.\nELONGATION: LOW | The lesion appears approximately round.",
+      "preInferenceNotes": "Brown vertically extended central mark overlies or is crossed by strong vertical skin creases. Creases and low contrast make it hard to recover the true contour and color distribution."
+    },
+    {
+      "reviewId": "df6832c09bea",
+      "queryId": "ISIC_0290539",
+      "answer": "BORDER_ASYMMETRY: LOW | The lesion's border appears relatively smooth and symmetrical.\nCOLOR_ASYMMETRY: UNCERTAIN | The lesion's color appears uniform across its visible surface.\nELONGATION: LOW | The lesion appears approximately round.",
+      "preInferenceNotes": "Small central orange-brown area behind many hairs. Complete outline and internal pigment distribution are not reliably separable from the crossing hairs."
+    },
+    {
+      "reviewId": "e071e530c96f",
+      "queryId": "ISIC_0223542",
+      "answer": "BORDER_ASYMMETRY: LOW | The lesion's border appears relatively smooth and consistent.\nCOLOR_ASYMMETRY: UNCERTAIN | The color appears somewhat uniform across the lesion.\nELONGATION: LOW | The lesion appears approximately round.",
+      "preInferenceNotes": "Small diagonal oval reddish-brown spot amid crossing hairs. Outline is soft but broadly oval; no obvious multiple lobes or pronounced side-specific pigment contrast is resolved."
+    },
+    {
+      "reviewId": "e0e523c835ed",
+      "queryId": "ISIC_0151457",
+      "answer": "BORDER_ASYMMETRY: MEDIUM | The lesion's opposite halves do not clearly match.\nCOLOR_ASYMMETRY: HIGH | Pigment distribution is uneven across the lesion.\nELONGATION: MEDIUM | The lesion is moderately elongated compared to a round shape.",
+      "preInferenceNotes": "A diagonally vertical brown oval, darker toward its upper/left center and tapering/paling downward. Overall elongation is apparent; lower spots are separate. Edge is soft."
+    },
+    {
+      "reviewId": "e5126ce2fdb5",
+      "queryId": "ISIC_0174246",
+      "answer": "BORDER_ASYMMETRY: LOW | The lesion's border appears relatively smooth and symmetrical.\nCOLOR_ASYMMETRY: LOW | The lesion has a fairly uniform color distribution.\nELONGATION: LOW | The lesion appears approximately round.",
+      "preInferenceNotes": "Soft dark reddish vertically oval/teardrop spot, narrower at its upper end and broader lower down. Central pigment is dark, surrounding edge fades; fine left/right differences are poorly resolved."
+    },
+    {
+      "reviewId": "ead06edd2715",
+      "queryId": "ISIC_0167043",
+      "answer": "BORDER_ASYMMETRY: LOW | The lesion appears relatively symmetrical along its visible border.\nCOLOR_ASYMMETRY: UNCERTAIN | Pigmentation appears consistent across the visible portion of the lesion.\nELONGATION: LOW | The lesion appears approximately round.",
+      "preInferenceNotes": "Several faint marks on horizontally lined skin, including red areas above and at lower right. The central target boundary is ambiguous, so confident contour, color or elongation claims are unreliable."
+    },
+    {
+      "reviewId": "eb751046c887",
+      "queryId": "ISIC_0110461",
+      "answer": "BORDER_ASYMMETRY: LOW | The lesion's edges appear relatively smooth and symmetrical.\nCOLOR_ASYMMETRY: LOW | The lesion has a fairly uniform color throughout.\nELONGATION: LOW | The lesion appears approximately round.",
+      "preInferenceNotes": "Small brown central spot under dense dark hairs, with another mark above. The lesion boundary and pigment distribution are substantially obscured."
+    },
+    {
+      "reviewId": "f4436f1771e9",
+      "queryId": "ISIC_0110707",
+      "answer": "BORDER_ASYMMETRY: LOW | The lesion's border appears relatively smooth and symmetrical.\nCOLOR_ASYMMETRY: LOW | The lesion exhibits a consistent color throughout.\nELONGATION: LOW | The lesion appears approximately round.",
+      "preInferenceNotes": "Tiny dark central patch amid strong diagonal skin lines, with an irregular tiny contour. Resolution and texture limit pigment comparison and exact outline; no confident long thin lesion is resolved."
+    },
+    {
+      "reviewId": "f5fc2cd5e777",
+      "queryId": "ISIC_0124837",
+      "answer": "BORDER_ASYMMETRY: LOW | The lesion's opposite halves appear relatively symmetrical.\nCOLOR_ASYMMETRY: HIGH | Pigment distribution is uneven across the lesion.\nELONGATION: LOW | The lesion appears approximately round.",
+      "preInferenceNotes": "Dark diagonally horizontal irregular spot with a lighter central slit/line and unequal connected dark portions. Elongation and uneven pigment are visible; the slit may include surface structure."
+    },
+    {
+      "reviewId": "fbf0bb32647f",
+      "queryId": "ISIC_0174246",
+      "answer": "BORDER_ASYMMETRY: MEDIUM | The lesion's edges are not evenly matched on opposite sides.\nCOLOR_ASYMMETRY: HIGH | The pigment distribution within the lesion is uneven.\nELONGATION: LOW | The lesion appears approximately round.",
+      "preInferenceNotes": "Soft dark reddish vertically oval/teardrop spot, narrower at its upper end and broader lower down. Central pigment is dark, surrounding edge fades; fine left/right differences are poorly resolved."
+    },
+    {
+      "reviewId": "fd94ffaaf30c",
+      "queryId": "ISIC_0269099",
+      "answer": "BORDER_ASYMMETRY: LOW | The lesion's border appears relatively smooth and consistent.\nCOLOR_ASYMMETRY: MEDIUM | The lesion exhibits some variation in color intensity across its surface.\nELONGATION: LOW | The lesion appears approximately round.",
+      "preInferenceNotes": "Broad pink-brown vertical oval with a soft diffuse perimeter; pigment varies mildly across its textured center. Hairs cross the upper/right area. Clearly taller than wide but not a thin line."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "984081c9b13d8917dd40440fb4b0cde3557c7bd43e1e42beee77aa9f470ffe34",
+  "raw": "V037\tdifferent\tRagged, uneven outline that spreads unevenly to the sides\nV038\tsimilar\tSmall, roughly round spot with an even outline on both sides\nV039\tsimilar\tRoughly round marked outline with matching sides\nV040\tcannot_assess\tMany scattered spots and no single clear center spot\nV041\tdifferent\tIrregular, notched edge with uneven extension on different sides\nV042\tdifferent\tTriangular patch with unequal sides and corners\nV043\tsimilar\tCompact oval bump with matching sides\nV044\tcannot_assess\tTwo separate circled spots, so no single center spot is clear\nV045\tcannot_assess\tFaint pale patch with low contrast and no clear edge\nV046\tcannot_assess\tSpot on the lip is partly hidden by hair and its edge is unclear\nV047\tcannot_assess\tFaint patch with hair over it and low contrast\nV048\tdifferent\tLumpy outline with notches on one side and a smoother opposite side",
+  "decisions": [
+    {
+      "handle": "V037",
+      "answer": "different",
+      "reason": "Ragged, uneven outline that spreads unevenly to the sides"
+    },
+    {
+      "handle": "V038",
+      "answer": "similar",
+      "reason": "Small, roughly round spot with an even outline on both sides"
+    },
+    {
+      "handle": "V039",
+      "answer": "similar",
+      "reason": "Roughly round marked outline with matching sides"
+    },
+    {
+      "handle": "V040",
+      "answer": "cannot_assess",
+      "reason": "Many scattered spots and no single clear center spot"
+    },
+    {
+      "handle": "V041",
+      "answer": "different",
+      "reason": "Irregular, notched edge with uneven extension on different sides"
+    },
+    {
+      "handle": "V042",
+      "answer": "different",
+      "reason": "Triangular patch with unequal sides and corners"
+    },
+    {
+      "handle": "V043",
+      "answer": "similar",
+      "reason": "Compact oval bump with matching sides"
+    },
+    {
+      "handle": "V044",
+      "answer": "cannot_assess",
+      "reason": "Two separate circled spots, so no single center spot is clear"
+    },
+    {
+      "handle": "V045",
+      "answer": "cannot_assess",
+      "reason": "Faint pale patch with low contrast and no clear edge"
+    },
+    {
+      "handle": "V046",
+      "answer": "cannot_assess",
+      "reason": "Spot on the lip is partly hidden by hair and its edge is unclear"
+    },
+    {
+      "handle": "V047",
+      "answer": "cannot_assess",
+      "reason": "Faint patch with hair over it and low contrast"
+    },
+    {
+      "handle": "V048",
+      "answer": "different",
+      "reason": "Lumpy outline with notches on one side and a smoother opposite side"
+    }
+  ]
+}

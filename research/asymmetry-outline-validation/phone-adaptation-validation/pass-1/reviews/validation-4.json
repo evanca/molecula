@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "269b45a67442ea79bc16012fd1ab120668955fc5d5913a438f095789b7c3114d",
+  "raw": "V037\tcannot_assess\tNo clear single spot; only faint redness and a pen-drawn ring on low-contrast skin.\nV038\tcannot_assess\tNo distinct spot is visible against the skin.\nV039\tsimilar\tDark, roughly round spot with a smooth outline; the small pale bump on the right edge doesn't change the overall roundness.\nV040\tcannot_assess\tRed, crusted area blends into the surrounding red skin, so the edges are unclear.\nV041\tcannot_assess\tRaised bump in a skin fold with low contrast and shadowing, so the outline can't be traced reliably.\nV042\tcannot_assess\tPale area with dense hair and only a blue dot marking; no defined spot.\nV043\tcannot_assess\tDiffuse reddish patches on the nose with no single defined spot.\nV044\tcannot_assess\tNo distinct spot is visible.\nV045\tcannot_assess\tOnly a drawn ring is clear; the spot inside is faint and low contrast.\nV046\tdifferent\tCrusted center with an uneven outline and a bluish extension toward the upper right.\nV047\tcannot_assess\tFaint pink patch with blurred, low-contrast edges.\nV048\tdifferent\tIrregular outline with several lobes and satellite areas around the central crust.",
+  "decisions": [
+    {
+      "handle": "V037",
+      "answer": "cannot_assess",
+      "reason": "No clear single spot; only faint redness and a pen-drawn ring on low-contrast skin."
+    },
+    {
+      "handle": "V038",
+      "answer": "cannot_assess",
+      "reason": "No distinct spot is visible against the skin."
+    },
+    {
+      "handle": "V039",
+      "answer": "similar",
+      "reason": "Dark, roughly round spot with a smooth outline; the small pale bump on the right edge doesn't change the overall roundness."
+    },
+    {
+      "handle": "V040",
+      "answer": "cannot_assess",
+      "reason": "Red, crusted area blends into the surrounding red skin, so the edges are unclear."
+    },
+    {
+      "handle": "V041",
+      "answer": "cannot_assess",
+      "reason": "Raised bump in a skin fold with low contrast and shadowing, so the outline can't be traced reliably."
+    },
+    {
+      "handle": "V042",
+      "answer": "cannot_assess",
+      "reason": "Pale area with dense hair and only a blue dot marking; no defined spot."
+    },
+    {
+      "handle": "V043",
+      "answer": "cannot_assess",
+      "reason": "Diffuse reddish patches on the nose with no single defined spot."
+    },
+    {
+      "handle": "V044",
+      "answer": "cannot_assess",
+      "reason": "No distinct spot is visible."
+    },
+    {
+      "handle": "V045",
+      "answer": "cannot_assess",
+      "reason": "Only a drawn ring is clear; the spot inside is faint and low contrast."
+    },
+    {
+      "handle": "V046",
+      "answer": "different",
+      "reason": "Crusted center with an uneven outline and a bluish extension toward the upper right."
+    },
+    {
+      "handle": "V047",
+      "answer": "cannot_assess",
+      "reason": "Faint pink patch with blurred, low-contrast edges."
+    },
+    {
+      "handle": "V048",
+      "answer": "different",
+      "reason": "Irregular outline with several lobes and satellite areas around the central crust."
+    }
+  ]
+}

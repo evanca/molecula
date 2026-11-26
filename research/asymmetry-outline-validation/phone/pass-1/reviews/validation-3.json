@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "348ca7cc7aaba16c5c70e6782a26a63a3478953ab0a471443b0b80522dd0f1ba",
+  "raw": "V025\tcannot_assess\tPatchy diffuse pink area with scattered scale and unclear, faint borders\nV026\tcannot_assess\tUniform reddish skin with no distinct single spot visible\nV027\tsimilar\tSmall compact roundish spot with central crust; both sides look alike across axes\nV028\tdifferent\tIrregular outline with uneven crusting and a dark patch off-center, so sides differ\nV029\tcannot_assess\tHair covers the area and no clear single spot outline is visible\nV030\tcannot_assess\tLow contrast skin with no distinct single spot visible\nV031\tcannot_assess\tFaint pink area with indistinct edges and small central crusts; outline unclear\nV032\tcannot_assess\tLarge area with marker outline, and the red/pale zones and hair obscure the true border\nV033\tcannot_assess\tMarker circle and small pale center; no clear outline visible, hair present\nV034\tcannot_assess\tSurrounding white hair overlaps the spot and obscures the edge\nV035\tsimilar\tCompact oval pink spot with matching sides across both axes\nV036\tdifferent\tIrregular outline with uneven bulging edges and mixed coloring, so sides differ",
+  "decisions": [
+    {
+      "handle": "V025",
+      "answer": "cannot_assess",
+      "reason": "Patchy diffuse pink area with scattered scale and unclear, faint borders"
+    },
+    {
+      "handle": "V026",
+      "answer": "cannot_assess",
+      "reason": "Uniform reddish skin with no distinct single spot visible"
+    },
+    {
+      "handle": "V027",
+      "answer": "similar",
+      "reason": "Small compact roundish spot with central crust; both sides look alike across axes"
+    },
+    {
+      "handle": "V028",
+      "answer": "different",
+      "reason": "Irregular outline with uneven crusting and a dark patch off-center, so sides differ"
+    },
+    {
+      "handle": "V029",
+      "answer": "cannot_assess",
+      "reason": "Hair covers the area and no clear single spot outline is visible"
+    },
+    {
+      "handle": "V030",
+      "answer": "cannot_assess",
+      "reason": "Low contrast skin with no distinct single spot visible"
+    },
+    {
+      "handle": "V031",
+      "answer": "cannot_assess",
+      "reason": "Faint pink area with indistinct edges and small central crusts; outline unclear"
+    },
+    {
+      "handle": "V032",
+      "answer": "cannot_assess",
+      "reason": "Large area with marker outline, and the red/pale zones and hair obscure the true border"
+    },
+    {
+      "handle": "V033",
+      "answer": "cannot_assess",
+      "reason": "Marker circle and small pale center; no clear outline visible, hair present"
+    },
+    {
+      "handle": "V034",
+      "answer": "cannot_assess",
+      "reason": "Surrounding white hair overlaps the spot and obscures the edge"
+    },
+    {
+      "handle": "V035",
+      "answer": "similar",
+      "reason": "Compact oval pink spot with matching sides across both axes"
+    },
+    {
+      "handle": "V036",
+      "answer": "different",
+      "reason": "Irregular outline with uneven bulging edges and mixed coloring, so sides differ"
+    }
+  ]
+}

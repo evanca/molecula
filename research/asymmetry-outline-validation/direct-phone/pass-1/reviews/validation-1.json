@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "f7a1c509956c1ddc128ca0fdc509567a4f22839140191e1799acc7466011574c",
+  "raw": "V001\tcannot_assess\tFaint whitish area with hair and ink marks; the lesion's own edge is not clearly visible\nV002\tcannot_assess\tHair crosses the pink area and the edge is indistinct inside the ink circle\nV003\tcannot_assess\tDiffuse pink blur with no defined outline\nV004\tcannot_assess\tNo distinct single spot visible\nV005\tsimilar\tSmooth dome with a round-to-oval outline that looks balanced on both sides\nV006\tcannot_assess\tDiffuse pink area with no discrete single spot\nV007\tsimilar\tTilted red oval with a fairly even outline on both sides\nV008\tcannot_assess\tNo distinct single spot visible; low contrast\nV009\tcannot_assess\tElongated reddish area in a skin fold with unclear borders\nV010\tcannot_assess\tSmall crusted spot with hair and faint purple surrounding, so the outline is unclear\nV011\tcannot_assess\tMultiple scattered brown patches with no single defined spot\nV012\tdifferent\tDark spot with an irregular, uneven outline and a lighter extension on one side",
+  "decisions": [
+    {
+      "handle": "V001",
+      "answer": "cannot_assess",
+      "reason": "Faint whitish area with hair and ink marks; the lesion's own edge is not clearly visible"
+    },
+    {
+      "handle": "V002",
+      "answer": "cannot_assess",
+      "reason": "Hair crosses the pink area and the edge is indistinct inside the ink circle"
+    },
+    {
+      "handle": "V003",
+      "answer": "cannot_assess",
+      "reason": "Diffuse pink blur with no defined outline"
+    },
+    {
+      "handle": "V004",
+      "answer": "cannot_assess",
+      "reason": "No distinct single spot visible"
+    },
+    {
+      "handle": "V005",
+      "answer": "similar",
+      "reason": "Smooth dome with a round-to-oval outline that looks balanced on both sides"
+    },
+    {
+      "handle": "V006",
+      "answer": "cannot_assess",
+      "reason": "Diffuse pink area with no discrete single spot"
+    },
+    {
+      "handle": "V007",
+      "answer": "similar",
+      "reason": "Tilted red oval with a fairly even outline on both sides"
+    },
+    {
+      "handle": "V008",
+      "answer": "cannot_assess",
+      "reason": "No distinct single spot visible; low contrast"
+    },
+    {
+      "handle": "V009",
+      "answer": "cannot_assess",
+      "reason": "Elongated reddish area in a skin fold with unclear borders"
+    },
+    {
+      "handle": "V010",
+      "answer": "cannot_assess",
+      "reason": "Small crusted spot with hair and faint purple surrounding, so the outline is unclear"
+    },
+    {
+      "handle": "V011",
+      "answer": "cannot_assess",
+      "reason": "Multiple scattered brown patches with no single defined spot"
+    },
+    {
+      "handle": "V012",
+      "answer": "different",
+      "reason": "Dark spot with an irregular, uneven outline and a lighter extension on one side"
+    }
+  ]
+}

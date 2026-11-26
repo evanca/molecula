@@ -1,0 +1,95 @@
+/* Site header, step progress and footer. */
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 32px;
+  padding: 16px var(--page-gutter);
+  border-bottom: 1px solid var(--color-chrome-rule);
+  background: var(--color-page);
+}
+.site-logo { display: inline-flex; align-items: center; min-height: 44px; }
+.site-logo img { display: block; width: auto; height: 24px; }
+.site-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+/* From 1100 px the step pill sits on the page's centre line, not between the logo and the wider buttons: the side columns
+   share the free space equally, but never get narrower than their content. That centres the pill exactly from about 1140 px,
+   and leaves it a few pixels off just above 1100. Below 1100 the header stays the wrapping row, where the pill can wrap. */
+@media (min-width: 1100px) {
+  .site-header { display: grid; grid-template-columns: minmax(max-content, 1fr) auto minmax(max-content, 1fr); }
+  .site-header > .site-logo { grid-column: 1; justify-self: start; }
+  .site-header > nav { grid-column: 2; }
+  .site-header > .site-actions { grid-column: 3; justify-self: end; }
+}
+
+/* Each step is 44 px tall for the pointer; the visible chip inside is 36 px. */
+.step-progress {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 4px;
+  margin: 0;
+  padding: 0 4px;
+  list-style: none;
+  border-radius: var(--radius-pill);
+  background: var(--color-card);
+  font-size: 14px;
+  font-weight: 500;
+}
+.step-progress li, .step-progress a { display: inline-flex; align-items: center; min-height: 44px; }
+.step-progress a { color: var(--color-body); text-decoration: none; }
+.step-progress a:focus-visible { outline: none; }
+.step-progress a:focus-visible .step-chip { outline: var(--focus-ring); outline-offset: var(--focus-offset); }
+.step-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 36px;
+  padding: 0 14px;
+  border-radius: var(--radius-pill);
+  white-space: nowrap;
+}
+.step-progress a:hover .step-chip { background: var(--color-page-translucent); color: var(--color-ink); }
+.step-progress [aria-current="step"] .step-chip {
+  background: var(--color-page);
+  color: var(--color-ink);
+  box-shadow: var(--shadow-current-step);
+}
+.step-progress .step-upcoming { color: var(--color-meta); }
+.step-progress .step-locked { color: var(--color-body); }
+
+.site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 24px;
+  margin: 0 var(--page-gutter);
+  padding: 24px 0 32px;
+  border-top: 1px solid var(--color-chrome-rule);
+  color: var(--color-secondary);
+  font-size: 14px;
+}
+.site-footer strong { color: var(--color-ink); font-weight: 600; letter-spacing: -0.015em; }
+.site-footer-links { display: flex; flex-wrap: wrap; gap: 0 20px; }
+.link-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.link-button:hover { color: var(--color-accent); }
+
+@media (max-width: 720px) {
+  .site-logo img { height: 22px; }
+  .step-progress { border-radius: var(--radius-card); }
+}

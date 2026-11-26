@@ -1,0 +1,13 @@
+{
+  "coordinateSystem": "Original image pixels: [left, top, width, height]",
+  "transformation": "Axis-aligned crop only; no resize, rotation, sharpening, added annotations or generative edits.",
+  "images": [
+    {"file":"g1-hand-light.jpg","rect":[740,700,850,650],"reference":"Whole spot and ruler zero, printed cm, and adjacent numbered marks."},
+    {"file":"g2-forearm-brown.jpg","rect":[950,700,770,900],"reference":"Whole spot, upper ruler zero through the irregular next labels, and lower ruler context."},
+    {"file":"g3-shoulder-dark.jpg","rect":[980,700,1030,740],"reference":"Whole raised spot, adjacent tape marks and the existing red printed label."},
+    {"file":"g4-calf-freckled.jpg","rect":[570,690,1130,1102],"reference":"Whole pale spot and complete nearby numbered ruler intervals, retaining the glare."},
+    {"file":"g5-forearm-olive-angled.jpg","rect":[800,650,850,800],"reference":"All connected pigment lobes, angled ruler zero, printed 1mm label, and adjacent major marks."},
+    {"file":"g6-back-sticker.jpg","rect":[990,650,1160,850],"reference":"Whole spot, ruler zero and complete 1 cm and 2 cm labels and ticks."},
+    {"file":"g7-hand-dark-small.jpg","rect":[1050,690,560,750],"reference":"Whole small spot and complete nearby 7 and 8 reference labels and tick interval."}
+  ]
+}

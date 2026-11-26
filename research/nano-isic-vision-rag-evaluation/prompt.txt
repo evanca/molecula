@@ -1,0 +1,11 @@
+Assess only the central lesion in the image marked TARGET. Compare opposite halves through its center in overall outline and pigment distribution, allowing for its orientation. Ignore other spots, surrounding skin marks, hairs, shadows and lighting artifacts.
+
+Choose SYMMETRIC when opposite halves approximately match, ASYMMETRIC when there is a clear visible mismatch, or UNCERTAIN when blur, low contrast, occlusion or an unclear boundary prevents a reliable comparison. A noncircular shape alone does not establish asymmetry. Do not invent a side-specific difference.
+
+Reference examples, if supplied, are comparisons only. Each contains an image, two software-derived asymmetry measurements, and an informal visual review. The measurements are not clinical labels and the review can be uncertain or disagree with them. Similar appearance does not guarantee the same judgment. Assess the TARGET from its own visible features; do not describe a reference as the target.
+
+Answer in exactly two lines:
+ASYMMETRY: SYMMETRIC, ASYMMETRIC, or UNCERTAIN
+REASON: One short sentence identifying visible evidence in the TARGET.
+
+Choose one label. Do not diagnose, estimate size, discuss health or risk, or infer unseen features.

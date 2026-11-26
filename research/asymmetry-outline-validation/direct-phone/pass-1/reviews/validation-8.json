@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "3604cddcfa572932748cfdc836e1cf109b7f22d441aa43168f4fc77a7862c9e3",
+  "raw": "V085\tsimilar\tSmooth, even tan oval with matching sides along both axes.\nV086\tdifferent\tDark purple spot with an uneven, lopsided outline and a diffuse halo on one side.\nV087\tcannot_assess\tCrusted area on the lip with no clearly defined single outline.\nV088\tcannot_assess\tNo distinct spot is visible, only faint pink skin.\nV089\tdifferent\tIrregular red mass with a jagged, uneven outline; blood smears add to the unevenness.\nV090\tcannot_assess\tFaint, incomplete pink arc with low contrast and no closed outline.\nV091\tsimilar\tRounded pink plaque with a fairly even oval outline on both axes.\nV092\tcannot_assess\tOnly a faint purple marker line is visible, with low contrast and no clear lesion edge.\nV093\tcannot_assess\tSmall, faint crusted patch with unclear borders and low contrast.\nV094\tcannot_assess\tPale ring-like shape with faint edges and low contrast, so the outline is unreliable.\nV095\tdifferent\tDark crusted spot with a notched, uneven outline that differs from side to side.\nV096\tdifferent\tDark rounded spot with a bump extending at the upper right, so the sides do not match.",
+  "decisions": [
+    {
+      "handle": "V085",
+      "answer": "similar",
+      "reason": "Smooth, even tan oval with matching sides along both axes."
+    },
+    {
+      "handle": "V086",
+      "answer": "different",
+      "reason": "Dark purple spot with an uneven, lopsided outline and a diffuse halo on one side."
+    },
+    {
+      "handle": "V087",
+      "answer": "cannot_assess",
+      "reason": "Crusted area on the lip with no clearly defined single outline."
+    },
+    {
+      "handle": "V088",
+      "answer": "cannot_assess",
+      "reason": "No distinct spot is visible, only faint pink skin."
+    },
+    {
+      "handle": "V089",
+      "answer": "different",
+      "reason": "Irregular red mass with a jagged, uneven outline; blood smears add to the unevenness."
+    },
+    {
+      "handle": "V090",
+      "answer": "cannot_assess",
+      "reason": "Faint, incomplete pink arc with low contrast and no closed outline."
+    },
+    {
+      "handle": "V091",
+      "answer": "similar",
+      "reason": "Rounded pink plaque with a fairly even oval outline on both axes."
+    },
+    {
+      "handle": "V092",
+      "answer": "cannot_assess",
+      "reason": "Only a faint purple marker line is visible, with low contrast and no clear lesion edge."
+    },
+    {
+      "handle": "V093",
+      "answer": "cannot_assess",
+      "reason": "Small, faint crusted patch with unclear borders and low contrast."
+    },
+    {
+      "handle": "V094",
+      "answer": "cannot_assess",
+      "reason": "Pale ring-like shape with faint edges and low contrast, so the outline is unreliable."
+    },
+    {
+      "handle": "V095",
+      "answer": "different",
+      "reason": "Dark crusted spot with a notched, uneven outline that differs from side to side."
+    },
+    {
+      "handle": "V096",
+      "answer": "different",
+      "reason": "Dark rounded spot with a bump extending at the upper right, so the sides do not match."
+    }
+  ]
+}

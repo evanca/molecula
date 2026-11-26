@@ -1,0 +1,9 @@
+{
+  "frozenAt": "2026-11-18T18:45:56.371269+00:00",
+  "reason": "Host assertion incorrectly compared enum value with uppercase name; browser already compared to InferenceSource.ON_DEVICE successfully. First inference completed and is retained unchanged. No answer was inspected before this correction. Resume only indices 1..47; no retry, prompt change, mask change or scoring change.",
+  "initialResponsesSha256": "8f20626c46ae8477915b71ec37f4de51281b3a045fb5e09a313b52e79f42cde4",
+  "protocolSha256": "31844bde330044a4bb536aba2b59cc27ed7cbf386a247a8fa1eba5e4e7bf6fac",
+  "runnerSha256": "f9e9740d5e130b0fff8a0285cb9e5e631dcf01e8e27d83d4aebe34f12142b9b9",
+  "startJobIndex": 1,
+  "expectedInferenceCalls": 31
+}

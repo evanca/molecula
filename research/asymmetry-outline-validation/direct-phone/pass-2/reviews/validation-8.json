@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "e727b5221ab5a4c0ca0d50b06d2b49f72541e5973560ee73005b7755a840bab0",
+  "raw": "V085\tsimilar\tSmall, compact dark spot with a roughly round outline and matching sides\nV086\tcannot_assess\tNo distinct single spot; scaly patch with texture and hair blends into surrounding skin\nV087\tsimilar\tRoughly round central spot with a matching halo on both sides\nV088\tsimilar\tMarked ring is roughly round and the lesion within looks evenly shaped on both sides\nV089\tcannot_assess\tNo visible single spot; skin is uniformly textured and reddish\nV090\tsimilar\tOval outline with matching sides across both axes\nV091\tdifferent\tUneven outline with a darker lower-left area and a lighter, extended upper-right area\nV092\tcannot_assess\tLow contrast and mottled texture with no clear single outline\nV093\tcannot_assess\tCluster of small bumps over textured skin, with no clear single outline\nV094\tsimilar\tRound crusted center with a matching outline on both sides\nV095\tdifferent\tPinkish area has an irregular outline, with a bulge on one side and a flatter edge on the other\nV096\tcannot_assess\tPink area inside the marked ring has faint, low-contrast edges that can't be reliably traced",
+  "decisions": [
+    {
+      "handle": "V085",
+      "answer": "similar",
+      "reason": "Small, compact dark spot with a roughly round outline and matching sides"
+    },
+    {
+      "handle": "V086",
+      "answer": "cannot_assess",
+      "reason": "No distinct single spot; scaly patch with texture and hair blends into surrounding skin"
+    },
+    {
+      "handle": "V087",
+      "answer": "similar",
+      "reason": "Roughly round central spot with a matching halo on both sides"
+    },
+    {
+      "handle": "V088",
+      "answer": "similar",
+      "reason": "Marked ring is roughly round and the lesion within looks evenly shaped on both sides"
+    },
+    {
+      "handle": "V089",
+      "answer": "cannot_assess",
+      "reason": "No visible single spot; skin is uniformly textured and reddish"
+    },
+    {
+      "handle": "V090",
+      "answer": "similar",
+      "reason": "Oval outline with matching sides across both axes"
+    },
+    {
+      "handle": "V091",
+      "answer": "different",
+      "reason": "Uneven outline with a darker lower-left area and a lighter, extended upper-right area"
+    },
+    {
+      "handle": "V092",
+      "answer": "cannot_assess",
+      "reason": "Low contrast and mottled texture with no clear single outline"
+    },
+    {
+      "handle": "V093",
+      "answer": "cannot_assess",
+      "reason": "Cluster of small bumps over textured skin, with no clear single outline"
+    },
+    {
+      "handle": "V094",
+      "answer": "similar",
+      "reason": "Round crusted center with a matching outline on both sides"
+    },
+    {
+      "handle": "V095",
+      "answer": "different",
+      "reason": "Pinkish area has an irregular outline, with a bulge on one side and a flatter edge on the other"
+    },
+    {
+      "handle": "V096",
+      "answer": "cannot_assess",
+      "reason": "Pink area inside the marked ring has faint, low-contrast edges that can't be reliably traced"
+    }
+  ]
+}

@@ -1,0 +1,1401 @@
+{
+  "component": "gemma4_component 2026.11.3.1140",
+  "chrome": "160.0.8173.0",
+  "pairs": [
+    {
+      "orders": [
+        "ISIC_0265695-asymmetry-0-order-1",
+        "ISIC_0265695-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0265695-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0265695",
+      "axis": 0,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0265695-asymmetry-1-order-1",
+        "ISIC_0265695-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0265695-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0265695",
+      "axis": 1,
+      "first": "different",
+      "second": "same",
+      "consistent": false,
+      "prediction": null
+    },
+    {
+      "orders": [
+        "ISIC_0278432-asymmetry-0-order-1",
+        "ISIC_0278432-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0278432-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0278432",
+      "axis": 0,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0278432-asymmetry-1-order-1",
+        "ISIC_0278432-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0278432-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0278432",
+      "axis": 1,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0155886-asymmetry-0-order-1",
+        "ISIC_0155886-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0155886-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0155886",
+      "axis": 0,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0155886-asymmetry-1-order-1",
+        "ISIC_0155886-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0155886-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0155886",
+      "axis": 1,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0122874-asymmetry-0-order-1",
+        "ISIC_0122874-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0122874-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0122874",
+      "axis": 0,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0122874-asymmetry-1-order-1",
+        "ISIC_0122874-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0122874-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0122874",
+      "axis": 1,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0143274-asymmetry-0-order-1",
+        "ISIC_0143274-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0143274-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0143274",
+      "axis": 0,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0143274-asymmetry-1-order-1",
+        "ISIC_0143274-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0143274-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0143274",
+      "axis": 1,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0274426-asymmetry-0-order-1",
+        "ISIC_0274426-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0274426-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0274426",
+      "axis": 0,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0274426-asymmetry-1-order-1",
+        "ISIC_0274426-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0274426-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0274426",
+      "axis": 1,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0125850-asymmetry-0-order-1",
+        "ISIC_0125850-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0125850-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0125850",
+      "axis": 0,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0125850-asymmetry-1-order-1",
+        "ISIC_0125850-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0125850-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0125850",
+      "axis": 1,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0052355-asymmetry-0-order-1",
+        "ISIC_0052355-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0052355-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0052355",
+      "axis": 0,
+      "first": "same",
+      "second": "different",
+      "consistent": false,
+      "prediction": null
+    },
+    {
+      "orders": [
+        "ISIC_0052355-asymmetry-1-order-1",
+        "ISIC_0052355-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0052355-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0052355",
+      "axis": 1,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0182774-asymmetry-0-order-1",
+        "ISIC_0182774-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0182774-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0182774",
+      "axis": 0,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0182774-asymmetry-1-order-1",
+        "ISIC_0182774-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0182774-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0182774",
+      "axis": 1,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0160576-asymmetry-0-order-1",
+        "ISIC_0160576-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0160576-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0160576",
+      "axis": 0,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0160576-asymmetry-1-order-1",
+        "ISIC_0160576-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0160576-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0160576",
+      "axis": 1,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0203027-asymmetry-0-order-1",
+        "ISIC_0203027-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0203027-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0203027",
+      "axis": 0,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0203027-asymmetry-1-order-1",
+        "ISIC_0203027-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0203027-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0203027",
+      "axis": 1,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0133792-asymmetry-0-order-1",
+        "ISIC_0133792-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0133792-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0133792",
+      "axis": 0,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0133792-asymmetry-1-order-1",
+        "ISIC_0133792-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0133792-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0133792",
+      "axis": 1,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0300444-asymmetry-0-order-1",
+        "ISIC_0300444-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0300444-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0300444",
+      "axis": 0,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0300444-asymmetry-1-order-1",
+        "ISIC_0300444-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0300444-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0300444",
+      "axis": 1,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0274367-asymmetry-0-order-1",
+        "ISIC_0274367-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0274367-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0274367",
+      "axis": 0,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0274367-asymmetry-1-order-1",
+        "ISIC_0274367-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0274367-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0274367",
+      "axis": 1,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0240001-asymmetry-0-order-1",
+        "ISIC_0240001-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0240001-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0240001",
+      "axis": 0,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0240001-asymmetry-1-order-1",
+        "ISIC_0240001-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0240001-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0240001",
+      "axis": 1,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0097106-asymmetry-0-order-1",
+        "ISIC_0097106-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0097106-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0097106",
+      "axis": 0,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0097106-asymmetry-1-order-1",
+        "ISIC_0097106-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0097106-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0097106",
+      "axis": 1,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0145486-asymmetry-0-order-1",
+        "ISIC_0145486-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0145486-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0145486",
+      "axis": 0,
+      "first": "same",
+      "second": "different",
+      "consistent": false,
+      "prediction": null
+    },
+    {
+      "orders": [
+        "ISIC_0145486-asymmetry-1-order-1",
+        "ISIC_0145486-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0145486-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0145486",
+      "axis": 1,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0300389-asymmetry-0-order-1",
+        "ISIC_0300389-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0300389-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0300389",
+      "axis": 0,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0300389-asymmetry-1-order-1",
+        "ISIC_0300389-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0300389-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0300389",
+      "axis": 1,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0092909-asymmetry-0-order-1",
+        "ISIC_0092909-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0092909-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0092909",
+      "axis": 0,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0092909-asymmetry-1-order-1",
+        "ISIC_0092909-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0092909-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0092909",
+      "axis": 1,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0205503-asymmetry-0-order-1",
+        "ISIC_0205503-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0205503-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0205503",
+      "axis": 0,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0205503-asymmetry-1-order-1",
+        "ISIC_0205503-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0205503-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0205503",
+      "axis": 1,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0288868-asymmetry-0-order-1",
+        "ISIC_0288868-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0288868-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0288868",
+      "axis": 0,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0288868-asymmetry-1-order-1",
+        "ISIC_0288868-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0288868-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0288868",
+      "axis": 1,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0135793-asymmetry-0-order-1",
+        "ISIC_0135793-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0135793-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0135793",
+      "axis": 0,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0135793-asymmetry-1-order-1",
+        "ISIC_0135793-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0135793-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0135793",
+      "axis": 1,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0127670-asymmetry-0-order-1",
+        "ISIC_0127670-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0127670-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0127670",
+      "axis": 0,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0127670-asymmetry-1-order-1",
+        "ISIC_0127670-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0127670-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0127670",
+      "axis": 1,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0108850-asymmetry-0-order-1",
+        "ISIC_0108850-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0108850-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0108850",
+      "axis": 0,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0108850-asymmetry-1-order-1",
+        "ISIC_0108850-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0108850-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0108850",
+      "axis": 1,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0124252-asymmetry-0-order-1",
+        "ISIC_0124252-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0124252-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0124252",
+      "axis": 0,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0124252-asymmetry-1-order-1",
+        "ISIC_0124252-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0124252-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0124252",
+      "axis": 1,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0257876-asymmetry-0-order-1",
+        "ISIC_0257876-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0257876-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0257876",
+      "axis": 0,
+      "first": "different",
+      "second": "same",
+      "consistent": false,
+      "prediction": null
+    },
+    {
+      "orders": [
+        "ISIC_0257876-asymmetry-1-order-1",
+        "ISIC_0257876-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0257876-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0257876",
+      "axis": 1,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0175667-asymmetry-0-order-1",
+        "ISIC_0175667-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0175667-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0175667",
+      "axis": 0,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0175667-asymmetry-1-order-1",
+        "ISIC_0175667-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0175667-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0175667",
+      "axis": 1,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0259003-asymmetry-0-order-1",
+        "ISIC_0259003-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0259003-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0259003",
+      "axis": 0,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0259003-asymmetry-1-order-1",
+        "ISIC_0259003-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0259003-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0259003",
+      "axis": 1,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0208078-asymmetry-0-order-1",
+        "ISIC_0208078-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0208078-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0208078",
+      "axis": 0,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0208078-asymmetry-1-order-1",
+        "ISIC_0208078-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0208078-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0208078",
+      "axis": 1,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0292068-asymmetry-0-order-1",
+        "ISIC_0292068-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0292068-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0292068",
+      "axis": 0,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0292068-asymmetry-1-order-1",
+        "ISIC_0292068-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0292068-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0292068",
+      "axis": 1,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0272929-asymmetry-0-order-1",
+        "ISIC_0272929-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0272929-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0272929",
+      "axis": 0,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0272929-asymmetry-1-order-1",
+        "ISIC_0272929-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0272929-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0272929",
+      "axis": 1,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0228919-asymmetry-0-order-1",
+        "ISIC_0228919-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0228919-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0228919",
+      "axis": 0,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0228919-asymmetry-1-order-1",
+        "ISIC_0228919-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0228919-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0228919",
+      "axis": 1,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0206709-asymmetry-0-order-1",
+        "ISIC_0206709-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0206709-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0206709",
+      "axis": 0,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0206709-asymmetry-1-order-1",
+        "ISIC_0206709-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0206709-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0206709",
+      "axis": 1,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0084556-asymmetry-0-order-1",
+        "ISIC_0084556-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0084556-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0084556",
+      "axis": 0,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0084556-asymmetry-1-order-1",
+        "ISIC_0084556-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0084556-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0084556",
+      "axis": 1,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0161188-asymmetry-0-order-1",
+        "ISIC_0161188-asymmetry-0-order-2"
+      ],
+      "id": "ISIC_0161188-asymmetry-0",
+      "question": "asymmetry",
+      "imageId": "ISIC_0161188",
+      "axis": 0,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    },
+    {
+      "orders": [
+        "ISIC_0161188-asymmetry-1-order-1",
+        "ISIC_0161188-asymmetry-1-order-2"
+      ],
+      "id": "ISIC_0161188-asymmetry-1",
+      "question": "asymmetry",
+      "imageId": "ISIC_0161188",
+      "axis": 1,
+      "first": "different",
+      "second": "different",
+      "consistent": true,
+      "prediction": "different"
+    }
+  ],
+  "summary": {
+    "scorable": 48,
+    "correct": 8,
+    "accuracy": 0.16666666666666666,
+    "balancedAccuracy": 0.19047619047619047,
+    "coverage": 0.6458333333333334,
+    "intervals95": {
+      "accuracy": [
+        0.08333333333333333,
+        0.25
+      ],
+      "balancedAccuracy": [
+        0.09523809523809523,
+        0.2857142857142857
+      ],
+      "coverage": [
+        0.5208333333333334,
+        0.7708333333333334
+      ]
+    },
+    "baseline": {
+      "scorable": 48,
+      "correct": 27,
+      "accuracy": 0.5625,
+      "balancedAccuracy": 0.5,
+      "coverage": 1.0,
+      "intervals95": {
+        "accuracy": [
+          0.5625,
+          0.5625
+        ],
+        "balancedAccuracy": [
+          0.5,
+          0.5
+        ],
+        "coverage": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "passed": false
+  },
+  "perPhoto": [
+    {
+      "imageId": "ISIC_0265695",
+      "answer": "yes",
+      "rejection": [],
+      "prediction": "cannot assess",
+      "calls": 4
+    },
+    {
+      "imageId": "ISIC_0278432",
+      "answer": "no",
+      "rejection": [],
+      "prediction": "yes",
+      "calls": 4
+    },
+    {
+      "imageId": "ISIC_0106274",
+      "answer": "yes",
+      "rejection": [
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "prediction": "cannot assess",
+      "calls": 0
+    },
+    {
+      "imageId": "ISIC_0155886",
+      "answer": "no",
+      "rejection": [],
+      "prediction": "yes",
+      "calls": 4
+    },
+    {
+      "imageId": "ISIC_0122874",
+      "answer": "no",
+      "rejection": [],
+      "prediction": "yes",
+      "calls": 4
+    },
+    {
+      "imageId": "ISIC_0143274",
+      "answer": "no",
+      "rejection": [],
+      "prediction": "yes",
+      "calls": 4
+    },
+    {
+      "imageId": "ISIC_0274426",
+      "answer": "no",
+      "rejection": [],
+      "prediction": "yes",
+      "calls": 4
+    },
+    {
+      "imageId": "ISIC_0125850",
+      "answer": "no",
+      "rejection": [],
+      "prediction": "yes",
+      "calls": 4
+    },
+    {
+      "imageId": "ISIC_0052355",
+      "answer": "no",
+      "rejection": [],
+      "prediction": "cannot assess",
+      "calls": 4
+    },
+    {
+      "imageId": "ISIC_0182774",
+      "answer": "no",
+      "rejection": [],
+      "prediction": "yes",
+      "calls": 4
+    },
+    {
+      "imageId": "ISIC_0160576",
+      "answer": "no",
+      "rejection": [],
+      "prediction": "yes",
+      "calls": 4
+    },
+    {
+      "imageId": "ISIC_0203027",
+      "answer": "no",
+      "rejection": [],
+      "prediction": "yes",
+      "calls": 4
+    },
+    {
+      "imageId": "ISIC_0133792",
+      "answer": "yes",
+      "rejection": [],
+      "prediction": "yes",
+      "calls": 4
+    },
+    {
+      "imageId": "ISIC_0300444",
+      "answer": "no",
+      "rejection": [],
+      "prediction": "yes",
+      "calls": 4
+    },
+    {
+      "imageId": "ISIC_0274367",
+      "answer": "no",
+      "rejection": [],
+      "prediction": "yes",
+      "calls": 4
+    },
+    {
+      "imageId": "ISIC_0240001",
+      "answer": "no",
+      "rejection": [],
+      "prediction": "yes",
+      "calls": 4
+    },
+    {
+      "imageId": "ISIC_0097106",
+      "answer": "yes",
+      "rejection": [],
+      "prediction": "yes",
+      "calls": 4
+    },
+    {
+      "imageId": "ISIC_0145486",
+      "answer": "no",
+      "rejection": [],
+      "prediction": "cannot assess",
+      "calls": 4
+    },
+    {
+      "imageId": "ISIC_0300389",
+      "answer": "no",
+      "rejection": [],
+      "prediction": "yes",
+      "calls": 4
+    },
+    {
+      "imageId": "ISIC_0092909",
+      "answer": "yes",
+      "rejection": [],
+      "prediction": "yes",
+      "calls": 4
+    },
+    {
+      "imageId": "ISIC_0205503",
+      "answer": "no",
+      "rejection": [],
+      "prediction": "yes",
+      "calls": 4
+    },
+    {
+      "imageId": "ISIC_0288868",
+      "answer": "no",
+      "rejection": [],
+      "prediction": "yes",
+      "calls": 4
+    },
+    {
+      "imageId": "ISIC_0135793",
+      "answer": "no",
+      "rejection": [],
+      "prediction": "yes",
+      "calls": 4
+    },
+    {
+      "imageId": "ISIC_0127670",
+      "answer": "no",
+      "rejection": [],
+      "prediction": "yes",
+      "calls": 4
+    },
+    {
+      "imageId": "ISIC_0108850",
+      "answer": "no",
+      "rejection": [],
+      "prediction": "yes",
+      "calls": 4
+    },
+    {
+      "imageId": "ISIC_0124252",
+      "answer": "no",
+      "rejection": [],
+      "prediction": "yes",
+      "calls": 4
+    },
+    {
+      "imageId": "ISIC_0257876",
+      "answer": "no",
+      "rejection": [],
+      "prediction": "cannot assess",
+      "calls": 4
+    },
+    {
+      "imageId": "ISIC_0175971",
+      "answer": "yes",
+      "rejection": [
+        "unstable axis ratio"
+      ],
+      "prediction": "cannot assess",
+      "calls": 0
+    },
+    {
+      "imageId": "ISIC_0175667",
+      "answer": "no",
+      "rejection": [],
+      "prediction": "yes",
+      "calls": 4
+    },
+    {
+      "imageId": "ISIC_0211073",
+      "answer": "yes",
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "prediction": "cannot assess",
+      "calls": 0
+    },
+    {
+      "imageId": "ISIC_0158391",
+      "answer": "yes",
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area"
+      ],
+      "prediction": "cannot assess",
+      "calls": 0
+    },
+    {
+      "imageId": "ISIC_0259003",
+      "answer": "no",
+      "rejection": [],
+      "prediction": "yes",
+      "calls": 4
+    },
+    {
+      "imageId": "ISIC_0208078",
+      "answer": "no",
+      "rejection": [],
+      "prediction": "yes",
+      "calls": 4
+    },
+    {
+      "imageId": "ISIC_0196950",
+      "answer": "yes",
+      "rejection": [
+        "unstable axis ratio"
+      ],
+      "prediction": "cannot assess",
+      "calls": 0
+    },
+    {
+      "imageId": "ISIC_0174717",
+      "answer": "no",
+      "rejection": [
+        "unstable axis ratio"
+      ],
+      "prediction": "cannot assess",
+      "calls": 0
+    },
+    {
+      "imageId": "ISIC_0292068",
+      "answer": "no",
+      "rejection": [],
+      "prediction": "yes",
+      "calls": 4
+    },
+    {
+      "imageId": "ISIC_0272929",
+      "answer": "yes",
+      "rejection": [],
+      "prediction": "yes",
+      "calls": 4
+    },
+    {
+      "imageId": "ISIC_0275188",
+      "answer": "yes",
+      "rejection": [
+        "unstable axis ratio",
+        "boundary touches frame"
+      ],
+      "prediction": "cannot assess",
+      "calls": 0
+    },
+    {
+      "imageId": "ISIC_0248371",
+      "answer": "yes",
+      "rejection": [
+        "unstable axis ratio"
+      ],
+      "prediction": "cannot assess",
+      "calls": 0
+    },
+    {
+      "imageId": "ISIC_0169761",
+      "answer": "yes",
+      "rejection": [
+        "unstable axis ratio",
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "prediction": "cannot assess",
+      "calls": 0
+    },
+    {
+      "imageId": "ISIC_0228919",
+      "answer": "yes",
+      "rejection": [],
+      "prediction": "yes",
+      "calls": 4
+    },
+    {
+      "imageId": "ISIC_0290358",
+      "answer": "yes",
+      "rejection": [
+        "unstable axis ratio"
+      ],
+      "prediction": "cannot assess",
+      "calls": 0
+    },
+    {
+      "imageId": "ISIC_0293391",
+      "answer": "yes",
+      "rejection": [
+        "unstable axis ratio",
+        "boundary touches frame"
+      ],
+      "prediction": "cannot assess",
+      "calls": 0
+    },
+    {
+      "imageId": "ISIC_0204482",
+      "answer": "yes",
+      "rejection": [
+        "unstable axis ratio"
+      ],
+      "prediction": "cannot assess",
+      "calls": 0
+    },
+    {
+      "imageId": "ISIC_0206709",
+      "answer": "yes",
+      "rejection": [],
+      "prediction": "yes",
+      "calls": 4
+    },
+    {
+      "imageId": "ISIC_0084556",
+      "answer": "yes",
+      "rejection": [],
+      "prediction": "yes",
+      "calls": 4
+    },
+    {
+      "imageId": "ISIC_0161188",
+      "answer": "yes",
+      "rejection": [],
+      "prediction": "yes",
+      "calls": 4
+    },
+    {
+      "imageId": "ISIC_0197687",
+      "answer": "yes",
+      "rejection": [
+        "unstable axis ratio"
+      ],
+      "prediction": "cannot assess",
+      "calls": 0
+    }
+  ]
+}

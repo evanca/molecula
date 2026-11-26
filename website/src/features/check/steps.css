@@ -1,0 +1,49 @@
+/* Shared layout of the check steps (#42). Two-class selectors win over the generic rules in check.css. */
+
+.check-step { display: flex; flex-direction: column; gap: 32px; min-width: 0; }
+.check-step .actions { margin: 0; }
+.question-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 12px; }
+
+/* A question with option rows: Size on the page, each history question on a card. */
+.check-step .step-question { min-width: 0; margin: 0; padding: 0; border: 0; }
+.check-step .step-question legend { margin: 0 0 14px; font-size: 17px; line-height: 1.4; color: var(--color-ink); }
+.check-step .step-question.card { padding: 24px 28px; }
+
+/* Loading, error and can't-run states: one centred column with an icon. */
+.state-view { display: flex; flex-direction: column; align-items: flex-start; gap: 24px; width: 100%; max-width: 584px; margin: 0 auto; }
+.state-view .state-title { margin: 0; }
+.state-view .state-status[role] { display: flex; flex-direction: column; gap: 16px; margin: 0; font-size: inherit; }
+.state-view .state-lead { margin: 0; font-size: 17px; line-height: 1.55; color: var(--color-body); }
+.state-view .status-line { display: flex; align-items: center; gap: 10px; min-height: 24px; margin: 0; color: var(--color-ink); font-size: 15px; font-weight: 600; }
+
+/* While Chrome's built-in AI analyzes, the landing's ABCDE overview fills the wait below that column. The step is
+   narrower than the landing, so the five cards sit in a grid: one row on desktop, 3 + 2 on tablets, 2 + 2 + 1 on
+   phones. Its heading stays smaller than the step's h1. */
+.landing.analysis-letters .lp-section { padding: 64px 0 0; }
+.landing.analysis-letters .lp-h2 { font-size: clamp(28px, 3vw, 38px); }
+.landing.analysis-letters .lp-letters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.landing.analysis-letters .lp-letters article { min-height: 280px; padding: 24px 20px 20px; }
+@media (min-width: 640px) { .landing.analysis-letters .lp-letters { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { .landing.analysis-letters .lp-letters { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+.state-view .progress-bar { max-width: 100%; }
+.state-view .alert { align-self: stretch; }
+.state-view .actions { margin: 0; }
+
+@media (max-width: 600px) {
+  .check-step .step-question.card { padding: 20px; }
+}
+/* Headings that receive focus after a view swaps keep no ring: focus moves there only to keep the reading place. */
+.check-step [tabindex="-1"]:focus, .state-view [tabindex="-1"]:focus { outline: none; }
+.state-view > .card { align-self: stretch; }
+.state-view > .card p { margin: 0; }
+.state-view > .card .info-note { margin-top: 16px; }
+.cant-run-requirements { display: grid; gap: 6px; margin: 10px 0 14px; padding-left: 20px; }
+.cant-run-help a { color: var(--color-ink); }
+.state-details summary { cursor: pointer; font-weight: 600; min-height: 44px; display: flex; align-items: center; gap: 6px; }
+.state-details summary::-webkit-details-marker { display: none; }
+.state-details summary svg { flex: none; transition: transform 150ms ease; }
+.state-details[open] summary svg { transform: rotate(90deg); }
+@media (prefers-reduced-motion: reduce) { .state-details summary svg { transition: none; } }
+.state-details summary:focus-visible { outline: var(--focus-ring); outline-offset: var(--focus-offset); }
+.state-details p { margin: 4px 0 0; color: var(--color-body); font-size: 15px; }
+.state-view .card-heading { margin: 0 0 6px; font-size: 19px; line-height: 1.3; font-weight: 600; letter-spacing: -0.01em; }

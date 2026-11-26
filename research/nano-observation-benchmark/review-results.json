@@ -1,0 +1,4566 @@
+[
+  {
+    "question": "asymmetry",
+    "handle": "A001",
+    "imageId": "ISIC_0265695",
+    "answer": "yes",
+    "score": 0.478405315614618,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A002",
+    "imageId": "ISIC_0278432",
+    "answer": "no",
+    "score": 0.121004566210046,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A003",
+    "imageId": "ISIC_0153229",
+    "answer": "yes",
+    "score": 0.4012605,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A004",
+    "imageId": "ISIC_0201668",
+    "answer": "yes",
+    "score": 0.571428571428571,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A005",
+    "imageId": "ISIC_0256189",
+    "answer": "yes",
+    "score": 0.529787234042553,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A006",
+    "imageId": "ISIC_0097763",
+    "answer": "yes",
+    "score": 0.4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A007",
+    "imageId": "ISIC_0179884",
+    "answer": "no",
+    "score": 0.09864603,
+    "blindAnswer": "yes",
+    "status": "disagreed with the archive label"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A008",
+    "imageId": "ISIC_0209907",
+    "answer": "yes",
+    "score": 0.5533597,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A009",
+    "imageId": "ISIC_0106274",
+    "answer": "yes",
+    "score": 0.4610804,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A010",
+    "imageId": "ISIC_0124758",
+    "answer": "yes",
+    "score": 0.4331897,
+    "blindAnswer": "no",
+    "status": "disagreed with the archive label"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A011",
+    "imageId": "ISIC_0192303",
+    "answer": "yes",
+    "score": 0.575,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A012",
+    "imageId": "ISIC_0155886",
+    "answer": "no",
+    "score": 0.117903930131004,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A013",
+    "imageId": "ISIC_0163177",
+    "answer": "yes",
+    "score": 0.458955223880597,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A014",
+    "imageId": "ISIC_0206905",
+    "answer": "yes",
+    "score": 0.403846153846154,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A015",
+    "imageId": "ISIC_0289334",
+    "answer": "no",
+    "score": 0.134259259259259,
+    "blindAnswer": "yes",
+    "status": "disagreed with the archive label"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A016",
+    "imageId": "ISIC_0122874",
+    "answer": "no",
+    "score": 0.1344,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A017",
+    "imageId": "ISIC_0101729",
+    "answer": "yes",
+    "score": 0.458432304038005,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A018",
+    "imageId": "ISIC_0271130",
+    "answer": "no",
+    "score": 0.1448763,
+    "blindAnswer": "yes",
+    "status": "disagreed with the archive label"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A019",
+    "imageId": "ISIC_0143274",
+    "answer": "no",
+    "score": 0.128866,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A020",
+    "imageId": "ISIC_0274426",
+    "answer": "no",
+    "score": 0.1282051,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A021",
+    "imageId": "ISIC_0125850",
+    "answer": "no",
+    "score": 0.115523465703971,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A022",
+    "imageId": "ISIC_0121302",
+    "answer": "yes",
+    "score": 0.48,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A023",
+    "imageId": "ISIC_0232144",
+    "answer": "yes",
+    "score": 0.6395939,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A024",
+    "imageId": "ISIC_0225524",
+    "answer": "yes",
+    "score": 0.6774942,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A025",
+    "imageId": "ISIC_0052355",
+    "answer": "no",
+    "score": 0.12882096069869,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A026",
+    "imageId": "ISIC_0129261",
+    "answer": "no",
+    "score": 0.1495957,
+    "blindAnswer": "yes",
+    "status": "disagreed with the archive label"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A027",
+    "imageId": "ISIC_0261999",
+    "answer": "yes",
+    "score": 0.4017433,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A028",
+    "imageId": "ISIC_0182774",
+    "answer": "no",
+    "score": 0.138364779874214,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A029",
+    "imageId": "ISIC_0277398",
+    "answer": "yes",
+    "score": 0.5520833,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A030",
+    "imageId": "ISIC_0160576",
+    "answer": "no",
+    "score": 0.1083916,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A031",
+    "imageId": "ISIC_0203027",
+    "answer": "no",
+    "score": 0.129533678756477,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A032",
+    "imageId": "ISIC_0133792",
+    "answer": "yes",
+    "score": 0.461538461538462,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A033",
+    "imageId": "ISIC_0287992",
+    "answer": "no",
+    "score": 0.1035806,
+    "blindAnswer": "yes",
+    "status": "disagreed with the archive label"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A034",
+    "imageId": "ISIC_0300444",
+    "answer": "no",
+    "score": 0.1445783,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A035",
+    "imageId": "ISIC_0274367",
+    "answer": "no",
+    "score": 0.13953488372093,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A036",
+    "imageId": "ISIC_0283636",
+    "answer": "yes",
+    "score": 0.437956204379562,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A037",
+    "imageId": "ISIC_0291355",
+    "answer": "yes",
+    "score": 0.427906976744186,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A038",
+    "imageId": "ISIC_0113313",
+    "answer": "yes",
+    "score": 0.4098361,
+    "blindAnswer": "no",
+    "status": "disagreed with the archive label"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A039",
+    "imageId": "ISIC_0081031",
+    "answer": "no",
+    "score": 0.137130801687764,
+    "blindAnswer": "yes",
+    "status": "disagreed with the archive label"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A040",
+    "imageId": "ISIC_0193327",
+    "answer": "no",
+    "score": 0.135977337110481,
+    "blindAnswer": "yes",
+    "status": "disagreed with the archive label"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A041",
+    "imageId": "ISIC_0196959",
+    "answer": "yes",
+    "score": 0.616541353383459,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A042",
+    "imageId": "ISIC_0200608",
+    "answer": "yes",
+    "score": 0.4102564,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A043",
+    "imageId": "ISIC_0126252",
+    "answer": "no",
+    "score": 0.145299145299145,
+    "blindAnswer": "yes",
+    "status": "disagreed with the archive label"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A044",
+    "imageId": "ISIC_0240001",
+    "answer": "no",
+    "score": 0.1320132,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A045",
+    "imageId": "ISIC_0097106",
+    "answer": "yes",
+    "score": 0.4543379,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A046",
+    "imageId": "ISIC_0299013",
+    "answer": "no",
+    "score": 0.109644087256028,
+    "blindAnswer": "yes",
+    "status": "disagreed with the archive label"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A047",
+    "imageId": "ISIC_0145486",
+    "answer": "no",
+    "score": 0.1240602,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A048",
+    "imageId": "ISIC_0248668",
+    "answer": "yes",
+    "score": 0.418181818181818,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A049",
+    "imageId": "ISIC_0268900",
+    "answer": "yes",
+    "score": 0.5080214,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A050",
+    "imageId": "ISIC_0188262",
+    "answer": "yes",
+    "score": 0.526570048309179,
+    "blindAnswer": "no",
+    "status": "disagreed with the archive label"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A051",
+    "imageId": "ISIC_0142529",
+    "answer": "no",
+    "score": 0.11328125,
+    "blindAnswer": "yes",
+    "status": "disagreed with the archive label"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A052",
+    "imageId": "ISIC_0300389",
+    "answer": "no",
+    "score": 0.131455399061033,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A053",
+    "imageId": "ISIC_0092909",
+    "answer": "yes",
+    "score": 0.5166667,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A054",
+    "imageId": "ISIC_0205503",
+    "answer": "no",
+    "score": 0.092741935483871,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A055",
+    "imageId": "ISIC_0288868",
+    "answer": "no",
+    "score": 0.1471861,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A056",
+    "imageId": "ISIC_0157670",
+    "answer": "yes",
+    "score": 0.5164835,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A057",
+    "imageId": "ISIC_0125300",
+    "answer": "yes",
+    "score": 0.428125,
+    "blindAnswer": "no",
+    "status": "disagreed with the archive label"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A058",
+    "imageId": "ISIC_0135793",
+    "answer": "no",
+    "score": 0.1486811,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A059",
+    "imageId": "ISIC_0176975",
+    "answer": "no",
+    "score": 0.132075471698113,
+    "blindAnswer": "yes",
+    "status": "disagreed with the archive label"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A060",
+    "imageId": "ISIC_0127670",
+    "answer": "no",
+    "score": 0.14957264957265,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A061",
+    "imageId": "ISIC_0274034",
+    "answer": "yes",
+    "score": 0.531073446327684,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A062",
+    "imageId": "ISIC_0108850",
+    "answer": "no",
+    "score": 0.1282528,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A063",
+    "imageId": "ISIC_0110280",
+    "answer": "yes",
+    "score": 0.4705882,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A064",
+    "imageId": "ISIC_0206658",
+    "answer": "no",
+    "score": 0.1129032,
+    "blindAnswer": "yes",
+    "status": "disagreed with the archive label"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A065",
+    "imageId": "ISIC_0165585",
+    "answer": "no",
+    "score": 0.1452514,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A066",
+    "imageId": "ISIC_0124252",
+    "answer": "no",
+    "score": 0.145161290322581,
+    "wave": 1,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A067",
+    "imageId": "ISIC_0257876",
+    "answer": "no",
+    "score": 0.109137055837564,
+    "wave": 1,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A068",
+    "imageId": "ISIC_0074298",
+    "answer": "yes",
+    "score": 0.689655172413793,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A069",
+    "imageId": "ISIC_0170348",
+    "answer": "no",
+    "score": 0.138486312399356,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A070",
+    "imageId": "ISIC_0175971",
+    "answer": "yes",
+    "score": 0.415977961432507,
+    "wave": 1,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A071",
+    "imageId": "ISIC_0239259",
+    "answer": "no",
+    "score": 0.140131807145335,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A072",
+    "imageId": "ISIC_0153591",
+    "answer": "yes",
+    "score": 0.4853964,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A073",
+    "imageId": "ISIC_0158882",
+    "answer": "yes",
+    "score": 0.518105849582173,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A074",
+    "imageId": "ISIC_0093209",
+    "answer": "yes",
+    "score": 0.5029354,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A075",
+    "imageId": "ISIC_0162158",
+    "answer": "yes",
+    "score": 0.5886525,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A076",
+    "imageId": "ISIC_0250221",
+    "answer": "no",
+    "score": 0.1332547,
+    "wave": 1,
+    "blindAnswer": "yes",
+    "status": "disagreed with the archive label"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A077",
+    "imageId": "ISIC_0175667",
+    "answer": "no",
+    "score": 0.144,
+    "wave": 1,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A078",
+    "imageId": "ISIC_0243764",
+    "answer": "no",
+    "score": 0.1217391,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A079",
+    "imageId": "ISIC_0276162",
+    "answer": "no",
+    "score": 0.1493719,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A080",
+    "imageId": "ISIC_0284890",
+    "answer": "yes",
+    "score": 0.6978417,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A081",
+    "imageId": "ISIC_0176971",
+    "answer": "yes",
+    "score": 0.405405405405405,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A082",
+    "imageId": "ISIC_0211073",
+    "answer": "yes",
+    "score": 0.5063492,
+    "wave": 1,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A083",
+    "imageId": "ISIC_0211096",
+    "answer": "yes",
+    "score": 0.5631068,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A084",
+    "imageId": "ISIC_0155978",
+    "answer": "yes",
+    "score": 0.5451713,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A085",
+    "imageId": "ISIC_0206510",
+    "answer": "yes",
+    "score": 0.4,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A086",
+    "imageId": "ISIC_0109970",
+    "answer": "yes",
+    "score": 0.5678391959799,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A087",
+    "imageId": "ISIC_0158391",
+    "answer": "yes",
+    "score": 0.4345992,
+    "wave": 1,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A088",
+    "imageId": "ISIC_0259003",
+    "answer": "no",
+    "score": 0.130434782608696,
+    "wave": 1,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A089",
+    "imageId": "ISIC_0270387",
+    "answer": "yes",
+    "score": 0.4126214,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A090",
+    "imageId": "ISIC_0208078",
+    "answer": "no",
+    "score": 0.142132,
+    "wave": 1,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A091",
+    "imageId": "ISIC_0270712",
+    "answer": "yes",
+    "score": 0.483126110124334,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A092",
+    "imageId": "ISIC_0196950",
+    "answer": "yes",
+    "score": 0.4857143,
+    "wave": 1,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A093",
+    "imageId": "ISIC_0174717",
+    "answer": "no",
+    "score": 0.12,
+    "wave": 1,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A094",
+    "imageId": "ISIC_0157048",
+    "answer": "no",
+    "score": 0.115805946791862,
+    "wave": 1,
+    "blindAnswer": "yes",
+    "status": "disagreed with the archive label"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A095",
+    "imageId": "ISIC_0262355",
+    "answer": "no",
+    "score": 0.1245421,
+    "wave": 1,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A096",
+    "imageId": "ISIC_0175911",
+    "answer": "yes",
+    "score": 0.4649351,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A097",
+    "imageId": "ISIC_0283595",
+    "answer": "yes",
+    "score": 0.405349794238683,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A098",
+    "imageId": "ISIC_0214201",
+    "answer": "yes",
+    "score": 0.5231689,
+    "wave": 1,
+    "blindAnswer": "no",
+    "status": "disagreed with the archive label"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A099",
+    "imageId": "ISIC_0141984",
+    "answer": "no",
+    "score": 0.1440329,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A100",
+    "imageId": "ISIC_0295150",
+    "answer": "yes",
+    "score": 0.402985074626866,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A101",
+    "imageId": "ISIC_0152691",
+    "answer": "yes",
+    "score": 0.4159944,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A102",
+    "imageId": "ISIC_0292068",
+    "answer": "no",
+    "score": 0.119565217391304,
+    "wave": 1,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A103",
+    "imageId": "ISIC_0203783",
+    "answer": "yes",
+    "score": 0.5590164,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A104",
+    "imageId": "ISIC_0151584",
+    "answer": "no",
+    "score": 0.129817444219067,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A105",
+    "imageId": "ISIC_0052109",
+    "answer": "no",
+    "score": 0.118957345971564,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A106",
+    "imageId": "ISIC_0197923",
+    "answer": "no",
+    "score": 0.06153846,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A107",
+    "imageId": "ISIC_0165473",
+    "answer": "no",
+    "score": 0.118238,
+    "wave": 1,
+    "blindAnswer": "yes",
+    "status": "disagreed with the archive label"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A108",
+    "imageId": "ISIC_0165118",
+    "answer": "no",
+    "score": 0.09649123,
+    "wave": 1,
+    "blindAnswer": "yes",
+    "status": "disagreed with the archive label"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A109",
+    "imageId": "ISIC_0197631",
+    "answer": "yes",
+    "score": 0.431718061674009,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A110",
+    "imageId": "ISIC_0158314",
+    "answer": "no",
+    "score": 0.0916179337231969,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A111",
+    "imageId": "ISIC_0272929",
+    "answer": "yes",
+    "score": 0.4345898,
+    "wave": 2,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A112",
+    "imageId": "ISIC_0202304",
+    "answer": "yes",
+    "score": 0.66304347826087,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A113",
+    "imageId": "ISIC_0191415",
+    "answer": "yes",
+    "score": 0.4409449,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A114",
+    "imageId": "ISIC_0213681",
+    "answer": "yes",
+    "score": 0.5412371,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A115",
+    "imageId": "ISIC_0199362",
+    "answer": "yes",
+    "score": 0.6255319,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A116",
+    "imageId": "ISIC_0275188",
+    "answer": "yes",
+    "score": 0.4352442,
+    "wave": 2,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A117",
+    "imageId": "ISIC_0181933",
+    "answer": "yes",
+    "score": 0.4326241,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A118",
+    "imageId": "ISIC_0218387",
+    "answer": "yes",
+    "score": 0.4255319,
+    "wave": 2,
+    "blindAnswer": "no",
+    "status": "disagreed with the archive label"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A119",
+    "imageId": "ISIC_0265312",
+    "answer": "yes",
+    "score": 0.40650406504065,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A120",
+    "imageId": "ISIC_0200021",
+    "answer": "yes",
+    "score": 0.436567164179104,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A121",
+    "imageId": "ISIC_0133098",
+    "answer": "yes",
+    "score": 0.6996198,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A122",
+    "imageId": "ISIC_0263704",
+    "answer": "yes",
+    "score": 0.445414847161572,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A123",
+    "imageId": "ISIC_0202966",
+    "answer": "yes",
+    "score": 0.405,
+    "wave": 2,
+    "blindAnswer": "no",
+    "status": "disagreed with the archive label"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A124",
+    "imageId": "ISIC_0248371",
+    "answer": "yes",
+    "score": 0.5857143,
+    "wave": 2,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A125",
+    "imageId": "ISIC_0286350",
+    "answer": "yes",
+    "score": 0.458762886597938,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A126",
+    "imageId": "ISIC_0092067",
+    "answer": "yes",
+    "score": 0.412809998047256,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A127",
+    "imageId": "ISIC_0138585",
+    "answer": "yes",
+    "score": 0.628930817610063,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A128",
+    "imageId": "ISIC_0274827",
+    "answer": "yes",
+    "score": 0.46551724137931,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A129",
+    "imageId": "ISIC_0188314",
+    "answer": "yes",
+    "score": 0.504225352112676,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A130",
+    "imageId": "ISIC_0292602",
+    "answer": "yes",
+    "score": 0.5188679,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A131",
+    "imageId": "ISIC_0223212",
+    "answer": "yes",
+    "score": 0.5,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A132",
+    "imageId": "ISIC_0169761",
+    "answer": "yes",
+    "score": 0.422131147540984,
+    "wave": 2,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A133",
+    "imageId": "ISIC_0228919",
+    "answer": "yes",
+    "score": 0.545454545454545,
+    "wave": 2,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A134",
+    "imageId": "ISIC_0110543",
+    "answer": "yes",
+    "score": 0.484848484848485,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A135",
+    "imageId": "ISIC_0204450",
+    "answer": "yes",
+    "score": 0.719101123595506,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A136",
+    "imageId": "ISIC_0168783",
+    "answer": "yes",
+    "score": 0.4283668,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A137",
+    "imageId": "ISIC_0208287",
+    "answer": "yes",
+    "score": 0.6100796,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A138",
+    "imageId": "ISIC_0301415",
+    "answer": "yes",
+    "score": 0.416988416988417,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A139",
+    "imageId": "ISIC_0103474",
+    "answer": "yes",
+    "score": 0.5727273,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A140",
+    "imageId": "ISIC_0301177",
+    "answer": "yes",
+    "score": 0.421653971708379,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A141",
+    "imageId": "ISIC_0260797",
+    "answer": "yes",
+    "score": 0.444835680751174,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A142",
+    "imageId": "ISIC_0171935",
+    "answer": "yes",
+    "score": 0.434883720930232,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A143",
+    "imageId": "ISIC_0231881",
+    "answer": "yes",
+    "score": 0.4273128,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A144",
+    "imageId": "ISIC_0137188",
+    "answer": "yes",
+    "score": 0.5070093,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A145",
+    "imageId": "ISIC_0267642",
+    "answer": "yes",
+    "score": 0.4375,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A146",
+    "imageId": "ISIC_0133347",
+    "answer": "yes",
+    "score": 0.590163934426229,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A147",
+    "imageId": "ISIC_0141451",
+    "answer": "yes",
+    "score": 0.5141509,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A148",
+    "imageId": "ISIC_0289841",
+    "answer": "yes",
+    "score": 0.572093023255814,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A149",
+    "imageId": "ISIC_0162691",
+    "answer": "yes",
+    "score": 0.485029940119761,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A150",
+    "imageId": "ISIC_0142276",
+    "answer": "yes",
+    "score": 0.4015692,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A151",
+    "imageId": "ISIC_0301235",
+    "answer": "yes",
+    "score": 0.5028571,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A152",
+    "imageId": "ISIC_0126266",
+    "answer": "yes",
+    "score": 0.47068145800317,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A153",
+    "imageId": "ISIC_0217890",
+    "answer": "yes",
+    "score": 0.488172043010753,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A154",
+    "imageId": "ISIC_0156424",
+    "answer": "yes",
+    "score": 0.537688442211055,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A155",
+    "imageId": "ISIC_0290358",
+    "answer": "yes",
+    "score": 0.4026622,
+    "wave": 3,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A156",
+    "imageId": "ISIC_0093464",
+    "answer": "yes",
+    "score": 0.4106729,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A157",
+    "imageId": "ISIC_0284567",
+    "answer": "yes",
+    "score": 0.4206009,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A158",
+    "imageId": "ISIC_0249838",
+    "answer": "yes",
+    "score": 0.474576271186441,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A159",
+    "imageId": "ISIC_0052357",
+    "answer": "yes",
+    "score": 0.4272727,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A160",
+    "imageId": "ISIC_0217844",
+    "answer": "yes",
+    "score": 0.4375716,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A161",
+    "imageId": "ISIC_0132391",
+    "answer": "yes",
+    "score": 0.7048611,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A162",
+    "imageId": "ISIC_0180201",
+    "answer": "yes",
+    "score": 0.455465587044534,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A163",
+    "imageId": "ISIC_0178043",
+    "answer": "yes",
+    "score": 0.456221198156682,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A164",
+    "imageId": "ISIC_0137077",
+    "answer": "yes",
+    "score": 0.547169811320755,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A165",
+    "imageId": "ISIC_0160306",
+    "answer": "yes",
+    "score": 0.5897436,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A166",
+    "imageId": "ISIC_0138128",
+    "answer": "yes",
+    "score": 0.4576803,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A167",
+    "imageId": "ISIC_0293391",
+    "answer": "yes",
+    "score": 0.556756756756757,
+    "wave": 4,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A168",
+    "imageId": "ISIC_0168151",
+    "answer": "yes",
+    "score": 0.5862069,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A169",
+    "imageId": "ISIC_0204482",
+    "answer": "yes",
+    "score": 0.4229075,
+    "wave": 4,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A170",
+    "imageId": "ISIC_0106803",
+    "answer": "yes",
+    "score": 0.4018219,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A171",
+    "imageId": "ISIC_0157834",
+    "answer": "yes",
+    "score": 0.422090729783038,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A172",
+    "imageId": "ISIC_0089953",
+    "answer": "yes",
+    "score": 0.438735177865613,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A173",
+    "imageId": "ISIC_0298453",
+    "answer": "yes",
+    "score": 0.453804347826087,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A174",
+    "imageId": "ISIC_0234068",
+    "answer": "yes",
+    "score": 0.6842105,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A175",
+    "imageId": "ISIC_0279457",
+    "answer": "yes",
+    "score": 0.4147465,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A176",
+    "imageId": "ISIC_0186493",
+    "answer": "yes",
+    "score": 0.632142857142857,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A177",
+    "imageId": "ISIC_0206709",
+    "answer": "yes",
+    "score": 0.477611940298508,
+    "wave": 4,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A178",
+    "imageId": "ISIC_0219760",
+    "answer": "yes",
+    "score": 0.487356321839081,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A179",
+    "imageId": "ISIC_0084556",
+    "answer": "yes",
+    "score": 0.415983606557377,
+    "wave": 4,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A180",
+    "imageId": "ISIC_0191417",
+    "answer": "yes",
+    "score": 0.497326203208556,
+    "wave": 4,
+    "blindAnswer": "no",
+    "status": "disagreed with the archive label"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A181",
+    "imageId": "ISIC_0182207",
+    "answer": "yes",
+    "score": 0.571729957805907,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A182",
+    "imageId": "ISIC_0051648",
+    "answer": "yes",
+    "score": 0.408045977011494,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A183",
+    "imageId": "ISIC_0242134",
+    "answer": "yes",
+    "score": 0.5515152,
+    "wave": 5,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A184",
+    "imageId": "ISIC_0237982",
+    "answer": "yes",
+    "score": 0.670886075949367,
+    "wave": 5,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A185",
+    "imageId": "ISIC_0124388",
+    "answer": "yes",
+    "score": 0.544041450777202,
+    "wave": 5,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A186",
+    "imageId": "ISIC_0248709",
+    "answer": "yes",
+    "score": 0.5830619,
+    "wave": 5,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A187",
+    "imageId": "ISIC_0131474",
+    "answer": "yes",
+    "score": 0.52212389380531,
+    "wave": 5,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A188",
+    "imageId": "ISIC_0114095",
+    "answer": "yes",
+    "score": 0.548648648648649,
+    "wave": 5,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A189",
+    "imageId": "ISIC_0162378",
+    "answer": "yes",
+    "score": 0.4301973,
+    "wave": 5,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A190",
+    "imageId": "ISIC_0188103",
+    "answer": "yes",
+    "score": 0.5929779,
+    "wave": 5,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A191",
+    "imageId": "ISIC_0216683",
+    "answer": "yes",
+    "score": 0.5235043,
+    "wave": 5,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A192",
+    "imageId": "ISIC_0233011",
+    "answer": "yes",
+    "score": 0.4444444,
+    "wave": 5,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A193",
+    "imageId": "ISIC_0161188",
+    "answer": "yes",
+    "score": 0.464912280701754,
+    "wave": 5,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A194",
+    "imageId": "ISIC_0261290",
+    "answer": "yes",
+    "score": 0.447619,
+    "wave": 5,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A195",
+    "imageId": "ISIC_0269289",
+    "answer": "yes",
+    "score": 0.475609756097561,
+    "wave": 5,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A196",
+    "imageId": "ISIC_0292716",
+    "answer": "yes",
+    "score": 0.4867257,
+    "wave": 5,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A197",
+    "imageId": "ISIC_0296778",
+    "answer": "yes",
+    "score": 0.6539792,
+    "wave": 5,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A198",
+    "imageId": "ISIC_0177392",
+    "answer": "yes",
+    "score": 0.4641148,
+    "wave": 5,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A199",
+    "imageId": "ISIC_0179858",
+    "answer": "yes",
+    "score": 0.405113986444855,
+    "wave": 5,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A200",
+    "imageId": "ISIC_0161933",
+    "answer": "yes",
+    "score": 0.417070805043647,
+    "wave": 5,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A201",
+    "imageId": "ISIC_0197687",
+    "answer": "yes",
+    "score": 0.498575498575498,
+    "wave": 5,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A202",
+    "imageId": "ISIC_0105059",
+    "answer": "yes",
+    "score": 0.4940711,
+    "wave": 5,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A203",
+    "imageId": "ISIC_0241064",
+    "answer": "yes",
+    "score": 0.480104370515329,
+    "wave": 5,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A204",
+    "imageId": "ISIC_0155991",
+    "answer": "yes",
+    "score": 0.4600871,
+    "wave": 5,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A205",
+    "imageId": "ISIC_0254469",
+    "answer": "yes",
+    "score": 0.403581267217631,
+    "wave": 5,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A206",
+    "imageId": "ISIC_0205030",
+    "answer": "yes",
+    "score": 0.443729903536977,
+    "wave": 5,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A207",
+    "imageId": "ISIC_0132542",
+    "answer": "yes",
+    "score": 0.509940357852883,
+    "wave": 6,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A208",
+    "imageId": "ISIC_0080186",
+    "answer": "yes",
+    "score": 0.4637681,
+    "wave": 6,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A209",
+    "imageId": "ISIC_0157191",
+    "answer": "yes",
+    "score": 0.5,
+    "wave": 6,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A210",
+    "imageId": "ISIC_0272092",
+    "answer": "yes",
+    "score": 0.4688995215311,
+    "wave": 6,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "asymmetry",
+    "handle": "A211",
+    "imageId": "ISIC_0251481",
+    "answer": "yes",
+    "score": 0.4251969,
+    "wave": 6,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B001",
+    "imageId": "ISIC_0254717",
+    "answer": "no",
+    "score": 14.3109136384565,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "border",
+    "handle": "B002",
+    "imageId": "ISIC_0208802",
+    "answer": "no",
+    "score": 14.60526,
+    "blindAnswer": "yes",
+    "status": "disagreed with the archive label"
+  },
+  {
+    "question": "border",
+    "handle": "B003",
+    "imageId": "ISIC_0201668",
+    "answer": "yes",
+    "score": 34.16510475706,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B004",
+    "imageId": "ISIC_0162507",
+    "answer": "no",
+    "score": 14.57796,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "border",
+    "handle": "B005",
+    "imageId": "ISIC_0228348",
+    "answer": "yes",
+    "score": 39.54014960049,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B006",
+    "imageId": "ISIC_0291355",
+    "answer": "yes",
+    "score": 25.2486056704499,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B007",
+    "imageId": "ISIC_0261999",
+    "answer": "yes",
+    "score": 45.44568,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B008",
+    "imageId": "ISIC_0259767",
+    "answer": "no",
+    "score": 14.2812612911301,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "border",
+    "handle": "B009",
+    "imageId": "ISIC_0234898",
+    "answer": "yes",
+    "score": 34.62492,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "border",
+    "handle": "B010",
+    "imageId": "ISIC_0282246",
+    "answer": "no",
+    "score": 13.9710736507486,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "border",
+    "handle": "B011",
+    "imageId": "ISIC_0132268",
+    "answer": "no",
+    "score": 14.84066,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B012",
+    "imageId": "ISIC_0197913",
+    "answer": "no",
+    "score": 14.62375,
+    "blindAnswer": "yes",
+    "status": "disagreed with the archive label"
+  },
+  {
+    "question": "border",
+    "handle": "B013",
+    "imageId": "ISIC_0212097",
+    "answer": "no",
+    "score": 14.21901,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B014",
+    "imageId": "ISIC_0156846",
+    "answer": "no",
+    "score": 14.76034,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "border",
+    "handle": "B015",
+    "imageId": "ISIC_0256189",
+    "answer": "yes",
+    "score": 33.2585213924189,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "border",
+    "handle": "B016",
+    "imageId": "ISIC_0147089",
+    "answer": "no",
+    "score": 14.72393,
+    "blindAnswer": "yes",
+    "status": "disagreed with the archive label"
+  },
+  {
+    "question": "border",
+    "handle": "B017",
+    "imageId": "ISIC_0292923",
+    "answer": "yes",
+    "score": 28.7133470846533,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B018",
+    "imageId": "ISIC_0133792",
+    "answer": "yes",
+    "score": 26.6483968804009,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "border",
+    "handle": "B019",
+    "imageId": "ISIC_0188971",
+    "answer": "no",
+    "score": 14.2007533812877,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B020",
+    "imageId": "ISIC_0125770",
+    "answer": "no",
+    "score": 14.0762013578776,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "border",
+    "handle": "B021",
+    "imageId": "ISIC_0106274",
+    "answer": "yes",
+    "score": 40.02596,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "border",
+    "handle": "B022",
+    "imageId": "ISIC_0279977",
+    "answer": "yes",
+    "score": 29.01524,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B023",
+    "imageId": "ISIC_0277398",
+    "answer": "yes",
+    "score": 29.66024,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B024",
+    "imageId": "ISIC_0295051",
+    "answer": "no",
+    "score": 14.7099787646308,
+    "blindAnswer": "yes",
+    "status": "disagreed with the archive label"
+  },
+  {
+    "question": "border",
+    "handle": "B025",
+    "imageId": "ISIC_0188621",
+    "answer": "no",
+    "score": 14.54295,
+    "blindAnswer": "yes",
+    "status": "disagreed with the archive label"
+  },
+  {
+    "question": "border",
+    "handle": "B026",
+    "imageId": "ISIC_0173928",
+    "answer": "no",
+    "score": 14.4213,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "border",
+    "handle": "B027",
+    "imageId": "ISIC_0176975",
+    "answer": "no",
+    "score": 14.503929717796,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "border",
+    "handle": "B028",
+    "imageId": "ISIC_0140342",
+    "answer": "no",
+    "score": 14.6401448111303,
+    "blindAnswer": "yes",
+    "status": "disagreed with the archive label"
+  },
+  {
+    "question": "border",
+    "handle": "B029",
+    "imageId": "ISIC_0121735",
+    "answer": "no",
+    "score": 14.66202,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B030",
+    "imageId": "ISIC_0099616",
+    "answer": "no",
+    "score": 14.5710678118655,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "border",
+    "handle": "B031",
+    "imageId": "ISIC_0223338",
+    "answer": "no",
+    "score": 14.3108655819244,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "border",
+    "handle": "B032",
+    "imageId": "ISIC_0196959",
+    "answer": "yes",
+    "score": 36.9631755587212,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B033",
+    "imageId": "ISIC_0225524",
+    "answer": "yes",
+    "score": 42.48226,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B034",
+    "imageId": "ISIC_0188262",
+    "answer": "yes",
+    "score": 28.5129969298693,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B035",
+    "imageId": "ISIC_0209907",
+    "answer": "yes",
+    "score": 26.98168,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B036",
+    "imageId": "ISIC_0154519",
+    "answer": "yes",
+    "score": 25.51651,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B037",
+    "imageId": "ISIC_0121338",
+    "answer": "yes",
+    "score": 25.47792,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B038",
+    "imageId": "ISIC_0280413",
+    "answer": "yes",
+    "score": 25.02275,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "border",
+    "handle": "B039",
+    "imageId": "ISIC_0259506",
+    "answer": "yes",
+    "score": 31.16541,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B040",
+    "imageId": "ISIC_0209581",
+    "answer": "no",
+    "score": 14.55847,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "border",
+    "handle": "B041",
+    "imageId": "ISIC_0275513",
+    "answer": "yes",
+    "score": 25.21834,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "border",
+    "handle": "B042",
+    "imageId": "ISIC_0302033",
+    "answer": "yes",
+    "score": 26.2507112238878,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B043",
+    "imageId": "ISIC_0251141",
+    "answer": "yes",
+    "score": 25.8205382795208,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B044",
+    "imageId": "ISIC_0238650",
+    "answer": "no",
+    "score": 13.7439344880814,
+    "wave": 1,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "border",
+    "handle": "B045",
+    "imageId": "ISIC_0180461",
+    "answer": "no",
+    "score": 14.6851003891766,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B046",
+    "imageId": "ISIC_0237982",
+    "answer": "yes",
+    "score": 40.970833629896,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B047",
+    "imageId": "ISIC_0165473",
+    "answer": "no",
+    "score": 14.89637,
+    "wave": 1,
+    "blindAnswer": "yes",
+    "status": "disagreed with the archive label"
+  },
+  {
+    "question": "border",
+    "handle": "B048",
+    "imageId": "ISIC_0146378",
+    "answer": "no",
+    "score": 14.90617,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B049",
+    "imageId": "ISIC_0175667",
+    "answer": "no",
+    "score": 14.6424839433091,
+    "wave": 1,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "border",
+    "handle": "B050",
+    "imageId": "ISIC_0251832",
+    "answer": "no",
+    "score": 14.3344759722075,
+    "wave": 1,
+    "blindAnswer": "yes",
+    "status": "disagreed with the archive label"
+  },
+  {
+    "question": "border",
+    "handle": "B051",
+    "imageId": "ISIC_0254121",
+    "answer": "no",
+    "score": 13.8622050534504,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B052",
+    "imageId": "ISIC_0074437",
+    "answer": "no",
+    "score": 14.9635952478611,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B053",
+    "imageId": "ISIC_0158314",
+    "answer": "no",
+    "score": 14.345407417725,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B054",
+    "imageId": "ISIC_0139753",
+    "answer": "yes",
+    "score": 35.9577752463165,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B055",
+    "imageId": "ISIC_0179858",
+    "answer": "yes",
+    "score": 39.7169719204687,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B056",
+    "imageId": "ISIC_0102907",
+    "answer": "no",
+    "score": 14.6856162171358,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B057",
+    "imageId": "ISIC_0292068",
+    "answer": "no",
+    "score": 14.0651503101424,
+    "wave": 1,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "border",
+    "handle": "B058",
+    "imageId": "ISIC_0121788",
+    "answer": "no",
+    "score": 14.17841,
+    "wave": 1,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "border",
+    "handle": "B059",
+    "imageId": "ISIC_0105059",
+    "answer": "yes",
+    "score": 27.87057,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B060",
+    "imageId": "ISIC_0204482",
+    "answer": "yes",
+    "score": 25.26852,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B061",
+    "imageId": "ISIC_0301177",
+    "answer": "yes",
+    "score": 33.8299949026215,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B062",
+    "imageId": "ISIC_0162085",
+    "answer": "yes",
+    "score": 25.9529217280687,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B063",
+    "imageId": "ISIC_0220366",
+    "answer": "no",
+    "score": 14.3372990553051,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B064",
+    "imageId": "ISIC_0165585",
+    "answer": "no",
+    "score": 14.35942,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B065",
+    "imageId": "ISIC_0257876",
+    "answer": "no",
+    "score": 13.8278353919974,
+    "wave": 1,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "border",
+    "handle": "B066",
+    "imageId": "ISIC_0249838",
+    "answer": "yes",
+    "score": 28.8426055377502,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B067",
+    "imageId": "ISIC_0144029",
+    "answer": "yes",
+    "score": 26.4048723720561,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B068",
+    "imageId": "ISIC_0272092",
+    "answer": "yes",
+    "score": 29.4105176580869,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B069",
+    "imageId": "ISIC_0133098",
+    "answer": "yes",
+    "score": 32.43364,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B070",
+    "imageId": "ISIC_0180201",
+    "answer": "yes",
+    "score": 25.630233104455,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B071",
+    "imageId": "ISIC_0151584",
+    "answer": "no",
+    "score": 13.6305844067261,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B072",
+    "imageId": "ISIC_0301415",
+    "answer": "yes",
+    "score": 28.9894586976045,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B073",
+    "imageId": "ISIC_0193970",
+    "answer": "no",
+    "score": 14.50514,
+    "wave": 1,
+    "blindAnswer": "yes",
+    "status": "disagreed with the archive label"
+  },
+  {
+    "question": "border",
+    "handle": "B074",
+    "imageId": "ISIC_0197923",
+    "answer": "no",
+    "score": 13.69187,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B075",
+    "imageId": "ISIC_0183233",
+    "answer": "yes",
+    "score": 25.04524,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B076",
+    "imageId": "ISIC_0243764",
+    "answer": "no",
+    "score": 13.72888,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B077",
+    "imageId": "ISIC_0197687",
+    "answer": "yes",
+    "score": 26.6825264750368,
+    "wave": 1,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "border",
+    "handle": "B078",
+    "imageId": "ISIC_0203658",
+    "answer": "no",
+    "score": 14.07964,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B079",
+    "imageId": "ISIC_0271650",
+    "answer": "no",
+    "score": 14.8437950845927,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B080",
+    "imageId": "ISIC_0101864",
+    "answer": "no",
+    "score": 14.4637302639057,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B081",
+    "imageId": "ISIC_0254469",
+    "answer": "yes",
+    "score": 28.6321327226193,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B082",
+    "imageId": "ISIC_0190695",
+    "answer": "no",
+    "score": 14.60191,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B083",
+    "imageId": "ISIC_0221178",
+    "answer": "yes",
+    "score": 27.0670878908414,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B084",
+    "imageId": "ISIC_0211096",
+    "answer": "yes",
+    "score": 31.6881,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B085",
+    "imageId": "ISIC_0124252",
+    "answer": "no",
+    "score": 14.6955406908497,
+    "wave": 1,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "border",
+    "handle": "B086",
+    "imageId": "ISIC_0169761",
+    "answer": "yes",
+    "score": 25.3459121024907,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B087",
+    "imageId": "ISIC_0290358",
+    "answer": "yes",
+    "score": 25.96542,
+    "wave": 1,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "border",
+    "handle": "B088",
+    "imageId": "ISIC_0227152",
+    "answer": "yes",
+    "score": 32.7817301087291,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B089",
+    "imageId": "ISIC_0205499",
+    "answer": "yes",
+    "score": 27.7417,
+    "wave": 1,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B090",
+    "imageId": "ISIC_0211073",
+    "answer": "yes",
+    "score": 32.37449,
+    "wave": 1,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "border",
+    "handle": "B091",
+    "imageId": "ISIC_0126266",
+    "answer": "yes",
+    "score": 37.6274432938766,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B092",
+    "imageId": "ISIC_0284395",
+    "answer": "yes",
+    "score": 26.0751865255878,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B093",
+    "imageId": "ISIC_0188355",
+    "answer": "no",
+    "score": 13.8218006623053,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B094",
+    "imageId": "ISIC_0210112",
+    "answer": "yes",
+    "score": 30.59777,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B095",
+    "imageId": "ISIC_0245004",
+    "answer": "yes",
+    "score": 42.8045310296786,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B096",
+    "imageId": "ISIC_0290431",
+    "answer": "yes",
+    "score": 29.79016,
+    "wave": 2,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "border",
+    "handle": "B097",
+    "imageId": "ISIC_0245403",
+    "answer": "yes",
+    "score": 28.99986,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B098",
+    "imageId": "ISIC_0245305",
+    "answer": "yes",
+    "score": 34.1884428222426,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B099",
+    "imageId": "ISIC_0272640",
+    "answer": "yes",
+    "score": 30.93671,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B100",
+    "imageId": "ISIC_0153591",
+    "answer": "yes",
+    "score": 36.45144,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B101",
+    "imageId": "ISIC_0167435",
+    "answer": "yes",
+    "score": 26.05301,
+    "wave": 2,
+    "blindAnswer": "no",
+    "status": "disagreed with the archive label"
+  },
+  {
+    "question": "border",
+    "handle": "B102",
+    "imageId": "ISIC_0301865",
+    "answer": "yes",
+    "score": 26.06696,
+    "wave": 2,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "border",
+    "handle": "B103",
+    "imageId": "ISIC_0094078",
+    "answer": "no",
+    "score": 14.7671,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B104",
+    "imageId": "ISIC_0133347",
+    "answer": "yes",
+    "score": 27.3907070529835,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B105",
+    "imageId": "ISIC_0264169",
+    "answer": "yes",
+    "score": 30.0406432306301,
+    "wave": 2,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "border",
+    "handle": "B106",
+    "imageId": "ISIC_0103474",
+    "answer": "yes",
+    "score": 26.67231,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B107",
+    "imageId": "ISIC_0234068",
+    "answer": "yes",
+    "score": 25.7322,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B108",
+    "imageId": "ISIC_0217890",
+    "answer": "yes",
+    "score": 31.0187993875796,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B109",
+    "imageId": "ISIC_0283595",
+    "answer": "yes",
+    "score": 32.5175772964866,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B110",
+    "imageId": "ISIC_0197631",
+    "answer": "yes",
+    "score": 27.9962304298942,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B111",
+    "imageId": "ISIC_0170966",
+    "answer": "yes",
+    "score": 28.45782,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B112",
+    "imageId": "ISIC_0289841",
+    "answer": "yes",
+    "score": 30.0788956940761,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B113",
+    "imageId": "ISIC_0231881",
+    "answer": "yes",
+    "score": 27.13899,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B114",
+    "imageId": "ISIC_0137077",
+    "answer": "yes",
+    "score": 31.9941936496617,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B115",
+    "imageId": "ISIC_0116180",
+    "answer": "yes",
+    "score": 29.7234124224795,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B116",
+    "imageId": "ISIC_0124400",
+    "answer": "no",
+    "score": 14.91536,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B117",
+    "imageId": "ISIC_0202304",
+    "answer": "yes",
+    "score": 42.3838101852159,
+    "wave": 2,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B118",
+    "imageId": "ISIC_0111753",
+    "answer": "yes",
+    "score": 25.07926,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B119",
+    "imageId": "ISIC_0171935",
+    "answer": "yes",
+    "score": 25.6182391035794,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B120",
+    "imageId": "ISIC_0138585",
+    "answer": "yes",
+    "score": 36.1265725354071,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B121",
+    "imageId": "ISIC_0148582",
+    "answer": "yes",
+    "score": 26.1703,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B122",
+    "imageId": "ISIC_0161141",
+    "answer": "yes",
+    "score": 28.3543919974523,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B123",
+    "imageId": "ISIC_0074298",
+    "answer": "yes",
+    "score": 32.6312955132966,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B124",
+    "imageId": "ISIC_0142276",
+    "answer": "yes",
+    "score": 31.98033,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B125",
+    "imageId": "ISIC_0214201",
+    "answer": "yes",
+    "score": 32.00062,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B126",
+    "imageId": "ISIC_0248371",
+    "answer": "yes",
+    "score": 32.13655,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B127",
+    "imageId": "ISIC_0272929",
+    "answer": "yes",
+    "score": 25.16555,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B128",
+    "imageId": "ISIC_0292490",
+    "answer": "yes",
+    "score": 25.19052,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B129",
+    "imageId": "ISIC_0251481",
+    "answer": "yes",
+    "score": 26.27917,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B130",
+    "imageId": "ISIC_0199362",
+    "answer": "yes",
+    "score": 29.46864,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B131",
+    "imageId": "ISIC_0301235",
+    "answer": "yes",
+    "score": 29.8943,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B132",
+    "imageId": "ISIC_0168783",
+    "answer": "yes",
+    "score": 31.1936,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B133",
+    "imageId": "ISIC_0284890",
+    "answer": "yes",
+    "score": 27.64189,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B134",
+    "imageId": "ISIC_0137188",
+    "answer": "yes",
+    "score": 43.93605,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B135",
+    "imageId": "ISIC_0092067",
+    "answer": "yes",
+    "score": 33.2424727382562,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B136",
+    "imageId": "ISIC_0156424",
+    "answer": "yes",
+    "score": 28.4061325156485,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B137",
+    "imageId": "ISIC_0235595",
+    "answer": "yes",
+    "score": 29.54906,
+    "wave": 3,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "border",
+    "handle": "B138",
+    "imageId": "ISIC_0279372",
+    "answer": "yes",
+    "score": 28.02098,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B139",
+    "imageId": "ISIC_0106803",
+    "answer": "yes",
+    "score": 41.16067,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B140",
+    "imageId": "ISIC_0208287",
+    "answer": "yes",
+    "score": 28.5535,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B141",
+    "imageId": "ISIC_0204450",
+    "answer": "yes",
+    "score": 49.6724932217693,
+    "wave": 3,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B142",
+    "imageId": "ISIC_0182207",
+    "answer": "yes",
+    "score": 38.9838117500306,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B143",
+    "imageId": "ISIC_0233011",
+    "answer": "yes",
+    "score": 27.68206,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B144",
+    "imageId": "ISIC_0260797",
+    "answer": "yes",
+    "score": 40.8151746855277,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B145",
+    "imageId": "ISIC_0205030",
+    "answer": "yes",
+    "score": 27.6272022371325,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B146",
+    "imageId": "ISIC_0175911",
+    "answer": "yes",
+    "score": 32.39406,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B147",
+    "imageId": "ISIC_0132391",
+    "answer": "yes",
+    "score": 33.07975,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B148",
+    "imageId": "ISIC_0162378",
+    "answer": "yes",
+    "score": 38.63416,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B149",
+    "imageId": "ISIC_0275188",
+    "answer": "yes",
+    "score": 27.19389,
+    "wave": 4,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "border",
+    "handle": "B150",
+    "imageId": "ISIC_0093209",
+    "answer": "yes",
+    "score": 35.0866,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B151",
+    "imageId": "ISIC_0299699",
+    "answer": "yes",
+    "score": 27.35305,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B152",
+    "imageId": "ISIC_0125406",
+    "answer": "yes",
+    "score": 26.0763909805941,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B153",
+    "imageId": "ISIC_0157191",
+    "answer": "yes",
+    "score": 26.4732455757315,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B154",
+    "imageId": "ISIC_0295150",
+    "answer": "yes",
+    "score": 25.4245258545217,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B155",
+    "imageId": "ISIC_0296778",
+    "answer": "yes",
+    "score": 39.29166,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B156",
+    "imageId": "ISIC_0144322",
+    "answer": "yes",
+    "score": 29.86974,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B157",
+    "imageId": "ISIC_0080186",
+    "answer": "yes",
+    "score": 28.58159,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B158",
+    "imageId": "ISIC_0243253",
+    "answer": "yes",
+    "score": 28.2639182127964,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B159",
+    "imageId": "ISIC_0248709",
+    "answer": "yes",
+    "score": 31.18346,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B160",
+    "imageId": "ISIC_0158882",
+    "answer": "yes",
+    "score": 29.4333249745992,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B161",
+    "imageId": "ISIC_0241064",
+    "answer": "yes",
+    "score": 35.1773173162771,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B162",
+    "imageId": "ISIC_0279457",
+    "answer": "yes",
+    "score": 27.77073,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B163",
+    "imageId": "ISIC_0186493",
+    "answer": "yes",
+    "score": 26.2216208286682,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B164",
+    "imageId": "ISIC_0279068",
+    "answer": "yes",
+    "score": 25.20377,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B165",
+    "imageId": "ISIC_0109970",
+    "answer": "yes",
+    "score": 48.8418621995637,
+    "wave": 4,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B166",
+    "imageId": "ISIC_0131474",
+    "answer": "yes",
+    "score": 28.2043417653408,
+    "wave": 5,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B167",
+    "imageId": "ISIC_0217844",
+    "answer": "yes",
+    "score": 27.90487,
+    "wave": 5,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B168",
+    "imageId": "ISIC_0114095",
+    "answer": "yes",
+    "score": 29.5184064098077,
+    "wave": 5,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B169",
+    "imageId": "ISIC_0188103",
+    "answer": "yes",
+    "score": 42.6933,
+    "wave": 5,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B170",
+    "imageId": "ISIC_0092802",
+    "answer": "yes",
+    "score": 28.4827757719456,
+    "wave": 5,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "border",
+    "handle": "B171",
+    "imageId": "ISIC_0203783",
+    "answer": "yes",
+    "score": 39.22575,
+    "wave": 5,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B172",
+    "imageId": "ISIC_0270712",
+    "answer": "yes",
+    "score": 31.0614880547881,
+    "wave": 5,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B173",
+    "imageId": "ISIC_0233256",
+    "answer": "yes",
+    "score": 25.70118,
+    "wave": 5,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B174",
+    "imageId": "ISIC_0195468",
+    "answer": "yes",
+    "score": 26.76694,
+    "wave": 5,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B175",
+    "imageId": "ISIC_0213052",
+    "answer": "yes",
+    "score": 39.2657626370902,
+    "wave": 5,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B176",
+    "imageId": "ISIC_0246374",
+    "answer": "yes",
+    "score": 26.07122,
+    "wave": 5,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "border",
+    "handle": "B177",
+    "imageId": "ISIC_0132542",
+    "answer": "yes",
+    "score": 32.6945743119654,
+    "wave": 5,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B178",
+    "imageId": "ISIC_0223127",
+    "answer": "yes",
+    "score": 25.12391,
+    "wave": 5,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B179",
+    "imageId": "ISIC_0187126",
+    "answer": "yes",
+    "score": 36.1275342508817,
+    "wave": 5,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B180",
+    "imageId": "ISIC_0242134",
+    "answer": "yes",
+    "score": 29.46339,
+    "wave": 5,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B181",
+    "imageId": "ISIC_0179334",
+    "answer": "yes",
+    "score": 26.8412492391022,
+    "wave": 5,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B182",
+    "imageId": "ISIC_0124388",
+    "answer": "yes",
+    "score": 36.151632705887,
+    "wave": 5,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "border",
+    "handle": "B183",
+    "imageId": "ISIC_0206709",
+    "answer": "yes",
+    "score": 28.9269935395524,
+    "wave": 5,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "border",
+    "handle": "B184",
+    "imageId": "ISIC_0161933",
+    "answer": "yes",
+    "score": 28.3867770661305,
+    "wave": 5,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "color",
+    "handle": "C001",
+    "imageId": "ISIC_0287312",
+    "answer": "no",
+    "score": 0.8966073,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C002",
+    "imageId": "ISIC_0134653",
+    "answer": "yes",
+    "score": 2.61974683624511,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "color",
+    "handle": "C003",
+    "imageId": "ISIC_0091123",
+    "answer": "no",
+    "score": 0.8401271,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "color",
+    "handle": "C004",
+    "imageId": "ISIC_0114022",
+    "answer": "yes",
+    "score": 3.03534200587106,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "color",
+    "handle": "C005",
+    "imageId": "ISIC_0090813",
+    "answer": "no",
+    "score": 0.8114602,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C006",
+    "imageId": "ISIC_0097703",
+    "answer": "yes",
+    "score": 2.671117,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C007",
+    "imageId": "ISIC_0208158",
+    "answer": "no",
+    "score": 0.923585982315715,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C008",
+    "imageId": "ISIC_0115504",
+    "answer": "no",
+    "score": 0.97883910383766,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C009",
+    "imageId": "ISIC_0288406",
+    "answer": "no",
+    "score": 0.999102806810026,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C010",
+    "imageId": "ISIC_0187977",
+    "answer": "yes",
+    "score": 3.60783299028232,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C011",
+    "imageId": "ISIC_0225363",
+    "answer": "yes",
+    "score": 2.86917,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C012",
+    "imageId": "ISIC_0108759",
+    "answer": "yes",
+    "score": 2.727197,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "color",
+    "handle": "C013",
+    "imageId": "ISIC_0078863",
+    "answer": "no",
+    "score": 0.9891739,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C014",
+    "imageId": "ISIC_0277406",
+    "answer": "yes",
+    "score": 2.983151,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C015",
+    "imageId": "ISIC_0194912",
+    "answer": "no",
+    "score": 0.780429351694374,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C016",
+    "imageId": "ISIC_0126602",
+    "answer": "no",
+    "score": 0.8277461,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C017",
+    "imageId": "ISIC_0212744",
+    "answer": "no",
+    "score": 0.9939904,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "color",
+    "handle": "C018",
+    "imageId": "ISIC_0192303",
+    "answer": "no",
+    "score": 0.4055201,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C019",
+    "imageId": "ISIC_0247991",
+    "answer": "yes",
+    "score": 2.6993048209775,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C020",
+    "imageId": "ISIC_0142529",
+    "answer": "yes",
+    "score": 2.7071659517655,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C021",
+    "imageId": "ISIC_0256189",
+    "answer": "yes",
+    "score": 2.96353053441516,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C022",
+    "imageId": "ISIC_0079802",
+    "answer": "yes",
+    "score": 4.44702442857182,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C023",
+    "imageId": "ISIC_0277780",
+    "answer": "yes",
+    "score": 4.071628,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C024",
+    "imageId": "ISIC_0282184",
+    "answer": "yes",
+    "score": 3.473812,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C025",
+    "imageId": "ISIC_0273749",
+    "answer": "yes",
+    "score": 2.77123972457155,
+    "blindAnswer": "no",
+    "status": "disagreed with the archive label"
+  },
+  {
+    "question": "color",
+    "handle": "C026",
+    "imageId": "ISIC_0292923",
+    "answer": "yes",
+    "score": 4.14050794493335,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "color",
+    "handle": "C027",
+    "imageId": "ISIC_0281159",
+    "answer": "yes",
+    "score": 3.78192314516873,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C028",
+    "imageId": "ISIC_0265104",
+    "answer": "no",
+    "score": 0.9561388,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C029",
+    "imageId": "ISIC_0253529",
+    "answer": "no",
+    "score": 0.6390422,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C030",
+    "imageId": "ISIC_0293461",
+    "answer": "no",
+    "score": 0.9456901,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C031",
+    "imageId": "ISIC_0133792",
+    "answer": "yes",
+    "score": 3.341668654371,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C032",
+    "imageId": "ISIC_0261037",
+    "answer": "no",
+    "score": 0.61541310619158,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C033",
+    "imageId": "ISIC_0226645",
+    "answer": "no",
+    "score": 0.996959,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C034",
+    "imageId": "ISIC_0206658",
+    "answer": "yes",
+    "score": 2.758901,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C035",
+    "imageId": "ISIC_0254810",
+    "answer": "no",
+    "score": 0.9623436,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C036",
+    "imageId": "ISIC_0206827",
+    "answer": "yes",
+    "score": 3.84284,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C037",
+    "imageId": "ISIC_0119840",
+    "answer": "no",
+    "score": 0.5344535,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C038",
+    "imageId": "ISIC_0109216",
+    "answer": "yes",
+    "score": 3.119132,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C039",
+    "imageId": "ISIC_0078555",
+    "answer": "yes",
+    "score": 3.35658114559621,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C040",
+    "imageId": "ISIC_0120066",
+    "answer": "yes",
+    "score": 2.987725,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C041",
+    "imageId": "ISIC_0203027",
+    "answer": "no",
+    "score": 0.932276929405691,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C042",
+    "imageId": "ISIC_0121338",
+    "answer": "yes",
+    "score": 3.104232,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "color",
+    "handle": "C043",
+    "imageId": "ISIC_0148912",
+    "answer": "no",
+    "score": 0.9906266,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C044",
+    "imageId": "ISIC_0298148",
+    "answer": "no",
+    "score": 0.666954,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C045",
+    "imageId": "ISIC_0100445",
+    "answer": "no",
+    "score": 0.72498186123676,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C046",
+    "imageId": "ISIC_0076767",
+    "answer": "no",
+    "score": 0.6013703,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C047",
+    "imageId": "ISIC_0249753",
+    "answer": "yes",
+    "score": 2.83575913464125,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C048",
+    "imageId": "ISIC_0159161",
+    "answer": "no",
+    "score": 0.774831802128185,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C049",
+    "imageId": "ISIC_0098353",
+    "answer": "yes",
+    "score": 3.007776,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "color",
+    "handle": "C050",
+    "imageId": "ISIC_0176975",
+    "answer": "yes",
+    "score": 4.38159644465884,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C051",
+    "imageId": "ISIC_0297635",
+    "answer": "yes",
+    "score": 3.33596996373177,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C052",
+    "imageId": "ISIC_0297492",
+    "answer": "no",
+    "score": 0.903309479371835,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C053",
+    "imageId": "ISIC_0266173",
+    "answer": "no",
+    "score": 0.990386588414,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "color",
+    "handle": "C054",
+    "imageId": "ISIC_0103374",
+    "answer": "yes",
+    "score": 3.80165276591237,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C055",
+    "imageId": "ISIC_0106274",
+    "answer": "yes",
+    "score": 3.579751,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C056",
+    "imageId": "ISIC_0147311",
+    "answer": "no",
+    "score": 0.880043310467632,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C057",
+    "imageId": "ISIC_0296810",
+    "answer": "no",
+    "score": 0.6455153,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C058",
+    "imageId": "ISIC_0209314",
+    "answer": "no",
+    "score": 0.959186972218644,
+    "blindAnswer": "yes",
+    "status": "disagreed with the archive label"
+  },
+  {
+    "question": "color",
+    "handle": "C059",
+    "imageId": "ISIC_0125850",
+    "answer": "yes",
+    "score": 2.93868563750644,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C060",
+    "imageId": "ISIC_0251739",
+    "answer": "no",
+    "score": 0.8997754,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C061",
+    "imageId": "ISIC_0213906",
+    "answer": "yes",
+    "score": 3.514685,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C062",
+    "imageId": "ISIC_0151095",
+    "answer": "yes",
+    "score": 3.497686,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C063",
+    "imageId": "ISIC_0095892",
+    "answer": "no",
+    "score": 0.9991166,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C064",
+    "imageId": "ISIC_0199232",
+    "answer": "yes",
+    "score": 2.877608,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C065",
+    "imageId": "ISIC_0102299",
+    "answer": "yes",
+    "score": 3.083221,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C066",
+    "imageId": "ISIC_0170246",
+    "answer": "yes",
+    "score": 2.80794797080173,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C067",
+    "imageId": "ISIC_0277543",
+    "answer": "no",
+    "score": 0.9233456,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C068",
+    "imageId": "ISIC_0274169",
+    "answer": "no",
+    "score": 0.8558642,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C069",
+    "imageId": "ISIC_0298427",
+    "answer": "no",
+    "score": 0.801271847789974,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C070",
+    "imageId": "ISIC_0110280",
+    "answer": "yes",
+    "score": 3.326716,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "color",
+    "handle": "C071",
+    "imageId": "ISIC_0200550",
+    "answer": "no",
+    "score": 0.973904621392242,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C072",
+    "imageId": "ISIC_0151953",
+    "answer": "yes",
+    "score": 3.969215,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "color",
+    "handle": "C073",
+    "imageId": "ISIC_0162096",
+    "answer": "no",
+    "score": 0.985953034457874,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C074",
+    "imageId": "ISIC_0092909",
+    "answer": "yes",
+    "score": 3.47806,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C075",
+    "imageId": "ISIC_0186697",
+    "answer": "no",
+    "score": 0.7108174,
+    "blindAnswer": "cannot assess",
+    "status": "could not assess"
+  },
+  {
+    "question": "color",
+    "handle": "C076",
+    "imageId": "ISIC_0264058",
+    "answer": "no",
+    "score": 0.6308848,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C077",
+    "imageId": "ISIC_0192611",
+    "answer": "no",
+    "score": 0.8125637,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C078",
+    "imageId": "ISIC_0203697",
+    "answer": "yes",
+    "score": 3.777726,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C079",
+    "imageId": "ISIC_0130292",
+    "answer": "no",
+    "score": 0.903118896194365,
+    "blindAnswer": "no",
+    "status": "confirmed"
+  },
+  {
+    "question": "color",
+    "handle": "C080",
+    "imageId": "ISIC_0222524",
+    "answer": "yes",
+    "score": 3.144273,
+    "blindAnswer": "yes",
+    "status": "confirmed"
+  }
+]

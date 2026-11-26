@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "33687557077a05bf72b65ec6338bff748eebb704e2d8d6413d680c3550eeda20",
+  "raw": "V013\tsimilar\tRoughly round dark spot; outline is visible through the surrounding hair and both sides match\nV014\tcannot_assess\tLow-contrast pale pink spot with a marker outline around it; the edge is not clearly visible\nV015\tdifferent\tTilted oblong shape with an uneven, lumpy border; the upper-left and lower-right sides differ in width and contour\nV016\tsimilar\tCompact round dark spot with a smooth outline and matching sides\nV017\tcannot_assess\tLobulated mass partly covered by dense hair, so the full outline is not reliably visible\nV018\tcannot_assess\tBlurry, low-contrast, with no distinct edge against the surrounding skin\nV019\tsimilar\tRound dark spot with matching sides, within a marker drawing\nV020\tdifferent\tElongated shape with a notched, irregular upper-left edge, so the two sides clearly differ\nV021\tsimilar\tSmall, roughly round red spot with sides that match across both axes\nV022\tcannot_assess\tSeveral separate spots with no single central spot\nV023\tcannot_assess\tBlurry, with a faint edge that blends into the surrounding skin\nV024\tsimilar\tDark roundish-oval spot with sides that match closely across both axes",
+  "decisions": [
+    {
+      "handle": "V013",
+      "answer": "similar",
+      "reason": "Roughly round dark spot; outline is visible through the surrounding hair and both sides match"
+    },
+    {
+      "handle": "V014",
+      "answer": "cannot_assess",
+      "reason": "Low-contrast pale pink spot with a marker outline around it; the edge is not clearly visible"
+    },
+    {
+      "handle": "V015",
+      "answer": "different",
+      "reason": "Tilted oblong shape with an uneven, lumpy border; the upper-left and lower-right sides differ in width and contour"
+    },
+    {
+      "handle": "V016",
+      "answer": "similar",
+      "reason": "Compact round dark spot with a smooth outline and matching sides"
+    },
+    {
+      "handle": "V017",
+      "answer": "cannot_assess",
+      "reason": "Lobulated mass partly covered by dense hair, so the full outline is not reliably visible"
+    },
+    {
+      "handle": "V018",
+      "answer": "cannot_assess",
+      "reason": "Blurry, low-contrast, with no distinct edge against the surrounding skin"
+    },
+    {
+      "handle": "V019",
+      "answer": "similar",
+      "reason": "Round dark spot with matching sides, within a marker drawing"
+    },
+    {
+      "handle": "V020",
+      "answer": "different",
+      "reason": "Elongated shape with a notched, irregular upper-left edge, so the two sides clearly differ"
+    },
+    {
+      "handle": "V021",
+      "answer": "similar",
+      "reason": "Small, roughly round red spot with sides that match across both axes"
+    },
+    {
+      "handle": "V022",
+      "answer": "cannot_assess",
+      "reason": "Several separate spots with no single central spot"
+    },
+    {
+      "handle": "V023",
+      "answer": "cannot_assess",
+      "reason": "Blurry, with a faint edge that blends into the surrounding skin"
+    },
+    {
+      "handle": "V024",
+      "answer": "similar",
+      "reason": "Dark roundish-oval spot with sides that match closely across both axes"
+    }
+  ]
+}

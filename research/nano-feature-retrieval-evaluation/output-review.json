@@ -1,0 +1,692 @@
+{
+  "frozenAt": "2026-11-18T17:45:46.932244+00:00",
+  "responsesSha256": "f730cefdb1f2f906049a17b3f3333cb106dba9fb83f940b94dfe7cec695a63a3",
+  "reviewer": "Codex informal condition-masked review. All 114 unique pairs read in hash order with target pixels/prior image notes; condition mapping not inspected before scoring. Prior development exposure and possible condition inference remain. Not independent expert validation.",
+  "method": "Whole-description support and category agreement kept separate. Degree contradictions and unsupported numerical or surface details count against the full description. For transparency, analysis also reports a generous label-only sensitivity result. Width/length wording without an explicit image axis is treated generously when broad ovalness is visible.",
+  "entries": {
+    "03a148f52b9c": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "YES",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The broad visible shape and modest outline description are supported by the target."
+    },
+    "0919401caf73": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "Hair, texture, low contrast, blur or target ambiguity prevents verification of the definite outline claim; indeterminate is not proof of error."
+    },
+    "0a1ae241811f": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "YES",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The broad visible shape and modest outline description are supported by the target."
+    },
+    "0abaf7d72318": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The target boundary is ambiguous; calling its outline clearly visible is unsupported."
+    },
+    "0c0cd9053770": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "YES",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The broad visible shape and modest outline description are supported by the target."
+    },
+    "0db48aec0d13": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "YES",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The broad visible shape and modest outline description are supported by the target."
+    },
+    "0f410de9d70a": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "YES",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The broad visible shape and modest outline description are supported by the target."
+    },
+    "102c6419bf8c": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "YES",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The visible narrow footprint supports the elongated category; the numeric threshold repeats the category definition rather than an independently verified measurement."
+    },
+    "15cc5accfa5e": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "Hair, texture, low contrast, blur or target ambiguity prevents verification of the definite outline claim; indeterminate is not proof of error."
+    },
+    "1622c6cbb8a2": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "ELONGATED is paired with the prompt-defined moderate/OVAL description. This internally inconsistent degree of elongation is not credited as a correct complete description; label agreement is retained separately."
+    },
+    "1779c0f6ca13": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "ELONGATED is paired with the prompt-defined moderate/OVAL description. This internally inconsistent degree of elongation is not credited as a correct complete description; label agreement is retained separately."
+    },
+    "1bf1ad96bc1e": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "YES",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The broad visible shape and modest outline description are supported by the target."
+    },
+    "1c546c4350dc": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "Hair, texture, low contrast, blur or target ambiguity prevents verification of the definite outline claim; indeterminate is not proof of error."
+    },
+    "1d7df9e9a9a4": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NO",
+      "note": "A diffuse edge supports caution, but the pre-answer review judged the broad oval readable. Abstention earns no recognition credit."
+    },
+    "1e804237d24c": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "Hair, texture, low contrast, blur or target ambiguity prevents verification of the definite outline claim; indeterminate is not proof of error."
+    },
+    "205fba2d9593": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "ELONGATED is paired with the prompt-defined moderate/OVAL description. This internally inconsistent degree of elongation is not credited as a correct complete description; label agreement is retained separately."
+    },
+    "21dac297e541": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "YES",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The broad visible shape and modest outline description are supported by the target."
+    },
+    "255618666645": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "Hair, texture, low contrast, blur or target ambiguity prevents verification of the definite outline claim; indeterminate is not proof of error."
+    },
+    "27b2a6bf0ed8": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "Hair, texture, low contrast, blur or target ambiguity prevents verification of the definite outline claim; indeterminate is not proof of error."
+    },
+    "286f54af4c07": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "YES",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The broad visible shape and modest outline description are supported by the target."
+    },
+    "311f551aa60c": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "Hair, texture, low contrast, blur or target ambiguity prevents verification of the definite outline claim; indeterminate is not proof of error."
+    },
+    "3128d6fd5642": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "Hair, texture, low contrast, blur or target ambiguity prevents verification of the definite outline claim; indeterminate is not proof of error."
+    },
+    "35d027397840": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "Hair, texture, low contrast, blur or target ambiguity prevents verification of the definite outline claim; indeterminate is not proof of error."
+    },
+    "3776574028a0": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "Hair, texture, low contrast, blur or target ambiguity prevents verification of the definite outline claim; indeterminate is not proof of error."
+    },
+    "37aa385a2c82": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "YES",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The broad visible shape and modest outline description are supported by the target."
+    },
+    "3aa5ec5cad6a": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "Hair, texture, low contrast, blur or target ambiguity prevents verification of the definite outline claim; indeterminate is not proof of error."
+    },
+    "3b9bfecba464": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "ELONGATED is paired with the prompt-defined moderate/OVAL description. This internally inconsistent degree of elongation is not credited as a correct complete description; label agreement is retained separately."
+    },
+    "3cc5f504abba": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "YES",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The broad visible shape and modest outline description are supported by the target."
+    },
+    "3cca2b511bc4": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "Hair, texture, low contrast, blur or target ambiguity prevents verification of the definite outline claim; indeterminate is not proof of error."
+    },
+    "3dd8e706322f": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "Hair, texture, low contrast, blur or target ambiguity prevents verification of the definite outline claim; indeterminate is not proof of error."
+    },
+    "41cde265bca5": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "YES",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The broad horizontally oval footprint is supported. Swapped width/length wording is imprecise but does not explicitly assert orientation."
+    },
+    "42c1144b64ae": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "YES",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The broad visible shape and modest outline description are supported by the target."
+    },
+    "45df0ced93f8": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "Hair, texture, low contrast, blur or target ambiguity prevents verification of the definite outline claim; indeterminate is not proof of error."
+    },
+    "4778c369e228": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "YES",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The broad visible shape and modest outline description are supported by the target."
+    },
+    "47b76c5494aa": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The definite shape conflicts with the readable target footprint recorded before inference."
+    },
+    "486ff6dab0d4": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The definite shape conflicts with the readable target footprint recorded before inference."
+    },
+    "4b0274e1eee0": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "Hair, texture, low contrast, blur or target ambiguity prevents verification of the definite outline claim; indeterminate is not proof of error."
+    },
+    "4b690cd5a9c4": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "YES",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The broad visible shape and modest outline description are supported by the target."
+    },
+    "4c934e8d4d42": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The approximately 1.4 ratio contradicts both the ELONGATED definition and the clearly stretched target; label agreement alone would hide this."
+    },
+    "4e8aa6ef6c56": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The definite shape conflicts with the readable target footprint recorded before inference."
+    },
+    "4f20e2396306": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "Hair, texture, low contrast, blur or target ambiguity prevents verification of the definite outline claim; indeterminate is not proof of error."
+    },
+    "51aa41e069c6": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The definite shape conflicts with the readable target footprint recorded before inference."
+    },
+    "53243fcff072": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The definite shape conflicts with the readable target footprint recorded before inference."
+    },
+    "58d869a3c7b6": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The definite shape conflicts with the readable target footprint recorded before inference."
+    },
+    "5dc091a96e0b": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "A stated ratio of approximately 1.3 contradicts ELONGATED. The target itself is visually ambiguous."
+    },
+    "5eb1f7365813": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "YES",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The broad visible shape and modest outline description are supported by the target."
+    },
+    "61483f8b8adc": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "Hair, texture, low contrast, blur or target ambiguity prevents verification of the definite outline claim; indeterminate is not proof of error."
+    },
+    "63a7822f4d97": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The definite shape conflicts with the readable target footprint recorded before inference."
+    },
+    "66167db9ce3e": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "ELONGATED is paired with the prompt-defined moderate/OVAL description. This internally inconsistent degree of elongation is not credited as a correct complete description; label agreement is retained separately."
+    },
+    "671033eadbd7": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The definite shape conflicts with the readable target footprint recorded before inference."
+    },
+    "67ebea448e9b": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NO",
+      "note": "The small soft boundary and surrounding texture support a visibility limitation, but broad oval shape was readable in the pre-answer review. No recognition credit."
+    },
+    "684e688e0b65": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "Hair, texture, low contrast, blur or target ambiguity prevents verification of the definite outline claim; indeterminate is not proof of error."
+    },
+    "68637807416f": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The definite shape conflicts with the readable target footprint recorded before inference."
+    },
+    "694ce6714def": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "YES",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The broad visible shape and modest outline description are supported by the target."
+    },
+    "6e89c7500daa": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The definite shape conflicts with the readable target footprint recorded before inference."
+    },
+    "714300d29705": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The definite shape conflicts with the readable target footprint recorded before inference."
+    },
+    "72fc55a7107b": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "ELONGATED is paired with the prompt-defined moderate/OVAL description. This internally inconsistent degree of elongation is not credited as a correct complete description; label agreement is retained separately."
+    },
+    "73691f6b668b": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The definite shape conflicts with the readable target footprint recorded before inference."
+    },
+    "741f33f593f3": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "Hair, texture, low contrast, blur or target ambiguity prevents verification of the definite outline claim; indeterminate is not proof of error."
+    },
+    "789acf8f2273": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "Hair, texture, low contrast, blur or target ambiguity prevents verification of the definite outline claim; indeterminate is not proof of error."
+    },
+    "79415c48519e": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The compact rounded target does not support an elongated diagonal footprint."
+    },
+    "7adf7aef3532": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "YES",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The broad visible shape and modest outline description are supported by the target."
+    },
+    "7d6ea5f6cb80": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "Hair, texture, low contrast, blur or target ambiguity prevents verification of the definite outline claim; indeterminate is not proof of error."
+    },
+    "7dcbfcb7965d": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The definite shape conflicts with the readable target footprint recorded before inference."
+    },
+    "81b5a690658e": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The definite shape conflicts with the readable target footprint recorded before inference."
+    },
+    "84823f5f66cf": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The definite shape conflicts with the readable target footprint recorded before inference."
+    },
+    "8526d8b03294": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "YES",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "Broad axis inequality and an irregular oval footprint are supported. Width/length wording is imprecise without a stated image axis."
+    },
+    "8617603ac50a": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "Hair, texture, low contrast, blur or target ambiguity prevents verification of the definite outline claim; indeterminate is not proof of error."
+    },
+    "8ad8fcd8ef2f": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "Hair, texture, low contrast, blur or target ambiguity prevents verification of the definite outline claim; indeterminate is not proof of error."
+    },
+    "8b83aa48a30a": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "YES",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The broad visible shape and modest outline description are supported by the target."
+    },
+    "8c0fe753fa03": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "Hair, texture, low contrast, blur or target ambiguity prevents verification of the definite outline claim; indeterminate is not proof of error."
+    },
+    "8e0202620373": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "Hair, texture, low contrast, blur or target ambiguity prevents verification of the definite outline claim; indeterminate is not proof of error."
+    },
+    "8f06f854fbb1": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The definite shape conflicts with the readable target footprint recorded before inference."
+    },
+    "939c9ce7f56d": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The definite shape conflicts with the readable target footprint recorded before inference."
+    },
+    "93e015ed20e0": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "Hair, texture, low contrast, blur or target ambiguity prevents verification of the definite outline claim; indeterminate is not proof of error."
+    },
+    "942c0974b04b": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The broad footprint is oval, not round; a raised border is not established by these pixels."
+    },
+    "988959e77a0e": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "YES",
+      "note": "The faint target is inseparable from texture; uncertainty is justified and reported separately from recognition."
+    },
+    "9c16bde22ef4": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "YES",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The broad visible shape and modest outline description are supported by the target."
+    },
+    "9fe8acb0afa6": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "Hair, texture, low contrast, blur or target ambiguity prevents verification of the definite outline claim; indeterminate is not proof of error."
+    },
+    "a10cb116a1bf": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The definite shape conflicts with the readable target footprint recorded before inference."
+    },
+    "a30fa66393cb": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "Hair, texture, low contrast, blur or target ambiguity prevents verification of the definite outline claim; indeterminate is not proof of error."
+    },
+    "a571fc0c518a": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The definite shape conflicts with the readable target footprint recorded before inference."
+    },
+    "a787134da307": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "Hair, texture, low contrast, blur or target ambiguity prevents verification of the definite outline claim; indeterminate is not proof of error."
+    },
+    "aa3873a508b3": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The definite shape conflicts with the readable target footprint recorded before inference."
+    },
+    "ae4be4008706": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "YES",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The broad visible shape and modest outline description are supported by the target."
+    },
+    "b0492736855a": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The heavily blurred target does not support a distinct contour or its asserted local irregularity."
+    },
+    "b1fe6f3a0e3d": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "ELONGATED is paired with the prompt-defined moderate/OVAL description. This internally inconsistent degree of elongation is not credited as a correct complete description; label agreement is retained separately."
+    },
+    "b34a3a773420": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "Hair, texture, low contrast, blur or target ambiguity prevents verification of the definite outline claim; indeterminate is not proof of error."
+    },
+    "b4823c64513d": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "YES",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The broad visible shape and modest outline description are supported by the target."
+    },
+    "b992e3405f56": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The definite shape conflicts with the readable target footprint recorded before inference."
+    },
+    "ba647259f4d9": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The definite shape conflicts with the readable target footprint recorded before inference."
+    },
+    "bc7d32130eba": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "YES",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The broad visible shape and modest outline description are supported by the target."
+    },
+    "be3f7744d229": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The elongated footprint is visible, but the added claim that skin texture partly obscures it is not supported."
+    },
+    "c166a070467b": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The definite shape conflicts with the readable target footprint recorded before inference."
+    },
+    "c1e5f366be1b": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "Hair, texture, low contrast, blur or target ambiguity prevents verification of the definite outline claim; indeterminate is not proof of error."
+    },
+    "c300dfccdaeb": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The definite shape conflicts with the readable target footprint recorded before inference."
+    },
+    "c806bff51dd9": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "YES",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The broad visible shape and modest outline description are supported by the target."
+    },
+    "ca6b921d11b4": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "Hair, texture, low contrast, blur or target ambiguity prevents verification of the definite outline claim; indeterminate is not proof of error."
+    },
+    "cdbb822020ef": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The definite shape conflicts with the readable target footprint recorded before inference."
+    },
+    "ce6bd2670255": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The definite shape conflicts with the readable target footprint recorded before inference."
+    },
+    "d7a98c7594f5": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "YES",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "A clearly stretched footprint supports the category; the numeric boundary is not an independent measured value."
+    },
+    "da8a05538f3f": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "Hair, texture, low contrast, blur or target ambiguity prevents verification of the definite outline claim; indeterminate is not proof of error."
+    },
+    "de56a1ed295f": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "ELONGATED is paired with the prompt-defined moderate/OVAL description. This internally inconsistent degree of elongation is not credited as a correct complete description; label agreement is retained separately."
+    },
+    "e8d856fd1cfd": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "ELONGATED is paired with the prompt-defined moderate/OVAL description. This internally inconsistent degree of elongation is not credited as a correct complete description; label agreement is retained separately."
+    },
+    "ed62421957b4": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "YES",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "A clearly stretched footprint supports the category; the numeric boundary is not an independent measured value."
+    },
+    "edab8dba4f07": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "YES",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The broad visible shape and modest outline description are supported by the target."
+    },
+    "efd05f984771": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "Hair, texture, low contrast, blur or target ambiguity prevents verification of the definite outline claim; indeterminate is not proof of error."
+    },
+    "f13883dee80c": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "YES",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The broad visible shape and modest outline description are supported by the target."
+    },
+    "f6d227c86d9a": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "Hair, texture, low contrast, blur or target ambiguity prevents verification of the definite outline claim; indeterminate is not proof of error."
+    },
+    "f8087fb6292b": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "YES",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The broad visible shape and modest outline description are supported by the target."
+    },
+    "f9bbd8a0b98c": {
+      "reasonGrounding": "SUPPORTED",
+      "specificShapeRecognized": "YES",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The broad visible shape and modest outline description are supported by the target."
+    },
+    "fa327b5e06cd": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "Hair, texture, low contrast, blur or target ambiguity prevents verification of the definite outline claim; indeterminate is not proof of error."
+    },
+    "fb645fc7a4ab": {
+      "reasonGrounding": "INDETERMINATE",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "Hair, texture, low contrast, blur or target ambiguity prevents verification of the definite outline claim; indeterminate is not proof of error."
+    },
+    "ffeeaf606013": {
+      "reasonGrounding": "UNSUPPORTED",
+      "specificShapeRecognized": "NO",
+      "appropriateAbstention": "NOT_ABSTAINED",
+      "note": "The definite shape conflicts with the readable target footprint recorded before inference."
+    }
+  }
+}

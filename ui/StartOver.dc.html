@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Clear this check</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="./app.css">
+</helmet>
+<div id="root"><section style="border-bottom: 8px solid #F3F3F4"><p style="margin: 0; padding: 10px 40px; background: #15171A; color: #FFFFFF; font-size: 14px; font-weight: 500">State: Start over or Clear my photo</p><div style="min-height: 560px; display: grid; place-items: center; padding: 40px; background: rgba(21, 23, 26, 0.45)"><div role="dialog" class="dialog" aria-label="Clear this check" open="true" style="display: block; position: static; margin: 0px;"><h2>Clear this check?</h2><p>This clears the photo, suggestions, corrections, answers, worry choices, conversation and plan.</p><div class="dialog-actions"><button type="button" class="btn btn-primary">Clear and start over</button><button type="button" class="btn btn-secondary">Keep this check</button></div></div></div></section><section style="border-bottom: 8px solid #F3F3F4"><p style="margin: 0; padding: 10px 40px; background: #15171A; color: #FFFFFF; font-size: 14px; font-weight: 500">State: Clear my photo on the closing screen</p><div style="min-height: 560px; display: grid; place-items: center; padding: 40px; background: rgba(21, 23, 26, 0.45)"><div role="dialog" class="dialog" aria-label="Clear this check" open="true" style="display: block; position: static; margin: 0px;"><h2>Clear this check?</h2><p>This clears the photo, suggestions, corrections, answers, worry choices, conversation and plan.</p><div class="dialog-actions"><button type="button" class="btn btn-primary">Delete now</button><button type="button" class="btn btn-secondary">Keep this check</button></div></div></div></section></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 1280, "height": 1219}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

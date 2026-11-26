@@ -1,0 +1,86 @@
+{
+  "features": {
+    "A": "the two sides",
+    "B": "the edge",
+    "C": "the colour"
+  },
+  "noticed": {
+    "agree": "Chrome's built-in AI noted \"{description}\", and I agreed.",
+    "disagree": "I didn't agree with Chrome's built-in AI's note about {feature}.",
+    "unsure": "I wasn't sure about Chrome's built-in AI's note about {feature}.",
+    "unclear": "Chrome's built-in AI couldn't judge {feature} from my photo."
+  },
+  "size": {
+    "Yes": "I think it's larger than 6 mm.",
+    "No": "I think it's 6 mm or smaller."
+  },
+  "history": {
+    "changed": {
+      "Yes": "It has changed in size, shape or colour.",
+      "No": "I haven't noticed it change.",
+      "Not sure": "I'm not sure whether it has changed."
+    },
+    "symptoms": {
+      "Yes": "It itches, bleeds, crusts or hurts.",
+      "No": "It doesn't itch, bleed, crust or hurt.",
+      "Not sure": "I'm not sure whether it itches, bleeds, crusts or hurts."
+    },
+    "isNew": {
+      "Yes": "It's a new spot.",
+      "No": "I've had it for a while.",
+      "Not sure": "I'm not sure whether it's new."
+    },
+    "different": {
+      "Yes": "It looks different from my other spots.",
+      "No": "It looks like my other spots.",
+      "Not sure": "I'm not sure whether it looks different from my other spots."
+    }
+  },
+  "seen": {
+    "A": ["Both halves look about the same to me.", "The two halves look different to me."],
+    "B": ["The edge looks sharp and even to me.", "Parts of the edge look ragged or blurred to me."],
+    "C": ["It looks like one even colour to me.", "I see two or more colours or shades in it."]
+  },
+  "notSure": "I'm not sure about {feature}.",
+  "chosen": {
+    "new_symptom": "It has started bleeding, itching or changing."
+  },
+  "ask": {
+    "chosen": {
+      "new_symptom": "It has started bleeding, itching or changing. What does that mean for the next steps?"
+    },
+    "feature": {
+      "disagree": "Can you look at {feature} with me?",
+      "unsure": "I wasn't sure about {feature}. Can you show me what you see?",
+      "unclear": "Can you check {feature} for me?"
+    },
+    "changed": {
+      "Yes": "It has changed. What does that mean for the next steps?",
+      "Not sure": "How can I tell whether it's changing?"
+    },
+    "symptoms": {
+      "Yes": "What should I do if it keeps itching, bleeding or hurting?",
+      "Not sure": "Which changes or symptoms should I tell the clinic about?"
+    },
+    "isNew": {
+      "Not sure": "Does it matter that I'm not sure how long I've had it?"
+    },
+    "appointment": {
+      "none": "How soon should this spot be examined?",
+      "week": "What will happen after this appointment?",
+      "twoWeeks": "What should I do if something changes before my appointment?",
+      "month": "What should I do if something changes in the weeks before my appointment?",
+      "later": "What should I do if something changes in the weeks before my appointment?"
+    },
+    "concern": {
+      "waiting": "When will I hear about the next steps?",
+      "cancer": "What are you looking for when you examine it?",
+      "uncertainty": "When will I know more?",
+      "exam": "What will you do during the examination?",
+      "checking": "How often is it useful to look at my skin?",
+      "other": "What happens after today?"
+    }
+  },
+  "askLimit": 4,
+  "questionLimit": 6
+}

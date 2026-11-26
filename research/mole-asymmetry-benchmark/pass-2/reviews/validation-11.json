@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "6306a589b9a3fd31380bdad23492e484bdc56fce8f3b3c5a35d24f46cf4ae23d",
+  "raw": "V121\tsimilar\tSmall, smooth tan oval with matching sides on its long and short axes.\nV122\tdifferent\tBumpy, notched outline with an uneven bulge, so the two sides do not match.\nV123\tsimilar\tLarge, rounded, evenly bordered spot with matching sides, despite a slightly flattened edge.\nV124\tdifferent\tRounded body with a tapering extension to one side, so the sides are unequal.\nV125\tcannot_assess\tFaint edges, hair across the patch, and the outline is cut off by the frame.\nV126\tdifferent\tVery irregular outline with lobes and notches that vary from side to side.\nV127\tcannot_assess\tTiny dark dot inside a diffuse pink area, so no single clear outline.\nV128\tcannot_assess\tHair crosses the dome and obscures the outline.\nV129\tcannot_assess\tSoft, blurred edge with hair strands over the spot.\nV130\tsimilar\tRoughly round spot with fairly even sides, though the edge is soft.\nV131\tsimilar\tSmooth, slightly tilted dark oval with matching sides.\nV132\tcannot_assess\tFaint patch against a yellow background, so contrast is too low to see the outline.",
+  "decisions": [
+    {
+      "handle": "V121",
+      "answer": "similar",
+      "reason": "Small, smooth tan oval with matching sides on its long and short axes."
+    },
+    {
+      "handle": "V122",
+      "answer": "different",
+      "reason": "Bumpy, notched outline with an uneven bulge, so the two sides do not match."
+    },
+    {
+      "handle": "V123",
+      "answer": "similar",
+      "reason": "Large, rounded, evenly bordered spot with matching sides, despite a slightly flattened edge."
+    },
+    {
+      "handle": "V124",
+      "answer": "different",
+      "reason": "Rounded body with a tapering extension to one side, so the sides are unequal."
+    },
+    {
+      "handle": "V125",
+      "answer": "cannot_assess",
+      "reason": "Faint edges, hair across the patch, and the outline is cut off by the frame."
+    },
+    {
+      "handle": "V126",
+      "answer": "different",
+      "reason": "Very irregular outline with lobes and notches that vary from side to side."
+    },
+    {
+      "handle": "V127",
+      "answer": "cannot_assess",
+      "reason": "Tiny dark dot inside a diffuse pink area, so no single clear outline."
+    },
+    {
+      "handle": "V128",
+      "answer": "cannot_assess",
+      "reason": "Hair crosses the dome and obscures the outline."
+    },
+    {
+      "handle": "V129",
+      "answer": "cannot_assess",
+      "reason": "Soft, blurred edge with hair strands over the spot."
+    },
+    {
+      "handle": "V130",
+      "answer": "similar",
+      "reason": "Roughly round spot with fairly even sides, though the edge is soft."
+    },
+    {
+      "handle": "V131",
+      "answer": "similar",
+      "reason": "Smooth, slightly tilted dark oval with matching sides."
+    },
+    {
+      "handle": "V132",
+      "answer": "cannot_assess",
+      "reason": "Faint patch against a yellow background, so contrast is too low to see the outline."
+    }
+  ]
+}

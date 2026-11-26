@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "185a34414ff6a08bc3937b532e92e8cfcb963a8646388e91043db30428d0980c",
+  "raw": "V109\tcannot_assess\tTwo separate streaky marks with hair and no single clear outline\nV110\tsimilar\tOval patch with a marker ring; both sides of the outline look alike along its long and short axes\nV111\tdifferent\tComma-shaped yellow area that tapers on one side and has white crust at the upper left, so the two sides differ\nV112\tcannot_assess\tNo distinct spot is visible, only diffuse low-contrast skin\nV113\tcannot_assess\tSmall central crust inside a diffuse pink halo with scattered spots, so the outline is unclear\nV114\tdifferent\tRoughly triangular brown patch with a narrow top and a broad base, so the sides differ\nV115\tcannot_assess\tTiny, faint central spot with an ink arrow and low contrast\nV116\tsimilar\tRoughly round nodule with a central crust and an even outline; hair is nearby but not covering it\nV117\tdifferent\tLobulated red patch with an uneven, bumpy outline\nV118\tcannot_assess\tPale, low-contrast bump with faint edges and fine hair\nV119\tcannot_assess\tDark red crust blends into diffuse surrounding redness, so the outline is not reliably visible\nV120\tcannot_assess\tSeveral scattered lesions and no single clear central spot",
+  "decisions": [
+    {
+      "handle": "V109",
+      "answer": "cannot_assess",
+      "reason": "Two separate streaky marks with hair and no single clear outline"
+    },
+    {
+      "handle": "V110",
+      "answer": "similar",
+      "reason": "Oval patch with a marker ring; both sides of the outline look alike along its long and short axes"
+    },
+    {
+      "handle": "V111",
+      "answer": "different",
+      "reason": "Comma-shaped yellow area that tapers on one side and has white crust at the upper left, so the two sides differ"
+    },
+    {
+      "handle": "V112",
+      "answer": "cannot_assess",
+      "reason": "No distinct spot is visible, only diffuse low-contrast skin"
+    },
+    {
+      "handle": "V113",
+      "answer": "cannot_assess",
+      "reason": "Small central crust inside a diffuse pink halo with scattered spots, so the outline is unclear"
+    },
+    {
+      "handle": "V114",
+      "answer": "different",
+      "reason": "Roughly triangular brown patch with a narrow top and a broad base, so the sides differ"
+    },
+    {
+      "handle": "V115",
+      "answer": "cannot_assess",
+      "reason": "Tiny, faint central spot with an ink arrow and low contrast"
+    },
+    {
+      "handle": "V116",
+      "answer": "similar",
+      "reason": "Roughly round nodule with a central crust and an even outline; hair is nearby but not covering it"
+    },
+    {
+      "handle": "V117",
+      "answer": "different",
+      "reason": "Lobulated red patch with an uneven, bumpy outline"
+    },
+    {
+      "handle": "V118",
+      "answer": "cannot_assess",
+      "reason": "Pale, low-contrast bump with faint edges and fine hair"
+    },
+    {
+      "handle": "V119",
+      "answer": "cannot_assess",
+      "reason": "Dark red crust blends into diffuse surrounding redness, so the outline is not reliably visible"
+    },
+    {
+      "handle": "V120",
+      "answer": "cannot_assess",
+      "reason": "Several scattered lesions and no single clear central spot"
+    }
+  ]
+}

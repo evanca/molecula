@@ -1,0 +1,4607 @@
+{
+  "boundaryEvidenceSha256": "a0b7a2f910deebdb2c7bf765b92a30e23428ec64f8c669afc6b53ea6004339ff",
+  "pooled": {
+    "image": [
+      {
+        "cutoff": 0,
+        "agreed": {
+          "scorable": 87,
+          "correct": 45,
+          "accuracy": 0.5172413793103449,
+          "balancedAccuracy": 0.4980769230769231,
+          "coverage": 0.6551724137931034,
+          "intervals95": {
+            "accuracy": [
+              0.41379310344827586,
+              0.6206896551724138
+            ],
+            "balancedAccuracy": [
+              0.3931318681318681,
+              0.6032967032967033
+            ],
+            "coverage": [
+              0.5517241379310345,
+              0.7471264367816092
+            ]
+          }
+        },
+        "bothUnassessable": 159,
+        "answeredUnassessable": 32
+      },
+      {
+        "cutoff": -0.5,
+        "agreed": {
+          "scorable": 87,
+          "correct": 48,
+          "accuracy": 0.5517241379310345,
+          "balancedAccuracy": 0.5269230769230769,
+          "coverage": 0.7011494252873564,
+          "intervals95": {
+            "accuracy": [
+              0.4482758620689655,
+              0.6551724137931034
+            ],
+            "balancedAccuracy": [
+              0.4222527472527473,
+              0.6277472527472527
+            ],
+            "coverage": [
+              0.6091954022988506,
+              0.7931034482758621
+            ]
+          }
+        },
+        "bothUnassessable": 159,
+        "answeredUnassessable": 37
+      },
+      {
+        "cutoff": -1,
+        "agreed": {
+          "scorable": 87,
+          "correct": 54,
+          "accuracy": 0.6206896551724138,
+          "balancedAccuracy": 0.5986263736263736,
+          "coverage": 0.7931034482758621,
+          "intervals95": {
+            "accuracy": [
+              0.5172413793103449,
+              0.7126436781609196
+            ],
+            "balancedAccuracy": [
+              0.4980769230769231,
+              0.6989010989010989
+            ],
+            "coverage": [
+              0.7126436781609196,
+              0.8735632183908046
+            ]
+          }
+        },
+        "bothUnassessable": 159,
+        "answeredUnassessable": 48
+      },
+      {
+        "cutoff": -2,
+        "agreed": {
+          "scorable": 87,
+          "correct": 62,
+          "accuracy": 0.7126436781609196,
+          "balancedAccuracy": 0.6848901098901099,
+          "coverage": 0.9080459770114943,
+          "intervals95": {
+            "accuracy": [
+              0.6206896551724138,
+              0.8045977011494253
+            ],
+            "balancedAccuracy": [
+              0.5846153846153846,
+              0.7802197802197802
+            ],
+            "coverage": [
+              0.8505747126436781,
+              0.9655172413793104
+            ]
+          }
+        },
+        "bothUnassessable": 159,
+        "answeredUnassessable": 67
+      }
+    ],
+    "combined": [
+      {
+        "cutoff": 0,
+        "agreed": {
+          "scorable": 87,
+          "correct": 44,
+          "accuracy": 0.5057471264367817,
+          "balancedAccuracy": 0.48846153846153845,
+          "coverage": 0.6551724137931034,
+          "intervals95": {
+            "accuracy": [
+              0.40229885057471265,
+              0.6091954022988506
+            ],
+            "balancedAccuracy": [
+              0.3832417582417582,
+              0.5936813186813187
+            ],
+            "coverage": [
+              0.5517241379310345,
+              0.7471264367816092
+            ]
+          }
+        },
+        "bothUnassessable": 159,
+        "answeredUnassessable": 30
+      },
+      {
+        "cutoff": -0.5,
+        "agreed": {
+          "scorable": 87,
+          "correct": 50,
+          "accuracy": 0.5747126436781609,
+          "balancedAccuracy": 0.5508241758241759,
+          "coverage": 0.7241379310344828,
+          "intervals95": {
+            "accuracy": [
+              0.47126436781609193,
+              0.6781609195402298
+            ],
+            "balancedAccuracy": [
+              0.44587912087912085,
+              0.6557692307692308
+            ],
+            "coverage": [
+              0.632183908045977,
+              0.8160919540229885
+            ]
+          }
+        },
+        "bothUnassessable": 159,
+        "answeredUnassessable": 37
+      },
+      {
+        "cutoff": -1,
+        "agreed": {
+          "scorable": 87,
+          "correct": 54,
+          "accuracy": 0.6206896551724138,
+          "balancedAccuracy": 0.5986263736263736,
+          "coverage": 0.7816091954022989,
+          "intervals95": {
+            "accuracy": [
+              0.5172413793103449,
+              0.7126436781609196
+            ],
+            "balancedAccuracy": [
+              0.4980769230769231,
+              0.6989010989010989
+            ],
+            "coverage": [
+              0.6896551724137931,
+              0.8620689655172413
+            ]
+          }
+        },
+        "bothUnassessable": 159,
+        "answeredUnassessable": 48
+      },
+      {
+        "cutoff": -2,
+        "agreed": {
+          "scorable": 87,
+          "correct": 62,
+          "accuracy": 0.7126436781609196,
+          "balancedAccuracy": 0.6848901098901099,
+          "coverage": 0.9080459770114943,
+          "intervals95": {
+            "accuracy": [
+              0.6206896551724138,
+              0.8045977011494253
+            ],
+            "balancedAccuracy": [
+              0.5846153846153846,
+              0.7802197802197802
+            ],
+            "coverage": [
+              0.8505747126436781,
+              0.9655172413793104
+            ]
+          }
+        },
+        "bothUnassessable": 159,
+        "answeredUnassessable": 66
+      }
+    ]
+  },
+  "byCohort": {
+    "phone": {
+      "image": [
+        {
+          "cutoff": 0,
+          "agreed": {
+            "scorable": 21,
+            "correct": 11,
+            "accuracy": 0.5238095238095238,
+            "balancedAccuracy": 0.5,
+            "coverage": 0.5714285714285714,
+            "intervals95": {
+              "accuracy": [
+                0.3333333333333333,
+                0.7142857142857143
+              ],
+              "balancedAccuracy": [
+                0.2857142857142857,
+                0.7142857142857143
+              ],
+              "coverage": [
+                0.38095238095238093,
+                0.7619047619047619
+              ]
+            }
+          },
+          "bothUnassessable": 38,
+          "answeredUnassessable": 7
+        },
+        {
+          "cutoff": -0.5,
+          "agreed": {
+            "scorable": 21,
+            "correct": 12,
+            "accuracy": 0.5714285714285714,
+            "balancedAccuracy": 0.5357142857142857,
+            "coverage": 0.6666666666666666,
+            "intervals95": {
+              "accuracy": [
+                0.38095238095238093,
+                0.7619047619047619
+              ],
+              "balancedAccuracy": [
+                0.3214285714285714,
+                0.75
+              ],
+              "coverage": [
+                0.47619047619047616,
+                0.8571428571428571
+              ]
+            }
+          },
+          "bothUnassessable": 38,
+          "answeredUnassessable": 10
+        },
+        {
+          "cutoff": -1,
+          "agreed": {
+            "scorable": 21,
+            "correct": 14,
+            "accuracy": 0.6666666666666666,
+            "balancedAccuracy": 0.6428571428571428,
+            "coverage": 0.7619047619047619,
+            "intervals95": {
+              "accuracy": [
+                0.47619047619047616,
+                0.8571428571428571
+              ],
+              "balancedAccuracy": [
+                0.42857142857142855,
+                0.8571428571428571
+              ],
+              "coverage": [
+                0.5714285714285714,
+                0.9523809523809523
+              ]
+            }
+          },
+          "bothUnassessable": 38,
+          "answeredUnassessable": 13
+        },
+        {
+          "cutoff": -2,
+          "agreed": {
+            "scorable": 21,
+            "correct": 15,
+            "accuracy": 0.7142857142857143,
+            "balancedAccuracy": 0.6785714285714286,
+            "coverage": 0.8571428571428571,
+            "intervals95": {
+              "accuracy": [
+                0.5238095238095238,
+                0.9047619047619048
+              ],
+              "balancedAccuracy": [
+                0.4642857142857143,
+                0.8928571428571428
+              ],
+              "coverage": [
+                0.7142857142857143,
+                1.0
+              ]
+            }
+          },
+          "bothUnassessable": 38,
+          "answeredUnassessable": 19
+        }
+      ],
+      "combined": [
+        {
+          "cutoff": 0,
+          "agreed": {
+            "scorable": 21,
+            "correct": 10,
+            "accuracy": 0.47619047619047616,
+            "balancedAccuracy": 0.4642857142857143,
+            "coverage": 0.5714285714285714,
+            "intervals95": {
+              "accuracy": [
+                0.2857142857142857,
+                0.6666666666666666
+              ],
+              "balancedAccuracy": [
+                0.25,
+                0.6785714285714286
+              ],
+              "coverage": [
+                0.3333333333333333,
+                0.7619047619047619
+              ]
+            }
+          },
+          "bothUnassessable": 38,
+          "answeredUnassessable": 6
+        },
+        {
+          "cutoff": -0.5,
+          "agreed": {
+            "scorable": 21,
+            "correct": 12,
+            "accuracy": 0.5714285714285714,
+            "balancedAccuracy": 0.5357142857142857,
+            "coverage": 0.6666666666666666,
+            "intervals95": {
+              "accuracy": [
+                0.38095238095238093,
+                0.7619047619047619
+              ],
+              "balancedAccuracy": [
+                0.3214285714285714,
+                0.75
+              ],
+              "coverage": [
+                0.47619047619047616,
+                0.8571428571428571
+              ]
+            }
+          },
+          "bothUnassessable": 38,
+          "answeredUnassessable": 10
+        },
+        {
+          "cutoff": -1,
+          "agreed": {
+            "scorable": 21,
+            "correct": 14,
+            "accuracy": 0.6666666666666666,
+            "balancedAccuracy": 0.6428571428571428,
+            "coverage": 0.7619047619047619,
+            "intervals95": {
+              "accuracy": [
+                0.47619047619047616,
+                0.8571428571428571
+              ],
+              "balancedAccuracy": [
+                0.42857142857142855,
+                0.8571428571428571
+              ],
+              "coverage": [
+                0.5714285714285714,
+                0.9523809523809523
+              ]
+            }
+          },
+          "bothUnassessable": 38,
+          "answeredUnassessable": 13
+        },
+        {
+          "cutoff": -2,
+          "agreed": {
+            "scorable": 21,
+            "correct": 15,
+            "accuracy": 0.7142857142857143,
+            "balancedAccuracy": 0.6785714285714286,
+            "coverage": 0.8571428571428571,
+            "intervals95": {
+              "accuracy": [
+                0.5238095238095238,
+                0.9047619047619048
+              ],
+              "balancedAccuracy": [
+                0.4642857142857143,
+                0.8928571428571428
+              ],
+              "coverage": [
+                0.7142857142857143,
+                1.0
+              ]
+            }
+          },
+          "bothUnassessable": 38,
+          "answeredUnassessable": 18
+        }
+      ]
+    },
+    "direct-phone": {
+      "image": [
+        {
+          "cutoff": 0,
+          "agreed": {
+            "scorable": 35,
+            "correct": 20,
+            "accuracy": 0.5714285714285714,
+            "balancedAccuracy": 0.5332167832167832,
+            "coverage": 0.7428571428571429,
+            "intervals95": {
+              "accuracy": [
+                0.4,
+                0.7142857142857143
+              ],
+              "balancedAccuracy": [
+                0.3723776223776224,
+                0.6940559440559441
+              ],
+              "coverage": [
+                0.6,
+                0.8857142857142857
+              ]
+            }
+          },
+          "bothUnassessable": 59,
+          "answeredUnassessable": 10
+        },
+        {
+          "cutoff": -0.5,
+          "agreed": {
+            "scorable": 35,
+            "correct": 21,
+            "accuracy": 0.6,
+            "balancedAccuracy": 0.5559440559440559,
+            "coverage": 0.7714285714285715,
+            "intervals95": {
+              "accuracy": [
+                0.45714285714285713,
+                0.7428571428571429
+              ],
+              "balancedAccuracy": [
+                0.3951048951048951,
+                0.7167832167832169
+              ],
+              "coverage": [
+                0.6285714285714286,
+                0.8857142857142857
+              ]
+            }
+          },
+          "bothUnassessable": 59,
+          "answeredUnassessable": 11
+        },
+        {
+          "cutoff": -1,
+          "agreed": {
+            "scorable": 35,
+            "correct": 23,
+            "accuracy": 0.6571428571428571,
+            "balancedAccuracy": 0.6171328671328671,
+            "coverage": 0.8571428571428571,
+            "intervals95": {
+              "accuracy": [
+                0.5142857142857142,
+                0.8
+              ],
+              "balancedAccuracy": [
+                0.45629370629370625,
+                0.7779720279720279
+              ],
+              "coverage": [
+                0.7428571428571429,
+                0.9714285714285714
+              ]
+            }
+          },
+          "bothUnassessable": 59,
+          "answeredUnassessable": 16
+        },
+        {
+          "cutoff": -2,
+          "agreed": {
+            "scorable": 35,
+            "correct": 26,
+            "accuracy": 0.7428571428571429,
+            "balancedAccuracy": 0.701048951048951,
+            "coverage": 0.9428571428571428,
+            "intervals95": {
+              "accuracy": [
+                0.6,
+                0.8857142857142857
+              ],
+              "balancedAccuracy": [
+                0.5472027972027972,
+                0.8479020979020979
+              ],
+              "coverage": [
+                0.8571428571428571,
+                1.0
+              ]
+            }
+          },
+          "bothUnassessable": 59,
+          "answeredUnassessable": 23
+        }
+      ],
+      "combined": [
+        {
+          "cutoff": 0,
+          "agreed": {
+            "scorable": 35,
+            "correct": 20,
+            "accuracy": 0.5714285714285714,
+            "balancedAccuracy": 0.5332167832167832,
+            "coverage": 0.7428571428571429,
+            "intervals95": {
+              "accuracy": [
+                0.4,
+                0.7142857142857143
+              ],
+              "balancedAccuracy": [
+                0.3723776223776224,
+                0.6940559440559441
+              ],
+              "coverage": [
+                0.6,
+                0.8857142857142857
+              ]
+            }
+          },
+          "bothUnassessable": 59,
+          "answeredUnassessable": 9
+        },
+        {
+          "cutoff": -0.5,
+          "agreed": {
+            "scorable": 35,
+            "correct": 22,
+            "accuracy": 0.6285714285714286,
+            "balancedAccuracy": 0.5944055944055944,
+            "coverage": 0.8,
+            "intervals95": {
+              "accuracy": [
+                0.45714285714285713,
+                0.7714285714285715
+              ],
+              "balancedAccuracy": [
+                0.42657342657342656,
+                0.7552447552447552
+              ],
+              "coverage": [
+                0.6571428571428571,
+                0.9142857142857143
+              ]
+            }
+          },
+          "bothUnassessable": 59,
+          "answeredUnassessable": 11
+        },
+        {
+          "cutoff": -1,
+          "agreed": {
+            "scorable": 35,
+            "correct": 23,
+            "accuracy": 0.6571428571428571,
+            "balancedAccuracy": 0.6171328671328671,
+            "coverage": 0.8571428571428571,
+            "intervals95": {
+              "accuracy": [
+                0.5142857142857142,
+                0.8
+              ],
+              "balancedAccuracy": [
+                0.45629370629370625,
+                0.7779720279720279
+              ],
+              "coverage": [
+                0.7428571428571429,
+                0.9714285714285714
+              ]
+            }
+          },
+          "bothUnassessable": 59,
+          "answeredUnassessable": 16
+        },
+        {
+          "cutoff": -2,
+          "agreed": {
+            "scorable": 35,
+            "correct": 26,
+            "accuracy": 0.7428571428571429,
+            "balancedAccuracy": 0.701048951048951,
+            "coverage": 0.9428571428571428,
+            "intervals95": {
+              "accuracy": [
+                0.6,
+                0.8857142857142857
+              ],
+              "balancedAccuracy": [
+                0.5472027972027972,
+                0.8479020979020979
+              ],
+              "coverage": [
+                0.8571428571428571,
+                1.0
+              ]
+            }
+          },
+          "bothUnassessable": 59,
+          "answeredUnassessable": 23
+        }
+      ]
+    },
+    "phone-adaptation-validation": {
+      "image": [
+        {
+          "cutoff": 0,
+          "agreed": {
+            "scorable": 31,
+            "correct": 14,
+            "accuracy": 0.45161290322580644,
+            "balancedAccuracy": 0.45,
+            "coverage": 0.6129032258064516,
+            "intervals95": {
+              "accuracy": [
+                0.2903225806451613,
+                0.6129032258064516
+              ],
+              "balancedAccuracy": [
+                0.28541666666666665,
+                0.6145833333333333
+              ],
+              "coverage": [
+                0.45161290322580644,
+                0.7741935483870968
+              ]
+            }
+          },
+          "bothUnassessable": 62,
+          "answeredUnassessable": 15
+        },
+        {
+          "cutoff": -0.5,
+          "agreed": {
+            "scorable": 31,
+            "correct": 15,
+            "accuracy": 0.4838709677419355,
+            "balancedAccuracy": 0.48125,
+            "coverage": 0.6451612903225806,
+            "intervals95": {
+              "accuracy": [
+                0.3225806451612903,
+                0.6451612903225806
+              ],
+              "balancedAccuracy": [
+                0.31666666666666665,
+                0.6458333333333333
+              ],
+              "coverage": [
+                0.4838709677419355,
+                0.8064516129032258
+              ]
+            }
+          },
+          "bothUnassessable": 62,
+          "answeredUnassessable": 16
+        },
+        {
+          "cutoff": -1,
+          "agreed": {
+            "scorable": 31,
+            "correct": 17,
+            "accuracy": 0.5483870967741935,
+            "balancedAccuracy": 0.5458333333333334,
+            "coverage": 0.7419354838709677,
+            "intervals95": {
+              "accuracy": [
+                0.3870967741935484,
+                0.7096774193548387
+              ],
+              "balancedAccuracy": [
+                0.38125,
+                0.7104166666666667
+              ],
+              "coverage": [
+                0.5806451612903226,
+                0.8709677419354839
+              ]
+            }
+          },
+          "bothUnassessable": 62,
+          "answeredUnassessable": 19
+        },
+        {
+          "cutoff": -2,
+          "agreed": {
+            "scorable": 31,
+            "correct": 21,
+            "accuracy": 0.6774193548387096,
+            "balancedAccuracy": 0.6729166666666666,
+            "coverage": 0.9032258064516129,
+            "intervals95": {
+              "accuracy": [
+                0.5161290322580645,
+                0.8387096774193549
+              ],
+              "balancedAccuracy": [
+                0.5104166666666666,
+                0.8354166666666667
+              ],
+              "coverage": [
+                0.7741935483870968,
+                1.0
+              ]
+            }
+          },
+          "bothUnassessable": 62,
+          "answeredUnassessable": 25
+        }
+      ],
+      "combined": [
+        {
+          "cutoff": 0,
+          "agreed": {
+            "scorable": 31,
+            "correct": 14,
+            "accuracy": 0.45161290322580644,
+            "balancedAccuracy": 0.45,
+            "coverage": 0.6129032258064516,
+            "intervals95": {
+              "accuracy": [
+                0.2903225806451613,
+                0.6129032258064516
+              ],
+              "balancedAccuracy": [
+                0.28541666666666665,
+                0.6145833333333333
+              ],
+              "coverage": [
+                0.45161290322580644,
+                0.7741935483870968
+              ]
+            }
+          },
+          "bothUnassessable": 62,
+          "answeredUnassessable": 15
+        },
+        {
+          "cutoff": -0.5,
+          "agreed": {
+            "scorable": 31,
+            "correct": 16,
+            "accuracy": 0.5161290322580645,
+            "balancedAccuracy": 0.5125,
+            "coverage": 0.6774193548387096,
+            "intervals95": {
+              "accuracy": [
+                0.3548387096774194,
+                0.6774193548387096
+              ],
+              "balancedAccuracy": [
+                0.34791666666666665,
+                0.675
+              ],
+              "coverage": [
+                0.5161290322580645,
+                0.8387096774193549
+              ]
+            }
+          },
+          "bothUnassessable": 62,
+          "answeredUnassessable": 16
+        },
+        {
+          "cutoff": -1,
+          "agreed": {
+            "scorable": 31,
+            "correct": 17,
+            "accuracy": 0.5483870967741935,
+            "balancedAccuracy": 0.5458333333333334,
+            "coverage": 0.7096774193548387,
+            "intervals95": {
+              "accuracy": [
+                0.3870967741935484,
+                0.7096774193548387
+              ],
+              "balancedAccuracy": [
+                0.38125,
+                0.7104166666666667
+              ],
+              "coverage": [
+                0.5483870967741935,
+                0.8709677419354839
+              ]
+            }
+          },
+          "bothUnassessable": 62,
+          "answeredUnassessable": 19
+        },
+        {
+          "cutoff": -2,
+          "agreed": {
+            "scorable": 31,
+            "correct": 21,
+            "accuracy": 0.6774193548387096,
+            "balancedAccuracy": 0.6729166666666666,
+            "coverage": 0.9032258064516129,
+            "intervals95": {
+              "accuracy": [
+                0.5161290322580645,
+                0.8387096774193549
+              ],
+              "balancedAccuracy": [
+                0.5104166666666666,
+                0.8354166666666667
+              ],
+              "coverage": [
+                0.7741935483870968,
+                1.0
+              ]
+            }
+          },
+          "bothUnassessable": 62,
+          "answeredUnassessable": 25
+        }
+      ]
+    }
+  },
+  "photos": [
+    {
+      "id": "PAT_419_833_148.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -4.918827056884766,
+        "combined": -4.725812911987305
+      }
+    },
+    {
+      "id": "PAT_378_769_36.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 1.1476070880889893,
+        "combined": 1.2293615341186523
+      }
+    },
+    {
+      "id": "PAT_91_354_332.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -1.7035987377166748,
+        "combined": -1.746155023574829
+      }
+    },
+    {
+      "id": "PAT_1468_3656_337.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -2.9925594329833984,
+        "combined": -2.779798746109009
+      }
+    },
+    {
+      "id": "PAT_1046_203_511.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -4.290972709655762,
+        "combined": -4.066113471984863
+      }
+    },
+    {
+      "id": "PAT_1723_3218_111.png",
+      "cohort": "phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 1,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -0.03258943557739258,
+        "combined": 0.12987828254699707
+      }
+    },
+    {
+      "id": "PAT_1536_1819_562.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -5.321105003356934,
+        "combined": -5.437485694885254
+      }
+    },
+    {
+      "id": "PAT_803_1522_907.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -0.21471786499023438,
+        "combined": -0.2882409691810608
+      }
+    },
+    {
+      "id": "PAT_1575_2516_618.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -2.802762985229492,
+        "combined": -2.649901866912842
+      }
+    },
+    {
+      "id": "PAT_1769_3342_63.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -3.9630305767059326,
+        "combined": -3.7872908115386963
+      }
+    },
+    {
+      "id": "PAT_1376_1297_686.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -3.5306591987609863,
+        "combined": -3.5966312885284424
+      }
+    },
+    {
+      "id": "PAT_313_669_935.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -0.25178855657577515,
+        "combined": -0.06577211618423462
+      }
+    },
+    {
+      "id": "PAT_138_206_507.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 1.098928451538086,
+        "combined": 1.2277522087097168
+      }
+    },
+    {
+      "id": "PAT_1141_526_416.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -2.5982017517089844,
+        "combined": -2.7937238216400146
+      }
+    },
+    {
+      "id": "PAT_1581_2570_738.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -3.229544162750244,
+        "combined": -3.3883049488067627
+      }
+    },
+    {
+      "id": "PAT_1906_3798_588.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 3,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -0.33399200439453125,
+        "combined": -0.154102623462677
+      }
+    },
+    {
+      "id": "PAT_275_424_966.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -0.5486726760864258,
+        "combined": -0.5625677704811096
+      }
+    },
+    {
+      "id": "PAT_1245_844_471.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 4,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 1.8438966274261475,
+        "combined": 2.1365559101104736
+      }
+    },
+    {
+      "id": "PAT_191_294_419.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 0.7922112941741943,
+        "combined": 1.0319136381149292
+      }
+    },
+    {
+      "id": "PAT_1036_169_687.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -2.2949819564819336,
+        "combined": -2.4961013793945312
+      }
+    },
+    {
+      "id": "PAT_375_763_732.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -4.545011520385742,
+        "combined": -4.670934200286865
+      }
+    },
+    {
+      "id": "PAT_1441_1531_670.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -2.5782246589660645,
+        "combined": -2.689941883087158
+      }
+    },
+    {
+      "id": "PAT_1407_1402_734.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -1.532242774963379,
+        "combined": -1.7092864513397217
+      }
+    },
+    {
+      "id": "PAT_1754_3308_783.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 1.853417158126831,
+        "combined": 1.6173081398010254
+      }
+    },
+    {
+      "id": "PAT_406_1542_754.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -1.600775957107544,
+        "combined": -1.7253671884536743
+      }
+    },
+    {
+      "id": "PAT_319_678_357.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 3,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 1.8132224082946777,
+        "combined": 1.5995512008666992
+      }
+    },
+    {
+      "id": "PAT_2114_4609_615.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -1.6931973695755005,
+        "combined": -1.7949259281158447
+      }
+    },
+    {
+      "id": "PAT_719_1361_234.png",
+      "cohort": "phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 1,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -2.1583476066589355,
+        "combined": -2.0180306434631348
+      }
+    },
+    {
+      "id": "PAT_185_285_97.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -0.8628202080726624,
+        "combined": -0.7943670749664307
+      }
+    },
+    {
+      "id": "PAT_212_327_532.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -2.9088234901428223,
+        "combined": -2.7171804904937744
+      }
+    },
+    {
+      "id": "PAT_1063_269_755.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -4.953513145446777,
+        "combined": -5.047231674194336
+      }
+    },
+    {
+      "id": "PAT_1593_2651_122.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -3.2337257862091064,
+        "combined": -3.388504981994629
+      }
+    },
+    {
+      "id": "PAT_1410_1410_46.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 3,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -3.0912692546844482,
+        "combined": -2.8893649578094482
+      }
+    },
+    {
+      "id": "PAT_878_1663_7.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 0.16997337341308594,
+        "combined": -0.01666867733001709
+      }
+    },
+    {
+      "id": "PAT_1707_3148_237.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -0.48986881971359253,
+        "combined": -0.3818289041519165
+      }
+    },
+    {
+      "id": "PAT_562_1110_360.png",
+      "cohort": "phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 2,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 1.497126817703247,
+        "combined": 1.2429168224334717
+      }
+    },
+    {
+      "id": "PAT_824_1561_796.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 1,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -0.4150408208370209,
+        "combined": -0.32345330715179443
+      }
+    },
+    {
+      "id": "PAT_268_413_643.png",
+      "cohort": "phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 3,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -0.6359784603118896,
+        "combined": -0.5591806769371033
+      }
+    },
+    {
+      "id": "PAT_1027_128_854.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -6.120314598083496,
+        "combined": -6.18469762802124
+      }
+    },
+    {
+      "id": "PAT_615_1167_722.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 4.018377304077148,
+        "combined": 4.130340576171875
+      }
+    },
+    {
+      "id": "PAT_63_1075_498.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 2.694467067718506,
+        "combined": 2.7403602600097656
+      }
+    },
+    {
+      "id": "PAT_202_307_424.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 2.8818752765655518,
+        "combined": 2.9480161666870117
+      }
+    },
+    {
+      "id": "PAT_1624_2807_679.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 1.9638311862945557,
+        "combined": 2.0144753456115723
+      }
+    },
+    {
+      "id": "PAT_223_1067_569.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -1.2074440717697144,
+        "combined": -1.129891037940979
+      }
+    },
+    {
+      "id": "PAT_691_1311_2.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -1.8612284660339355,
+        "combined": -2.0129430294036865
+      }
+    },
+    {
+      "id": "PAT_1402_1376_160.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -3.289794683456421,
+        "combined": -3.356724739074707
+      }
+    },
+    {
+      "id": "PAT_413_819_550.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 0.12002837657928467,
+        "combined": -0.01556861400604248
+      }
+    },
+    {
+      "id": "PAT_65_101_847.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 1.5026671886444092,
+        "combined": 1.5230739116668701
+      }
+    },
+    {
+      "id": "PAT_423_839_717.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -2.318999767303467,
+        "combined": -2.1509029865264893
+      }
+    },
+    {
+      "id": "PAT_267_1061_152.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -0.7059020400047302,
+        "combined": -0.788254976272583
+      }
+    },
+    {
+      "id": "PAT_1931_3879_727.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 0,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 0.9300204515457153,
+        "combined": 0.9603875875473022
+      }
+    },
+    {
+      "id": "PAT_645_1300_463.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 2.1150894165039062,
+        "combined": 2.127473831176758
+      }
+    },
+    {
+      "id": "PAT_581_1114_116.png",
+      "cohort": "phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 3,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 0.5529656410217285,
+        "combined": 0.6652430295944214
+      }
+    },
+    {
+      "id": "PAT_1713_3179_888.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 1.6630990505218506,
+        "combined": 1.5457305908203125
+      }
+    },
+    {
+      "id": "PAT_271_418_14.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 4,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -1.2148222923278809,
+        "combined": -1.4123189449310303
+      }
+    },
+    {
+      "id": "PAT_49_75_326.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -0.5592211484909058,
+        "combined": -0.5682016611099243
+      }
+    },
+    {
+      "id": "PAT_53_1144_892.png",
+      "cohort": "phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 3,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -2.8238024711608887,
+        "combined": -2.686945915222168
+      }
+    },
+    {
+      "id": "PAT_868_1657_698.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -2.219679832458496,
+        "combined": -2.372128963470459
+      }
+    },
+    {
+      "id": "PAT_167_258_711.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 0,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 4.509271621704102,
+        "combined": 4.233035087585449
+      }
+    },
+    {
+      "id": "PAT_649_1233_229.png",
+      "cohort": "phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 1,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 2.8665926456451416,
+        "combined": 2.960024833679199
+      }
+    },
+    {
+      "id": "PAT_1308_1095_117.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 0,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 4.102922439575195,
+        "combined": 4.121796607971191
+      }
+    },
+    {
+      "id": "PAT_211_319_777.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -1.1438137292861938,
+        "combined": -1.0556740760803223
+      }
+    },
+    {
+      "id": "PAT_814_1532_545.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -0.9004767537117004,
+        "combined": -0.9439498782157898
+      }
+    },
+    {
+      "id": "PAT_721_1365_819.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -0.5617405772209167,
+        "combined": -0.7370402812957764
+      }
+    },
+    {
+      "id": "PAT_751_1497_215.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -2.555168628692627,
+        "combined": -2.689802646636963
+      }
+    },
+    {
+      "id": "PAT_454_884_28.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 0.8930413722991943,
+        "combined": 1.0138726234436035
+      }
+    },
+    {
+      "id": "PAT_1350_1230_878.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 0,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 1.754577398300171,
+        "combined": 1.8763771057128906
+      }
+    },
+    {
+      "id": "PAT_906_1723_560.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -2.9143292903900146,
+        "combined": -3.118664264678955
+      }
+    },
+    {
+      "id": "PAT_641_3704_317.png",
+      "cohort": "phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 4,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 4.867847442626953,
+        "combined": 4.923821449279785
+      }
+    },
+    {
+      "id": "PAT_337_706_254.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -1.0723490715026855,
+        "combined": -1.2333612442016602
+      }
+    },
+    {
+      "id": "PAT_2109_4598_112.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 3,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -3.779458999633789,
+        "combined": -3.5207924842834473
+      }
+    },
+    {
+      "id": "PAT_1893_3761_666.png",
+      "cohort": "phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 1.1703424453735352,
+        "combined": 1.3137216567993164
+      }
+    },
+    {
+      "id": "PAT_2116_4614_671.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 0.4321027994155884,
+        "combined": 0.5025604963302612
+      }
+    },
+    {
+      "id": "PAT_1443_1536_166.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 0,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 0.2652400732040405,
+        "combined": 0.2913137674331665
+      }
+    },
+    {
+      "id": "PAT_2076_4459_450.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -4.617803573608398,
+        "combined": -4.510523319244385
+      }
+    },
+    {
+      "id": "PAT_1021_112_40.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -0.7228699922561646,
+        "combined": -0.8015071153640747
+      }
+    },
+    {
+      "id": "PAT_264_405_118.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 1.150041937828064,
+        "combined": 1.153663992881775
+      }
+    },
+    {
+      "id": "PAT_1029_135_983.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -2.4801042079925537,
+        "combined": -2.3445372581481934
+      }
+    },
+    {
+      "id": "PAT_99_153_636.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 1,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 3.8036856651306152,
+        "combined": 3.814337730407715
+      }
+    },
+    {
+      "id": "PAT_996_6_367.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -4.113753795623779,
+        "combined": -4.355786323547363
+      }
+    },
+    {
+      "id": "PAT_106_158_249.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -4.467216491699219,
+        "combined": -4.529999732971191
+      }
+    },
+    {
+      "id": "PAT_1243_837_806.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -1.5207220315933228,
+        "combined": -1.6497223377227783
+      }
+    },
+    {
+      "id": "PAT_742_1402_818.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -1.8567919731140137,
+        "combined": -1.922950029373169
+      }
+    },
+    {
+      "id": "PAT_115_1138_870.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 0,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 0.5365391969680786,
+        "combined": 0.4502049684524536
+      }
+    },
+    {
+      "id": "PAT_433_852_20.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 0,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 2.623166561126709,
+        "combined": 2.6466965675354004
+      }
+    },
+    {
+      "id": "PAT_1374_1284_208.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -0.7683174014091492,
+        "combined": -0.676307201385498
+      }
+    },
+    {
+      "id": "PAT_1626_2811_850.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 3.9390525817871094,
+        "combined": 4.000197887420654
+      }
+    },
+    {
+      "id": "PAT_582_1363_358.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 1.4904927015304565,
+        "combined": 1.311036467552185
+      }
+    },
+    {
+      "id": "PAT_882_1678_192.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 2.337984561920166,
+        "combined": 2.3709359169006348
+      }
+    },
+    {
+      "id": "PAT_237_363_858.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -2.8363823890686035,
+        "combined": -2.7550039291381836
+      }
+    },
+    {
+      "id": "PAT_1807_3481_801.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -5.19144344329834,
+        "combined": -5.394210338592529
+      }
+    },
+    {
+      "id": "PAT_746_1407_708.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 0,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 0.6049365997314453,
+        "combined": 0.6183887720108032
+      }
+    },
+    {
+      "id": "PAT_813_1619_543.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 2.771186351776123,
+        "combined": 2.796785354614258
+      }
+    },
+    {
+      "id": "PAT_1551_1889_948.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 3.2840518951416016,
+        "combined": 3.291806221008301
+      }
+    },
+    {
+      "id": "PAT_1696_3115_917.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 1.2478121519088745,
+        "combined": 1.2990187406539917
+      }
+    },
+    {
+      "id": "PAT_1719_3203_18.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -2.8052988052368164,
+        "combined": -2.8878328800201416
+      }
+    },
+    {
+      "id": "PAT_1408_1406_950.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -3.001932144165039,
+        "combined": -3.0558176040649414
+      }
+    },
+    {
+      "id": "PAT_242_368_261.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -2.3155345916748047,
+        "combined": -2.3557214736938477
+      }
+    },
+    {
+      "id": "PAT_1850_3631_519.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -2.129732131958008,
+        "combined": -2.377657890319824
+      }
+    },
+    {
+      "id": "PAT_1902_3790_168.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -2.862990140914917,
+        "combined": -2.7928872108459473
+      }
+    },
+    {
+      "id": "PAT_61_299_74.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 4,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 4.830180644989014,
+        "combined": 4.81995964050293
+      }
+    },
+    {
+      "id": "PAT_889_1689_986.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 0,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 1.6432403326034546,
+        "combined": 1.6213692426681519
+      }
+    },
+    {
+      "id": "PAT_1819_3569_217.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -4.240540504455566,
+        "combined": -4.111579895019531
+      }
+    },
+    {
+      "id": "PAT_1506_1735_733.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -5.206733226776123,
+        "combined": -5.172865390777588
+      }
+    },
+    {
+      "id": "PAT_1505_1733_128.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -0.21658003330230713,
+        "combined": -0.300883948802948
+      }
+    },
+    {
+      "id": "PAT_677_1349_541.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -1.7698673009872437,
+        "combined": -1.7396844625473022
+      }
+    },
+    {
+      "id": "PAT_747_1408_742.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 1.22018563747406,
+        "combined": 1.228284478187561
+      }
+    },
+    {
+      "id": "PAT_1521_1778_763.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 3,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 4.431793212890625,
+        "combined": 4.4371747970581055
+      }
+    },
+    {
+      "id": "PAT_1415_1439_295.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -2.1355369091033936,
+        "combined": -2.0923924446105957
+      }
+    },
+    {
+      "id": "PAT_2022_4184_111.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -3.776301383972168,
+        "combined": -3.7661032676696777
+      }
+    },
+    {
+      "id": "PAT_380_773_362.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -5.557353496551514,
+        "combined": -5.446844100952148
+      }
+    },
+    {
+      "id": "PAT_931_1762_69.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -2.1146039962768555,
+        "combined": -2.1896424293518066
+      }
+    },
+    {
+      "id": "PAT_1913_3818_991.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -1.8305883407592773,
+        "combined": -1.8879358768463135
+      }
+    },
+    {
+      "id": "PAT_104_1754_276.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -1.460747480392456,
+        "combined": -1.3767752647399902
+      }
+    },
+    {
+      "id": "PAT_657_1247_455.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -1.8849135637283325,
+        "combined": -1.9745268821716309
+      }
+    },
+    {
+      "id": "PAT_40_1026_312.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 3.0677928924560547,
+        "combined": 3.0351314544677734
+      }
+    },
+    {
+      "id": "PAT_558_1072_486.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 1.4573854207992554,
+        "combined": 1.5810359716415405
+      }
+    },
+    {
+      "id": "PAT_537_1014_961.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -2.9090137481689453,
+        "combined": -2.9615020751953125
+      }
+    },
+    {
+      "id": "PAT_503_949_409.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 1.0074048042297363,
+        "combined": 1.0563652515411377
+      }
+    },
+    {
+      "id": "PAT_230_350_872.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -4.247077941894531,
+        "combined": -4.340771675109863
+      }
+    },
+    {
+      "id": "PAT_576_1089_435.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -3.9289193153381348,
+        "combined": -3.8606882095336914
+      }
+    },
+    {
+      "id": "PAT_887_1688_436.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 4,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 2.7664031982421875,
+        "combined": 2.7487692832946777
+      }
+    },
+    {
+      "id": "PAT_1594_2656_679.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 1.512424111366272,
+        "combined": 1.4890514612197876
+      }
+    },
+    {
+      "id": "PAT_87_133_159.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -0.8906986117362976,
+        "combined": -0.9523413181304932
+      }
+    },
+    {
+      "id": "PAT_238_364_387.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -1.841975450515747,
+        "combined": -1.932760238647461
+      }
+    },
+    {
+      "id": "PAT_354_1814_619.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 4,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -1.1446069478988647,
+        "combined": -1.0733468532562256
+      }
+    },
+    {
+      "id": "PAT_1971_3984_534.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 4,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 2.8157081604003906,
+        "combined": 2.65017032623291
+      }
+    },
+    {
+      "id": "PAT_766_1670_458.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 0.5404770374298096,
+        "combined": 0.6268734931945801
+      }
+    },
+    {
+      "id": "PAT_1274_954_677.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -4.742847919464111,
+        "combined": -4.790177345275879
+      }
+    },
+    {
+      "id": "PAT_844_1605_308.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -3.8403167724609375,
+        "combined": -3.704190731048584
+      }
+    },
+    {
+      "id": "PAT_1260_894_63.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -3.886230945587158,
+        "combined": -3.929652690887451
+      }
+    },
+    {
+      "id": "PAT_1803_3463_639.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 5.132078647613525,
+        "combined": 5.183730125427246
+      }
+    },
+    {
+      "id": "PAT_535_1012_145.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 1,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -3.273191452026367,
+        "combined": -3.176715850830078
+      }
+    },
+    {
+      "id": "PAT_2092_4537_438.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 0.056543707847595215,
+        "combined": 0.10636496543884277
+      }
+    },
+    {
+      "id": "PAT_108_424_944.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -0.8895174264907837,
+        "combined": -0.9266269207000732
+      }
+    },
+    {
+      "id": "PAT_851_4520_743.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -4.3689866065979,
+        "combined": -4.245664596557617
+      }
+    },
+    {
+      "id": "PAT_682_1292_978.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 5.423397064208984,
+        "combined": 5.375165939331055
+      }
+    },
+    {
+      "id": "PAT_372_760_267.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 3,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 2.6356945037841797,
+        "combined": 2.6841626167297363
+      }
+    },
+    {
+      "id": "PAT_1554_2392_767.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -0.08022677898406982,
+        "combined": -0.11680001020431519
+      }
+    },
+    {
+      "id": "PAT_935_1785_530.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 0.03493314981460571,
+        "combined": -0.08677148818969727
+      }
+    },
+    {
+      "id": "PAT_1520_1777_935.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 2.4688634872436523,
+        "combined": 2.563293933868408
+      }
+    },
+    {
+      "id": "PAT_1780_3380_542.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 1,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 4.801140308380127,
+        "combined": 4.817636013031006
+      }
+    },
+    {
+      "id": "PAT_1983_4032_502.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 1.0208547115325928,
+        "combined": 0.6669529676437378
+      }
+    },
+    {
+      "id": "PAT_1704_3142_702.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -1.273647427558899,
+        "combined": -1.199437141418457
+      }
+    },
+    {
+      "id": "PAT_524_987_738.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -1.9547691345214844,
+        "combined": -1.960472822189331
+      }
+    },
+    {
+      "id": "PAT_963_1817_593.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 1,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -0.5116466283798218,
+        "combined": -0.3869180679321289
+      }
+    },
+    {
+      "id": "PAT_704_1324_359.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 3,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 1.7917486429214478,
+        "combined": 1.8167396783828735
+      }
+    },
+    {
+      "id": "PAT_798_1529_282.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 3.3472251892089844,
+        "combined": 3.3807687759399414
+      }
+    },
+    {
+      "id": "PAT_1404_1393_540.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -0.7140421867370605,
+        "combined": -0.8442562818527222
+      }
+    },
+    {
+      "id": "PAT_179_277_436.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -1.2322791814804077,
+        "combined": -1.213495135307312
+      }
+    },
+    {
+      "id": "PAT_864_1645_626.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 1.4821513891220093,
+        "combined": 1.3639930486679077
+      }
+    },
+    {
+      "id": "PAT_778_1471_835.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -2.9308676719665527,
+        "combined": -2.8615732192993164
+      }
+    },
+    {
+      "id": "PAT_717_1347_899.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 1.6499603986740112,
+        "combined": 1.469805359840393
+      }
+    },
+    {
+      "id": "PAT_1568_2454_468.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 4,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 4.647180557250977,
+        "combined": 4.671049118041992
+      }
+    },
+    {
+      "id": "PAT_1119_472_513.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -4.118258953094482,
+        "combined": -4.165426731109619
+      }
+    },
+    {
+      "id": "PAT_2126_4654_644.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 0,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -3.046494483947754,
+        "combined": -3.140218734741211
+      }
+    },
+    {
+      "id": "PAT_343_717_927.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 1.4885390996932983,
+        "combined": 1.3789061307907104
+      }
+    },
+    {
+      "id": "PAT_867_1650_825.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -4.440157890319824,
+        "combined": -4.473065376281738
+      }
+    },
+    {
+      "id": "PAT_1026_124_206.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 2.1763124465942383,
+        "combined": 2.1917505264282227
+      }
+    },
+    {
+      "id": "PAT_527_1359_165.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 3,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 3.1398468017578125,
+        "combined": 2.9523892402648926
+      }
+    },
+    {
+      "id": "PAT_159_244_102.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -0.5008039474487305,
+        "combined": -0.39887505769729614
+      }
+    },
+    {
+      "id": "PAT_9_17_80.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -3.8956966400146484,
+        "combined": -3.7833409309387207
+      }
+    },
+    {
+      "id": "PAT_200_304_139.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 1,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -0.6490397453308105,
+        "combined": -0.6262884140014648
+      }
+    },
+    {
+      "id": "PAT_1070_304_845.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -4.070118427276611,
+        "combined": -4.150207042694092
+      }
+    },
+    {
+      "id": "PAT_1514_1760_35.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 4,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 3.047332763671875,
+        "combined": 3.1063966751098633
+      }
+    },
+    {
+      "id": "PAT_155_240_211.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 1,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 0.9244403839111328,
+        "combined": 1.0187160968780518
+      }
+    },
+    {
+      "id": "PAT_943_1793_256.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 1,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 4.284162521362305,
+        "combined": 4.244728088378906
+      }
+    },
+    {
+      "id": "PAT_937_1768_126.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -3.6647186279296875,
+        "combined": -3.7001242637634277
+      }
+    },
+    {
+      "id": "PAT_1516_1765_530.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 4,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 5.266924858093262,
+        "combined": 5.393465042114258
+      }
+    },
+    {
+      "id": "PAT_526_991_109.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 0.4130131006240845,
+        "combined": 0.4464372396469116
+      }
+    },
+    {
+      "id": "PAT_220_338_339.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -2.488028049468994,
+        "combined": -2.3425564765930176
+      }
+    },
+    {
+      "id": "PAT_901_1716_497.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -5.728104591369629,
+        "combined": -5.520240783691406
+      }
+    },
+    {
+      "id": "PAT_430_847_315.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 2,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 0.3709285259246826,
+        "combined": 0.42507684230804443
+      }
+    },
+    {
+      "id": "PAT_388_1590_518.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -2.300502300262451,
+        "combined": -2.232494592666626
+      }
+    },
+    {
+      "id": "PAT_726_1371_397.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -0.9984558820724487,
+        "combined": -0.9471988677978516
+      }
+    },
+    {
+      "id": "PAT_1051_220_356.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 1.2490919828414917,
+        "combined": 1.1022692918777466
+      }
+    },
+    {
+      "id": "PAT_2061_4395_587.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -2.133906602859497,
+        "combined": -2.1825144290924072
+      }
+    },
+    {
+      "id": "PAT_987_1859_859.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -2.6413016319274902,
+        "combined": -2.6625924110412598
+      }
+    },
+    {
+      "id": "PAT_41_57_2.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 2.538609027862549,
+        "combined": 2.566168785095215
+      }
+    },
+    {
+      "id": "PAT_1577_2543_510.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 2,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 2.4544363021850586,
+        "combined": 2.4757137298583984
+      }
+    },
+    {
+      "id": "PAT_2093_4542_192.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -2.5514793395996094,
+        "combined": -2.6262521743774414
+      }
+    },
+    {
+      "id": "PAT_416_824_540.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 0,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 3.1592440605163574,
+        "combined": 3.255941390991211
+      }
+    },
+    {
+      "id": "PAT_567_1078_978.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 3.306948661804199,
+        "combined": 3.3313331604003906
+      }
+    },
+    {
+      "id": "PAT_2161_4819_719.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 2.907367706298828,
+        "combined": 2.9611215591430664
+      }
+    },
+    {
+      "id": "PAT_75_113_647.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 1,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -3.017235279083252,
+        "combined": -2.9101450443267822
+      }
+    },
+    {
+      "id": "PAT_464_900_548.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 0,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 4.957860946655273,
+        "combined": 4.922560691833496
+      }
+    },
+    {
+      "id": "PAT_412_818_61.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -2.4270153045654297,
+        "combined": -2.352795362472534
+      }
+    },
+    {
+      "id": "PAT_903_1719_943.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 3,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 1.7622798681259155,
+        "combined": 1.793777346611023
+      }
+    },
+    {
+      "id": "PAT_363_745_516.png",
+      "cohort": "direct-phone",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -3.615283489227295,
+        "combined": -3.5359034538269043
+      }
+    },
+    {
+      "id": "PAT_262_402_14.png",
+      "cohort": "direct-phone",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 3,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 2.5873894691467285,
+        "combined": 2.3964881896972656
+      }
+    },
+    {
+      "id": "PAT_58_91_143.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 1,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 2.040799617767334,
+        "combined": 2.0806241035461426
+      }
+    },
+    {
+      "id": "PAT_2062_4397_39.png",
+      "cohort": "direct-phone",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 0,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -0.19217461347579956,
+        "combined": -0.4713391065597534
+      }
+    },
+    {
+      "id": "PAT_136_203_436.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -0.8814248442649841,
+        "combined": -0.8099263310432434
+      }
+    },
+    {
+      "id": "PAT_274_423_374.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -0.06853342056274414,
+        "combined": 0.01851522922515869
+      }
+    },
+    {
+      "id": "PAT_367_753_130.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -0.6586047410964966,
+        "combined": -0.7849392890930176
+      }
+    },
+    {
+      "id": "PAT_359_741_966.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -0.5045637488365173,
+        "combined": -0.4617249667644501
+      }
+    },
+    {
+      "id": "PAT_945_1796_583.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -1.3660870790481567,
+        "combined": -1.5391074419021606
+      }
+    },
+    {
+      "id": "PAT_1513_1747_851.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -5.981793403625488,
+        "combined": -6.085334777832031
+      }
+    },
+    {
+      "id": "PAT_482_924_134.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 4,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -6.685166835784912,
+        "combined": -6.665639877319336
+      }
+    },
+    {
+      "id": "PAT_1068_285_845.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 4,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 4.134101867675781,
+        "combined": 4.184636116027832
+      }
+    },
+    {
+      "id": "PAT_698_1150_881.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 0,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -0.0389026403427124,
+        "combined": 0.08613967895507812
+      }
+    },
+    {
+      "id": "PAT_955_1810_892.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -1.591179370880127,
+        "combined": -1.8905255794525146
+      }
+    },
+    {
+      "id": "PAT_455_885_115.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 3,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -4.297175884246826,
+        "combined": -4.383608818054199
+      }
+    },
+    {
+      "id": "PAT_289_1399_481.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 0.6008391380310059,
+        "combined": 0.39476537704467773
+      }
+    },
+    {
+      "id": "PAT_1326_1156_139.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 4,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 5.710501670837402,
+        "combined": 5.7689056396484375
+      }
+    },
+    {
+      "id": "PAT_227_347_19.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -1.2813435792922974,
+        "combined": -1.5702731609344482
+      }
+    },
+    {
+      "id": "PAT_217_1290_283.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 0.7608814239501953,
+        "combined": 0.8746507167816162
+      }
+    },
+    {
+      "id": "PAT_1453_1565_529.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 5.798597812652588,
+        "combined": 5.810751914978027
+      }
+    },
+    {
+      "id": "PAT_1648_2902_292.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -2.095465660095215,
+        "combined": -2.110429286956787
+      }
+    },
+    {
+      "id": "PAT_316_674_318.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 0.35973525047302246,
+        "combined": 0.39368224143981934
+      }
+    },
+    {
+      "id": "PAT_983_1854_274.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 0.23910748958587646,
+        "combined": 0.26087093353271484
+      }
+    },
+    {
+      "id": "PAT_1393_1355_316.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -3.007155656814575,
+        "combined": -3.1188135147094727
+      }
+    },
+    {
+      "id": "PAT_457_890_255.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -2.578437089920044,
+        "combined": -2.7317612171173096
+      }
+    },
+    {
+      "id": "PAT_1014_85_22.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -2.2736318111419678,
+        "combined": -2.4331436157226562
+      }
+    },
+    {
+      "id": "PAT_2160_4814_243.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -3.250734329223633,
+        "combined": -3.3537368774414062
+      }
+    },
+    {
+      "id": "PAT_514_967_300.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -1.1962311267852783,
+        "combined": -1.0839297771453857
+      }
+    },
+    {
+      "id": "PAT_1922_3848_451.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 4,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 4.88126277923584,
+        "combined": 4.922173500061035
+      }
+    },
+    {
+      "id": "PAT_1127_496_945.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -7.7107625007629395,
+        "combined": -7.7771453857421875
+      }
+    },
+    {
+      "id": "PAT_737_1394_308.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 1.6243975162506104,
+        "combined": 1.7878410816192627
+      }
+    },
+    {
+      "id": "PAT_392_792_712.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -3.27239990234375,
+        "combined": -3.2855823040008545
+      }
+    },
+    {
+      "id": "PAT_620_1176_980.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 0,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -3.3884735107421875,
+        "combined": -3.2547428607940674
+      }
+    },
+    {
+      "id": "PAT_1631_2837_667.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -2.2199323177337646,
+        "combined": -2.0879921913146973
+      }
+    },
+    {
+      "id": "PAT_823_1558_67.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 4,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -0.7000241279602051,
+        "combined": -0.6413765549659729
+      }
+    },
+    {
+      "id": "PAT_1583_2607_628.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 1,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -1.774456262588501,
+        "combined": -1.857330560684204
+      }
+    },
+    {
+      "id": "PAT_921_1750_313.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -3.2578389644622803,
+        "combined": -3.4267876148223877
+      }
+    },
+    {
+      "id": "PAT_431_850_472.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 1.8444068431854248,
+        "combined": 1.9388515949249268
+      }
+    },
+    {
+      "id": "PAT_1439_1522_320.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -1.6515629291534424,
+        "combined": -1.492896556854248
+      }
+    },
+    {
+      "id": "PAT_1799_3457_209.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -4.769649982452393,
+        "combined": -4.893143653869629
+      }
+    },
+    {
+      "id": "PAT_1619_2774_616.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 3,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 3.9811530113220215,
+        "combined": 4.04379940032959
+      }
+    },
+    {
+      "id": "PAT_131_197_974.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 2,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 1.9936637878417969,
+        "combined": 1.986581563949585
+      }
+    },
+    {
+      "id": "PAT_771_1490_334.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 1.980456829071045,
+        "combined": 2.1425182819366455
+      }
+    },
+    {
+      "id": "PAT_2144_4738_120.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 0,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 5.949278831481934,
+        "combined": 6.068996429443359
+      }
+    },
+    {
+      "id": "PAT_1019_110_194.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 3.3149023056030273,
+        "combined": 3.022695302963257
+      }
+    },
+    {
+      "id": "PAT_1712_3173_684.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 0,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 1.9075889587402344,
+        "combined": 1.6308233737945557
+      }
+    },
+    {
+      "id": "PAT_1907_3801_88.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 5.518521785736084,
+        "combined": 5.622600555419922
+      }
+    },
+    {
+      "id": "PAT_307_659_85.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -5.7523512840271,
+        "combined": -5.589382171630859
+      }
+    },
+    {
+      "id": "PAT_561_1069_418.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 0.24678444862365723,
+        "combined": 0.16183817386627197
+      }
+    },
+    {
+      "id": "PAT_1591_2648_723.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 2,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 5.8611907958984375,
+        "combined": 5.878151893615723
+      }
+    },
+    {
+      "id": "PAT_1955_3947_778.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -6.839916229248047,
+        "combined": -6.66712760925293
+      }
+    },
+    {
+      "id": "PAT_1306_1086_124.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 5.949824333190918,
+        "combined": 6.028812408447266
+      }
+    },
+    {
+      "id": "PAT_1033_153_301.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -4.926158905029297,
+        "combined": -4.98182487487793
+      }
+    },
+    {
+      "id": "PAT_757_4220_942.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -5.354212760925293,
+        "combined": -5.39900016784668
+      }
+    },
+    {
+      "id": "PAT_1148_542_708.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 6.984015941619873,
+        "combined": 6.988761901855469
+      }
+    },
+    {
+      "id": "PAT_229_349_256.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -0.46496838331222534,
+        "combined": -0.41747379302978516
+      }
+    },
+    {
+      "id": "PAT_800_1514_512.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -2.660233497619629,
+        "combined": -2.8052968978881836
+      }
+    },
+    {
+      "id": "PAT_749_1414_770.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -0.8105846643447876,
+        "combined": -0.9509403705596924
+      }
+    },
+    {
+      "id": "PAT_970_1833_270.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -2.5377039909362793,
+        "combined": -2.8697876930236816
+      }
+    },
+    {
+      "id": "PAT_1094_381_446.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -3.428466320037842,
+        "combined": -3.2434680461883545
+      }
+    },
+    {
+      "id": "PAT_1082_342_705.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 0.3374447822570801,
+        "combined": 0.4051915407180786
+      }
+    },
+    {
+      "id": "PAT_258_397_198.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 0.9365520477294922,
+        "combined": 0.9866669178009033
+      }
+    },
+    {
+      "id": "PAT_166_257_586.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -2.8439013957977295,
+        "combined": -2.743966579437256
+      }
+    },
+    {
+      "id": "PAT_519_979_104.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 4,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -0.9367750883102417,
+        "combined": -1.129468321800232
+      }
+    },
+    {
+      "id": "PAT_201_946_262.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -5.376273155212402,
+        "combined": -5.163905143737793
+      }
+    },
+    {
+      "id": "PAT_890_1693_904.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 5.248228073120117,
+        "combined": 5.274574279785156
+      }
+    },
+    {
+      "id": "PAT_1926_3871_371.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 0.22864770889282227,
+        "combined": 0.3825805187225342
+      }
+    },
+    {
+      "id": "PAT_1433_1499_29.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -4.88454532623291,
+        "combined": -4.9745025634765625
+      }
+    },
+    {
+      "id": "PAT_330_695_296.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -1.7241482734680176,
+        "combined": -1.5886098146438599
+      }
+    },
+    {
+      "id": "PAT_1814_3564_609.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 0.819972038269043,
+        "combined": 0.6231787204742432
+      }
+    },
+    {
+      "id": "PAT_856_1626_630.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 0,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -0.31209325790405273,
+        "combined": -0.1826760172843933
+      }
+    },
+    {
+      "id": "PAT_838_1587_73.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -2.2730488777160645,
+        "combined": -2.3708815574645996
+      }
+    },
+    {
+      "id": "PAT_1057_242_297.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -4.143123626708984,
+        "combined": -3.9553186893463135
+      }
+    },
+    {
+      "id": "PAT_328_692_681.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 0.25867295265197754,
+        "combined": 0.4251173734664917
+      }
+    },
+    {
+      "id": "PAT_741_1400_780.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 0.8293889760971069,
+        "combined": 0.9622647762298584
+      }
+    },
+    {
+      "id": "PAT_349_724_133.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 1,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -6.589055061340332,
+        "combined": -6.469765663146973
+      }
+    },
+    {
+      "id": "PAT_1429_1491_451.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 3,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 2.6673614978790283,
+        "combined": 2.698207139968872
+      }
+    },
+    {
+      "id": "PAT_1614_2747_533.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 0,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 2.459439516067505,
+        "combined": 2.505596399307251
+      }
+    },
+    {
+      "id": "PAT_219_336_376.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 0.9258008003234863,
+        "combined": 0.6868250370025635
+      }
+    },
+    {
+      "id": "PAT_493_1862_360.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -4.954572677612305,
+        "combined": -5.121877670288086
+      }
+    },
+    {
+      "id": "PAT_126_192_208.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -2.131178379058838,
+        "combined": -2.0460095405578613
+      }
+    },
+    {
+      "id": "PAT_1277_964_77.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -5.153008460998535,
+        "combined": -4.969738960266113
+      }
+    },
+    {
+      "id": "PAT_168_262_74.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 0.0648503303527832,
+        "combined": 0.1494300365447998
+      }
+    },
+    {
+      "id": "PAT_255_388_77.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -1.0774595737457275,
+        "combined": -0.9415574669837952
+      }
+    },
+    {
+      "id": "PAT_638_3680_891.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 3,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -0.5505720376968384,
+        "combined": -0.712618887424469
+      }
+    },
+    {
+      "id": "PAT_858_1631_427.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -1.3867008686065674,
+        "combined": -1.5758070945739746
+      }
+    },
+    {
+      "id": "PAT_42_58_13.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 3.330141067504883,
+        "combined": 3.324239492416382
+      }
+    },
+    {
+      "id": "PAT_490_933_352.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 3,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 2.7960689067840576,
+        "combined": 2.5220582485198975
+      }
+    },
+    {
+      "id": "PAT_1061_254_813.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -1.7045295238494873,
+        "combined": -1.8684961795806885
+      }
+    },
+    {
+      "id": "PAT_2042_4301_636.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 0,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -0.4868657886981964,
+        "combined": -0.37221527099609375
+      }
+    },
+    {
+      "id": "PAT_1315_1110_317.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -2.0624470710754395,
+        "combined": -2.2078933715820312
+      }
+    },
+    {
+      "id": "PAT_930_1760_560.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -4.095307350158691,
+        "combined": -4.235469818115234
+      }
+    },
+    {
+      "id": "PAT_73_111_435.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 0,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 2.0773391723632812,
+        "combined": 2.079413652420044
+      }
+    },
+    {
+      "id": "PAT_492_937_958.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 0,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 3.6424360275268555,
+        "combined": 3.7255704402923584
+      }
+    },
+    {
+      "id": "PAT_1171_615_468.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -6.39557409286499,
+        "combined": -6.428330421447754
+      }
+    },
+    {
+      "id": "PAT_1403_1392_848.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 0.039555907249450684,
+        "combined": 0.09483003616333008
+      }
+    },
+    {
+      "id": "PAT_1221_766_430.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 1,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -3.699035882949829,
+        "combined": -3.578413724899292
+      }
+    },
+    {
+      "id": "PAT_1653_2916_994.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 2,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -0.8851481676101685,
+        "combined": -0.8517698049545288
+      }
+    },
+    {
+      "id": "PAT_495_941_26.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 4,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 1.0160099267959595,
+        "combined": 1.1607005596160889
+      }
+    },
+    {
+      "id": "PAT_570_1084_637.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -0.33991825580596924,
+        "combined": -0.2723914384841919
+      }
+    },
+    {
+      "id": "PAT_473_911_610.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -3.090212345123291,
+        "combined": -2.987459421157837
+      }
+    },
+    {
+      "id": "PAT_1526_1792_482.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 0,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 0.47738194465637207,
+        "combined": 0.26898789405822754
+      }
+    },
+    {
+      "id": "PAT_609_1159_932.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 3,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -1.5207161903381348,
+        "combined": -1.7113646268844604
+      }
+    },
+    {
+      "id": "PAT_1721_3219_130.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 4,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 1.7792112827301025,
+        "combined": 1.9088387489318848
+      }
+    },
+    {
+      "id": "PAT_899_1702_32.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -6.591120719909668,
+        "combined": -6.665205001831055
+      }
+    },
+    {
+      "id": "PAT_1400_1372_276.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 4,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 0.6089167594909668,
+        "combined": 0.6780492067337036
+      }
+    },
+    {
+      "id": "PAT_579_1099_837.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -4.489714622497559,
+        "combined": -4.256980895996094
+      }
+    },
+    {
+      "id": "PAT_1978_4004_82.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 3,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 1.7766289710998535,
+        "combined": 1.972316026687622
+      }
+    },
+    {
+      "id": "PAT_997_14_40.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -2.868039608001709,
+        "combined": -2.985138177871704
+      }
+    },
+    {
+      "id": "PAT_1689_3077_411.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 0,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 6.427620887756348,
+        "combined": 6.516003608703613
+      }
+    },
+    {
+      "id": "PAT_384_782_292.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -0.6826621294021606,
+        "combined": -0.8936882019042969
+      }
+    },
+    {
+      "id": "PAT_86_131_107.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": false,
+      "fold": 1,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 4.230617523193359,
+        "combined": 4.225083351135254
+      }
+    },
+    {
+      "id": "PAT_794_1507_723.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 1.7107243537902832,
+        "combined": 1.5110580921173096
+      }
+    },
+    {
+      "id": "PAT_370_2558_573.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 1,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -3.9443235397338867,
+        "combined": -4.105832576751709
+      }
+    },
+    {
+      "id": "PAT_190_291_366.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 1.6034786701202393,
+        "combined": 1.664628267288208
+      }
+    },
+    {
+      "id": "PAT_92_141_551.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -1.27086341381073,
+        "combined": -1.2180206775665283
+      }
+    },
+    {
+      "id": "PAT_656_1246_489.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "yes",
+      "bothUngradable": false,
+      "fold": 0,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": 3.2726235389709473,
+        "combined": 3.396038293838501
+      }
+    },
+    {
+      "id": "PAT_1569_2456_393.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -5.155338764190674,
+        "combined": -4.810940742492676
+      }
+    },
+    {
+      "id": "PAT_707_1327_245.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 1,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -1.5575695037841797,
+        "combined": -1.4968751668930054
+      }
+    },
+    {
+      "id": "PAT_655_926_447.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 4,
+      "shape": "no",
+      "qualityLogits": {
+        "image": -4.875666618347168,
+        "combined": -4.694207191467285
+      }
+    },
+    {
+      "id": "PAT_1031_148_66.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 2,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -5.036844730377197,
+        "combined": -5.081751823425293
+      }
+    },
+    {
+      "id": "PAT_2011_4140_787.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 0.5626903772354126,
+        "combined": 0.7008906602859497
+      }
+    },
+    {
+      "id": "PAT_780_1473_791.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": "no",
+      "bothUngradable": false,
+      "fold": 2,
+      "shape": "no",
+      "qualityLogits": {
+        "image": 0.22460007667541504,
+        "combined": 0.27279138565063477
+      }
+    },
+    {
+      "id": "PAT_160_248_254.png",
+      "cohort": "phone-adaptation-validation",
+      "answer": null,
+      "bothUngradable": true,
+      "fold": 0,
+      "shape": "yes",
+      "qualityLogits": {
+        "image": -4.086274147033691,
+        "combined": -3.921144723892212
+      }
+    }
+  ]
+}

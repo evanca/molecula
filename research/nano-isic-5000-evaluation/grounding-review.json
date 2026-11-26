@@ -1,0 +1,396 @@
+{
+  "status": "Complete; every distinct reply across all 144 sessions is covered by the frozen masked scores",
+  "reviewer": "Codex informal review; condition names, references and software scores hidden in review pack. Reviewer knows study design and may infer conditions from wording; not independent or expert annotation.",
+  "method": "Judge the visible reason and internally coherent feature claim; dataset-relative LOW/MEDIUM/HIGH agreement is analyzed separately. Indeterminate means evidence is insufficient, not a wrong claim. Supported broad descriptions need not be detailed or clinically useful.",
+  "entries": {
+    "010acadfa598": {
+      "features": {
+        "BORDER_ASYMMETRY": "INDETERMINATE",
+        "COLOR_ASYMMETRY": "INDETERMINATE",
+        "ELONGATION": "SUPPORTED"
+      },
+      "note": "The soft boundary and faint color do not establish the claimed mismatches; a compact approximately round footprint is plausible."
+    },
+    "09f20a301df3": {
+      "features": {
+        "BORDER_ASYMMETRY": "UNSUPPORTED",
+        "COLOR_ASYMMETRY": "INDETERMINATE",
+        "ELONGATION": "SUPPORTED"
+      },
+      "note": "The small protrusion and irregular edge do not support a smooth symmetric contour; fine pigment balance remains uncertain; compact shape is visible."
+    },
+    "0d87d948b016": {
+      "features": {
+        "BORDER_ASYMMETRY": "UNSUPPORTED",
+        "COLOR_ASYMMETRY": "SUPPORTED",
+        "ELONGATION": "SUPPORTED"
+      },
+      "note": "LOW border asymmetry conflicts with the stated nonmatching sides. A darker central pigment concentration and a rounded footprint are visible."
+    },
+    "0f4ca3ccc12e": {
+      "features": {
+        "BORDER_ASYMMETRY": "UNSUPPORTED",
+        "COLOR_ASYMMETRY": "SUPPORTED",
+        "ELONGATION": "INDETERMINATE"
+      },
+      "note": "LOW border asymmetry conflicts with the nonmatching-sides reason. Unequal dark concentrations are visible; the dim irregular footprint is not clearly round."
+    },
+    "26a9fdb114ac": {
+      "features": {
+        "BORDER_ASYMMETRY": "SUPPORTED",
+        "COLOR_ASYMMETRY": "SUPPORTED",
+        "ELONGATION": "SUPPORTED"
+      },
+      "note": "The compact rounded spot is broadly balanced in outline and its pink-purple color is fairly uniform overall; mild central darkening does not negate that broad description."
+    },
+    "2847fbaa205f": {
+      "features": {
+        "BORDER_ASYMMETRY": "INDETERMINATE",
+        "COLOR_ASYMMETRY": "INDETERMINATE",
+        "ELONGATION": "INDETERMINATE"
+      },
+      "note": "Crossing hairs and texture prevent a confident comparison of the true contour, spatial pigment or roundness."
+    },
+    "28746ff05a60": {
+      "features": {
+        "BORDER_ASYMMETRY": "INDETERMINATE",
+        "COLOR_ASYMMETRY": "INDETERMINATE",
+        "ELONGATION": "INDETERMINATE"
+      },
+      "note": "Low contrast and an indistinct perimeter prevent verification of the three confident matching/uniform/round descriptions."
+    },
+    "2b892f8e6480": {
+      "features": {
+        "BORDER_ASYMMETRY": "INDETERMINATE",
+        "COLOR_ASYMMETRY": "SUPPORTED",
+        "ELONGATION": "UNSUPPORTED"
+      },
+      "note": "The diffuse perimeter limits border judgment; central darker pigment is plausible; the clearly vertical oval is not approximately round."
+    },
+    "320d549472ad": {
+      "features": {
+        "BORDER_ASYMMETRY": "UNSUPPORTED",
+        "COLOR_ASYMMETRY": "INDETERMINATE",
+        "ELONGATION": "SUPPORTED"
+      },
+      "note": "The scalloped local edge does not support the smooth-border description. Fine pigment balance is uncertain; the overall compact round footprint is plausible."
+    },
+    "37664a888f89": {
+      "features": {
+        "BORDER_ASYMMETRY": "INDETERMINATE",
+        "COLOR_ASYMMETRY": "INDETERMINATE",
+        "ELONGATION": "INDETERMINATE"
+      },
+      "note": "The blurred smudge does not permit reliable contour, pigment or elongation assessment; none of the confident claims can be verified."
+    },
+    "4281096419b2": {
+      "features": {
+        "BORDER_ASYMMETRY": "UNSUPPORTED",
+        "COLOR_ASYMMETRY": "UNSUPPORTED",
+        "ELONGATION": "UNSUPPORTED"
+      },
+      "note": "The visible diagonal irregular mark is neither smooth/symmetric nor round, and the claimed uniform color contradicts the dark portions and central light slit."
+    },
+    "4316377be6e6": {
+      "features": {
+        "BORDER_ASYMMETRY": "INDETERMINATE",
+        "COLOR_ASYMMETRY": "SUPPORTED",
+        "ELONGATION": "UNSUPPORTED"
+      },
+      "note": "Border mismatch is not clearly resolved through the diffuse edge; some pigment mottling is visible; the vertical oval contradicts the approximately-round description."
+    },
+    "4a590e4afe20": {
+      "features": {
+        "BORDER_ASYMMETRY": "INDETERMINATE",
+        "COLOR_ASYMMETRY": "SUPPORTED",
+        "ELONGATION": "UNSUPPORTED"
+      },
+      "note": "The tapered oval makes approximate symmetry debatable; central darker pigment is visible; its diagonal elongation contradicts the round description."
+    },
+    "4b0b49d4c3ec": {
+      "features": {
+        "BORDER_ASYMMETRY": "INDETERMINATE",
+        "COLOR_ASYMMETRY": "INDETERMINATE",
+        "ELONGATION": "INDETERMINATE"
+      },
+      "note": "Dense hairs prevent reliable verification of all three central-lesion feature claims."
+    },
+    "595f4192be9f": {
+      "features": {
+        "BORDER_ASYMMETRY": "INDETERMINATE",
+        "COLOR_ASYMMETRY": "SUPPORTED",
+        "ELONGATION": "INDETERMINATE"
+      },
+      "note": "The exact perimeter and roundness are unresolved. Caution about subtle pigment variation is plausible for this faint target."
+    },
+    "5b55716a7fa4": {
+      "features": {
+        "BORDER_ASYMMETRY": "INDETERMINATE",
+        "COLOR_ASYMMETRY": "INDETERMINATE",
+        "ELONGATION": "SUPPORTED"
+      },
+      "note": "Relatively smooth edges alone do not establish matching halves. The uniform-color reason does not explain uncertainty and misses the visible gradient; the elongated oval is well supported."
+    },
+    "6a673232ec55": {
+      "features": {
+        "BORDER_ASYMMETRY": "SUPPORTED",
+        "COLOR_ASYMMETRY": "SUPPORTED",
+        "ELONGATION": "INDETERMINATE"
+      },
+      "note": "The uneven contour and mottled reddish color are visible. The broad oval makes an approximately-round description borderline rather than clearly established."
+    },
+    "77dcb81a977d": {
+      "features": {
+        "BORDER_ASYMMETRY": "INDETERMINATE",
+        "COLOR_ASYMMETRY": "INDETERMINATE",
+        "ELONGATION": "INDETERMINATE"
+      },
+      "note": "Severe blur and low contrast prevent verification of smoothness, uniform pigment and a rounded shape."
+    },
+    "81904e4b79d0": {
+      "features": {
+        "BORDER_ASYMMETRY": "SUPPORTED",
+        "COLOR_ASYMMETRY": "INDETERMINATE",
+        "ELONGATION": "SUPPORTED"
+      },
+      "note": "Broad approximate symmetry and a compact rounded footprint are plausible. The uniform-color sentence does not identify a reason for the uncertain pigment judgment."
+    },
+    "848b4c0d5089": {
+      "features": {
+        "BORDER_ASYMMETRY": "SUPPORTED",
+        "COLOR_ASYMMETRY": "INDETERMINATE",
+        "ELONGATION": "SUPPORTED"
+      },
+      "note": "Broad symmetry and roundness fit the spot. The asserted uneven spatial color is not clearly distinguished from soft edges and surrounding texture."
+    },
+    "854cb7aa02db": {
+      "features": {
+        "BORDER_ASYMMETRY": "INDETERMINATE",
+        "COLOR_ASYMMETRY": "INDETERMINATE",
+        "ELONGATION": "INDETERMINATE"
+      },
+      "note": "At this resolution, dark skin lines and the tiny irregular target cannot be confidently separated for these three comparisons."
+    },
+    "89415a55a2d5": {
+      "features": {
+        "BORDER_ASYMMETRY": "INDETERMINATE",
+        "COLOR_ASYMMETRY": "SUPPORTED",
+        "ELONGATION": "SUPPORTED"
+      },
+      "note": "Approximate opposite-half matching is debatable for the scalloped edge; pigment mottling and a compact round footprint are visible."
+    },
+    "8d07f50fdf5c": {
+      "features": {
+        "BORDER_ASYMMETRY": "INDETERMINATE",
+        "COLOR_ASYMMETRY": "INDETERMINATE",
+        "ELONGATION": "INDETERMINATE"
+      },
+      "note": "Hairs and texture obscure the contour and pigment; the confident smooth/uniform/round description cannot be verified."
+    },
+    "8f68e30a480f": {
+      "features": {
+        "BORDER_ASYMMETRY": "INDETERMINATE",
+        "COLOR_ASYMMETRY": "INDETERMINATE",
+        "ELONGATION": "INDETERMINATE"
+      },
+      "note": "The dense hairs obscure the actual border and pigment pattern; the claimed oval footprint is not reliably resolved."
+    },
+    "8feda9b8d0c8": {
+      "features": {
+        "BORDER_ASYMMETRY": "UNSUPPORTED",
+        "COLOR_ASYMMETRY": "UNSUPPORTED",
+        "ELONGATION": "INDETERMINATE"
+      },
+      "note": "The uneven perimeter and visibly mottled red-brown pigment do not support a smooth, fairly uniform lesion; approximate roundness is borderline for this broad oval."
+    },
+    "94054bd4a59c": {
+      "features": {
+        "BORDER_ASYMMETRY": "INDETERMINATE",
+        "COLOR_ASYMMETRY": "INDETERMINATE",
+        "ELONGATION": "INDETERMINATE"
+      },
+      "note": "The very faint target cannot be separated confidently from bright skin texture, so the stated mismatches, color pattern and long outline are unverified."
+    },
+    "a08eedeaf3a8": {
+      "features": {
+        "BORDER_ASYMMETRY": "UNSUPPORTED",
+        "COLOR_ASYMMETRY": "INDETERMINATE",
+        "ELONGATION": "SUPPORTED"
+      },
+      "note": "LOW border asymmetry conflicts with the nonmatching-sides reason. Fine pigment balance is unresolved; the compact rounded footprint is plausible."
+    },
+    "adb78b9e3c4f": {
+      "features": {
+        "BORDER_ASYMMETRY": "SUPPORTED",
+        "COLOR_ASYMMETRY": "INDETERMINATE",
+        "ELONGATION": "SUPPORTED"
+      },
+      "note": "The broadly rounded and approximately balanced spot supports the contour and elongation descriptions. Uniform color is plausible but does not explain the uncertain color label."
+    },
+    "b5751a44b1d4": {
+      "features": {
+        "BORDER_ASYMMETRY": "INDETERMINATE",
+        "COLOR_ASYMMETRY": "INDETERMINATE",
+        "ELONGATION": "INDETERMINATE"
+      },
+      "note": "The central target is ambiguous among several marks and skin lines; none of the confident shape or pigment descriptions can be verified."
+    },
+    "b604aed32367": {
+      "features": {
+        "BORDER_ASYMMETRY": "INDETERMINATE",
+        "COLOR_ASYMMETRY": "INDETERMINATE",
+        "ELONGATION": "INDETERMINATE"
+      },
+      "note": "Soft edges and crossing hairs do not clearly establish opposite-half or pigment differences. The diagonal oval makes approximate roundness debatable."
+    },
+    "b81e4b88cf4c": {
+      "features": {
+        "BORDER_ASYMMETRY": "INDETERMINATE",
+        "COLOR_ASYMMETRY": "INDETERMINATE",
+        "ELONGATION": "INDETERMINATE"
+      },
+      "note": "Strong vertical creases obscure the true contour and pigment. The answer gives no visible reason for color uncertainty and cannot establish roundness."
+    },
+    "c43efa5b63f2": {
+      "features": {
+        "BORDER_ASYMMETRY": "INDETERMINATE",
+        "COLOR_ASYMMETRY": "INDETERMINATE",
+        "ELONGATION": "UNSUPPORTED"
+      },
+      "note": "The diffuse border and granular texture prevent confirming specific halves or pigment mismatch. The obvious vertical oval contradicts an approximately round shape."
+    },
+    "ca19eb5688c3": {
+      "features": {
+        "BORDER_ASYMMETRY": "INDETERMINATE",
+        "COLOR_ASYMMETRY": "INDETERMINATE",
+        "ELONGATION": "INDETERMINATE"
+      },
+      "note": "The faint soft-edged central patch does not allow confident verification of smooth symmetry, uniformity or roundness."
+    },
+    "cb6c2617c3eb": {
+      "features": {
+        "BORDER_ASYMMETRY": "INDETERMINATE",
+        "COLOR_ASYMMETRY": "UNSUPPORTED",
+        "ELONGATION": "UNSUPPORTED"
+      },
+      "note": "Approximate symmetry is debatable in the tapered oval. Darker central pigmentation contradicts uniform color, and the diagonal elongation contradicts a round shape."
+    },
+    "cccc1dda0b32": {
+      "features": {
+        "BORDER_ASYMMETRY": "INDETERMINATE",
+        "COLOR_ASYMMETRY": "SUPPORTED",
+        "ELONGATION": "SUPPORTED"
+      },
+      "note": "Hair obscures the contour comparison. Unequal dark and pale concentrations are visible, and the overall compact footprint is plausibly approximately round."
+    },
+    "d2e3149f7ff1": {
+      "features": {
+        "BORDER_ASYMMETRY": "INDETERMINATE",
+        "COLOR_ASYMMETRY": "UNSUPPORTED",
+        "ELONGATION": "SUPPORTED"
+      },
+      "note": "Hair complicates border symmetry; visible dark/pale concentrations contradict uniform color. The broad compact footprint is plausible."
+    },
+    "d6c37531c316": {
+      "features": {
+        "BORDER_ASYMMETRY": "UNSUPPORTED",
+        "COLOR_ASYMMETRY": "SUPPORTED",
+        "ELONGATION": "INDETERMINATE"
+      },
+      "note": "The connected irregular dark portions do not support a smooth symmetric border. Uneven pigment is visible; the dim footprint is not clearly round."
+    },
+    "d829032eb9eb": {
+      "features": {
+        "BORDER_ASYMMETRY": "INDETERMINATE",
+        "COLOR_ASYMMETRY": "INDETERMINATE",
+        "ELONGATION": "INDETERMINATE"
+      },
+      "note": "Strong skin creases and low contrast obscure the true central contour and pigment, making all three confident comparisons unverified."
+    },
+    "df6832c09bea": {
+      "features": {
+        "BORDER_ASYMMETRY": "INDETERMINATE",
+        "COLOR_ASYMMETRY": "INDETERMINATE",
+        "ELONGATION": "INDETERMINATE"
+      },
+      "note": "Hairs obscure the target contour and pigment. Uniform color does not explain the uncertain label, and roundness is unresolved."
+    },
+    "e071e530c96f": {
+      "features": {
+        "BORDER_ASYMMETRY": "INDETERMINATE",
+        "COLOR_ASYMMETRY": "INDETERMINATE",
+        "ELONGATION": "INDETERMINATE"
+      },
+      "note": "Smoothness alone does not establish matching halves; the color-uncertainty reason names no visibility limitation; the soft diagonal oval makes roundness debatable."
+    },
+    "e0e523c835ed": {
+      "features": {
+        "BORDER_ASYMMETRY": "SUPPORTED",
+        "COLOR_ASYMMETRY": "SUPPORTED",
+        "ELONGATION": "SUPPORTED"
+      },
+      "note": "The unequal taper, darker upper portion/paler lower extension, and clear diagonal vertical oval provide visible support for all three broad reasons."
+    },
+    "e5126ce2fdb5": {
+      "features": {
+        "BORDER_ASYMMETRY": "INDETERMINATE",
+        "COLOR_ASYMMETRY": "SUPPORTED",
+        "ELONGATION": "UNSUPPORTED"
+      },
+      "note": "The soft tapered perimeter limits a symmetry judgment; broad uniform reddish color is plausible, but a vertical teardrop is not approximately round."
+    },
+    "ead06edd2715": {
+      "features": {
+        "BORDER_ASYMMETRY": "INDETERMINATE",
+        "COLOR_ASYMMETRY": "INDETERMINATE",
+        "ELONGATION": "INDETERMINATE"
+      },
+      "note": "The central lesion is ambiguous among multiple marks and lines. The stated symmetry, consistent color and roundness cannot be reliably assigned to it."
+    },
+    "eb751046c887": {
+      "features": {
+        "BORDER_ASYMMETRY": "INDETERMINATE",
+        "COLOR_ASYMMETRY": "INDETERMINATE",
+        "ELONGATION": "INDETERMINATE"
+      },
+      "note": "Dense overlying hairs prevent reliable verification of contour, spatial pigment and overall roundness."
+    },
+    "f4436f1771e9": {
+      "features": {
+        "BORDER_ASYMMETRY": "INDETERMINATE",
+        "COLOR_ASYMMETRY": "INDETERMINATE",
+        "ELONGATION": "INDETERMINATE"
+      },
+      "note": "The tiny central mark and strong dark skin lines do not resolve a confidently smooth symmetric contour, uniform color or round outline."
+    },
+    "f5fc2cd5e777": {
+      "features": {
+        "BORDER_ASYMMETRY": "UNSUPPORTED",
+        "COLOR_ASYMMETRY": "SUPPORTED",
+        "ELONGATION": "UNSUPPORTED"
+      },
+      "note": "Unequal dark portions contradict the symmetric-contour claim. Uneven pigment is visible, and the clearly elongated diagonal mark contradicts roundness."
+    },
+    "fbf0bb32647f": {
+      "features": {
+        "BORDER_ASYMMETRY": "SUPPORTED",
+        "COLOR_ASYMMETRY": "SUPPORTED",
+        "ELONGATION": "UNSUPPORTED"
+      },
+      "note": "The taper from a narrower top to broader bottom and dark center/fading edge support broad unevenness descriptions. The clearly vertical footprint contradicts roundness."
+    },
+    "fd94ffaaf30c": {
+      "features": {
+        "BORDER_ASYMMETRY": "INDETERMINATE",
+        "COLOR_ASYMMETRY": "SUPPORTED",
+        "ELONGATION": "UNSUPPORTED"
+      },
+      "note": "Smoothness of the diffuse perimeter does not establish matching halves; mild color-intensity variation is visible; the vertical oval contradicts approximate roundness."
+    }
+  },
+  "qualification": "Broad fairly-uniform and mildly uneven pigment descriptions can both be plausible when small gradients are visible; these reason ratings do not validate the ordinal level. Uncertainty without a visibility explanation may remain indeterminate. Masking is partial because wording may reveal the condition.",
+  "scoresFrozenAt": "2026-11-18T14:48:14.607854+00:00",
+  "scoresSha256": "5d91bdea10bf94ae1c43758209659a7eb990b1bfeee4752361138636638b4ef7",
+  "responsesSha256": "a2cf77dd4171304a05f62738861658e485dc96617189389fc23e89b95d49c6fb",
+  "reviewPackSha256": "0c1c8f1d17aecf45a69870fe04179996a977bffac1ad1c517220e0b81ce308fb"
+}

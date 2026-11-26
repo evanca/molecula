@@ -1,0 +1,9 @@
+{
+  "reviewer": "Codex, from raw crops and candidate contours before opening comparison traces or scores",
+  "accepted": {"8": "Retains most of the elongated footprint and excludes the nearby small spot."},
+  "rejectedDefaults": "The outline follows the full image frame and includes surrounding skin.",
+  "rejectedExceptions": {
+    "22": "The outline selects nearly all of the visible skin, following the black padding boundary.",
+    "24": "The outline selects the full skin strip above the black padding."
+  }
+}

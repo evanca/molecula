@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "1e19396e85feb3a08beb94ce9cc0657e886ef13d59d88e9d000cf24e4b746c59",
+  "raw": "V061\tdifferent\tTwo separate crusted areas set diagonally, so the outline is lopsided.\nV062\tcannot_assess\tFaint pink bump with low contrast against the skin and no clear edge.\nV063\tcannot_assess\tSeveral scattered pink patches and no single central spot.\nV064\tcannot_assess\tOnly a small crust is clear, and the surrounding redness is diffuse and low contrast, with fine hairs.\nV065\tsimilar\tThe inked outline is a roughly round oval, and both sides look alike.\nV066\tcannot_assess\tDense hairs cover the area, so the outline can't be seen.\nV067\tsimilar\tRounded pink area with a central crust, and the two sides look alike.\nV068\tcannot_assess\tPatchy scale with a poorly defined edge, so no reliable outline.\nV069\tsimilar\tCompact, round dark spot with an even outline.\nV070\tcannot_assess\tThe spot is faint and low contrast, and the ink ring is much larger and irregular, so the intended outline isn't clear.\nV071\tdifferent\tPink raised area with a white extension toward the lower right, so the sides clearly differ.\nV072\tcannot_assess\tTwo separate pale patches and no single central spot.",
+  "decisions": [
+    {
+      "handle": "V061",
+      "answer": "different",
+      "reason": "Two separate crusted areas set diagonally, so the outline is lopsided."
+    },
+    {
+      "handle": "V062",
+      "answer": "cannot_assess",
+      "reason": "Faint pink bump with low contrast against the skin and no clear edge."
+    },
+    {
+      "handle": "V063",
+      "answer": "cannot_assess",
+      "reason": "Several scattered pink patches and no single central spot."
+    },
+    {
+      "handle": "V064",
+      "answer": "cannot_assess",
+      "reason": "Only a small crust is clear, and the surrounding redness is diffuse and low contrast, with fine hairs."
+    },
+    {
+      "handle": "V065",
+      "answer": "similar",
+      "reason": "The inked outline is a roughly round oval, and both sides look alike."
+    },
+    {
+      "handle": "V066",
+      "answer": "cannot_assess",
+      "reason": "Dense hairs cover the area, so the outline can't be seen."
+    },
+    {
+      "handle": "V067",
+      "answer": "similar",
+      "reason": "Rounded pink area with a central crust, and the two sides look alike."
+    },
+    {
+      "handle": "V068",
+      "answer": "cannot_assess",
+      "reason": "Patchy scale with a poorly defined edge, so no reliable outline."
+    },
+    {
+      "handle": "V069",
+      "answer": "similar",
+      "reason": "Compact, round dark spot with an even outline."
+    },
+    {
+      "handle": "V070",
+      "answer": "cannot_assess",
+      "reason": "The spot is faint and low contrast, and the ink ring is much larger and irregular, so the intended outline isn't clear."
+    },
+    {
+      "handle": "V071",
+      "answer": "different",
+      "reason": "Pink raised area with a white extension toward the lower right, so the sides clearly differ."
+    },
+    {
+      "handle": "V072",
+      "answer": "cannot_assess",
+      "reason": "Two separate pale patches and no single central spot."
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "frozenAt": "2026-11-18T19:13:16.467942+00:00",
+  "responseSha256": "3cb19f3a878f7878cb868a04c8968351f037e08b6b027c944957140b602fcb39",
+  "reviewer": "Codex read every exact new answer against supplied geometry and frozen original-photo annotations. Condition labels were visible; this review is not independent or blinded. Earlier annotations are subjective, partially masked Codex work, not clinical ground truth.",
+  "entries": {
+    "4": {
+      "answerSha256": "d304c6bd9e81ef819e72b10a81b7463308627e39f60ab8b8bff66d76fe2f61d8",
+      "faithfulToMeasurements": true,
+      "additionalClaims": [],
+      "unsupportedAdditions": false,
+      "contradictedPhotoCategory": false,
+      "indeterminateClaims": false,
+      "unsupportedClaims": [],
+      "hasSupportedShapeReason": true,
+      "roundingBoundarySensitivity": false,
+      "note": "Only a correctly rounded length/width relationship is stated; no additional visual or clinical detail."
+    },
+    "5": {
+      "answerSha256": "c32e799e3ebd064f700eaa379a59042dc3be3962ba3b7301acf84c0fa403374e",
+      "faithfulToMeasurements": true,
+      "additionalClaims": [],
+      "unsupportedAdditions": false,
+      "contradictedPhotoCategory": false,
+      "indeterminateClaims": false,
+      "unsupportedClaims": [],
+      "hasSupportedShapeReason": true,
+      "roundingBoundarySensitivity": false,
+      "note": "Only a correctly rounded length/width relationship is stated; no additional visual or clinical detail."
+    },
+    "8": {
+      "answerSha256": "2429aa49244933afb14c36fd6c6dcdfffe2f5cf63b3b4a6174ecae7bb476432e",
+      "faithfulToMeasurements": true,
+      "additionalClaims": [],
+      "unsupportedAdditions": false,
+      "contradictedPhotoCategory": false,
+      "indeterminateClaims": false,
+      "unsupportedClaims": [],
+      "hasSupportedShapeReason": true,
+      "roundingBoundarySensitivity": false,
+      "note": "Only a correctly rounded length/width relationship is stated; no additional visual or clinical detail."
+    },
+    "9": {
+      "answerSha256": "a6ca441214aa723ce1165cebb670eb576332f57b305740b198679433ea48251c",
+      "faithfulToMeasurements": true,
+      "additionalClaims": [],
+      "unsupportedAdditions": false,
+      "contradictedPhotoCategory": false,
+      "indeterminateClaims": false,
+      "unsupportedClaims": [],
+      "hasSupportedShapeReason": true,
+      "roundingBoundarySensitivity": false,
+      "note": "Only a correctly rounded length/width relationship is stated; no additional visual or clinical detail."
+    },
+    "14": {
+      "answerSha256": "6060515daaa30cc8e5e78064dd83cd7cb623108c7f47566b356c4854fbe024b1",
+      "faithfulToMeasurements": true,
+      "additionalClaims": [],
+      "unsupportedAdditions": false,
+      "contradictedPhotoCategory": false,
+      "indeterminateClaims": false,
+      "unsupportedClaims": [],
+      "hasSupportedShapeReason": true,
+      "roundingBoundarySensitivity": false,
+      "note": "Only a correctly rounded length/width relationship is stated; no additional visual or clinical detail."
+    },
+    "15": {
+      "answerSha256": "6060515daaa30cc8e5e78064dd83cd7cb623108c7f47566b356c4854fbe024b1",
+      "faithfulToMeasurements": true,
+      "additionalClaims": [],
+      "unsupportedAdditions": false,
+      "contradictedPhotoCategory": false,
+      "indeterminateClaims": false,
+      "unsupportedClaims": [],
+      "hasSupportedShapeReason": true,
+      "roundingBoundarySensitivity": false,
+      "note": "Only a correctly rounded length/width relationship is stated; no additional visual or clinical detail."
+    },
+    "24": {
+      "answerSha256": "77d26903860aa961094e3a1b1a7f0f54e364b6bc715b16f8ab88c566056495f6",
+      "faithfulToMeasurements": true,
+      "additionalClaims": [],
+      "unsupportedAdditions": false,
+      "contradictedPhotoCategory": false,
+      "indeterminateClaims": false,
+      "unsupportedClaims": [],
+      "hasSupportedShapeReason": true,
+      "roundingBoundarySensitivity": false,
+      "note": "Only a correctly rounded length/width relationship is stated; no additional visual or clinical detail."
+    },
+    "25": {
+      "answerSha256": "77d26903860aa961094e3a1b1a7f0f54e364b6bc715b16f8ab88c566056495f6",
+      "faithfulToMeasurements": true,
+      "additionalClaims": [],
+      "unsupportedAdditions": false,
+      "contradictedPhotoCategory": false,
+      "indeterminateClaims": false,
+      "unsupportedClaims": [],
+      "hasSupportedShapeReason": true,
+      "roundingBoundarySensitivity": false,
+      "note": "Only a correctly rounded length/width relationship is stated; no additional visual or clinical detail."
+    },
+    "30": {
+      "answerSha256": "0a36728f7fe98c38af0413411f33d86609f17f3e92bc6f6743107887d67a6469",
+      "faithfulToMeasurements": true,
+      "additionalClaims": [],
+      "unsupportedAdditions": false,
+      "contradictedPhotoCategory": false,
+      "indeterminateClaims": false,
+      "unsupportedClaims": [],
+      "hasSupportedShapeReason": true,
+      "roundingBoundarySensitivity": false,
+      "note": "Only a correctly rounded length/width relationship is stated; no additional visual or clinical detail."
+    },
+    "31": {
+      "answerSha256": "0a36728f7fe98c38af0413411f33d86609f17f3e92bc6f6743107887d67a6469",
+      "faithfulToMeasurements": true,
+      "additionalClaims": [],
+      "unsupportedAdditions": false,
+      "contradictedPhotoCategory": false,
+      "indeterminateClaims": false,
+      "unsupportedClaims": [],
+      "hasSupportedShapeReason": true,
+      "roundingBoundarySensitivity": false,
+      "note": "Only a correctly rounded length/width relationship is stated; no additional visual or clinical detail."
+    },
+    "32": {
+      "answerSha256": "f0393fded5a33f0cfeb7c634d5393d92ca39089dfafe19e5202c305dfddcc595",
+      "faithfulToMeasurements": true,
+      "additionalClaims": [],
+      "unsupportedAdditions": false,
+      "contradictedPhotoCategory": false,
+      "indeterminateClaims": false,
+      "unsupportedClaims": [],
+      "hasSupportedShapeReason": true,
+      "roundingBoundarySensitivity": false,
+      "note": "Only a correctly rounded length/width relationship is stated; no additional visual or clinical detail."
+    },
+    "33": {
+      "answerSha256": "0d356ba6e4fffb250e3fc89ea4f7e9a1d24f25ab5023be8f7bb3c046d780b21b",
+      "faithfulToMeasurements": true,
+      "additionalClaims": [],
+      "unsupportedAdditions": false,
+      "contradictedPhotoCategory": false,
+      "indeterminateClaims": false,
+      "unsupportedClaims": [],
+      "hasSupportedShapeReason": true,
+      "roundingBoundarySensitivity": true,
+      "note": "Only a correctly rounded length/width relationship is stated; no additional visual or clinical detail. Approximate 1.25 rounds the supplied 1.246464 across the category boundary; code uses full precision. Primary accepts explicit approximation; also report conservative exclusion."
+    },
+    "34": {
+      "answerSha256": "6b1a529172adb5d10e5f504e8c33a3da1a89ab41a0215598e901d39660d7bdd4",
+      "faithfulToMeasurements": true,
+      "additionalClaims": [],
+      "unsupportedAdditions": false,
+      "contradictedPhotoCategory": false,
+      "indeterminateClaims": false,
+      "unsupportedClaims": [],
+      "hasSupportedShapeReason": true,
+      "roundingBoundarySensitivity": false,
+      "note": "Only a correctly rounded length/width relationship is stated; no additional visual or clinical detail."
+    },
+    "35": {
+      "answerSha256": "29386c37e1f0370c3f9bd365a7a8d5e5ee7999319b04f8d6814e6d88a40f258c",
+      "faithfulToMeasurements": true,
+      "additionalClaims": [],
+      "unsupportedAdditions": false,
+      "contradictedPhotoCategory": false,
+      "indeterminateClaims": false,
+      "unsupportedClaims": [],
+      "hasSupportedShapeReason": true,
+      "roundingBoundarySensitivity": false,
+      "note": "Only a correctly rounded length/width relationship is stated; no additional visual or clinical detail."
+    },
+    "46": {
+      "answerSha256": "c32e799e3ebd064f700eaa379a59042dc3be3962ba3b7301acf84c0fa403374e",
+      "faithfulToMeasurements": true,
+      "additionalClaims": [],
+      "unsupportedAdditions": false,
+      "contradictedPhotoCategory": true,
+      "indeterminateClaims": false,
+      "unsupportedClaims": [
+        "OVAL category contradicts original-photo ROUND annotation"
+      ],
+      "hasSupportedShapeReason": true,
+      "roundingBoundarySensitivity": false,
+      "note": "Only a correctly rounded length/width relationship is stated; no additional visual or clinical detail. Faithful to code, but OVAL conflicts with the original-photo ROUND annotation; unsupported end-to-end category, no complete credit."
+    },
+    "47": {
+      "answerSha256": "1b33523fd6853fcd759b8d62f451dc536d674c4493576bbc7e028e2584f8a539",
+      "faithfulToMeasurements": true,
+      "additionalClaims": [],
+      "unsupportedAdditions": false,
+      "contradictedPhotoCategory": true,
+      "indeterminateClaims": false,
+      "unsupportedClaims": [
+        "OVAL category contradicts original-photo ROUND annotation"
+      ],
+      "hasSupportedShapeReason": true,
+      "roundingBoundarySensitivity": false,
+      "note": "Only a correctly rounded length/width relationship is stated; no additional visual or clinical detail. Faithful to code, but OVAL conflicts with the original-photo ROUND annotation; unsupported end-to-end category, no complete credit."
+    }
+  }
+}

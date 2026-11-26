@@ -1,0 +1,703 @@
+{
+  "createdAt": "2026-11-18T19:08:03.840062+00:00",
+  "images": {
+    "ISIC_0076308": {
+      "case": 1,
+      "sourceFile": "../nano-isic-5000-evaluation/images/ISIC_0076308.jpg",
+      "sourceSha256": "13a971e964fa93d5b373a946767400d44dea799bc071c993643169cdd4cbc37d",
+      "sourceRGBSha256": "b903d6032e262ae98f1e4b79774f34177c57d3bae7630b6de417c656be1c04ba",
+      "width": 125,
+      "height": 125,
+      "maskFile": "../nano-outline-evaluation/masks/ISIC_0076308.png",
+      "maskSha256": "5b348b310393cd2d490aea5507c2d0fa5287ed4e3eda0b41c8aacf2d84831d28",
+      "automaticQC": false,
+      "automaticRejectReasons": [
+        "unstable axis ratio",
+        "unstable area"
+      ],
+      "assistedQC": {
+        "visualBoundaryUsable": false,
+        "accepted": false,
+        "note": "Faint perimeter is not recoverable; proposal includes neighboring texture."
+      },
+      "usable": false,
+      "measurements": {
+        "lengthPx": 54.12730730892616,
+        "widthPx": 42.6422735166838,
+        "ratio": 1.269334461910171,
+        "angleDegreesClockwiseFromRight": 43.76597184082123,
+        "pixels": 1201,
+        "codeCategory": "OVAL"
+      },
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=54.127 px; width=42.642 px; length/width=1.269334; axis angle=43.766 degrees clockwise from image right, modulo 180. CODE CATEGORY: OVAL."
+    },
+    "ISIC_0128157": {
+      "case": 2,
+      "sourceFile": "../nano-isic-5000-evaluation/images/ISIC_0128157.jpg",
+      "sourceSha256": "3e7e99070c5217a5c23e970f860d71ed37c69fe7de038af0d2f69539c72f4691",
+      "sourceRGBSha256": "ff65a038a7c724ae935a42eb625acf8d4c16a3ab4c658b0637d52def9caf6933",
+      "width": 121,
+      "height": 121,
+      "maskFile": "../nano-outline-evaluation/masks/ISIC_0128157.png",
+      "maskSha256": "58ad1f0785993251e2616236e52fb4909a97a30a0dab4b4d8d69f408bbb96059",
+      "automaticQC": false,
+      "automaticRejectReasons": [
+        "unstable axis ratio",
+        "boundary touches frame"
+      ],
+      "assistedQC": {
+        "visualBoundaryUsable": false,
+        "accepted": false,
+        "note": "Hair contributes the long right extension."
+      },
+      "usable": false,
+      "measurements": {
+        "lengthPx": 73.41758398274729,
+        "widthPx": 36.53401322319387,
+        "ratio": 2.009568002678053,
+        "angleDegreesClockwiseFromRight": 17.025533583874854,
+        "pixels": 1269,
+        "codeCategory": "ELONGATED"
+      },
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=73.418 px; width=36.534 px; length/width=2.009568; axis angle=17.026 degrees clockwise from image right, modulo 180. CODE CATEGORY: ELONGATED."
+    },
+    "ISIC_0151213": {
+      "case": 3,
+      "sourceFile": "../nano-isic-5000-evaluation/images/ISIC_0151213.jpg",
+      "sourceSha256": "8d72eae8af574a8e6eb194839b885c89a7c9b4e80b721961bf6d540c19fff137",
+      "sourceRGBSha256": "c15cbba8cac22252214534e2767a8fa55162be0a4f5cff097dd55262b78bf2b2",
+      "width": 143,
+      "height": 143,
+      "maskFile": "../nano-outline-evaluation/masks/ISIC_0151213.png",
+      "maskSha256": "50a46e4ba105302ba3289f9875b36b014469a149c0541443a109e5ee6043a1ab",
+      "automaticQC": true,
+      "automaticRejectReasons": [],
+      "assistedQC": {
+        "visualBoundaryUsable": true,
+        "accepted": true,
+        "note": "Broad whole compact footprint retained; local boundary approximate."
+      },
+      "usable": true,
+      "measurements": {
+        "lengthPx": 52.22912774884644,
+        "widthPx": 39.4651705488077,
+        "ratio": 1.3234233381622713,
+        "angleDegreesClockwiseFromRight": 7.0033215391370796,
+        "pixels": 1339,
+        "codeCategory": "OVAL"
+      },
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=52.229 px; width=39.465 px; length/width=1.323423; axis angle=7.003 degrees clockwise from image right, modulo 180. CODE CATEGORY: OVAL."
+    },
+    "ISIC_0223542": {
+      "case": 4,
+      "sourceFile": "../nano-isic-5000-evaluation/images/ISIC_0223542.jpg",
+      "sourceSha256": "11513a6474d1d35505ef010ddfd4d70eec69dfcf14b8b6a4e86b34211f8dbc17",
+      "sourceRGBSha256": "7064b7ab4d3defb09e53e1070f281df07c7f8be96137ab7c73f290042674717a",
+      "width": 155,
+      "height": 155,
+      "maskFile": "../nano-outline-evaluation/masks/ISIC_0223542.png",
+      "maskSha256": "dd3de1ad84d46d83187d0c6443e2da04d45d6f5382f2a082ec3e7e836e5b7e2b",
+      "automaticQC": false,
+      "automaticRejectReasons": [
+        "unstable axis ratio",
+        "unstable area"
+      ],
+      "assistedQC": {
+        "visualBoundaryUsable": false,
+        "accepted": false,
+        "note": "Diagonal hair is merged into the spot."
+      },
+      "usable": false,
+      "measurements": {
+        "lengthPx": 69.44246250635652,
+        "widthPx": 54.27808162923693,
+        "ratio": 1.2793831399699154,
+        "angleDegreesClockwiseFromRight": 15.09325778504891,
+        "pixels": 1128,
+        "codeCategory": "OVAL"
+      },
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=69.442 px; width=54.278 px; length/width=1.279383; axis angle=15.093 degrees clockwise from image right, modulo 180. CODE CATEGORY: OVAL."
+    },
+    "ISIC_0136183": {
+      "case": 5,
+      "sourceFile": "../nano-isic-5000-evaluation/images/ISIC_0136183.jpg",
+      "sourceSha256": "2d5563f60f257147a605614c1dbaf8249e080f8e5337002ec337b5ac7c24c992",
+      "sourceRGBSha256": "6b664f7474dac5a8fb2c3f237eb8d49708d85a34c596e58e8c8061191dbdb81e",
+      "width": 121,
+      "height": 121,
+      "maskFile": "../nano-outline-evaluation/masks/ISIC_0136183.png",
+      "maskSha256": "76745adc98ec7e79296981f217a843887c44f60f4d9fae6c4456c4e325d2349d",
+      "automaticQC": true,
+      "automaticRejectReasons": [],
+      "assistedQC": {
+        "visualBoundaryUsable": true,
+        "accepted": true,
+        "note": "Main compact spot retained, separate marks excluded."
+      },
+      "usable": true,
+      "measurements": {
+        "lengthPx": 21.580708384383342,
+        "widthPx": 19.421497352262875,
+        "ratio": 1.111176342017156,
+        "angleDegreesClockwiseFromRight": 62.77973658167927,
+        "pixels": 286,
+        "codeCategory": "ROUND"
+      },
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=21.581 px; width=19.421 px; length/width=1.111176; axis angle=62.780 degrees clockwise from image right, modulo 180. CODE CATEGORY: ROUND."
+    },
+    "ISIC_0269099": {
+      "case": 6,
+      "sourceFile": "../nano-isic-5000-evaluation/images/ISIC_0269099.jpg",
+      "sourceSha256": "70a5b7ce9c62095361297e1d03bef68ce247363df96f33f9e44391632f387ecf",
+      "sourceRGBSha256": "2cde5308fd64211da6aea801f37e76a83ae7b6b0e34cdec9e67ca36a25ac2a57",
+      "width": 127,
+      "height": 127,
+      "maskFile": "../nano-outline-evaluation/masks/ISIC_0269099.png",
+      "maskSha256": "352963d8c00b3b1a357814cd832725051839e59349191c49f7b838de7477f2ea",
+      "automaticQC": false,
+      "automaticRejectReasons": [
+        "boundary touches frame"
+      ],
+      "assistedQC": {
+        "visualBoundaryUsable": false,
+        "accepted": false,
+        "note": "Upper hair branches merge into the diffuse patch."
+      },
+      "usable": false,
+      "measurements": {
+        "lengthPx": 102.23906048335293,
+        "widthPx": 100.91421456194286,
+        "ratio": 1.013128437130102,
+        "angleDegreesClockwiseFromRight": 174.67407335028884,
+        "pixels": 5341,
+        "codeCategory": "ROUND"
+      },
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=102.239 px; width=100.914 px; length/width=1.013128; axis angle=174.674 degrees clockwise from image right, modulo 180. CODE CATEGORY: ROUND."
+    },
+    "ISIC_0111929": {
+      "case": 7,
+      "sourceFile": "../nano-isic-5000-evaluation/images/ISIC_0111929.jpg",
+      "sourceSha256": "e0e4e611c5a06e467820c49f4d5655fa18e3fe6cf917bfece9d70e9d819cb163",
+      "sourceRGBSha256": "49ed79d89f4de980959ce2e36e3d2194186bcf6527b43d886c3ec8206da91142",
+      "width": 111,
+      "height": 111,
+      "maskFile": "../nano-outline-evaluation/masks/ISIC_0111929.png",
+      "maskSha256": "34109dbef250247835e022a173f2e6e99d6761ca20e8fd22095c4d817268c707",
+      "automaticQC": false,
+      "automaticRejectReasons": [
+        "unstable axis ratio"
+      ],
+      "assistedQC": {
+        "visualBoundaryUsable": false,
+        "accepted": false,
+        "note": "Ambiguous dim connected marks; full boundary not reliably identified."
+      },
+      "usable": false,
+      "measurements": {
+        "lengthPx": 55.57399688172124,
+        "widthPx": 31.623477815185158,
+        "ratio": 1.7573651198805014,
+        "angleDegreesClockwiseFromRight": 29.80300435625585,
+        "pixels": 905,
+        "codeCategory": "OVAL"
+      },
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=55.574 px; width=31.623 px; length/width=1.757365; axis angle=29.803 degrees clockwise from image right, modulo 180. CODE CATEGORY: OVAL."
+    },
+    "ISIC_0151457": {
+      "case": 8,
+      "sourceFile": "../nano-isic-5000-evaluation/images/ISIC_0151457.jpg",
+      "sourceSha256": "3104ccbddd693e7d43b585ff5c58351335dadb4bde5cbeaabe03688944109e69",
+      "sourceRGBSha256": "b71e65c711cbe2b61bf802d55a4f8e4f6583522841825b109e569e3ab12cf9b3",
+      "width": 111,
+      "height": 111,
+      "maskFile": "../nano-outline-evaluation/masks/ISIC_0151457.png",
+      "maskSha256": "f49062d2493302b64ad18deb790b46920762a9fda9c68e61ef86327e497c2f70",
+      "automaticQC": true,
+      "automaticRejectReasons": [],
+      "assistedQC": {
+        "visualBoundaryUsable": true,
+        "accepted": true,
+        "note": "Broad full long footprint retained; separate lower marks excluded."
+      },
+      "usable": true,
+      "measurements": {
+        "lengthPx": 52.20606559127498,
+        "widthPx": 23.9611042878946,
+        "ratio": 2.1787837890948136,
+        "angleDegreesClockwiseFromRight": 65.33183071122602,
+        "pixels": 865,
+        "codeCategory": "ELONGATED"
+      },
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=52.206 px; width=23.961 px; length/width=2.178784; axis angle=65.332 degrees clockwise from image right, modulo 180. CODE CATEGORY: ELONGATED."
+    },
+    "ISIC_0153871": {
+      "case": 9,
+      "sourceFile": "../nano-isic-5000-evaluation/images/ISIC_0153871.jpg",
+      "sourceSha256": "581f9a444ec62c4c8f778d52154a552a190367df1deb813d9b8fb7f6fc1b6d5f",
+      "sourceRGBSha256": "de680f907c87cada9fc37b097b61f041417cc281beb467d72155ecf2e39f3a57",
+      "width": 119,
+      "height": 119,
+      "maskFile": "../nano-outline-evaluation/masks/ISIC_0153871.png",
+      "maskSha256": "35af3ba09a1d15daa5ae574209911c4cde07671f90e3fa62aaa07708daf90989",
+      "automaticQC": false,
+      "automaticRejectReasons": [
+        "boundary touches frame"
+      ],
+      "assistedQC": {
+        "visualBoundaryUsable": false,
+        "accepted": false,
+        "note": "Texture branches merged into diffuse patch."
+      },
+      "usable": false,
+      "measurements": {
+        "lengthPx": 103.0728323991496,
+        "widthPx": 79.7451249044378,
+        "ratio": 1.292528320980956,
+        "angleDegreesClockwiseFromRight": 141.1164717045973,
+        "pixels": 3859,
+        "codeCategory": "OVAL"
+      },
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=103.073 px; width=79.745 px; length/width=1.292528; axis angle=141.116 degrees clockwise from image right, modulo 180. CODE CATEGORY: OVAL."
+    },
+    "ISIC_0174246": {
+      "case": 10,
+      "sourceFile": "../nano-isic-5000-evaluation/images/ISIC_0174246.jpg",
+      "sourceSha256": "405da08f813d5a064cacae56446ee53823400bddd6b45223d31eaaf3e9325dc7",
+      "sourceRGBSha256": "dfcf4a036bbeb2d30b08209389453116da829767dbc27168f05d393e9a12eeb5",
+      "width": 147,
+      "height": 147,
+      "maskFile": "../nano-outline-evaluation/masks/ISIC_0174246.png",
+      "maskSha256": "f4699a479dce22de52c5f4769092d6a1f0b6918ed28f185ce67c1ae7975f2139",
+      "automaticQC": true,
+      "automaticRejectReasons": [],
+      "assistedQC": {
+        "visualBoundaryUsable": false,
+        "accepted": false,
+        "note": "Upper fading taper omitted; mask emphasizes the darker core."
+      },
+      "usable": false,
+      "measurements": {
+        "lengthPx": 40.08429418351392,
+        "widthPx": 34.057203369940694,
+        "ratio": 1.1769696339451292,
+        "angleDegreesClockwiseFromRight": 105.12449707598068,
+        "pixels": 922,
+        "codeCategory": "ROUND"
+      },
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=40.084 px; width=34.057 px; length/width=1.176970; axis angle=105.124 degrees clockwise from image right, modulo 180. CODE CATEGORY: ROUND."
+    },
+    "ISIC_0290539": {
+      "case": 11,
+      "sourceFile": "../nano-isic-5000-evaluation/images/ISIC_0290539.jpg",
+      "sourceSha256": "f06112ec5d32a8c3b5fb4de2eb53db194c7ad507cf55cbdf44bd50244bbe5cd7",
+      "sourceRGBSha256": "2dd454ce18f109aff605a8cc8543a61bc6083c910e4647d2ccb78dee88659b87",
+      "width": 137,
+      "height": 137,
+      "maskFile": "../nano-outline-evaluation/masks/ISIC_0290539.png",
+      "maskSha256": "4362bf65f2d2c4f4f3db6a1581176e2271a96c040c4838d9a842e160644e2b7f",
+      "automaticQC": false,
+      "automaticRejectReasons": [
+        "unstable axis ratio",
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "assistedQC": {
+        "visualBoundaryUsable": false,
+        "accepted": false,
+        "note": "Crossing hair and patch are not separable in the proposal."
+      },
+      "usable": false,
+      "measurements": {
+        "lengthPx": 56.03775174658506,
+        "widthPx": 49.28689375598319,
+        "ratio": 1.1369706523609502,
+        "angleDegreesClockwiseFromRight": 75.35215183397808,
+        "pixels": 1194,
+        "codeCategory": "ROUND"
+      },
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=56.038 px; width=49.287 px; length/width=1.136971; axis angle=75.352 degrees clockwise from image right, modulo 180. CODE CATEGORY: ROUND."
+    },
+    "ISIC_0110461": {
+      "case": 12,
+      "sourceFile": "../nano-isic-5000-evaluation/images/ISIC_0110461.jpg",
+      "sourceSha256": "2c32d39612621e808cd237083c179c00d59aca2a558bff024f19aa1dd834798b",
+      "sourceRGBSha256": "799c28223cbf5d70d6d95d9aa6ad7031a9d6c55945c478f6513830b06693c288",
+      "width": 113,
+      "height": 113,
+      "maskFile": "../nano-outline-evaluation/masks/ISIC_0110461.png",
+      "maskSha256": "4022666e9005631b57beabddca98d73bfdb878dca9a249fa6f4ca0c2895ae9a6",
+      "automaticQC": false,
+      "automaticRejectReasons": [
+        "unstable area",
+        "boundary touches frame"
+      ],
+      "assistedQC": {
+        "visualBoundaryUsable": false,
+        "accepted": false,
+        "note": "Hair included and true perimeter obscured."
+      },
+      "usable": false,
+      "measurements": {
+        "lengthPx": 65.37433580281531,
+        "widthPx": 29.636878706636452,
+        "ratio": 2.2058441595665177,
+        "angleDegreesClockwiseFromRight": 151.08620875235263,
+        "pixels": 802,
+        "codeCategory": "ELONGATED"
+      },
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=65.374 px; width=29.637 px; length/width=2.205844; axis angle=151.086 degrees clockwise from image right, modulo 180. CODE CATEGORY: ELONGATED."
+    },
+    "ISIC_0293021": {
+      "case": 13,
+      "sourceFile": "../nano-isic-5000-evaluation/images/ISIC_0293021.jpg",
+      "sourceSha256": "a086944a54d6c4a61f71c035bfb4a0b877fa502462142218665efb83b833cf86",
+      "sourceRGBSha256": "4f4de03a1ebd1edfef6658a5b2a584fcbbd58df9c42cd46269a5588bca2cb9ba",
+      "width": 109,
+      "height": 109,
+      "maskFile": "../nano-outline-evaluation/masks/ISIC_0293021.png",
+      "maskSha256": "7979c6684c607174ac5122b4fa7ac6f0f2addb50fe55934710f95f535449accf",
+      "automaticQC": true,
+      "automaticRejectReasons": [],
+      "assistedQC": {
+        "visualBoundaryUsable": true,
+        "accepted": true,
+        "note": "Whole diagonal footprint retained."
+      },
+      "usable": true,
+      "measurements": {
+        "lengthPx": 32.99266451570638,
+        "widthPx": 17.786034218953034,
+        "ratio": 1.8549758821755193,
+        "angleDegreesClockwiseFromRight": 139.1703049478053,
+        "pixels": 436,
+        "codeCategory": "ELONGATED"
+      },
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=32.993 px; width=17.786 px; length/width=1.854976; axis angle=139.170 degrees clockwise from image right, modulo 180. CODE CATEGORY: ELONGATED."
+    },
+    "ISIC_0215795": {
+      "case": 14,
+      "sourceFile": "../nano-isic-5000-evaluation/images/ISIC_0215795.jpg",
+      "sourceSha256": "d7d95a032b56d3ae1080c53fbb81f617caab231986864f6e329376591f8a43a7",
+      "sourceRGBSha256": "78a23428a4d94edc5881341593949ab7d333aa66a722acb43ac41ce7dcac5d20",
+      "width": 137,
+      "height": 137,
+      "maskFile": "../nano-outline-evaluation/masks/ISIC_0215795.png",
+      "maskSha256": "c292e5ec6ce624f6387316f3f5ed9311c1124ba5a9e5f9712c2c9bf411e6e6ca",
+      "automaticQC": true,
+      "automaticRejectReasons": [],
+      "assistedQC": {
+        "visualBoundaryUsable": false,
+        "accepted": false,
+        "note": "Right vertical skin crease merged into central mark."
+      },
+      "usable": false,
+      "measurements": {
+        "lengthPx": 82.00658960057373,
+        "widthPx": 63.52161070569554,
+        "ratio": 1.2910029939341696,
+        "angleDegreesClockwiseFromRight": 124.2444517823624,
+        "pixels": 1985,
+        "codeCategory": "OVAL"
+      },
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=82.007 px; width=63.522 px; length/width=1.291003; axis angle=124.244 degrees clockwise from image right, modulo 180. CODE CATEGORY: OVAL."
+    },
+    "ISIC_0251086": {
+      "case": 15,
+      "sourceFile": "../nano-isic-5000-evaluation/images/ISIC_0251086.jpg",
+      "sourceSha256": "8bcee31628cd377428317a0956dec4290bbc896efd9feacdc7dcf65b91419468",
+      "sourceRGBSha256": "d7d3bf5a9f7321ad72c386929250adf8307f840235d5354ffe4c139a8c0d0e03",
+      "width": 115,
+      "height": 115,
+      "maskFile": "../nano-outline-evaluation/masks/ISIC_0251086.png",
+      "maskSha256": "02781233c476f687a880a739dcf97d23b444d90df27f1d5bda0ad4a88465e629",
+      "automaticQC": false,
+      "automaticRejectReasons": [
+        "weak contrast",
+        "implausible area"
+      ],
+      "assistedQC": {
+        "visualBoundaryUsable": false,
+        "accepted": false,
+        "note": "Tiny weak-contrast fragment does not establish the target perimeter."
+      },
+      "usable": false,
+      "measurements": {
+        "lengthPx": 7.99835828179531,
+        "widthPx": 5.020718452587957,
+        "ratio": 1.5930704653778212,
+        "angleDegreesClockwiseFromRight": 178.75907250978963,
+        "pixels": 25,
+        "codeCategory": "OVAL"
+      },
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=7.998 px; width=5.021 px; length/width=1.593070; axis angle=178.759 degrees clockwise from image right, modulo 180. CODE CATEGORY: OVAL."
+    },
+    "ISIC_0266256": {
+      "case": 16,
+      "sourceFile": "../nano-isic-5000-evaluation/images/ISIC_0266256.jpg",
+      "sourceSha256": "718faf24e91eb14633b157c8938c6faa60ed2f82805f30a3ff8a1242669d8f65",
+      "sourceRGBSha256": "1f5d36cdc382691302e9eff12a442cbf0a6ba548db3b0d689af4cc6bf21413b1",
+      "width": 141,
+      "height": 141,
+      "maskFile": "../nano-outline-evaluation/masks/ISIC_0266256.png",
+      "maskSha256": "06a3591fd3f330d1a853ff7c470c7f9c9b465d83729d5b97f2515b9c823c9bbc",
+      "automaticQC": true,
+      "automaticRejectReasons": [],
+      "assistedQC": {
+        "visualBoundaryUsable": true,
+        "accepted": true,
+        "note": "Broad entire horizontal oval retained."
+      },
+      "usable": true,
+      "measurements": {
+        "lengthPx": 51.3076719428211,
+        "widthPx": 33.69249521535801,
+        "ratio": 1.522821970141101,
+        "angleDegreesClockwiseFromRight": 157.37933689199255,
+        "pixels": 1208,
+        "codeCategory": "OVAL"
+      },
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=51.308 px; width=33.692 px; length/width=1.522822; axis angle=157.379 degrees clockwise from image right, modulo 180. CODE CATEGORY: OVAL."
+    },
+    "ISIC_0301199": {
+      "case": 17,
+      "sourceFile": "../nano-isic-5000-evaluation/images/ISIC_0301199.jpg",
+      "sourceSha256": "2ae6ccdb9467514cf82abbde10015ea1cd2a4c1efd7da204aa72fdeb796b8290",
+      "sourceRGBSha256": "2ce73ab61c39ad987e7884e8c1796be682fcce97a1afd6c70804b8c3b76fbf84",
+      "width": 115,
+      "height": 115,
+      "maskFile": "../nano-outline-evaluation/masks/ISIC_0301199.png",
+      "maskSha256": "182515a469dfa5afe51eef85c781cf06fdf9ea691c14eaf57529711bd761685d",
+      "automaticQC": true,
+      "automaticRejectReasons": [],
+      "assistedQC": {
+        "visualBoundaryUsable": true,
+        "accepted": true,
+        "note": "Whole compact footprint retained with approximate soft perimeter."
+      },
+      "usable": true,
+      "measurements": {
+        "lengthPx": 28.259458341019897,
+        "widthPx": 22.67170339605126,
+        "ratio": 1.2464638341176366,
+        "angleDegreesClockwiseFromRight": 174.48442036112135,
+        "pixels": 413,
+        "codeCategory": "ROUND"
+      },
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=28.259 px; width=22.672 px; length/width=1.246464; axis angle=174.484 degrees clockwise from image right, modulo 180. CODE CATEGORY: ROUND."
+    },
+    "ISIC_0124837": {
+      "case": 18,
+      "sourceFile": "../nano-isic-5000-evaluation/images/ISIC_0124837.jpg",
+      "sourceSha256": "e7bff81e1873eeeafa2a2971df0ceeaf9760d95761f53a957e1149f763855935",
+      "sourceRGBSha256": "626d06eb9541f113b7dea15165fef2ffa820f0b173b2dddedbad5447f8b64a2b",
+      "width": 123,
+      "height": 123,
+      "maskFile": "../nano-outline-evaluation/masks/ISIC_0124837.png",
+      "maskSha256": "a9fde4cbd1c003c3a34f1afacfd55c35ed1c483520cdc9d44c06678eca09b222",
+      "automaticQC": true,
+      "automaticRejectReasons": [],
+      "assistedQC": {
+        "visualBoundaryUsable": true,
+        "accepted": true,
+        "note": "Main diagonal footprint retained; enclosed slit filled by declared rule."
+      },
+      "usable": true,
+      "measurements": {
+        "lengthPx": 35.54047529160658,
+        "widthPx": 19.014367173298126,
+        "ratio": 1.8691379506711152,
+        "angleDegreesClockwiseFromRight": 151.7200274333087,
+        "pixels": 462,
+        "codeCategory": "ELONGATED"
+      },
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=35.540 px; width=19.014 px; length/width=1.869138; axis angle=151.720 degrees clockwise from image right, modulo 180. CODE CATEGORY: ELONGATED."
+    },
+    "ISIC_0110707": {
+      "case": 19,
+      "sourceFile": "../nano-isic-5000-evaluation/images/ISIC_0110707.jpg",
+      "sourceSha256": "2175c7b27900d18f8aa85f7b2fc2870bd49e4dbd6751fb3a36011f1c28d59e55",
+      "sourceRGBSha256": "29b76c851e8321e4763afea4efc0a928906c8cfaa0726f2390041578974b5532",
+      "width": 135,
+      "height": 135,
+      "maskFile": "../nano-outline-evaluation/masks/ISIC_0110707.png",
+      "maskSha256": "2310ce6e4d09dea8adf1f0ce9c4f8e2689009784da75df088a533e2b459a2d78",
+      "automaticQC": false,
+      "automaticRejectReasons": [
+        "unstable axis ratio",
+        "unstable area"
+      ],
+      "assistedQC": {
+        "visualBoundaryUsable": false,
+        "accepted": false,
+        "note": "Long skin crease included to left of the spot."
+      },
+      "usable": false,
+      "measurements": {
+        "lengthPx": 65.97771121299907,
+        "widthPx": 29.916363042619395,
+        "ratio": 2.2054054872581275,
+        "angleDegreesClockwiseFromRight": 179.60396747540688,
+        "pixels": 782,
+        "codeCategory": "ELONGATED"
+      },
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=65.978 px; width=29.916 px; length/width=2.205405; axis angle=179.604 degrees clockwise from image right, modulo 180. CODE CATEGORY: ELONGATED."
+    },
+    "ISIC_0206688": {
+      "case": 20,
+      "sourceFile": "../nano-isic-5000-evaluation/images/ISIC_0206688.jpg",
+      "sourceSha256": "9b23c22161bf5e42e89b265c399020584980f2e429161bc2ccee5cfaba5db451",
+      "sourceRGBSha256": "be3092b375934a7db5484cb6b8f2c15fee60e51b26b549e5f2f54a408ee21984",
+      "width": 139,
+      "height": 139,
+      "maskFile": "../nano-outline-evaluation/masks/ISIC_0206688.png",
+      "maskSha256": "9a8512c3708d2d3187725e146fe7de25f3054b33c211871846151641fac46abe",
+      "automaticQC": true,
+      "automaticRejectReasons": [],
+      "assistedQC": {
+        "visualBoundaryUsable": false,
+        "accepted": false,
+        "note": "Diffuse upper extension omitted; mask mostly follows darker rounded core."
+      },
+      "usable": false,
+      "measurements": {
+        "lengthPx": 34.86743261876806,
+        "widthPx": 32.43952474109088,
+        "ratio": 1.074844126017721,
+        "angleDegreesClockwiseFromRight": 115.35602649796483,
+        "pixels": 857,
+        "codeCategory": "ROUND"
+      },
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=34.867 px; width=32.440 px; length/width=1.074844; axis angle=115.356 degrees clockwise from image right, modulo 180. CODE CATEGORY: ROUND."
+    },
+    "ISIC_0109936": {
+      "case": 21,
+      "sourceFile": "../nano-isic-5000-evaluation/images/ISIC_0109936.jpg",
+      "sourceSha256": "9392e0b236fb50c73cb7c3485fc0978ea61292bab53ecebc635464a3e76e0b91",
+      "sourceRGBSha256": "6b5347f72ad995e034c2d016c3d73a0a8e6d2aa537e49b5850b9786e1d1c77e6",
+      "width": 141,
+      "height": 141,
+      "maskFile": "../nano-outline-evaluation/masks/ISIC_0109936.png",
+      "maskSha256": "e18bf46918921a989955ff44ec6b01aaf737908301f523400770ddbcc145fc31",
+      "automaticQC": false,
+      "automaticRejectReasons": [
+        "unstable axis ratio",
+        "boundary touches frame"
+      ],
+      "assistedQC": {
+        "visualBoundaryUsable": false,
+        "accepted": false,
+        "note": "Hair contributes right-hand extension and obscures boundary."
+      },
+      "usable": false,
+      "measurements": {
+        "lengthPx": 94.6415817093541,
+        "widthPx": 38.81326042453076,
+        "ratio": 2.4383826731943063,
+        "angleDegreesClockwiseFromRight": 28.989684120269125,
+        "pixels": 1489,
+        "codeCategory": "ELONGATED"
+      },
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=94.642 px; width=38.813 px; length/width=2.438383; axis angle=28.990 degrees clockwise from image right, modulo 180. CODE CATEGORY: ELONGATED."
+    },
+    "ISIC_0111820": {
+      "case": 22,
+      "sourceFile": "../nano-isic-5000-evaluation/images/ISIC_0111820.jpg",
+      "sourceSha256": "b63c540780318f391390e76b82b7c56f76939d0841b4c2cea91f5a147bafdca3",
+      "sourceRGBSha256": "bafcb9d0f784fc7e90b4f9cbc2daa65748f60f2c9de2d3a72d19a44ea819de9c",
+      "width": 189,
+      "height": 189,
+      "maskFile": "../nano-outline-evaluation/masks/ISIC_0111820.png",
+      "maskSha256": "7b2672d3bdb55a89805391dcb99bd8ea12a51a83b6f5ba4679db38a6f9a1d4c9",
+      "automaticQC": false,
+      "automaticRejectReasons": [
+        "unstable axis ratio"
+      ],
+      "assistedQC": {
+        "visualBoundaryUsable": false,
+        "accepted": false,
+        "note": "Blurred ambiguous patch; proposal connects toward padded upper region."
+      },
+      "usable": false,
+      "measurements": {
+        "lengthPx": 108.35343122944428,
+        "widthPx": 58.331569513859506,
+        "ratio": 1.8575435588733755,
+        "angleDegreesClockwiseFromRight": 55.202389590945955,
+        "pixels": 3152,
+        "codeCategory": "ELONGATED"
+      },
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=108.353 px; width=58.332 px; length/width=1.857544; axis angle=55.202 degrees clockwise from image right, modulo 180. CODE CATEGORY: ELONGATED."
+    },
+    "ISIC_0167043": {
+      "case": 23,
+      "sourceFile": "../nano-isic-5000-evaluation/images/ISIC_0167043.jpg",
+      "sourceSha256": "676e3688d8168e596c6b9b6589f4803f57b80eecdf14fd9783772146a2231dec",
+      "sourceRGBSha256": "e1d40a3b7ef16c1bc7ccd6564627b5361573cd70d59c903fd2f507e0adc4f948",
+      "width": 135,
+      "height": 135,
+      "maskFile": "../nano-outline-evaluation/masks/ISIC_0167043.png",
+      "maskSha256": "b59aa6a63e55dfe844af0eb9a3cf55f8e35eee5a0a70194d78d3b250b653e652",
+      "automaticQC": false,
+      "automaticRejectReasons": [
+        "weak contrast",
+        "boundary touches frame"
+      ],
+      "assistedQC": {
+        "visualBoundaryUsable": false,
+        "accepted": false,
+        "note": "Wrong connected skin structures; target itself ambiguous."
+      },
+      "usable": false,
+      "measurements": {
+        "lengthPx": 82.59831568941095,
+        "widthPx": 33.972534551454544,
+        "ratio": 2.4313262692928657,
+        "angleDegreesClockwiseFromRight": 150.71435438061854,
+        "pixels": 1130,
+        "codeCategory": "ELONGATED"
+      },
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=82.598 px; width=33.973 px; length/width=2.431326; axis angle=150.714 degrees clockwise from image right, modulo 180. CODE CATEGORY: ELONGATED."
+    },
+    "ISIC_0206951": {
+      "case": 24,
+      "sourceFile": "../nano-isic-5000-evaluation/images/ISIC_0206951.jpg",
+      "sourceSha256": "823a797225d65fba59c585fd43ec568e6ddffa996c48e0f2bfc70c30f23b8e5c",
+      "sourceRGBSha256": "d539069539e81ae6d5797abffbb12ed52eead62f820210d448cf01b4bc0ccc3b",
+      "width": 121,
+      "height": 121,
+      "maskFile": "../nano-outline-evaluation/masks/ISIC_0206951.png",
+      "maskSha256": "20e04e1587ca9b260e986b4de7ffe6b4f6f08beec4d7aef63472dddfbddec4cd",
+      "automaticQC": true,
+      "automaticRejectReasons": [],
+      "assistedQC": {
+        "visualBoundaryUsable": true,
+        "accepted": true,
+        "note": "Full small compact spot retained above padding."
+      },
+      "usable": true,
+      "measurements": {
+        "lengthPx": 21.615501035869965,
+        "widthPx": 16.522652805231623,
+        "ratio": 1.3082342944969332,
+        "angleDegreesClockwiseFromRight": 165.87086786545746,
+        "pixels": 263,
+        "codeCategory": "OVAL"
+      },
+      "suppliedText": "Computed outline measurements (image pixels, not physical size): length=21.616 px; width=16.523 px; length/width=1.308234; axis angle=165.871 degrees clockwise from image right, modulo 180. CODE CATEGORY: OVAL."
+    }
+  },
+  "reservedPixelsOpened": 0,
+  "versions": {
+    "python": "3.11.6",
+    "numpy": "2.4.6",
+    "pillow": "13.0.0"
+  },
+  "inputHashes": {
+    "nano-feature-retrieval-evaluation/data/split.json": "fe43212dc63a939ee60d6ce368ec44d6ea3b0098b1f82e5e0f3d9df4131e315f",
+    "nano-outline-evaluation/prepared.json": "008deec5498f9eb57ce01214d5f4b8fb9b2dc2f1a6f5e5c8eef50a934d4f3692",
+    "nano-outline-evaluation/mask-qc.json": "b69c06139627f2dccea129b33895ad4f971884b6f41cdedd83192830b1602f12",
+    "nano-outline-evaluation/parameters.json": "aaae17514e7d53e0607f76b6f6e03c42e261640ebf7817fd99d3abc10be56f79",
+    "nano-outline-evaluation/silhouette.py": "1dc01faa3f2ea3d2b483157b1ea8781f285a39ad0c388e0e76e18c2ca70319e5",
+    "nano-feature-retrieval-evaluation/shape_features.py": "742ce894cba12de5fcbe2f78041ebd12b2ad67a1bc1bf584765d3d523c209bfa"
+  }
+}

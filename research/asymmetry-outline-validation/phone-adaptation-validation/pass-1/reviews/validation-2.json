@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "d1ae08538e84fcb54ab4cadc99956947c31e09a9cf05c8f66e0cb18cd85b40e0",
+  "raw": "V013\tsimilar\tRound, compact outline with both sides matching across both axes.\nV014\tcannot_assess\tNo single distinct spot is visible; only skin texture.\nV015\tsimilar\tRoughly round pinkish area with a central dot, sides look balanced.\nV016\tdifferent\tElongated irregular raised patch with uneven, lumpy edges on the two sides.\nV017\tsimilar\tSoft roughly round pink patch with balanced sides, though edges are diffuse.\nV018\tcannot_assess\tFaint diffuse pink areas with no clear single outline.\nV019\tdifferent\tIrregular angular patch with uneven edges and projections on one side.\nV020\tdifferent\tTriangular, tapered shape with clearly unequal sides.\nV021\tcannot_assess\tOnly a tiny central mark on vascular skin; no reliable outline of a single spot.\nV022\tcannot_assess\tDark crusted center with surrounding redness and ragged edge; outline is not reliably clear.\nV023\tsimilar\tRoughly oval brown patch with comparable sides, though the edge is soft and hair crosses the corner.\nV024\tcannot_assess\tFaint scattered redness with no distinct single spot.",
+  "decisions": [
+    {
+      "handle": "V013",
+      "answer": "similar",
+      "reason": "Round, compact outline with both sides matching across both axes."
+    },
+    {
+      "handle": "V014",
+      "answer": "cannot_assess",
+      "reason": "No single distinct spot is visible; only skin texture."
+    },
+    {
+      "handle": "V015",
+      "answer": "similar",
+      "reason": "Roughly round pinkish area with a central dot, sides look balanced."
+    },
+    {
+      "handle": "V016",
+      "answer": "different",
+      "reason": "Elongated irregular raised patch with uneven, lumpy edges on the two sides."
+    },
+    {
+      "handle": "V017",
+      "answer": "similar",
+      "reason": "Soft roughly round pink patch with balanced sides, though edges are diffuse."
+    },
+    {
+      "handle": "V018",
+      "answer": "cannot_assess",
+      "reason": "Faint diffuse pink areas with no clear single outline."
+    },
+    {
+      "handle": "V019",
+      "answer": "different",
+      "reason": "Irregular angular patch with uneven edges and projections on one side."
+    },
+    {
+      "handle": "V020",
+      "answer": "different",
+      "reason": "Triangular, tapered shape with clearly unequal sides."
+    },
+    {
+      "handle": "V021",
+      "answer": "cannot_assess",
+      "reason": "Only a tiny central mark on vascular skin; no reliable outline of a single spot."
+    },
+    {
+      "handle": "V022",
+      "answer": "cannot_assess",
+      "reason": "Dark crusted center with surrounding redness and ragged edge; outline is not reliably clear."
+    },
+    {
+      "handle": "V023",
+      "answer": "similar",
+      "reason": "Roughly oval brown patch with comparable sides, though the edge is soft and hair crosses the corner."
+    },
+    {
+      "handle": "V024",
+      "answer": "cannot_assess",
+      "reason": "Faint scattered redness with no distinct single spot."
+    }
+  ]
+}

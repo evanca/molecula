@@ -1,0 +1,39 @@
+# Outline-assisted shape experiment
+
+This separately authorized experiment tests one pixel-derived silhouette beside the unchanged original photo. It does not reopen the failed reference-retrieval study, change production, authorize deployment, or establish clinical accuracy. Only ROUND / OVAL / ELONGATED plus one short supported reason is evaluated.
+
+## Prospective development gate
+
+Use all 24 previously exposed development patients. One fixed candidate is allowed: green-plane-outline-v1, defined in parameters.json and silhouette.py. There is no answer-guided tuning or search for a favorable configuration. Freeze the code, parameters, prompts, image-only annotations, mask QC decisions, input order and scoring rules before the first development generation. A rejected silhouette is a candidate abstention and an unsuccessful case in the denominator of 24; still run its original-photo baseline. Run accepted candidate cases even if the coverage ceiling already makes advancement impossible, to measure the proposed mechanism honestly.
+
+Advance only if the candidate produces at least 12/24 correct complete descriptions, improves on the paired baseline by at least four cases, has no more unsupported-claim cases than baseline, and exceeds the best constant-category label baseline on these image annotations. All gates must pass. This exploratory development gate is descriptive, not statistical validation. If any gate fails, stop; preserve all 40 reserved groups and their 217 companions without opening their pixels or running inference.
+
+## Inputs and silhouette QC
+
+Use the prior frozen development IDs and reserved patient/lesion/exact-hash/perceptual groups from ../nano-feature-retrieval-evaluation/data/split.json. No reference images, archive feature scores, diagnoses, target labels, ratios or reviewer notes enter prompts or segmentation. Mask creation accepts only the original target JPEG path and fixed parameters. JPEG bytes stay unchanged. A separate lossless black-on-white PNG retains the original canvas, position, aspect ratio and orientation, with no resizing, manual tracing, AI redraw or guessed outer boundary.
+
+The fixed algorithm fits a green-channel skin-background plane, thresholds dark contrast at 20/30/40% of the central 95th percentile (minimum 5 channel values), and applies a one-pixel cross opening to remove thin connections. Select the same central connected component rule as the earlier method; fill only fully enclosed holes. The 30% mask is the candidate. These are algorithmic hypotheses about the footprint, not true segmentations. Automatic checks reject weak contrast, tiny/missing components, unstable area or axis ratio across thresholds, frame-touching components or implausible area. Exact thresholds are in parameters.json. No class boundary is used in mask extraction or QC.
+
+Before any new model answers, Codex visually compares each proposal/overlay to the original. Accept only a broadly complete single-target footprint, excluding hair, creases, separate spots and black padding. Reject missing diffuse ends, included nonlesion structures, merged marks or an unrecoverable boundary. Do not manually repair masks. Both automatic and visual acceptance are necessary. This assisted gate is not an automated deployable method. Preserve every rejected proposal and reason.
+
+## Annotation and scoring
+
+Reuse the earlier pre-output image annotations unchanged as the authoritative development labels; their prior exposure and subjectivity remain disclosed. Broad operational ratios are ROUND <1.25, OVAL 1.25–<1.8, ELONGATED >=1.8, with two admissible labels for visual category ambiguity. A completely unreadable outline has no admissible shape label. UNCERTAIN is allowed as an abstention, but never counts as successful recognition. The earlier annotations make at most 14/24 shape successes possible; this limitation must be reported.
+
+Complete success requires an admissible label AND a supported, internally consistent shape/visibility reason with no invented detail. Label-only agreement is separate. Unsupported means a contradicted shape/detail or inconsistent reason; indeterminate means image evidence cannot decide. A claim about the original photo cannot be justified solely by an imperfect mask. Missing output, malformed format, inference error, rejected mask and abstention all fail the primary success measure. No answer correction, selective deletion or silent retries.
+
+Review unique target/answer pairs in stable shuffled order, concealing condition and pairing where practicable. Freeze review decisions before joining condition mappings. Codex knows the design and prior annotations and may infer the condition; this is partial masking, not independent or clinical validation. Preserve exact answers and reviewer rationales. A constant-category comparator receives label credit where admissible (best of the three fixed labels); it has no free-text explanation and is deliberately a generous label-only comparator.
+
+## Inference and environment
+
+Every generation goes through Firebase AI Logic getGenerativeModel / generateContent with ONLY_ON_DEVICE, inline JPEG/PNG, English, a single fresh context, temperature 0 and top-K 3 in a Chrome extension. Firebase owns native session creation/prompting; transparent instrumentation records actual native inputs/settings/context and destroys sessions afterward. No direct native generation substitutes for Firebase. Alternate baseline/candidate order by development index, omit candidate generation only for frozen QC rejection. No repetitions or voting. Hold the shared inference lock and reuse the retained NanoTestChrome profile/component; never download, replace or relabel the model silently. Record ON_DEVICE from each Firebase response, component manifest and runtime capabilities. A component identifier alone does not prove Nano 4. An unverified identity limits hackathon compatibility claims independently of observed feasibility.
+
+The extension has no host permissions and connect-src 'none'. Observe requests and put only its page offline. Neither this nor zero external page requests measures browser-wide traffic. The existing app stays hybrid: ONLY_ON_DEVICE private photos, separate opt-in ONLY_IN_CLOUD education. Verify its allowlisted generic-topic payload and fixed public reference option, and its rejection of personal/extra arguments. Never send study images or outputs through that cloud boundary. App Check remains in the existing cloud path; local offline calls do not exchange attestation tokens.
+
+## Holdout, only if every development gate passes
+
+Before any holdout inference, freeze an unchanged final protocol with all 40 IDs, original-photo and candidate jobs in counterbalanced order, and pre-output image annotations/QC using these exact rules. No holdout-driven tuning. All 40 remain in each denominator including errors and candidate abstentions. Primary target: at least 27/40 correct complete candidate descriptions, no increase in unsupported claims against the paired baseline, and performance above the best constant-category comparator. Report paired differences and intervals. 20/40 is only an observed 50%; 27/40 has Wilson 95% interval approximately 52.0–79.9% under binomial assumptions, which do not remove sampling or annotation limitations.
+
+## Evidence
+
+Report raw counts, answered and mask coverage, abstentions/errors, label-only agreement, unsupported and indeterminate claims, paired patient differences (10,000-resample bootstrap, seed 20261118), Wilson success intervals, full-call latency and measured context separately. Latency excludes mask preparation and subjective QC. Record all hashes, source licenses and dependencies; retain original photos, all masks, exact inputs/answers and a reviewable visual report. No issue, commit, push or production deployment is part of this authorization.

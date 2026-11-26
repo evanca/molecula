@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "e203e5283e0e9eb6e990a477062edb406052fbff237ca58fdbd418e8ade79fa0",
+  "raw": "V037\tcannot_assess\tDiffuse reddish area with hair and no single defined spot\nV038\tcannot_assess\tOnly a faint marker loop with low contrast and no clear spot edge inside it\nV039\tdifferent\tGray patch with an uneven outline: a bulge on the upper left and a different contour on the right\nV040\tcannot_assess\tSmall red center sits inside a marker loop, so the intended spot outline is unclear\nV041\tsimilar\tRounded dome with a roughly circular outline and matching sides\nV042\tcannot_assess\tSoft, low-contrast brown patch with fuzzy edges\nV043\tcannot_assess\tSmall red center with a faint, blurry surround and no clear outline\nV044\tcannot_assess\tMottled brown area with no single distinct spot\nV045\tcannot_assess\tHair crosses the edges and hides the outline\nV046\tcannot_assess\tBlurry, faint pink patch with low contrast\nV047\tsimilar\tRound dome with a roughly circular outline and matching sides\nV048\tsimilar\tTilted leaf-shaped oval with matching sides across both axes",
+  "decisions": [
+    {
+      "handle": "V037",
+      "answer": "cannot_assess",
+      "reason": "Diffuse reddish area with hair and no single defined spot"
+    },
+    {
+      "handle": "V038",
+      "answer": "cannot_assess",
+      "reason": "Only a faint marker loop with low contrast and no clear spot edge inside it"
+    },
+    {
+      "handle": "V039",
+      "answer": "different",
+      "reason": "Gray patch with an uneven outline: a bulge on the upper left and a different contour on the right"
+    },
+    {
+      "handle": "V040",
+      "answer": "cannot_assess",
+      "reason": "Small red center sits inside a marker loop, so the intended spot outline is unclear"
+    },
+    {
+      "handle": "V041",
+      "answer": "similar",
+      "reason": "Rounded dome with a roughly circular outline and matching sides"
+    },
+    {
+      "handle": "V042",
+      "answer": "cannot_assess",
+      "reason": "Soft, low-contrast brown patch with fuzzy edges"
+    },
+    {
+      "handle": "V043",
+      "answer": "cannot_assess",
+      "reason": "Small red center with a faint, blurry surround and no clear outline"
+    },
+    {
+      "handle": "V044",
+      "answer": "cannot_assess",
+      "reason": "Mottled brown area with no single distinct spot"
+    },
+    {
+      "handle": "V045",
+      "answer": "cannot_assess",
+      "reason": "Hair crosses the edges and hides the outline"
+    },
+    {
+      "handle": "V046",
+      "answer": "cannot_assess",
+      "reason": "Blurry, faint pink patch with low contrast"
+    },
+    {
+      "handle": "V047",
+      "answer": "similar",
+      "reason": "Round dome with a roughly circular outline and matching sides"
+    },
+    {
+      "handle": "V048",
+      "answer": "similar",
+      "reason": "Tilted leaf-shaped oval with matching sides across both axes"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "2628faf81c20a620649efdd9f8932792abf6ef772198e85e5feebef15fd5f0aa",
+  "raw": "V097\tsimilar\tSmall dark oval with an even outline on both sides of each axis\nV098\tdifferent\tIrregular patch with uneven, lobed edges and protrusions on one side\nV099\tsimilar\tRoughly round-to-oval dark spot with matching sides, despite soft edges\nV100\tdifferent\tProjection at the top and a lumpy, uneven outline\nV101\tsimilar\tCompact oval with matching sides\nV102\tdifferent\tFolded lobe on one side makes the two halves clearly unlike\nV103\tdifferent\tLeft end is broad and rounded while the right end tapers and is ragged\nV104\tdifferent\tElongated outline with an uneven, notched edge and a lopsided shape\nV105\tsimilar\tRoughly round outline with matching sides, though surrounding hair partly crosses the edge\nV106\tcannot_assess\tLow contrast and soft focus leave no reliably visible edge\nV107\tcannot_assess\tSpot is too tiny to judge its outline reliably\nV108\tsimilar\tRoughly round-to-oval outline with matching sides, apart from one thin hair",
+  "decisions": [
+    {
+      "handle": "V097",
+      "answer": "similar",
+      "reason": "Small dark oval with an even outline on both sides of each axis"
+    },
+    {
+      "handle": "V098",
+      "answer": "different",
+      "reason": "Irregular patch with uneven, lobed edges and protrusions on one side"
+    },
+    {
+      "handle": "V099",
+      "answer": "similar",
+      "reason": "Roughly round-to-oval dark spot with matching sides, despite soft edges"
+    },
+    {
+      "handle": "V100",
+      "answer": "different",
+      "reason": "Projection at the top and a lumpy, uneven outline"
+    },
+    {
+      "handle": "V101",
+      "answer": "similar",
+      "reason": "Compact oval with matching sides"
+    },
+    {
+      "handle": "V102",
+      "answer": "different",
+      "reason": "Folded lobe on one side makes the two halves clearly unlike"
+    },
+    {
+      "handle": "V103",
+      "answer": "different",
+      "reason": "Left end is broad and rounded while the right end tapers and is ragged"
+    },
+    {
+      "handle": "V104",
+      "answer": "different",
+      "reason": "Elongated outline with an uneven, notched edge and a lopsided shape"
+    },
+    {
+      "handle": "V105",
+      "answer": "similar",
+      "reason": "Roughly round outline with matching sides, though surrounding hair partly crosses the edge"
+    },
+    {
+      "handle": "V106",
+      "answer": "cannot_assess",
+      "reason": "Low contrast and soft focus leave no reliably visible edge"
+    },
+    {
+      "handle": "V107",
+      "answer": "cannot_assess",
+      "reason": "Spot is too tiny to judge its outline reliably"
+    },
+    {
+      "handle": "V108",
+      "answer": "similar",
+      "reason": "Roughly round-to-oval outline with matching sides, apart from one thin hair"
+    }
+  ]
+}

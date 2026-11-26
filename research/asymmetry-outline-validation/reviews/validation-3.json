@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "7b8cc323c78448fe86bf4efeeb6b3550e20f990adaaa88f232869b8ce9d2565f",
+  "raw": "V025\tsimilar\tSmall compact roundish spot with sides that look alike on both axes.\nV026\tsimilar\tSmooth oval outline with matching sides along both axes.\nV027\tdifferent\tOutline is uneven, with a peaked top edge and a flatter bottom edge.\nV028\tdifferent\tIrregular outline with a protrusion at the top and uneven sides.\nV029\tsimilar\tSmall compact round-to-oval spot with matching sides.\nV030\tcannot_assess\tHair and low contrast leave the outline unclear, with no clear single spot.\nV031\tdifferent\tElongated, scattered patchy outline with clearly uneven sides.\nV032\tdifferent\tDense left lobe extends into a tail on the right, so the sides differ.\nV033\tcannot_assess\tLow contrast and diffuse edges, with surrounding mottling, prevent a reliable outline.\nV034\tdifferent\tSmall ragged outline with an irregular, notched shape.\nV035\tsimilar\tRound, evenly bordered shape with matching sides.\nV036\tcannot_assess\tSurrounding redness and the ring around the center blur the outline, so a single spot is not reliably visible.",
+  "decisions": [
+    {
+      "handle": "V025",
+      "answer": "similar",
+      "reason": "Small compact roundish spot with sides that look alike on both axes."
+    },
+    {
+      "handle": "V026",
+      "answer": "similar",
+      "reason": "Smooth oval outline with matching sides along both axes."
+    },
+    {
+      "handle": "V027",
+      "answer": "different",
+      "reason": "Outline is uneven, with a peaked top edge and a flatter bottom edge."
+    },
+    {
+      "handle": "V028",
+      "answer": "different",
+      "reason": "Irregular outline with a protrusion at the top and uneven sides."
+    },
+    {
+      "handle": "V029",
+      "answer": "similar",
+      "reason": "Small compact round-to-oval spot with matching sides."
+    },
+    {
+      "handle": "V030",
+      "answer": "cannot_assess",
+      "reason": "Hair and low contrast leave the outline unclear, with no clear single spot."
+    },
+    {
+      "handle": "V031",
+      "answer": "different",
+      "reason": "Elongated, scattered patchy outline with clearly uneven sides."
+    },
+    {
+      "handle": "V032",
+      "answer": "different",
+      "reason": "Dense left lobe extends into a tail on the right, so the sides differ."
+    },
+    {
+      "handle": "V033",
+      "answer": "cannot_assess",
+      "reason": "Low contrast and diffuse edges, with surrounding mottling, prevent a reliable outline."
+    },
+    {
+      "handle": "V034",
+      "answer": "different",
+      "reason": "Small ragged outline with an irregular, notched shape."
+    },
+    {
+      "handle": "V035",
+      "answer": "similar",
+      "reason": "Round, evenly bordered shape with matching sides."
+    },
+    {
+      "handle": "V036",
+      "answer": "cannot_assess",
+      "reason": "Surrounding redness and the ring around the center blur the outline, so a single spot is not reliably visible."
+    }
+  ]
+}

@@ -1,0 +1,401 @@
+{
+  "runtime": {
+    "device": "Apple Silicon CPU",
+    "platform": "macOS-26.3-arm64-arm-64bit",
+    "python": "3.9.6",
+    "torch": "2.8.0",
+    "torchvision": "0.23.0",
+    "timm": "1.0.22",
+    "threads": 4,
+    "modelLoadMs": 143.9107919999998
+  },
+  "protocolSha256": "af2e8e0e3d55f4c31d6697282d12164afe76dbce0958e6c6894833a619c69e3c",
+  "tapNotesSha256": "754e803ee882b34dc15a3b759e06676ae0cd9ac3f78ee7d6c1e4c8d0e1a76bd7",
+  "blockedSocketEvents": [],
+  "cases": [
+    {
+      "case": 1,
+      "imageId": "ISIC_0076308",
+      "mask": "masks/ISIC_0076308.png",
+      "sha256": "bf7b50802887068561fd04258bce75125dad1fed93a65bbe8563d628cd369122",
+      "selected": 2,
+      "scores": [
+        0.5882119536399841,
+        0.9409990310668945,
+        1.025842308998108
+      ],
+      "encoderMs": 349.85074999999813,
+      "decoderMs": 21.93970900000153,
+      "pixels": 15625,
+      "tapInside": true
+    },
+    {
+      "case": 2,
+      "imageId": "ISIC_0128157",
+      "mask": "masks/ISIC_0128157.png",
+      "sha256": "4609cab23ee2b51b83f1f49cc6b0b74727d12f75a32bb097982647c9117be900",
+      "selected": 2,
+      "scores": [
+        0.6082311272621155,
+        0.912790060043335,
+        1.022870659828186
+      ],
+      "encoderMs": 302.3034590000009,
+      "decoderMs": 19.38654099999937,
+      "pixels": 14641,
+      "tapInside": true
+    },
+    {
+      "case": 3,
+      "imageId": "ISIC_0151213",
+      "mask": "masks/ISIC_0151213.png",
+      "sha256": "a1b5351f07fbe8f29ab49712d52b90445a7bf8b6ef1a7ae72ea5da9b4a9bbb7d",
+      "selected": 2,
+      "scores": [
+        0.7004055380821228,
+        0.9348752498626709,
+        1.025037169456482
+      ],
+      "encoderMs": 308.0389589999975,
+      "decoderMs": 20.00175000000226,
+      "pixels": 20449,
+      "tapInside": true
+    },
+    {
+      "case": 4,
+      "imageId": "ISIC_0223542",
+      "mask": "masks/ISIC_0223542.png",
+      "sha256": "e3c6106bf04e8cb36e1800ac294f987fd167fd17f1e2418e5ca65933d2055636",
+      "selected": 2,
+      "scores": [
+        0.7577919960021973,
+        0.8685729503631592,
+        1.0340193510055542
+      ],
+      "encoderMs": 315.2722499999996,
+      "decoderMs": 21.7717499999992,
+      "pixels": 24025,
+      "tapInside": true
+    },
+    {
+      "case": 5,
+      "imageId": "ISIC_0136183",
+      "mask": "masks/ISIC_0136183.png",
+      "sha256": "4609cab23ee2b51b83f1f49cc6b0b74727d12f75a32bb097982647c9117be900",
+      "selected": 2,
+      "scores": [
+        0.8901411890983582,
+        0.906174898147583,
+        1.0140033960342407
+      ],
+      "encoderMs": 393.3308750000002,
+      "decoderMs": 19.46966600000266,
+      "pixels": 14641,
+      "tapInside": true
+    },
+    {
+      "case": 6,
+      "imageId": "ISIC_0269099",
+      "mask": "masks/ISIC_0269099.png",
+      "sha256": "e229883149fc9a1a5ab159a007e9558fa0504bb1a9d3000dc29bfe07b2894dad",
+      "selected": 2,
+      "scores": [
+        0.8351147770881653,
+        0.9580022096633911,
+        1.0005558729171753
+      ],
+      "encoderMs": 301.0048750000003,
+      "decoderMs": 19.4147909999991,
+      "pixels": 16129,
+      "tapInside": true
+    },
+    {
+      "case": 7,
+      "imageId": "ISIC_0111929",
+      "mask": "masks/ISIC_0111929.png",
+      "sha256": "7c0e5905093eca6a650ea52a22d688a1737d0bac98fbd7d3c7b253143f7e50f4",
+      "selected": 2,
+      "scores": [
+        0.49338704347610474,
+        0.9888883829116821,
+        1.0073590278625488
+      ],
+      "encoderMs": 300.74762499999963,
+      "decoderMs": 19.456583000000194,
+      "pixels": 12321,
+      "tapInside": true
+    },
+    {
+      "case": 8,
+      "imageId": "ISIC_0151457",
+      "mask": "masks/ISIC_0151457.png",
+      "sha256": "cfa7be2916b5a860a66386ab779fe1e73455e78bb36852835dd0b25fa3d6164a",
+      "selected": 1,
+      "scores": [
+        0.9303787350654602,
+        0.9348524808883667,
+        0.9319882392883301
+      ],
+      "encoderMs": 301.46725000000174,
+      "decoderMs": 19.36791700000029,
+      "pixels": 796,
+      "tapInside": true
+    },
+    {
+      "case": 9,
+      "imageId": "ISIC_0153871",
+      "mask": "masks/ISIC_0153871.png",
+      "sha256": "99ae0d79ab3ffde922f25ba009376c08acf07bea5467224e96864eceaea747b9",
+      "selected": 2,
+      "scores": [
+        0.4744182229042053,
+        0.9650691747665405,
+        1.009468674659729
+      ],
+      "encoderMs": 300.43424999999854,
+      "decoderMs": 19.6982090000013,
+      "pixels": 14161,
+      "tapInside": true
+    },
+    {
+      "case": 10,
+      "imageId": "ISIC_0174246",
+      "mask": "masks/ISIC_0174246.png",
+      "sha256": "47a48160e05c52d6ca250a9f88c43f8a46b216d6c4f8858a7492526457c51423",
+      "selected": 2,
+      "scores": [
+        0.8645135164260864,
+        0.8344354629516602,
+        0.9884446859359741
+      ],
+      "encoderMs": 301.8509999999992,
+      "decoderMs": 19.46099999999973,
+      "pixels": 21609,
+      "tapInside": true
+    },
+    {
+      "case": 11,
+      "imageId": "ISIC_0290539",
+      "mask": "masks/ISIC_0290539.png",
+      "sha256": "c4ab5e2d9f9918cd95e41b2cf60f5cfb1f71010da8b017c83ecc3103f417b642",
+      "selected": 2,
+      "scores": [
+        0.48350459337234497,
+        1.0029188394546509,
+        1.0170412063598633
+      ],
+      "encoderMs": 300.62929199999996,
+      "decoderMs": 19.58966600000167,
+      "pixels": 18769,
+      "tapInside": true
+    },
+    {
+      "case": 12,
+      "imageId": "ISIC_0110461",
+      "mask": "masks/ISIC_0110461.png",
+      "sha256": "fa688859aac6dd2913908ed07a4187cbe405609d0bcc0c1e43bd0ac7628b06d8",
+      "selected": 2,
+      "scores": [
+        0.8704937100410461,
+        0.9249124526977539,
+        1.016955852508545
+      ],
+      "encoderMs": 300.7283749999985,
+      "decoderMs": 19.504999999998773,
+      "pixels": 12769,
+      "tapInside": true
+    },
+    {
+      "case": 13,
+      "imageId": "ISIC_0293021",
+      "mask": "masks/ISIC_0293021.png",
+      "sha256": "3b661261ac605b1551c2baa4f4ed0562dad8449318f3494bcffc865b619de347",
+      "selected": 2,
+      "scores": [
+        0.9222633242607117,
+        0.9409972429275513,
+        0.9690418243408203
+      ],
+      "encoderMs": 301.2203750000033,
+      "decoderMs": 20.291707999998465,
+      "pixels": 11881,
+      "tapInside": true
+    },
+    {
+      "case": 14,
+      "imageId": "ISIC_0215795",
+      "mask": "masks/ISIC_0215795.png",
+      "sha256": "c4ab5e2d9f9918cd95e41b2cf60f5cfb1f71010da8b017c83ecc3103f417b642",
+      "selected": 2,
+      "scores": [
+        0.5982536673545837,
+        0.9487265348434448,
+        1.0085242986679077
+      ],
+      "encoderMs": 323.00837500000057,
+      "decoderMs": 24.247666999997364,
+      "pixels": 18769,
+      "tapInside": true
+    },
+    {
+      "case": 15,
+      "imageId": "ISIC_0251086",
+      "mask": "masks/ISIC_0251086.png",
+      "sha256": "d06306e3712694a6e0ee11f668fb475a41ce8988c990c8ed2f70323af5ba2b9a",
+      "selected": 2,
+      "scores": [
+        0.8609919548034668,
+        0.90848708152771,
+        1.0289701223373413
+      ],
+      "encoderMs": 313.33291600000024,
+      "decoderMs": 19.630374999998423,
+      "pixels": 13225,
+      "tapInside": true
+    },
+    {
+      "case": 16,
+      "imageId": "ISIC_0266256",
+      "mask": "masks/ISIC_0266256.png",
+      "sha256": "920c300c63620e655dd0b2355f1e30104228c4d477116ddd2f9e28e269b5a568",
+      "selected": 2,
+      "scores": [
+        0.944378674030304,
+        0.9373787641525269,
+        0.9734632968902588
+      ],
+      "encoderMs": 302.7960419999971,
+      "decoderMs": 19.627458000002207,
+      "pixels": 19881,
+      "tapInside": true
+    },
+    {
+      "case": 17,
+      "imageId": "ISIC_0301199",
+      "mask": "masks/ISIC_0301199.png",
+      "sha256": "d06306e3712694a6e0ee11f668fb475a41ce8988c990c8ed2f70323af5ba2b9a",
+      "selected": 2,
+      "scores": [
+        0.924421489238739,
+        0.8810503482818604,
+        0.9639507532119751
+      ],
+      "encoderMs": 300.93708400000094,
+      "decoderMs": 19.631832999998267,
+      "pixels": 13225,
+      "tapInside": true
+    },
+    {
+      "case": 18,
+      "imageId": "ISIC_0124837",
+      "mask": "masks/ISIC_0124837.png",
+      "sha256": "f371cc4a96ce76bb45ccd1d81a816387daea2c81db9ffccbb06b574ad45d984a",
+      "selected": 2,
+      "scores": [
+        0.9010075926780701,
+        0.9008992910385132,
+        0.9745780229568481
+      ],
+      "encoderMs": 300.8007919999969,
+      "decoderMs": 19.538125000000406,
+      "pixels": 15129,
+      "tapInside": true
+    },
+    {
+      "case": 19,
+      "imageId": "ISIC_0110707",
+      "mask": "masks/ISIC_0110707.png",
+      "sha256": "2e72e3c8b73fc93e35fe7c1319999298aee25ebe35a38360b280a863e71d87ba",
+      "selected": 2,
+      "scores": [
+        0.5066267251968384,
+        0.99625563621521,
+        1.0082627534866333
+      ],
+      "encoderMs": 300.1293750000009,
+      "decoderMs": 19.383124999997392,
+      "pixels": 18225,
+      "tapInside": true
+    },
+    {
+      "case": 20,
+      "imageId": "ISIC_0206688",
+      "mask": "masks/ISIC_0206688.png",
+      "sha256": "d7103dc7c966ecf6ba01cb9c6e7ded58d81298bf302068810a342e3bef409638",
+      "selected": 2,
+      "scores": [
+        0.781161367893219,
+        0.82085120677948,
+        0.9913713932037354
+      ],
+      "encoderMs": 323.8418329999995,
+      "decoderMs": 23.752292000001063,
+      "pixels": 19321,
+      "tapInside": true
+    },
+    {
+      "case": 21,
+      "imageId": "ISIC_0109936",
+      "mask": "masks/ISIC_0109936.png",
+      "sha256": "920c300c63620e655dd0b2355f1e30104228c4d477116ddd2f9e28e269b5a568",
+      "selected": 2,
+      "scores": [
+        0.49124979972839355,
+        0.9496203660964966,
+        1.0140361785888672
+      ],
+      "encoderMs": 307.6749579999998,
+      "decoderMs": 19.74837499999893,
+      "pixels": 19881,
+      "tapInside": true
+    },
+    {
+      "case": 22,
+      "imageId": "ISIC_0111820",
+      "mask": "masks/ISIC_0111820.png",
+      "sha256": "d46043be83aa95a0bbf4e468f44bbc27cb8660d3a4882b8722b0df9768d803b7",
+      "selected": 1,
+      "scores": [
+        0.6532971262931824,
+        1.0063105821609497,
+        0.9720211029052734
+      ],
+      "encoderMs": 301.75429199999826,
+      "decoderMs": 19.445750000002704,
+      "pixels": 28916,
+      "tapInside": true
+    },
+    {
+      "case": 23,
+      "imageId": "ISIC_0167043",
+      "mask": "masks/ISIC_0167043.png",
+      "sha256": "2e72e3c8b73fc93e35fe7c1319999298aee25ebe35a38360b280a863e71d87ba",
+      "selected": 2,
+      "scores": [
+        0.5016447901725769,
+        0.9886668920516968,
+        1.0062071084976196
+      ],
+      "encoderMs": 300.78041600000205,
+      "decoderMs": 19.45804200000012,
+      "pixels": 18225,
+      "tapInside": true
+    },
+    {
+      "case": 24,
+      "imageId": "ISIC_0206951",
+      "mask": "masks/ISIC_0206951.png",
+      "sha256": "070ecfd3903700048058d57cc4fea4263ec916a274924dd87597f89717a0323f",
+      "selected": 2,
+      "scores": [
+        0.8421331644058228,
+        0.878350019454956,
+        0.9485434293746948
+      ],
+      "encoderMs": 306.05591599999826,
+      "decoderMs": 22.19208400000028,
+      "pixels": 10406,
+      "tapInside": true
+    }
+  ]
+}

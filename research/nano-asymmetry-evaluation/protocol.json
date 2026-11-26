@@ -1,0 +1,40 @@
+{
+  "scope": "Exploratory visible asymmetry and grounding on seven fictional/generated scenes; no diagnosis, clinical validation or application-flow change.",
+  "conditions": [
+    {"id":"context-crop","description":"Unchanged full-spot and ruler crops from the readability experiment."},
+    {"id":"spot-crop","description":"Tighter crops fixed before inference, retaining each complete connected spot; less background and ruler context."}
+  ],
+  "repetitionsPerPhotoPerCondition": 3,
+  "expectedSessions": 42,
+  "order": "First context-crop: three complete G1 through G7 passes. Then spot-crop: three complete G1 through G7 passes.",
+  "freshSessionPerRun": true,
+  "comparison": "Crop is the only deliberately changed variable. Same original JPEG pixels, image input type, prompt, model component, requested settings and runner. Fixed order is not counterbalanced and remains a limitation.",
+  "options": {
+    "expectedInputs": [{"type":"text","languages":["en"]},{"type":"image"}],
+    "expectedOutputs": [{"type":"text","languages":["en"]}],
+    "temperature": 0,
+    "topK": 3
+  },
+  "requiredChrome": "158.0.8127.37",
+  "requiredModelComponent": "2025.8.8.1141",
+  "imageInput": "ImageBitmap decoded from hash-verified original JPEG; exact pixel-matching crop; no application-side resize.",
+  "promptFile": "prompt.txt",
+  "addedSystemPrompt": false,
+  "priorAnswersProvided": false,
+  "referenceSizesProvided": false,
+  "asymmetryLabelsProvided": false,
+  "generationPromptsProvided": false,
+  "responseConstraint": null,
+  "seed": null,
+  "thinkingControl": null,
+  "automaticRetries": 0,
+  "network": "Cached model must already be available. Extension page offline, all external HTTP(S) page requests blocked and recorded. Browser-wide network traffic is not measured.",
+  "failurePolicy": "Persist every completed answer and active-run failure; stop on error without changing controls or silently retrying.",
+  "analysis": [
+    "Parse only an explicit ASYMMETRY label; preserve the full answer unchanged, including formatting deviations.",
+    "Report within-photo exact-answer and label agreement separately for each condition.",
+    "Compare labels and visual reasons between crops without assuming a crop improves accuracy.",
+    "Review reasons against visible features, separating plausible, unsupported and indeterminate claims. Reviewer judgments are not clinical or owner ground truth.",
+    "No clinical accuracy rate. Owner diameter estimates are not asymmetry labels. No independently labelled controls are present."
+  ]
+}

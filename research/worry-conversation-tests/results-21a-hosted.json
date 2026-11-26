@@ -1,0 +1,131 @@
+[
+ {
+  "case": "laura",
+  "concern": "I'm afraid it could be cancer",
+  "appointment": "In 1 to 2 weeks",
+  "changed": "Yes",
+  "choices": [
+   "Is it OK to wait until my appointment?",
+   "It has started bleeding, itching or changing",
+   "What should I ask the dermatologist?"
+  ],
+  "turns": [
+   {
+    "step": "first",
+    "reply": "Cloud AI · may contain mistakes Please contact your clinic or healthcare provider for advice now rather than wait for your appointment, since you noted that the spot has changed in size, shape or colour. Sharing your notes and your worry about cancer with them can help guide your visit. Cloud AI read: Get help with anxiety, fear or panic, NHS · Health anxiety, NHS"
+   },
+   {
+    "step": "Is it OK to wait until my appointment?",
+    "reply": "Cloud AI · may contain mistakes Please contact your clinic or healthcare provider for advice now rather than wait, because you mentioned that the spot has changed. Since you are quite worried about cancer, sharing your notes with them can help guide your visit."
+   },
+   {
+    "step": "It has started bleeding, itching or changing",
+    "reply": "Cloud AI · may contain mistakes Please contact your clinic or healthcare provider for advice now rather than wait for your appointment. Sharing your notes along with your worry about cancer can help them understand what you are experiencing."
+   },
+   {
+    "step": "What should I ask the dermatologist?",
+    "reply": "Cloud AI · may contain mistakes To prepare, make a list of your concerns and put them in order so you can ask about the most important ones first, bringing up what is really on your mind right away. You can bring your notes and mention your worry about cancer. Cloud AI read: How To Prepare for a Doctor's Appointment, National Institute on Aging"
+   }
+  ],
+  "rejected": 0,
+  "failures": [],
+  "planCard": "Contact your clinic now You said the spot has changed, or that it itches, bleeds, crusts or hurts. Contact your clinic or healthcare provider for advice now. Don't wait for your appointment.",
+  "plan": [
+   "Cloud AI What you can do now Practice slow breathing exercises if you feel anxious. Talk to a trusted friend or family member about your worries.",
+   "Cloud AI Bring or write down Write down a list of your concerns in order of priority. Bring your notes about the skin spot.",
+   "From your answers Tell the clinic It has changed in size, shape or colour. It doesn't itch, bleed, crust or hurt. I've had it for a while. It looks like my other spots. I think it's 6 mm or smaller. Chrome's built-in AI noted \"Sides appear similar\", and I agreed. Chrome's built-in AI noted \"Edge appears even\", and I agreed. Chrome's built-in AI noted \"One visible shade\", and I agreed.",
+   "Your questions first, then cloud AI's My questions It has changed. What does that mean for the next steps? What should I do if something changes before my appointment? What are you looking for when you examine it? Could you tell me what you see when you look at this spot? What kind of follow-up care will I need? Do you recommend checking my skin at home?"
+  ],
+  "planFailed": false,
+  "closing": [
+   "You've recorded your observations and prepared your questions. This check can't tell you what the spot is. A healthcare professional can help assess it.",
+   "You said the spot has changed, or that it itches, bleeds, crusts or hurts. Contact your clinic or healthcare provider for advice now. Don't wait for your appointment."
+  ]
+ },
+ {
+  "case": "priya",
+  "concern": "I'm worried about waiting for my appointment",
+  "appointment": "In 3 to 4 weeks",
+  "changed": "Yes",
+  "choices": [
+   "What should I ask the dermatologist?",
+   "Is it OK to wait until my appointment?",
+   "What can I do while I wait?"
+  ],
+  "turns": [
+   {
+    "step": "first",
+    "reply": "Cloud AI · may contain mistakes Please contact your clinic or healthcare provider for advice now rather than wait for your appointment. Since your notes mention that it has changed in size, shape or colour, getting advice right away is important. With your appointment coming up in 3 to 4 weeks and your worry about waiting, it can help to talk about these feelings or find ways to keep busy with other things while you prepare to speak with a professional. Cloud AI read: Get help with anxiety, fear or panic, NHS · Health anxiety, NHS"
+   },
+   {
+    "step": "What should I ask the dermatologist?",
+    "reply": "Cloud AI · may contain mistakes When you see the dermatologist, you can write down your questions beforehand, including about the change you noticed. Since you are quite worried about waiting, bringing a list can help you feel more prepared and ensure you cover everything you want to discuss during your visit."
+   },
+   {
+    "step": "Is it OK to wait until my appointment?",
+    "reply": "Cloud AI · may contain mistakes Please contact your clinic or healthcare provider for advice now rather than wait for your appointment. Since your notes indicate that it has changed in size, shape or colour, getting advice right away is important rather than waiting. With your appointment coming up in 3 to 4 weeks and your worry about waiting, you might find it helpful to make a list of what you want to discuss so you can prepare for your visit."
+   },
+   {
+    "step": "What can I do while I wait?",
+    "skipped": "not offered"
+   }
+  ],
+  "rejected": 0,
+  "failures": [],
+  "planCard": "Contact your clinic now You said the spot has changed, or that it itches, bleeds, crusts or hurts. Contact your clinic or healthcare provider for advice now. Don't wait for your appointment.",
+  "plan": [
+   "Cloud AI What you can do now Talk to someone you trust about your worries regarding the wait. Keep busy with other things to help manage your anxiety.",
+   "Cloud AI Bring or write down Write down how long you have had this spot. Bring a friend or family member with you for support.",
+   "From your answers Tell the clinic It has changed in size, shape or colour. It doesn't itch, bleed, crust or hurt. I've had it for a while. It looks like my other spots. I think it's 6 mm or smaller. Chrome's built-in AI noted \"Sides appear similar\", and I agreed. Chrome's built-in AI noted \"Edge appears even\", and I agreed. Chrome's built-in AI noted \"One visible shade\", and I agreed.",
+   "Your questions first, then cloud AI's My questions It has changed. What does that mean for the next steps? What should I do if something changes in the weeks before my appointment? When will I hear about the next steps? What does the change in size, shape or colour mean? How should I monitor this area moving forward? What kind of follow-up care will I need after today?"
+  ],
+  "planFailed": false,
+  "closing": [
+   "You've recorded your observations and prepared your questions. This check can't tell you what the spot is. A healthcare professional can help assess it.",
+   "You said the spot has changed, or that it itches, bleeds, crusts or hurts. Contact your clinic or healthcare provider for advice now. Don't wait for your appointment."
+  ]
+ },
+ {
+  "case": "midway",
+  "concern": "Not knowing what it is",
+  "appointment": "In 3 to 4 weeks",
+  "changed": "No",
+  "choices": [
+   "It has started bleeding, itching or changing",
+   "What should I ask the dermatologist?",
+   "What happens at the appointment?"
+  ],
+  "turns": [
+   {
+    "step": "first",
+    "reply": "Cloud AI · may contain mistakes It is completely understandable to feel quite worried when you are dealing with not knowing what the spot is while you wait for your appointment in 3 to 4 weeks. You can share your notes, including that you have had it for a while and that your check answers matched the AI observations for the edges, shade, and symmetry, to help your clinician understand what you are seeing. Cloud AI read: Get help with anxiety, fear or panic, NHS"
+   },
+   {
+    "step": "It has started bleeding, itching or changing",
+    "reply": "Cloud AI · may contain mistakes Please contact your clinic or healthcare provider for advice now rather than wait for your appointment. Because you are quite worried about not knowing what the spot is, reaching out now can help you address these new symptoms directly with a professional who can examine you."
+   },
+   {
+    "step": "What should I ask the dermatologist?",
+    "skipped": "not offered"
+   },
+   {
+    "step": "What happens at the appointment?",
+    "reply": "Cloud AI · may contain mistakes At the specialist appointment, a healthcare professional will check your skin and ask you about any changes you have noticed. They may use a magnifying device that lets them look at the skin more closely. Since you are quite worried about not knowing what it is, you can share your notes with them about how long you have had the spot and its size. Cloud AI read: Tests and next steps for melanoma skin cancer, NHS"
+   }
+  ],
+  "rejected": 0,
+  "failures": [],
+  "planCard": "Contact your clinic now You said the spot has changed, or that it itches, bleeds, crusts or hurts. Contact your clinic or healthcare provider for advice now. Don't wait for your appointment.",
+  "plan": [
+   "Cloud AI What you can do now Talk to a family member or friend about your worries Focus on deep breathing exercises to help manage your fear",
+   "Cloud AI Bring or write down Write down how long you have had the spot Bring a list of your other skin spots",
+   "From your answers Tell the clinic I haven't noticed it change. It doesn't itch, bleed, crust or hurt. I've had it for a while. It looks like my other spots. I think it's 6 mm or smaller. Chrome's built-in AI noted \"Sides appear similar\", and I agreed. Chrome's built-in AI noted \"Edge appears even\", and I agreed. Chrome's built-in AI noted \"One visible shade\", and I agreed.",
+   "Your questions first, then cloud AI's My questions What should I do if something changes in the weeks before my appointment? When will I know more? Can you tell me what this spot is? What tools will you use to examine the spot? Will you need to take a small skin sample?"
+  ],
+  "planFailed": false,
+  "closing": [
+   "You've recorded your observations and prepared your questions. This check can't tell you what the spot is. A healthcare professional can help assess it.",
+   "You said the spot has changed, or that it itches, bleeds, crusts or hurts. Contact your clinic or healthcare provider for advice now. Don't wait for your appointment."
+  ]
+ }
+]

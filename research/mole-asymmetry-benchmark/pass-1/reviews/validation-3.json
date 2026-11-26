@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "edfcd7ace0414fb1dad3e6eb4fcef424d8512b1ef226cc9d1f10f77f7739dcb1",
+  "raw": "V025\tsimilar\tSmall compact red spot with a roughly oval outline and matching sides.\nV026\tcannot_assess\tDense hair covers the area and no single outline is clearly visible.\nV027\tdifferent\tDark oval with a pointed left end, a rounded right end and uneven lobed edges, so the sides don't match.\nV028\tsimilar\tRounded dome with an even outline; the thin hair doesn't hide the edge.\nV029\tdifferent\tIrregular dark patch with lobes and notches on one side, so the sides clearly differ.\nV030\tcannot_assess\tLow contrast and glare blur the edge, so the outline is unclear.\nV031\tsimilar\tRound, evenly bordered spot with matching sides.\nV032\tcannot_assess\tPale spot with low contrast against the skin, so the edge isn't reliable.\nV033\tdifferent\tIrregular dark patch with an uneven pink margin and a tail on one side.\nV034\tcannot_assess\tHair and drawn marker lines obscure a faint spot with no clear outline.\nV035\tcannot_assess\tSeveral separate spots with no single center spot to judge.\nV036\tcannot_assess\tVery small spot at too low a resolution to judge the outline reliably.",
+  "decisions": [
+    {
+      "handle": "V025",
+      "answer": "similar",
+      "reason": "Small compact red spot with a roughly oval outline and matching sides."
+    },
+    {
+      "handle": "V026",
+      "answer": "cannot_assess",
+      "reason": "Dense hair covers the area and no single outline is clearly visible."
+    },
+    {
+      "handle": "V027",
+      "answer": "different",
+      "reason": "Dark oval with a pointed left end, a rounded right end and uneven lobed edges, so the sides don't match."
+    },
+    {
+      "handle": "V028",
+      "answer": "similar",
+      "reason": "Rounded dome with an even outline; the thin hair doesn't hide the edge."
+    },
+    {
+      "handle": "V029",
+      "answer": "different",
+      "reason": "Irregular dark patch with lobes and notches on one side, so the sides clearly differ."
+    },
+    {
+      "handle": "V030",
+      "answer": "cannot_assess",
+      "reason": "Low contrast and glare blur the edge, so the outline is unclear."
+    },
+    {
+      "handle": "V031",
+      "answer": "similar",
+      "reason": "Round, evenly bordered spot with matching sides."
+    },
+    {
+      "handle": "V032",
+      "answer": "cannot_assess",
+      "reason": "Pale spot with low contrast against the skin, so the edge isn't reliable."
+    },
+    {
+      "handle": "V033",
+      "answer": "different",
+      "reason": "Irregular dark patch with an uneven pink margin and a tail on one side."
+    },
+    {
+      "handle": "V034",
+      "answer": "cannot_assess",
+      "reason": "Hair and drawn marker lines obscure a faint spot with no clear outline."
+    },
+    {
+      "handle": "V035",
+      "answer": "cannot_assess",
+      "reason": "Several separate spots with no single center spot to judge."
+    },
+    {
+      "handle": "V036",
+      "answer": "cannot_assess",
+      "reason": "Very small spot at too low a resolution to judge the outline reliably."
+    }
+  ]
+}

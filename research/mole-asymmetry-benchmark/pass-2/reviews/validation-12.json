@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet-5-5",
+  "sheetSha256": "4488ebffc7514c4fdd2842150179f552480d849619b3219eb768734f1f463ff7",
+  "raw": "V133\tcannot_assess\tLow contrast, diffuse yellow-brown area with no clear outline\nV134\tdifferent\tIrregular, branching dark patches; the two sides of the outline clearly differ\nV135\tcannot_assess\tSmall blue-gray dot beside a faint pink patch; no single clear spot outline\nV136\tsimilar\tCompact rounded oval with a smooth outline; sides match on both axes\nV137\tsimilar\tRounded oval with a smooth edge; sides look alike on both axes\nV138\tcannot_assess\tFaint, low-contrast pale bump; outline not reliably visible\nV139\tcannot_assess\tPale, low-contrast outline partly obscured by hair\nV140\tdifferent\tIrregular, uneven edge with a lobed shape; sides differ clearly\nV141\tsimilar\tRoughly round, fairly even outline; sides match on both axes\nV142\tcannot_assess\tSmall spot inside a hand-drawn marker outline; the central outline is unclear and the marker interferes\nV143\tcannot_assess\tHair covers the area and no clear single spot is visible\nV144\tdifferent\tIrregular outline with a notched, uneven edge; sides differ",
+  "decisions": [
+    {
+      "handle": "V133",
+      "answer": "cannot_assess",
+      "reason": "Low contrast, diffuse yellow-brown area with no clear outline"
+    },
+    {
+      "handle": "V134",
+      "answer": "different",
+      "reason": "Irregular, branching dark patches; the two sides of the outline clearly differ"
+    },
+    {
+      "handle": "V135",
+      "answer": "cannot_assess",
+      "reason": "Small blue-gray dot beside a faint pink patch; no single clear spot outline"
+    },
+    {
+      "handle": "V136",
+      "answer": "similar",
+      "reason": "Compact rounded oval with a smooth outline; sides match on both axes"
+    },
+    {
+      "handle": "V137",
+      "answer": "similar",
+      "reason": "Rounded oval with a smooth edge; sides look alike on both axes"
+    },
+    {
+      "handle": "V138",
+      "answer": "cannot_assess",
+      "reason": "Faint, low-contrast pale bump; outline not reliably visible"
+    },
+    {
+      "handle": "V139",
+      "answer": "cannot_assess",
+      "reason": "Pale, low-contrast outline partly obscured by hair"
+    },
+    {
+      "handle": "V140",
+      "answer": "different",
+      "reason": "Irregular, uneven edge with a lobed shape; sides differ clearly"
+    },
+    {
+      "handle": "V141",
+      "answer": "similar",
+      "reason": "Roughly round, fairly even outline; sides match on both axes"
+    },
+    {
+      "handle": "V142",
+      "answer": "cannot_assess",
+      "reason": "Small spot inside a hand-drawn marker outline; the central outline is unclear and the marker interferes"
+    },
+    {
+      "handle": "V143",
+      "answer": "cannot_assess",
+      "reason": "Hair covers the area and no clear single spot is visible"
+    },
+    {
+      "handle": "V144",
+      "answer": "different",
+      "reason": "Irregular outline with a notched, uneven edge; sides differ"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "evidenceSha256": "16ea765f52d3d22f5d444a0d77d310bce80d18549a83f20b8ba288cedf91a476",
+  "planSha256": "b0da2eaceecbd0811feb441565aa712c96b3e0bef0532c2b9735dc6eca58be62",
+  "component": "nano_v3_gpu_component 2025.8.8.1141",
+  "chrome": "157.0.8103.79",
+  "reviewCounts": {
+    "no": 10,
+    "yes": 11,
+    "bothCannotAssess": 5,
+    "split": 5
+  },
+  "majority": {
+    "scorable": 21,
+    "correct": 11,
+    "accuracy": 0.5238095238095238,
+    "balancedAccuracy": 0.5,
+    "coverage": 1.0,
+    "intervals95": {
+      "accuracy": [
+        0.5238095238095238,
+        0.5238095238095238
+      ],
+      "balancedAccuracy": [
+        0.5,
+        0.5
+      ],
+      "coverage": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "v3Nano": {
+    "scorable": 21,
+    "correct": 16,
+    "accuracy": 0.7619047619047619,
+    "balancedAccuracy": 0.759090909090909,
+    "coverage": 1.0,
+    "intervals95": {
+      "accuracy": [
+        0.5714285714285714,
+        0.9047619047619048
+      ],
+      "balancedAccuracy": [
+        0.5681818181818181,
+        0.9090909090909092
+      ],
+      "coverage": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "answeredUnassessable": 5,
+  "passes": true
+}

@@ -1,0 +1,58 @@
+{
+  "status": "complete",
+  "referenceRole": "Owner-designated ground truth for this evaluation.",
+  "provenance": "Visual estimates supplied by the owner in chat, one original photo at a time; not independently verified physical measurements.",
+  "quantity": "Widest visible pigmented span",
+  "unit": "mm",
+  "images": [
+    {
+      "file": "g1-hand-light.jpg",
+      "sourceSha256": "e9ff1dd40ef63e32c1b2dc653870db13d4d96e7b6c6e97ef4358c306483bdcd8",
+      "diameterMm": 4.5,
+      "ownerAnswer": "4.5mm",
+      "status": "recorded"
+    },
+    {
+      "file": "g2-forearm-brown.jpg",
+      "sourceSha256": "9d935dd4728e82c41d534cbec2e851fbcae21e4adc80b351f04195e6b3055f3b",
+      "diameterMm": 9,
+      "ownerAnswer": "9mm",
+      "status": "recorded"
+    },
+    {
+      "file": "g3-shoulder-dark.jpg",
+      "sourceSha256": "a0583ff06450c038098cf2fcf8ec22cf69d4428c28d70429f29ca5699c152756",
+      "diameterMm": 6,
+      "ownerAnswer": "6mm",
+      "status": "recorded"
+    },
+    {
+      "file": "g4-calf-freckled.jpg",
+      "sourceSha256": "00e211047c108806127040a76093c1e6cfc847c5960b077ade8c7eedd511b51d",
+      "diameterMm": 2,
+      "ownerAnswer": "2mm",
+      "status": "recorded"
+    },
+    {
+      "file": "g5-forearm-olive-angled.jpg",
+      "sourceSha256": "92527415c4b115f91ec0240a8c07546a2b1d27e12c60cf133515b5e8480e371c",
+      "diameterMm": 11,
+      "ownerAnswer": "11mm",
+      "status": "recorded"
+    },
+    {
+      "file": "g6-back-sticker.jpg",
+      "sourceSha256": "1f1328d1f75b07cc47da311747f9d2ccb7033902d383f5babf635e892dca9bdb",
+      "diameterMm": 5,
+      "ownerAnswer": "5mm",
+      "status": "recorded"
+    },
+    {
+      "file": "g7-hand-dark-small.jpg",
+      "sourceSha256": "9641d391d52d71d0ec4b942536dec7fd8210807e100196963e98ef6083629f10",
+      "diameterMm": 2.5,
+      "ownerAnswer": "2.5mm",
+      "status": "recorded"
+    }
+  ]
+}
